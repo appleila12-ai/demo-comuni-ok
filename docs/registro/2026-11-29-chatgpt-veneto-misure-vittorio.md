@@ -111,9 +111,9 @@ Fonte: https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-
 
 ### Stato e controlli
 - PR #416 (Monza FNA) risulta **merged**; bonus.ts non è più occupato da quella PR. Resta non modificato perché l'unico aggiornamento disponibile sostituisce il file intero.
-- PR #423: **7 commit ahead / 0 behind** rispetto a main a1e6677963bd0602f684fedb5c4b86d921849944; due soli documenti nella PR.
-- GitHub Actions run #561, job controlli: **success**, inclusi «Rapporto completo» e «Confronto con il ramo di destinazione».
-- Netlify Deploy Preview 6b0c429f28a1917d2a405d6c: **canceled** («Canceled build due to no content change»); nessuna preview aggiornata da aprire. Avviso visibile UI #270 non verificato.
+- PR #423: **9 commit ahead / 0 behind** rispetto a main a1e6677963bd0602f684fedb5c4b86d921849944; due soli documenti nella PR.
+- GitHub Actions run #562, job controlli: **success**, inclusi «Rapporto completo» e «Confronto con il ramo di destinazione».
+- Netlify Deploy Preview 6b0c4dff33d9c64a5cba836b: **canceled** («Canceled build due to no content change»); nessuna preview aggiornata da aprire. Avviso visibile UI #270 non verificato.
 - Test Node locali non eseguiti: tentativo di accesso al sito dal container fallito con Temporary failure in name resolution; si usa l'esito CI, senza simulare i tre comandi locali.
 - Nessuna modifica applicativa, nessuna email inviata, nessun merge o deploy.
 
