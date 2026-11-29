@@ -141,3 +141,11 @@ Fonte: https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-
 - Netlify Deploy Preview sul commit `0acf79b`: **canceled** (deploy `6b0c6920746c2bad7a3376f8`). Il check di stato non fornisce una preview utilizzabile; nessuna verifica visiva dell'avviso #270.
 - Il comando locale senza opzioni non è stato eseguito: repository assente nell'ambiente locale. La verifica CI è quella sopra descritta.
 - PR #423 resta draft; nessun merge, pubblicazione o deploy manuale.
+
+
+## Ultimo aggiornamento del checkpoint PR #423 — 29/11/2026, ore 19:10
+
+- Head verificato: `ee9f368c2f68fe52b507804a59753b4d5a363701`; 17 commit ahead / 0 behind; quattro documenti, nessun file applicativo.
+- GitHub Actions run **#568** sul medesimo head: **success**; completati rapporto `--max 25`, confronto con `origin/main` e classificazione `origin/main`.
+- Netlify Deploy Preview sul medesimo head: **canceled** (deploy `6b0c694f7319addf2cf20e48`); nessuna preview utilizzabile, avviso UI #270 non verificato.
+- PR #423 resta draft; nessun merge, pubblicazione o deploy manuale.
