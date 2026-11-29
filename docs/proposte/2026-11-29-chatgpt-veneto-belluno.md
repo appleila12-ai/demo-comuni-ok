@@ -77,7 +77,7 @@ Fonte: https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=
 
 - Determina 431/2026 (15/05/2026): Fondo di solidarietà per inquilini ATER in condizioni di indigenza, impegno di spesa/accertamento 2026. Non sono stati acquisiti avviso, requisiti e modalità individuali.
   Fonte: https://trasparenza.comune.belluno.it/L190/atto/lista/126390?activePage=146&idSezione=80&justGrid=1&menu=1&order=desc&search=&sort=oggetto
-- Determina 722/2026 (13/08/2026): servizi di assistenza residenziale e semiresidenziale agli anziani tramite SER.S.A., impegno di spesa 2026. Conferma la presenza di servizi, ma non è un bonus individuale.
+- Determina 722/2026 (17/08/2026): servizi di assistenza residenziale e semiresidenziale agli anziani tramite SER.S.A., impegno di spesa 2026. Conferma la presenza di servizi, ma non è un bonus individuale.
   Fonte: https://trasparenza.comune.belluno.it/L190/atto/lista/238312?activePage=2&idSezione=80&justGrid=1&menu=1&order=desc&search=&sort=dataPubblicazione
 - Determina 155/2026 (20/02/2026): integrazione rette presso il Centro Servizi di Belluno per persone anziane/adulte indigenti e rifugiati; atto di spesa, non avviso pubblico con requisiti generali.
 - Determina 196/2026 (03/03/2026): approvazione graduatorie dei beneficiari della misura famiglie fragili DGR 585/2025 per ATS VEN_01; conferma la conclusione della precedente annualità.
