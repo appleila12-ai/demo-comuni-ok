@@ -208,3 +208,22 @@ Pagina istituzionale: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuol
 ```
 
 **Nota di validazione prima del trasferimento:** verificare che la scadenza del contributo Piave sia resa come 30/11/2026 per l'annualità corrente e che l'app mostri correttamente le annualità successive senza lasciare la misura apparentemente scaduta dal 01/12/2026. I due bandi di Vittorio Veneto sono limitati al solo Comune. Non aggiungere il contributo trasporto scolastico finché non è disponibile il bando completo.
+
+
+## 7. Verifiche successive del 29/11/2026
+
+### Trasporto scolastico studenti con disabilità – Vittorio Veneto
+
+La pagina comunale dedicata ai contributi scolastici mostra ancora il testo **«Bando non ancora disponibile»** per il contributo al trasporto scolastico degli studenti con disabilità. La homepage riporta invece una scadenza al 30/11/2026. La discordanza non consente di ricostruire requisiti, importi, spese ammissibili o modalità di domanda. **Non inserire la misura in app** finché il bando ufficiale completo non viene pubblicato e acquisito.
+
+- Pagina ufficiale contributi economici: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html
+- Homepage comunale con scadenza visualizzata: https://www.comune.vittorio-veneto.tv.it/home
+- Consultate il 29/11/2026.
+
+### Contatti locali Piave Servizi
+
+- **Conegliano:** una pagina istituzionale comunale relativa a un precedente avviso indica l'Ufficio Servizi Sociali e l'indirizzo `servizisociali@comune.conegliano.tv.it`; un documento comunale sui buoni spesa riporta anche i numeri 0438/413488 e 0438/413212. Questi riferimenti confermano l'esistenza dell'ufficio, ma non attestano che l'e-mail sia il canale ammesso per la domanda Piave Servizi 2026. Non presentare l'indirizzo come canale di invio della liberalità.
+- Fonte istituzionale: https://www.comune.conegliano.tv.it/myportal/C_C957/api/content/download?id=67e68a723970fe0090a0aa69 (avviso comunale con recapito dell'Ufficio Servizi Sociali; consultato il 29/11/2026).
+- **Susegana:** la ricerca del 29/11/2026 ha restituito soltanto un documento comunale storico con un numero telefonico dei Servizi Sociali, non sufficiente a certificare recapiti e orari attuali. Non riutilizzare quei dati come recapito aggiornato e non dedurre un canale per la domanda.
+- Non sono state inviate richieste agli enti.
+
