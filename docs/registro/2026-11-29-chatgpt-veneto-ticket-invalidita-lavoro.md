@@ -59,3 +59,10 @@ Questa verifica descrive la procedura aziendale ULSS 2. Non attribuisce uno spor
 - Solo anagrafica: 1 (Susegana).
 - Richieste senza risposta per informazioni specifiche: 3 (Belluno, Conegliano, Susegana); non equivalgono a schede complete.
 - Obiettivo giornaliero: 0/20 Comuni completati.
+
+
+## Esito controlli successivo — 29/11/2026, ore 18:55
+
+- GitHub Actions run **#566** sul commit `3181c5cea3719300af6f78b6b786d6159870b4fd`: **success**. Il job `controlli` ha completato `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify Deploy Preview: **canceled** (deploy `6b0c6419a9f61a6ff8fe8d88`); nessuna anteprima verificabile e nessuna prova visiva dell'avviso #270.
+- La PR #423 resta draft, 13 ahead / 0 behind; nessuna modifica applicativa, nessun merge o deploy.
