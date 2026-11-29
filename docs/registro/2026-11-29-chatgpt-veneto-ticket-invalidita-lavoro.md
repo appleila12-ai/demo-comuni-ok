@@ -66,3 +66,12 @@ Questa verifica descrive la procedura aziendale ULSS 2. Non attribuisce uno spor
 - GitHub Actions run **#566** sul commit `3181c5cea3719300af6f78b6b786d6159870b4fd`: **success**. Il job `controlli` ha completato `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
 - Netlify Deploy Preview: **canceled** (deploy `6b0c6419a9f61a6ff8fe8d88`); nessuna anteprima verificabile e nessuna prova visiva dell'avviso #270.
 - La PR #423 resta draft, 13 ahead / 0 behind; nessuna modifica applicativa, nessun merge o deploy.
+
+
+## Esito finale controlli PR #423 — 29/11/2026, ore 19:05
+
+- Head PR: `0acf79b7d8a2a17f7e7b3095b3ccb56f3e6f339a`; **15 ahead / 0 behind** rispetto a main.
+- GitHub Actions run **#567**: **success**; log conferma `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify Deploy Preview: **canceled** (deploy `6b0c6920746c2bad7a3376f8`); nessuna anteprima visiva disponibile.
+- Il comando locale senza opzioni non è stato eseguito perché il repository non è montato nell'ambiente locale.
+- PR #423 resta draft; nessuna modifica applicativa, nessun merge o deploy.
