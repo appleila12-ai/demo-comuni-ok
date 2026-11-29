@@ -70,3 +70,26 @@ nessuna
 - Nessuna email inviata; nessun Comune chiuso in attesa di riscontro.
 - La proposta contiene ora tre oggetti TypeScript pronti per l'integrazione, ma nessuno è stato trasferito nell'app perché la PR #416 di Claude modifica ancora `frontend/src/lib/bonus.ts`.
 
+
+
+## Controllo archivio Gmail — richieste pregresse (29/11/2026)
+
+Ricerca in Gmail in sola lettura; nessun invio in questa esecuzione.
+
+- **Conegliano:** thread `1a1ac85c40e02403`; email inviata il 06/11/2026 alle 08:02 UTC a `servizisociali@comune.conegliano.tv.it`, oggetto «Verifica dei dati del Comune di Conegliano su TutelApp». La richiesta chiedeva sede/telefono/email/orari dei Servizi Sociali, referente Legge 104/Progetto di vita, contributi comunali per persone con disabilità e email generale del Comune. Ricerca di risposte dal destinatario fino al 29/11: nessuna risposta trovata. Applicare issue #262 ai dati richiesti e non forniti: **CHIUSO – IN ATTESA DI RISCONTRO** limitatamente a quei campi. La scheda resta parziale; i dati già presenti e verificati non vengono annullati.
+- **Vittorio Veneto:** non è stato trovato un invio ai Servizi Sociali comunali relativo alla richiesta dei bonus comunali o dei dati mancanti. Non classificare come «in attesa di riscontro». I due avvisi comunali 2026 e la liberalità Piave sono documentati nella proposta; restano da verificare altri bonus comunali/Ambito e gli altri campi della scheda.
+- **Susegana:** richiesta inviata il 20/11/2026 alle 16:41 UTC e nessuna risposta trovata; dettaglio, prova e stato sono registrati nel file dedicato `docs/registro/2026-11-29-chatgpt-veneto-susegana.md`.
+
+## Aggiornamento Susegana — fonte comunale 2026
+
+Il Comune ha pubblicato l'avviso Fattore Famiglia Prot. 6309 del 30/03/2026. La pagina identifica l'Ufficio Servizi Sociali e riporta `servizisociali@comune.susegana.tv.it`, telefono 0438 437455 e orari di supporto per quel procedimento (lun–ven 08:30–10:00; gio anche 15:00–17:00). L'avviso riguarda l'annualità 2025 e domande 01/04–15/05/2026: **scaduto**, non inserire come attivo. La proposta Susegana separata documenta la discordanza interna della dicitura «Voucher 2024» e distingue il recapito sociale da quello generale `info@comune.susegana.tv.it`.
+Fonte: https://www.comune.susegana.tv.it/myportal/C_L014/api/content/download?id=69ca7cdb786d1d008a7d0343 (controllata 29/11/2026).
+
+## Conteggio corretto del lotto Piave/VEN-07
+
+- Comuni completati: 0.
+- Schede parziali nell'app: Conegliano e Vittorio Veneto (2).
+- Solo anagrafica nell'app: Susegana (1; il record ISTAT 026083 ha flag 0 e non esiste ancora `susegana.ts`).
+- Comuni con richiesta ufficiale inviata e senza risposta trovata: Conegliano e Susegana (2); lo stato riguarda solo i dati richiesti e non certifica completezza.
+- Vittorio Veneto: nessuna richiesta ai Servizi Sociali comunali trovata; non è «in attesa».
+- Comuni completati rispetto all'obiettivo giornaliero: 0/20.
