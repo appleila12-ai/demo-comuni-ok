@@ -32,17 +32,67 @@ La misura è deliberata da Piave Servizi S.p.A. e viene raccolta dai Servizi Soc
 **Perimetro territoriale pubblicato da Piave Servizi (39 Comuni)**
 Cappella Maggiore, Casale sul Sile, Casier, Chiarano, Cimadolmo, Codognè, Colle Umberto, Conegliano, Cordignano, Fontanelle, Fregona, Gaiarine, Godega di Sant'Urbano, Gorgo al Monticano, Mansuè, Marcon, Mareno di Piave, Meolo, Monastier di Treviso, Motta di Livenza, Oderzo, Ormelle, Orsago, Ponte di Piave, Portobuffolè, Quarto d'Altino, Roncade, Salgareda, San Biagio di Callalta, San Fior, San Pietro di Feletto, San Polo di Piave, Santa Lucia di Piave, San Vendemiano, Sarmede, Silea, Susegana, Vazzola, Vittorio Veneto.
 
-La presenza di Conegliano, Susegana e Vittorio Veneto nell'elenco è confermata dalla pagina istituzionale «I nostri Comuni». Prima dell'integrazione in frontend/src/lib/bonus.ts, associare i 39 nomi agli slug esatti dell'anagrafica ISTAT; non ricavare gli slug per analogia.
+La presenza di Conegliano, Susegana e Vittorio Veneto nell'elenco è confermata dalla pagina istituzionale «I nostri Comuni». **Mappatura tecnica dei 39 nomi sugli slug già presenti nell'anagrafica dell'app (letta su main il 29/11/2026):**
+
+| Comune | Slug attuale |
+|---|---|
+| Cappella Maggiore | `cappella-maggiore` |
+| Casale sul Sile | `casale-sul-sile` |
+| Casier | `casier` |
+| Chiarano | `chiarano` |
+| Cimadolmo | `cimadolmo` |
+| Codognè | `codogne` |
+| Colle Umberto | `colle-umberto` |
+| Conegliano | `conegliano` |
+| Cordignano | `cordignano` |
+| Fontanelle | `fontanelle` |
+| Fregona | `fregona` |
+| Gaiarine | `gaiarine` |
+| Godega di Sant'Urbano | `godega-di-sant-urbano` |
+| Gorgo al Monticano | `gorgo-al-monticano` |
+| Mansuè | `mansue` |
+| Marcon | `marcon` |
+| Mareno di Piave | `mareno-di-piave` |
+| Meolo | `meolo` |
+| Monastier di Treviso | `monastier-di-treviso` |
+| Motta di Livenza | `motta-di-livenza` |
+| Oderzo | `oderzo` |
+| Ormelle | `ormelle` |
+| Orsago | `orsago` |
+| Ponte di Piave | `ponte-di-piave` |
+| Portobuffolè | `portobuffole` |
+| Quarto d'Altino | `quarto-d-altino` |
+| Roncade | `roncade` |
+| Salgareda | `salgareda` |
+| San Biagio di Callalta | `san-biagio-di-callalta` |
+| San Fior | `san-fior` |
+| San Pietro di Feletto | `san-pietro-di-feletto` |
+| San Polo di Piave | `san-polo-di-piave` |
+| Santa Lucia di Piave | `santa-lucia-di-piave` |
+| San Vendemiano | `san-vendemiano` |
+| Sarmede | `sarmede` |
+| Silea | `silea` |
+| Susegana | `susegana` |
+| Vazzola | `vazzola` |
+| Vittorio Veneto | `vittorio-veneto` |
+
+La corrispondenza è **39 nomi su 39** nel JSON attuale dell'app; non è una certificazione dell'allineamento ISTAT 2026. `frontend/ANAGRAFICA-COMUNI.md` dichiara che il JSON deriva da un file del 25/10/2025. Prima di usare questi slug per scrivere `bonus.ts`, verificare i codici e le denominazioni sull'elenco ufficiale ISTAT aggiornato al 21/02/2026: https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/.
+
+**Raccolta locale della domanda**
+- **Vittorio Veneto:** l'avviso comunale del 27/10/2026 indica consegna a mano all'Ufficio Servizi Sociali; orari lunedì, martedì, giovedì e venerdì 9:00–12:45, con giovedì anche 15:00–17:45. Per informazioni: 0438 569318. La pagina non indica un canale e-mail per questa domanda: non aggiungerlo.
+- **Conegliano e Susegana:** il regolamento Piave attribuisce la raccolta ai Servizi Sociali comunali, ma nella ricerca istituzionale del 29/11/2026 non è stata trovata una pagina locale che specifichi modalità, orari o recapito dedicato alla liberalità. Non dedurre che l'e-mail generica sia un canale valido per la domanda.
+
+
 
 **Fonti istituzionali**
 - Piave Servizi, «Liberalità Piave Servizi», aggiornata il 19/10/2026: https://www.piaveservizi.eu/home/Servizi/agevolazioni/liberalitaPS.html
 - Piave Servizi, «Regolamento erogazione liberalità 2026–2028», approvato dal CdA il 13/10/2026: https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_Liberalit%C3%A0PS_2026-2028.pdf
 - Piave Servizi, «Missione» e lista dei 39 Comuni: https://www.piaveservizi.eu/home/Societa/Mission.html
-- Comune di Vittorio Veneto, avviso locale «Piave servizi - bonus acqua», pubblicato il 27/10/2026 e modificato il 28/10/2026: https://www.comune.vittorio-veneto.tv.it/notizie/bonusacqua.html
+- Comune di Vittorio Veneto, avviso locale «Piave servizi - bonus acqua», pubblicato il 27/10/2026: https://www.comune.vittorio-veneto.tv.it/notizie/bonusacqua.html
 - Tutte le fonti sopra consultate il 29/11/2026.
 
 **Proposta tecnica**
-Creare una sola voce regionale/comunale in frontend/src/lib/bonus.ts, con comuni limitato ai 39 slug verificati, stato aperto e scadenza 30/11/2026 per l'annualità 2026. Non inserire importi diversi da quelli del regolamento. La misura è riutilizzabile anche per Conegliano e Susegana: non richiede una nuova ricerca del diritto per ogni Comune; resta da verificare solo la modalità locale di raccolta della domanda e il recapito dei Servizi Sociali.
+Creare una sola voce regionale/comunale in frontend/src/lib/bonus.ts, con comuni limitato ai 39 slug verificati, stato aperto e scadenza 30/11/2026 per l'annualità 2026. Non inserire importi diversi da quelli del regolamento. La misura è riutilizzabile anche per Conegliano e Susegana senza ripetere la verifica del diritto territoriale. Per Vittorio Veneto la modalità locale è stata verificata; per Conegliano e Susegana restano da verificare modalità, orari e recapito dedicato.
 
 ## 2. Contributo rette servizi per la prima infanzia 2026 — Vittorio Veneto
 
