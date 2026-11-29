@@ -227,3 +227,57 @@ La pagina comunale dedicata ai contributi scolastici mostra ancora il testo **«
 - **Susegana:** la ricerca del 29/11/2026 ha restituito soltanto un documento comunale storico con un numero telefonico dei Servizi Sociali, non sufficiente a certificare recapiti e orari attuali. Non riutilizzare quei dati come recapito aggiornato e non dedurre un canale per la domanda.
 - Non sono state inviate richieste agli enti.
 
+
+
+## Aggiornamento verifiche e correzioni — 29/11/2026, ore 16:00
+
+### Piave Servizi: perimetro e requisiti confermati
+
+La pagina istituzionale «Missione» di Piave Servizi elenca i 39 Comuni serviti. Ho confrontato tutti i 39 nomi con gli slug presenti in `frontend/src/content/comuni-istat.json` su `main`: **39/39 corrispondenze**, senza slug mancanti. Il file anagrafico contiene 7.857 record alla revisione letta; questo controllo locale non certifica da solo il totale nazionale ISTAT.
+
+- Elenco ufficiale dei Comuni: https://www.piaveservizi.eu/home/Societa/Mission.html
+- Pagina ufficiale della liberalità 2026–2028, aggiornata il 19/10/2026: https://www.piaveservizi.eu/home/Servizi/agevolazioni/liberalitaPS.html
+- Regolamento approvato dal CdA il 13/10/2026: https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_Liberalit%C3%A0PS_2026-2028.pdf
+- Lettura del regolamento: ISEE valido non superiore a €16.000; utenza diretta domestica residente intestata al richiedente oppure utenza indiretta condominiale; domanda ai Servizi Sociali comunali entro il 30 novembre di ciascun anno; modulo, ISEE, documento d'identità e bolletta/contratto, con codice fornitura obbligatorio. Importi annuali: €5,08 (1 componente), €10,16 (2), €15,24 (3), €20,32 (4), €25,40 (5), €30,48 (6), €35,56 (7 o più). Pagamento in bolletta per utenze dirette; modalità tracciabile per utenze indirette.
+- Per l'annualità 2026 la voce deve avere `scade: "2026-11-30"`, così l'app mostra correttamente la scadenza imminente e poi lo stato scaduto. Le annualità 2027 e 2028 richiederanno un nuovo controllo e l'aggiornamento della data.
+
+### Vittorio Veneto: due avvisi acquisiti integralmente
+
+**Contributo rette prima infanzia 2026**
+
+Il PDF comunale, protocollo 0040244/2026 del 19/10/2026, è stato letto integralmente:
+https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf
+
+- Minori residenti a Vittorio Veneto, età 3–36 mesi, iscritti nel 2026 a servizi educativi ammessi; servizio strutturato su almeno 5 giorni a settimana e almeno 4 ore giornaliere.
+- Sono esclusi i nuclei i cui figli hanno frequentato nel 2026 il nido comunale.
+- Rimborso della differenza tra la spesa effettiva e la tariffa che sarebbe stata applicata al nido comunale in base a ISEE e orario; massimo 11 mensilità. Il Bonus nido INPS viene sottratto dalla spesa rimborsabile.
+- Scadenza: 09/12/2026. Documenti: modulo, ricevute/fatture, documento d'identità e ISEE; una domanda per ogni figlio.
+- **Correzione importante:** il bando indica l'email `asilonido@comune.vittorio-veneto.tv.it` e il telefono 0438 569310 come contatti dell'Ufficio Asilo Nido, ma non specifica che la domanda debba essere inviata via email. Non presentare quell'indirizzo come canale di presentazione: usarlo solo per informazioni finché il Comune non pubblica una modalità esplicita.
+
+**Bando speciale mini-alloggi ERP anziani 2026**
+
+Acquisita la copia del bando protocollata dal Comune e da ATER Treviso:
+https://atertv.it/wp-content/uploads/2026/11/ERP_2026_OVER_65-VITTORIO-VENETO.pdf
+
+- 18 mini-alloggi ERP in via Umberto Cosmo; il bando forma una graduatoria per gli alloggi che si renderanno disponibili, non assegna immediatamente un alloggio.
+- Requisiti speciali: aver superato 65 anni alla scadenza; autosufficienza documentata clinicamente; per un nucleo di due persone è sufficiente che uno abbia superato 65 anni se la convivenza con il richiedente è iniziata almeno due anni prima della pubblicazione.
+- ISEE-ERP 2026 non superiore a €22.990; restano gli altri requisiti generali di cittadinanza/soggiorno, residenza nel Veneto e condizioni patrimoniali previsti dal bando.
+- Domande dal 09/11/2026 al 10/12/2026. Presentazione cartacea in Comune previo appuntamento con i Servizi Sociali (0438 569319), oppure raccomandata A/R che deve pervenire al Protocollo entro la scadenza. Allegati: documenti d'identità del nucleo, ISEE, certificato medico di autosufficienza, marca da bollo da €16 e, se necessario, permessi di soggiorno.
+- La pagina comunale conferma appuntamento e orari: https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html
+- La scheda ERP generale del Comune indica ISEE-ERP ordinario fino a €20.000; per questo bando speciale prevale il valore specifico scritto nel bando: €22.990.
+
+### Correzione della verifica sul trasporto scolastico per studenti con disabilità
+
+La pagina ufficiale dei contributi economici, aggiornata il **20/10/2026**, non mostra più «Bando non ancora disponibile»: elenca ora un PDF «Avviso pubblico» da 238,9 KB e un DOCX «Modulo domanda» da 26,9 KB, con scadenza **30/11/2026**.
+
+https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html
+
+La precedente nota che indicava il bando come non disponibile è quindi superata. Il lettore web mostra la presenza degli allegati ma non espone l'URL diretto del PDF; il tentativo di acquisizione integrale non è riuscito. Requisiti, importi, spese ammissibili e canale di domanda restano **non verificati**: non inserire la misura in app finché non viene letto l'avviso completo. La homepage conferma la scadenza: https://www.comune.vittorio-veneto.tv.it/home.
+
+### Stato tecnico dell'integrazione
+
+La PR #417 è già stata unita a `main` (commit `a1e6677963bd0602f684fedb5c4b86d921849944`); anche la PR #416 è stata unita. Le due PR che risultano ancora aperte (#365 e #209) non modificano `frontend/src/lib/bonus.ts`.
+
+Ho però verificato che le azioni GitHub disponibili non offrono una modifica per patch di singole righe: `update_file` richiede il contenuto completo del file e `create_blob` crea un blob completo. In applicazione della sezione 4.5 di `CHATGPT_WORKFLOW.md`, **non ho riscritto né modificato `bonus.ts`**. I tre oggetti TypeScript già preparati nella sezione 6 restano una proposta; prima dell'inserimento vanno applicate le correzioni sopra (scadenza Piave, canale nido non presunto, fonte e descrizione ERP corrette).
+
+Nessuna email inviata; nessuna modifica UI; nessun merge o deploy. La pubblicazione automatica dei dati resta disattivata in `docs/AUTORIZZAZIONI.md`.
