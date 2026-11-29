@@ -75,3 +75,12 @@ Sul ramo #417 `in-validazione.json` e `docs/informazioni-mancanti.md` mostrano a
 - Nessun dato applicativo modificato, nessuna email inviata in questa esecuzione, nessun merge/deploy.
 - Netlify: preview PR #417 pronta sul commit codice `763d6b3359bb83334118adc8236c6daea310a17f`: https://deploy-preview-417--tutelappcomuni.netlify.app/. Il tentativo sul commit documentale `c3af6586a60080aaaceaf7a6d569beb0561e623e` è stato cancellato da Netlify per "no content change". Il lettore web non ha aperto la pagina, quindi il messaggio visibile in UI non è stato verificato.
 - GitHub Actions e comandi Node: da ricontrollare sul nuovo head; non c'è checkout locale disponibile per eseguire i tre comandi `controlla-dati.js`.
+
+
+### Precisazioni di classificazione — 29/11/2026
+
+- La determina comunale 303/2026 attua la DGR 1054/2025: l'avviso riguarda l'anno educativo **01/09/2025–31/08/2026**, con domande 01/04–15/05/2026. È scaduto; non è il nuovo intervento 2026/27. La prosecuzione per il 2026/27 è disciplinata dalla DGR 830 del 28/07/2026, con dotazione massima complessiva € 4.638.622,07 e successiva definizione delle graduatorie/entità del contributo: https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=589548
+- Determina 155/2026: integrazione retta per specifici casi di persone anziane/adulte indigenti e rifugiati; non è un avviso generale.
+- Determina 256/2026: approvazione elenco beneficiari L. 13/1989 per barriere architettoniche; non prova una nuova finestra aperta.
+- La DGR 1266/2026 ripartisce € 96.842,74 a VEN_01, ma l'Allegato B precisa che la quota è usata dall'ATS in relazione alle domande pervenute: non attribuire l'importo a un singolo cittadino né inserirlo come voucher già disponibile.
+- La DGR 1421/2026 prevede un contributo forfettario di € 500 per nucleo con parto trigemellare o almeno quattro figli, ISEE massimo € 40.000, ma solo negli ATS VEN_09, VEN_26, VEN_06, VEN_12 e VEN_08. Belluno/VEN_01 è escluso.
