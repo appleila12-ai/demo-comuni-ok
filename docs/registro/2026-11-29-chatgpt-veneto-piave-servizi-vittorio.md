@@ -30,6 +30,7 @@ nessuna
 - GitHub Actions sul commit `c0d20f08e41f46d97176c46455f86000ba5ac673`: workflow «Controlli dati TutelApp» completato con esito `success`.
 - Confronto main...branch: 7 commit ahead, 0 behind, 4 file cambiati; il diff corrente contiene soltanto i due nuovi documenti e i due documenti del lotto già aperto.
 - Nessun file applicativo modificato. La PR #416 di Claude resta aperta e tocca frontend/src/lib/bonus.ts; l'integrazione resta sospesa per evitare conflitti.
+- **Disallineamento metadati PR:** `get_pr_info` continua a mostrare 13 commit/45 file cambiati, mentre il confronto esplicito tra `main` SHA `36357bbc8da2526ab569cd3e420ee7fdfa117961` e head `ee86449bf504fb121901d4cf09176b9d73825f45` restituisce 10 commit e 4 soli documenti (le due proposte e i due registri Veneto). Prima di un eventuale merge verificare che la vista Confronto di GitHub sia aggiornata; nessun merge è autorizzato.
 
 ## Cosa manca
 
