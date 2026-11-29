@@ -47,9 +47,20 @@ Controllate il 29/11/2026.
 
 Questi atti provano l'esistenza di interventi e procedimenti, ma non forniscono in modo sufficiente un avviso aperto, requisiti, importi, scadenze e modalità di domanda aggiornate. Non inserire ancora bonus locali in app sulla sola base dell'elenco degli atti.
 
+
+
+## Esito verifica integrale Fattore Famiglia 2026 — avviso chiuso
+
+Recuperata la determina comunale n. 303 del 01/04/2026 con allegato avviso integrale:
+https://www.comune.belluno.it/myportal/C_A757/api/content/download?id=69ce8815bc6e45008ba3a99a
+
+L'avviso è riferito all'anno 2025 e ai servizi 0–3 anni frequentati dal 01/09/2025 al 31/08/2026. Per l'ATS VEN_01 prevedeva voucher da 900 a 1.500 euro per minore, con ISEE ordinario 2026 non superiore a 22.000 euro e ISEE Fattore Famiglia rideterminato non superiore a 15.000 euro. Domande online dal 01/04/2026 al 15/05/2026, tramite SPID o CIE. L'albo attesta pubblicazione dal 01/04/2026 per 15 giorni.
+
+**Stato al controllo del 29/11/2026: scaduto.** Non inserirlo come bonus aperto o attivo in app. Poiché il termine è trascorso da oltre 10 giorni, non va creato ora come nuova voce chiusa; conservare questa informazione solo nel registro/proposta storica. L'avviso prova anche che l'ATS VEN_01 comprende 46 Comuni e che per Belluno il contatto indicato per questa misura era telefono 0437 913264, email ambitoven01@comune.belluno.it.
+
 ## Cosa manca
 
-1. Recuperare testo integrale e allegati dell'avviso Fattore Famiglia 2026 (determina 303/2026): destinatari, finestra, modalità, eventuali risorse e stato effettivo.
+1. Verificare se dopo l'avviso Fattore Famiglia 2025 (domande 01/04–15/05/2026, ora scaduto) sia stato pubblicato un nuovo avviso per l'annualità 2026/2027.
 2. Verificare se il Comune ha misure 2026 aperte per disabilità, anziani, caregiver, famiglie e barriere architettoniche; distinguere avvisi aperti da atti di impegno o elenchi beneficiari.
 3. Verificare orari e recapiti aggiornati dei Servizi Sociali e di SER.S.A.; non usare il documento comunale più datato per confermare orari correnti.
 4. Verificare la copertura e i servizi correnti dell'ATS VEN_01, oltre ai recapiti specifici dei singoli uffici.
