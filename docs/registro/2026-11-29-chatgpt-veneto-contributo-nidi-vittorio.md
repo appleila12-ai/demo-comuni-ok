@@ -74,7 +74,7 @@ La pagina indica per la domanda l'indirizzo `asilonido@comune.vittorio-veneto.tv
 - Canale indicato dalla pagina: **email** a `asilonido@comune.vittorio-veneto.tv.it`.
 - PDF originale: letto integralmente.
 - Modulo DOC 77,8 KB: non acquisito; campi del modulo non verificati.
-- Nessun file applicativo modificato; nessun Comune completato.
+- Integrazione applicativa eseguita in modo chirurgico su `frontend/src/config/comuni/demo/vittorio-veneto.ts`: aggiornati soltanto il commento della data di verifica e il testo della voce «Contributo rette prima infanzia 2026» (2 aggiunte / 2 rimozioni nel diff). Nessun Comune completato.
 - La misura riguarda famiglie con bambini 3–36 mesi; non è specifica per la disabilità, ma può essere pertinente alle famiglie che usano TutelApp.
 - Vittorio Veneto resta **parziale** ai sensi della issue #270: questa misura non verifica gli altri quattro campi obbligatori né l'avviso UI.
 - Nessuna email inviata, nessuna pubblicazione, nessun merge o deploy.
@@ -85,5 +85,6 @@ nessuna
 
 ## Controlli
 
-- Il controllo CI sul commit precedente della PR #423 era verde; il nuovo commit documentale deve ancora completare i propri controlli GitHub Actions.
-- Anteprima Netlify e verifica visiva UI #270: non disponibili per i commit documentali precedenti; da ricontrollare dopo il nuovo commit.
+- GitHub Actions run #574 sul commit `50820555a7c901d44bc5030be5a3f9051dd39e03`: completed / success. Il job `controlli` ha eseguito `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify Deploy Preview pronta sul commit applicativo `6b2dad06df4d3d21a19731913a8c7c8e492a32e3`: https://6b0c933f03e14dad6e2ac3ad--tutelappcomuni.netlify.app/vittorio-veneto. Il deploy è stato verificato come `ready` tramite Netlify; apertura della pagina non riuscita dal browser web (URL non accessibile a questo strumento) né dal container (errore DNS `Temporary failure in name resolution`). Quindi la preview esiste, ma l'avviso visibile UI richiesto dalla issue #270 non è stato verificato a vista.
+- Il commit successivo `5082055` modifica solo la proposta documentale; Netlify ha creato un nuovo deploy `new` non ancora pronto. La preview ready sopra contiene già la modifica applicativa, che non è cambiata nel commit documentale successivo.
