@@ -50,3 +50,13 @@ nessuna
 - Solo anagrafica: 1 (Susegana).
 - Comuni con misura ufficiale individuata da riutilizzare: 39 (Piave Servizi; non conteggiati come schede completate).
 - Obiettivo giornaliero: 0/20 Comuni completati.
+
+
+## Aggiornamento operativo del 29/11/2026 (12:xx)
+
+- Aggiunti alla proposta documentale tre oggetti TypeScript pronti per il trasferimento chirurgico in `frontend/src/lib/bonus.ts`: liberalità Piave Servizi con perimetro di 39 slug, contributo rette prima infanzia di Vittorio Veneto, bando mini-alloggi ERP di Vittorio Veneto.
+- Nessuna modifica applicativa: `frontend/src/lib/bonus.ts` risulta effettivamente modificato dalla PR Claude #416 (Monza FNA); il vincolo di non toccare file coinvolti in PR aperte resta attivo.
+- Corretto nel blocco di codice l'URL del PDF del regolamento Piave con il carattere accentato percent-encoded.
+- Verificato che la proposta copre 39/39 nomi dell'elenco Piave rispetto agli slug già presenti nel JSON dell'app. Il JSON del repository non sostituisce la verifica dei codici nell'elenco ISTAT aggiornato al 21/02/2026.
+- Il contributo trasporto scolastico per studenti con disabilità resta escluso: avviso completo non acquisito.
+- Prossimo passo: appena #416 è chiusa o non modifica più `bonus.ts`, riallineare il ramo a `main`, controllare il file aggiornato, inserire le tre voci senza sovrascrivere il file e lanciare i tre controlli Node.
