@@ -131,3 +131,22 @@ In `frontend/src/config/comuni/destinatari.ts` la voce `belluno` usa attualmente
 ## Controllo archivio contatti sociali — 29/11/2026
 
 Il file operativo `comuni-email-servizi-sociali-verifica.csv` (Drive/Library, verifica 27/11/2026) contiene la riga 138 per Belluno con il campo «Email Servizi Sociali» vuoto e l'esito `NON TROVATA NELLA RICERCA INIZIALE`. Questo conferma che `info@comune.belluno.it` non va spacciata per email dei Servizi Sociali: è soltanto il recapito generale del Comune per «Scrivi al tuo Comune». La casella `ambitoven01@comune.belluno.it` compare nell'avviso Fattore Famiglia 2025/26 come contatto per quella misura specifica, non come indirizzo generale dei Servizi Sociali. La richiesta inviata il 16/11 a `poninclusione@comune.belluno.it` resta in attesa di risposta; non inviare duplicati e non compilare il campo email sociale con un recapito generico.
+
+
+## Nuovo recapito ufficiale dei Servizi Sociali — 29/11/2026
+
+La ricerca successiva ha trovato una fonte comunale più utile della riga archivio inizialmente vuota: un avviso del Comune di Belluno, **Prot. 59437/2025 del 11/12/2025**, identifica l'«Ufficio Sociale, politiche educative e giovanili, istruzione» e pubblica il contatto **0437 913264** e **amministrazionepolitichesociali@comune.belluno.it**.
+Fonte: https://www.comune.belluno.it/myportal/C_A757/api/content/download?id=693afd45f232a5008d52c9d2 (controllata il 29/11/2026).
+
+Un rendiconto comunale datato 08/04/2025 conferma l'Area Politiche Sociali in Piazza Duomo 2 e la stessa email, pur riportando numeri telefonici differenti (0437/913442 e 0437/913104).
+Fonte: https://www.comune.belluno.it/myportal/C_A757/api/content/download?id=681b27f55c9bfb008bab572c (controllata il 29/11/2026).
+
+**Proposta per `frontend/src/config/comuni/demo/belluno.ts` (non applicata):**
+- `indirizzo: "Piazza Duomo 2"`
+- `telefono: "0437 913264"`
+- `email: "amministrazionepolitichesociali@comune.belluno.it"`
+- `orari: ""` finché non viene trovata una pagina ufficiale con gli orari.
+
+La fonte del 11/12/2025 è la più recente individuata per il contatto diretto dell'Ufficio Sociale; il documento del 08/04/2025 conferma la sede e la casella, ma presenta numeri diversi. Per questo si propone il numero più recente e si lascia vuoto l'orario. La richiesta del 16/11/2026 resta utile per ottenere conferma e orari; nessuna risposta è arrivata.
+
+La riga 138 del CSV operativo (verifica 27/11/2026) con email vuota e `NON TROVATA NELLA RICERCA INIZIALE` è quindi **superata dalla nuova verifica istituzionale**; non usare `info@comune.belluno.it` come email dei Servizi Sociali: resta il recapito generale per «Scrivi al tuo Comune». L'email `ambitoven01@comune.belluno.it` rimane riferita alla misura Fattore Famiglia 2025/26, non al contatto generale.
