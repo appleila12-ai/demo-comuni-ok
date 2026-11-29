@@ -84,3 +84,12 @@ Sul ramo #417 `in-validazione.json` e `docs/informazioni-mancanti.md` mostrano a
 - Determina 256/2026: approvazione elenco beneficiari L. 13/1989 per barriere architettoniche; non prova una nuova finestra aperta.
 - La DGR 1266/2026 ripartisce € 96.842,74 a VEN_01, ma l'Allegato B precisa che la quota è usata dall'ATS in relazione alle domande pervenute: non attribuire l'importo a un singolo cittadino né inserirlo come voucher già disponibile.
 - La DGR 1421/2026 prevede un contributo forfettario di € 500 per nucleo con parto trigemellare o almeno quattro figli, ISEE massimo € 40.000, ma solo negli ATS VEN_09, VEN_26, VEN_06, VEN_12 e VEN_08. Belluno/VEN_01 è escluso.
+
+
+### Stato tecnico finale del ramo — 29/11/2026, 13:47 CET
+
+- Head PR #417: `c9c64ce98a58cd5bb36a4e2dd980c7ab104c99a8`; PR ancora draft/open.
+- Confronto con main: 23 commit ahead, 1 behind; `compare_commits` elenca 6 file rispetto al merge-base, mentre la lista PR espone 47 file. Disallineamento non risolto: nessun merge.
+- GitHub Actions run #541: job `controlli` completato con successo. I log confermano `controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`. Il comando senza opzioni non è stato eseguito: clone locale fallito con `Could not resolve host: github.com`.
+- Netlify: deploy-preview #417 pronto per il commit codice `763d6b3359bb83334118adc8236c6daea310a17f` (alias https://deploy-preview-417--tutelappcomuni.netlify.app/). I deploy successivi sui commit solo documentali, incluso `c9c64ce`, sono stati annullati con errore «Canceled build due to no content change». Il lettore web e il container non riescono ad aprire il dominio; avviso visibile UI non verificato.
+- Nessun file applicativo modificato; nessun invio email, merge o deploy di produzione.
