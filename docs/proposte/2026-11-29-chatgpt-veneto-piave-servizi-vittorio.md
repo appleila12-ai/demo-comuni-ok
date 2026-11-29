@@ -281,3 +281,77 @@ La PR #417 è già stata unita a `main` (commit `a1e6677963bd0602f684fedb5c4b86d
 Ho però verificato che le azioni GitHub disponibili non offrono una modifica per patch di singole righe: `update_file` richiede il contenuto completo del file e `create_blob` crea un blob completo. In applicazione della sezione 4.5 di `CHATGPT_WORKFLOW.md`, **non ho riscritto né modificato `bonus.ts`**. I tre oggetti TypeScript già preparati nella sezione 6 restano una proposta; prima dell'inserimento vanno applicate le correzioni sopra (scadenza Piave, canale nido non presunto, fonte e descrizione ERP corrette).
 
 Nessuna email inviata; nessuna modifica UI; nessun merge o deploy. La pubblicazione automatica dei dati resta disattivata in `docs/AUTORIZZAZIONI.md`.
+
+
+## Verifica supplementare Vittorio Veneto — Servizi Sociali, ticket e misure locali (29/11/2026)
+
+### Servizi Sociali e Assistenziali
+
+Un avviso comunale del **22/09/2026** per la selezione del gestore del servizio di trasporto sociale identifica l'Ufficio Servizi Sociali e Assistenziali e pubblica:
+- sede: Via Giosuè Carducci 28, 31029 Vittorio Veneto;
+- email: `sociale@comune.vittorio-veneto.tv.it`;
+- telefoni per informazioni: **0438 569311 / 0438 569318**.
+
+L'avviso descrive un servizio di trasporto sociale rivolto ad anziani, persone con disabilità, persone in situazione di fragilità e minori, per il periodo **01/11/2026–31/12/2029**. L'avviso, però, è rivolto agli enti del Terzo Settore che intendono gestire il servizio: non specifica come un cittadino possa richiederlo, né requisiti, tariffe o criteri di accesso. Non presentarlo come procedura di domanda per i cittadini finché il Comune non pubblica le modalità di accesso.
+
+Fonte: https://www.comune.vittorio-veneto.tv.it/notizie/trasportosociale.html (controllata il 29/11/2026).
+
+La pagina del Settore Affari Generali e Servizi Socio-Culturali indica inoltre l'email generale `segreteria@comune.vittorio-veneto.tv.it`, telefono 0438 5691 e PEC comunale. Questo è il recapito generale per «Scrivi al tuo Comune», distinto dall'email dei Servizi Sociali.
+
+Fonte: https://www.comune.vittorio-veneto.tv.it/home/amministrazione/aree_amministrative/Area-4.html (controllata il 29/11/2026; la pagina riporta ultima modifica 10/11/2023, quindi non si usano i suoi orari come orari correnti).
+
+La pagina specifica dell'Ufficio Servizi Sociali riporta orari di sportello, ma risulta anch'essa aggiornata al 10/11/2023. Non inserire gli orari in app come attuali senza una conferma più recente. Fonte: https://www.comune.vittorio-veneto.tv.it/home/amministrazione/uffici/Ufficio-26.html.
+
+### Esenzione ticket — sportello locale ULSS 2
+
+La pagina ULSS 2 del Distretto Pieve di Soligo identifica lo **Sportello Amministrativo di Vittorio Veneto**:
+- sede: Piazza Foro Boario 9, 31029 Vittorio Veneto;
+- telefono segreteria: **0438 665920**;
+- email: **amministrativo.vittorio@aulss2.veneto.it**;
+- sportello: lunedì–venerdì 08:30–12:00;
+- contatto telefonico: lunedì–venerdì 08:30–10:00;
+- accesso agli sportelli previo appuntamento.
+
+Tra le attività elencate compare la registrazione delle esenzioni per patologia/reddito; la pagina richiede documento d'identità, tessera sanitaria, certificazione medica di esenzione e autocertificazione di reddito/status di disoccupazione. La stessa pagina descrive anche le pratiche per presidi protesici, con richiesta specialistica e verbale di invalidità civile.
+
+Fonte: https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo (controllata il 29/11/2026; ultimo aggiornamento indicato dalla pagina: 20/03/2026). Il tentativo di apertura diretta ha restituito HTTP 403, ma il risultato della ricerca istituzionale espone i dati sopra riportati.
+
+**Limite:** la pagina non nomina espressamente l'esenzione ticket per invalidità civile o da lavoro. La procedura generale ULSS 2 già documentata nella proposta ULSS 2 distingue le certificazioni INPS e INAIL; prima di attribuire a questo sportello la gestione locale di tutte le esenzioni per invalidità, serve conferma dell'ULSS. Non dichiarare completa la sezione ticket solo sulla base della procedura generale.
+
+### Bonus comunale SAVNO 2026 — scaduto
+
+Il Comune ha pubblicato il 23/09/2026 l'agevolazione SAVNO 2026 per utenze domestiche residenti:
+- ISEE in corso di validità compreso tra **€9.796 e €15.000**;
+- riduzione tariffaria applicata dal gestore alla prima bolletta utile;
+- domanda tramite CAF se l'ISEE era stato elaborato da CAF CGIL, CISL o UIL; negli altri casi presso i Servizi Sociali del Comune;
+- allegati: modulo, ISEE, fattura SAVNO recente e documento d'identità;
+- scadenza: **15/11/2026**.
+
+Fonte: https://www.comune.vittorio-veneto.tv.it/notizie/savno26.html (controllata il 29/11/2026).
+
+Al 29/11/2026 il termine è trascorso da 14 giorni. In base alla regola applicativa delle misure scadute, non creare ora una nuova voce in `bonus.ts`: il periodo di visibilità di 10 giorni è già passato. Conservare il dato nel registro come misura comunale individuata e scaduta; non affermare che il Comune non abbia bonus specifici.
+
+### Discordanza sul trasporto extraurbano in Val Lapisina
+
+La homepage comunale mostra un servizio «Contributi a sostegno delle spese di trasporto scolastico extraurbano per studenti residenti in Val Lapisina» con scadenza **30/11/2026**:
+https://www.comune.vittorio-veneto.tv.it/home
+
+Il collegamento dalla homepage conduce però alla scheda di servizio:
+https://servizi.comune.vittorio-veneto.tv.it/ServiziOnLine/Istanze/landingIstanza?Id=94
+
+La scheda, aggiornata il **12/11/2025**, riporta apertura 01/10/2025, chiusura 30/11/2025, spese sostenute nel 2025 e anni scolastici 2024/25 e 2025/26. Non descrive l'annualità 2026/27. La homepage e la scheda di servizio sono quindi discordanti. Non inserire una scadenza 2026 né requisiti attuali finché non viene pubblicata una scheda aggiornata.
+
+### Trasporto scolastico studenti con disabilità
+
+La pagina ufficiale dei contributi economici, ultima modifica 20/10/2026, conferma la presenza dell'avviso PDF e del modulo DOCX e la scadenza 30/11/2026. Il lettore non espone l'URL diretto degli allegati. Non sono ancora verificati requisiti, importi, spese ammissibili, documenti e canale di presentazione. Fonte: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html.
+
+### Stato aggiornato di Vittorio Veneto
+
+Dati ora documentati:
+- Servizi Sociali: sede, email e contatti telefonici pubblicati in un avviso 2026; orari generali non aggiornati.
+- Scrivi al Comune: email ordinaria `segreteria@comune.vittorio-veneto.tv.it`, telefono 0438 5691, PEC.
+- Ticket: sportello amministrativo ULSS 2 locale e procedure per patologia/reddito documentati; resta da confermare l'applicazione specifica alle esenzioni per invalidità civile/da lavoro.
+- Misure comunali: rette prima infanzia 2026 (aperto fino al 09/12), mini-alloggi ERP over 65 (aperto fino al 10/12), Bonus Savno 2026 (scaduto il 15/11), trasporto scolastico disabili (avviso presente ma allegato non letto), trasporto extraurbano Val Lapisina (discordanza tra homepage 2026 e scheda servizio 2025).
+- Trasporto sociale: servizio 2026–2029 destinato a persone anziane, con disabilità, fragili e minori; modalità di accesso dei cittadini non documentate nell'avviso per la selezione del gestore.
+
+La scheda di Vittorio Veneto resta **parziale**: non sono state modificate le schede applicative, non è stata verificata la UI #270 e non sono stati completati tutti i campi della scheda.
