@@ -139,3 +139,72 @@ Pagina istituzionale: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuol
 - Non sono stati modificati file applicativi, stati delle richieste o recapiti; nessuna e-mail inviata.
 - Le schede Conegliano e Vittorio Veneto restano parziali; Susegana resta solo anagrafica. Queste nuove fonti non completano da sole i cinque campi obbligatori della issue #270.
 - Per Vittorio Veneto, prima di dichiarare la scheda completa, resta da verificare la resa visibile dell'avviso #270 e gli altri campi obbligatori.
+
+
+## 6. Oggetti TypeScript pronti per l'integrazione (non ancora applicati)
+
+**Attenzione:** il blocco seguente è una proposta da trasferire chirurgicamente in `frontend/src/lib/bonus.ts` solo quando la PR #416 non occuperà più il file. I 39 slug sono quelli trovati nel JSON dell'app; prima dell'integrazione confrontare i codici con il dataset ISTAT aggiornato al 21/02/2026. Non modificare ora il file applicativo.
+
+```ts
+{
+  id: "piave-servizi-liberalita-2026-2028",
+  regione: "Veneto",
+  comuni: [
+    "cappella-maggiore", "casale-sul-sile", "casier", "chiarano", "cimadolmo",
+    "codogne", "colle-umberto", "conegliano", "cordignano", "fontanelle",
+    "fregona", "gaiarine", "godega-di-sant-urbano", "gorgo-al-monticano",
+    "mansue", "marcon", "mareno-di-piave", "meolo", "monastier-di-treviso",
+    "motta-di-livenza", "oderzo", "ormelle", "orsago", "ponte-di-piave",
+    "portobuffole", "quarto-d-altino", "roncade", "salgareda",
+    "san-biagio-di-callalta", "san-fior", "san-pietro-di-feletto",
+    "san-polo-di-piave", "santa-lucia-di-piave", "san-vendemiano",
+    "sarmede", "silea", "susegana", "vazzola", "vittorio-veneto",
+  ],
+  titolo: "Liberalità Piave Servizi 2026–2028",
+  perChi: "Nuclei familiari residenti in uno dei 39 Comuni serviti da Piave Servizi, con ISEE valido non superiore a 16.000 euro e utenza idrica attiva, diretta o indiretta, secondo i requisiti del regolamento.",
+  cosa: "Contributo annuale: 5,08 euro per 1 componente; 10,16 euro per 2; 15,24 euro per 3; 20,32 euro per 4; 25,40 euro per 5; 30,48 euro per 6; 35,56 euro per 7 o più componenti. Per utenza diretta l'importo è accreditato nella prima bolletta utile; per utenza indiretta è erogato con modalità tracciabile.",
+  stato: "aperto",
+  quando: "Domanda distinta per ciascuna annualità 2026, 2027 e 2028, entro il 30 novembre dell'anno di riferimento.",
+  comeSiChiede: "Presentare ai Servizi Sociali del Comune di residenza il modulo, l'attestazione ISEE, il documento d'identità e l'ultima bolletta o il contratto. Il codice della fornitura è obbligatorio. Per modalità, orari e recapiti locali verificare la pagina del Comune: non presumere che l'invio e-mail sia ammesso.",
+  fonte: {
+    label: "Piave Servizi · Regolamento erogazione liberalità 2026–2028 e pagina Liberalità",
+    url: "https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_LiberalitàPS_2026-2028.pdf",
+  },
+  verificatoIl: "29/11/2026",
+  nota: "La domanda è annuale. La scadenza per il 2026 è il 30/11/2026; per le annualità successive la scadenza è il 30 novembre del rispettivo anno. Verificare sempre le modalità locali presso il Comune.",
+},
+{
+  id: "vittorio-veneto-contributo-retta-prima-infanzia-2026",
+  regione: "Veneto",
+  comuni: ["vittorio-veneto"],
+  titolo: "Contributo rette servizi per la prima infanzia 2026 – Vittorio Veneto",
+  perChi: "Famiglie residenti a Vittorio Veneto con figlio residente di età compresa tra 3 e 36 mesi che nel 2026 frequenta un servizio educativo per la prima infanzia ammesso dall'avviso; si applicano anche i requisiti di cittadinanza o soggiorno indicati nel bando.",
+  cosa: "Rimborso dell'eventuale differenza tra la retta effettivamente sostenuta nel 2026 e quella che sarebbe stata applicata al nido comunale in base alla fascia ISEE e all'orario. Massimo 11 mensilità. Compatibile con Bonus nido INPS, che viene sottratto dal costo sostenuto.",
+  stato: "aperto",
+  quando: "Domanda entro il 09/12/2026; spese riferite al periodo 01/01/2026–31/12/2026.",
+  comeSiChiede: "Inviare il modulo e la documentazione richiesta dall'avviso a asilonido@comune.vittorio-veneto.tv.it. Una domanda per ogni figlio.",
+  fonte: {
+    label: "Comune di Vittorio Veneto · Avviso pubblico contributo rette prima infanzia 2026, prot. 0040244/2026 del 19/10/2026",
+    url: "https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf",
+  },
+  verificatoIl: "29/11/2026",
+},
+{
+  id: "vittorio-veneto-mini-alloggi-erp-anziani-2026",
+  regione: "Veneto",
+  comuni: ["vittorio-veneto"],
+  titolo: "Bando speciale mini-alloggi ERP per anziani autosufficienti over 65 – Vittorio Veneto",
+  perChi: "Persone con più di 65 anni alla scadenza del bando, autosufficienti secondo certificazione medica, con ISEE-ERP non superiore a 22.990 euro; per nuclei di due persone si applicano le condizioni specifiche del bando.",
+  cosa: "Assegnazione di uno dei 18 mini-alloggi ERP in via Umberto Cosmo, secondo requisiti e punteggi del bando speciale 2026.",
+  stato: "aperto",
+  quando: "Domande dal 09/11/2026 al 10/12/2026.",
+  comeSiChiede: "Presentare domanda cartacea al Comune previo appuntamento con i Servizi Sociali al numero 0438 569319, oppure inviarla con raccomandata A/R in modo che pervenga al Protocollo entro la scadenza. Allegare i documenti previsti dal bando.",
+  fonte: {
+    label: "Comune di Vittorio Veneto · Bando speciale ERP 2026, prot. 0042659/2026 del 05/11/2026",
+    url: "https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Aa1bf5de7-f287-413b-94eb-4f58fa222be6/BANDO_SPECIALE_ERP_2026_ANZIANI_OVER_65.pdf",
+  },
+  verificatoIl: "29/11/2026",
+},
+```
+
+**Nota di validazione prima del trasferimento:** verificare che la scadenza del contributo Piave sia resa come 30/11/2026 per l'annualità corrente e che l'app mostri correttamente le annualità successive senza lasciare la misura apparentemente scaduta dal 01/12/2026. I due bandi di Vittorio Veneto sono limitati al solo Comune. Non aggiungere il contributo trasporto scolastico finché non è disponibile il bando completo.
