@@ -124,3 +124,11 @@ Fonte: https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-
 - Solo anagrafica: **1** (Susegana; compreso anche nei 3 casi in attesa).
 - Misura Piave documentata per 39 Comuni: non conteggiata come 39 schede complete.
 - Obiettivo giornaliero: **0/20 Comuni completati**.
+
+
+## Aggiornamento controlli commit 3181c5c — 29/11/2026, ore 18:55
+
+- GitHub Actions run **#566** sul commit `3181c5cea3719300af6f78b6b786d6159870b4fd`: completato con esito **success**. Job `controlli` e tutti i passaggi completati; i log confermano `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify Deploy Preview per lo stesso commit: **canceled** (deploy `6b0c6419a9f61a6ff8fe8d88`). Lo stato positivo del controllo combinato non equivale a una preview disponibile: non esiste un URL di anteprima da aprire e la verifica visiva UI #270 resta non eseguita.
+- Confronto aggiornato con main: **13 commit ahead / 0 behind**, quattro file documentali, nessun file applicativo modificato.
+- PR #423 resta in bozza. Nessun merge, pubblicazione o deploy manuale.
