@@ -168,7 +168,7 @@ Pagina istituzionale: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuol
   comeSiChiede: "Presentare ai Servizi Sociali del Comune di residenza il modulo, l'attestazione ISEE, il documento d'identità e l'ultima bolletta o il contratto. Il codice della fornitura è obbligatorio. Per modalità, orari e recapiti locali verificare la pagina del Comune: non presumere che l'invio e-mail sia ammesso.",
   fonte: {
     label: "Piave Servizi · Regolamento erogazione liberalità 2026–2028 e pagina Liberalità",
-    url: "https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_LiberalitàPS_2026-2028.pdf",
+    url: "https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_Liberalit%C3%A0PS_2026-2028.pdf",
   },
   verificatoIl: "29/11/2026",
   nota: "La domanda è annuale. La scadenza per il 2026 è il 30/11/2026; per le annualità successive la scadenza è il 30 novembre del rispettivo anno. Verificare sempre le modalità locali presso il Comune.",
