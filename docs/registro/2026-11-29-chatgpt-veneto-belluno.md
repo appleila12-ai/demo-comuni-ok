@@ -108,3 +108,8 @@ Il CSV operativo `comuni-email-servizi-sociali-verifica.csv`, aggiornato/verific
 - Netlify ha annullato il tentativo di deploy documentale per «no content change». L'ultima preview pronta resta quella del codice al commit `763d6b3`; la verifica visiva dell'avviso UI non è stata possibile.
 - Conteggio Belluno: 0 Comuni completi; 0 Comuni chiusi integralmente in attesa; 1 Comune parziale; 2 sezioni con richiesta inviata e in attesa; ticket ULSS ancora da richiedere.
 - Nessuna email inviata in questa esecuzione, nessuna modifica applicativa, nessun merge o deploy di produzione.
+
+
+### Correzione puntuale data atto — 29/11/2026
+
+La data della determina 722/2026 riportata nella proposta è stata corretta da 13/08/2026 a **17/08/2026**, come da Amministrazione Trasparente del Comune: https://trasparenza.comune.belluno.it/L190/atto/lista/125307?activePage=184&idSezione=80&justGrid=1&menu=1&order=asc&search=&sort=oggetto (controllata il 29/11/2026).
