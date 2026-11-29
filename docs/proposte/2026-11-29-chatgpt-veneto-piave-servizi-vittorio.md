@@ -1,0 +1,229 @@
+# Proposta dati: misure 2026 a Vittorio Veneto e liberalità Piave Servizi
+
+- Data verifica: 29/11/2026
+- Autore: ChatGPT
+- Ramo / PR: dati/2026-11-27-chatgpt-veneto-lotto-chiusura / #417
+- Stato: proposta documentale; nessun dato applicativo modificato.
+
+## 1. Liberalità Piave Servizi 2026–2028 — riutilizzabile nei 39 Comuni serviti
+
+La misura è deliberata da Piave Servizi S.p.A. e viene raccolta dai Servizi Sociali comunali. Il regolamento la applica ai nuclei residenti nei Comuni serviti, con fornitura idrica attiva e ISEE valido non superiore a 16.000 euro.
+
+**Requisiti documentati**
+- Residenza in uno dei 39 Comuni serviti da Piave Servizi.
+- ISEE del nucleo non superiore a 16.000 euro.
+- Utenza diretta: contratto attivo «domestico residente» intestato al richiedente, residenza coincidente con l'indirizzo di fornitura e richiedente appartenente al nucleo ISEE.
+- Utenza indiretta: residenza nell'edificio servito da un unico contratto condominiale e richiedente appartenente al nucleo ISEE.
+
+**Importo annuo**
+- 1 componente: 5,08 euro
+- 2 componenti: 10,16 euro
+- 3 componenti: 15,24 euro
+- 4 componenti: 20,32 euro
+- 5 componenti: 25,40 euro
+- 6 componenti: 30,48 euro
+- 7 o più componenti: 35,56 euro
+
+**Domanda e pagamento**
+- Domanda ai Servizi Sociali comunali entro il 30 novembre di ciascun anno 2026, 2027 e 2028; occorre una domanda distinta per ogni annualità.
+- Allegare modulo, attestazione ISEE, documento d'identità e ultima bolletta o contratto. Il codice della fornitura è obbligatorio.
+- Utente diretto: accredito nella prima bolletta utile. Utente indiretto: bonifico se viene comunicato l'IBAN, altrimenti assegno circolare o altra modalità tracciabile.
+
+**Perimetro territoriale pubblicato da Piave Servizi (39 Comuni)**
+Cappella Maggiore, Casale sul Sile, Casier, Chiarano, Cimadolmo, Codognè, Colle Umberto, Conegliano, Cordignano, Fontanelle, Fregona, Gaiarine, Godega di Sant'Urbano, Gorgo al Monticano, Mansuè, Marcon, Mareno di Piave, Meolo, Monastier di Treviso, Motta di Livenza, Oderzo, Ormelle, Orsago, Ponte di Piave, Portobuffolè, Quarto d'Altino, Roncade, Salgareda, San Biagio di Callalta, San Fior, San Pietro di Feletto, San Polo di Piave, Santa Lucia di Piave, San Vendemiano, Sarmede, Silea, Susegana, Vazzola, Vittorio Veneto.
+
+La presenza di Conegliano, Susegana e Vittorio Veneto nell'elenco è confermata dalla pagina istituzionale «I nostri Comuni». **Mappatura tecnica dei 39 nomi sugli slug già presenti nell'anagrafica dell'app (letta su main il 29/11/2026):**
+
+| Comune | Slug attuale |
+|---|---|
+| Cappella Maggiore | `cappella-maggiore` |
+| Casale sul Sile | `casale-sul-sile` |
+| Casier | `casier` |
+| Chiarano | `chiarano` |
+| Cimadolmo | `cimadolmo` |
+| Codognè | `codogne` |
+| Colle Umberto | `colle-umberto` |
+| Conegliano | `conegliano` |
+| Cordignano | `cordignano` |
+| Fontanelle | `fontanelle` |
+| Fregona | `fregona` |
+| Gaiarine | `gaiarine` |
+| Godega di Sant'Urbano | `godega-di-sant-urbano` |
+| Gorgo al Monticano | `gorgo-al-monticano` |
+| Mansuè | `mansue` |
+| Marcon | `marcon` |
+| Mareno di Piave | `mareno-di-piave` |
+| Meolo | `meolo` |
+| Monastier di Treviso | `monastier-di-treviso` |
+| Motta di Livenza | `motta-di-livenza` |
+| Oderzo | `oderzo` |
+| Ormelle | `ormelle` |
+| Orsago | `orsago` |
+| Ponte di Piave | `ponte-di-piave` |
+| Portobuffolè | `portobuffole` |
+| Quarto d'Altino | `quarto-d-altino` |
+| Roncade | `roncade` |
+| Salgareda | `salgareda` |
+| San Biagio di Callalta | `san-biagio-di-callalta` |
+| San Fior | `san-fior` |
+| San Pietro di Feletto | `san-pietro-di-feletto` |
+| San Polo di Piave | `san-polo-di-piave` |
+| Santa Lucia di Piave | `santa-lucia-di-piave` |
+| San Vendemiano | `san-vendemiano` |
+| Sarmede | `sarmede` |
+| Silea | `silea` |
+| Susegana | `susegana` |
+| Vazzola | `vazzola` |
+| Vittorio Veneto | `vittorio-veneto` |
+
+La corrispondenza è **39 nomi su 39** nel JSON attuale dell'app; non è una certificazione dell'allineamento ISTAT 2026. `frontend/ANAGRAFICA-COMUNI.md` dichiara che il JSON deriva da un file del 25/10/2025. Prima di usare questi slug per scrivere `bonus.ts`, verificare i codici e le denominazioni sull'elenco ufficiale ISTAT aggiornato al 21/02/2026: https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/.
+
+**Raccolta locale della domanda**
+- **Vittorio Veneto:** l'avviso comunale del 27/10/2026 indica consegna a mano all'Ufficio Servizi Sociali; orari lunedì, martedì, giovedì e venerdì 9:00–12:45, con giovedì anche 15:00–17:45. Per informazioni: 0438 569318. La pagina non indica un canale e-mail per questa domanda: non aggiungerlo.
+- **Conegliano e Susegana:** il regolamento Piave attribuisce la raccolta ai Servizi Sociali comunali, ma nella ricerca istituzionale del 29/11/2026 non è stata trovata una pagina locale che specifichi modalità, orari o recapito dedicato alla liberalità. Non dedurre che l'e-mail generica sia un canale valido per la domanda.
+
+
+
+**Fonti istituzionali**
+- Piave Servizi, «Liberalità Piave Servizi», aggiornata il 19/10/2026: https://www.piaveservizi.eu/home/Servizi/agevolazioni/liberalitaPS.html
+- Piave Servizi, «Regolamento erogazione liberalità 2026–2028», approvato dal CdA il 13/10/2026: https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_Liberalit%C3%A0PS_2026-2028.pdf
+- Piave Servizi, «Missione» e lista dei 39 Comuni: https://www.piaveservizi.eu/home/Societa/Mission.html
+- Comune di Vittorio Veneto, avviso locale «Piave servizi - bonus acqua», pubblicato il 27/10/2026: https://www.comune.vittorio-veneto.tv.it/notizie/bonusacqua.html
+- Tutte le fonti sopra consultate il 29/11/2026.
+
+**Proposta tecnica**
+Creare una sola voce regionale/comunale in frontend/src/lib/bonus.ts, con comuni limitato ai 39 slug verificati, stato aperto e scadenza 30/11/2026 per l'annualità 2026. Non inserire importi diversi da quelli del regolamento. La misura è riutilizzabile anche per Conegliano e Susegana senza ripetere la verifica del diritto territoriale. Per Vittorio Veneto la modalità locale è stata verificata; per Conegliano e Susegana restano da verificare modalità, orari e recapito dedicato.
+
+## 2. Contributo rette servizi per la prima infanzia 2026 — Vittorio Veneto
+
+**Requisiti documentati**
+- Richiedente residente a Vittorio Veneto; figlio minore anch'esso residente, di età 3–36 mesi.
+- Il figlio deve frequentare nel 2026 un servizio educativo per la prima infanzia rientrante nelle tipologie indicate dall'avviso, organizzato per almeno 5 giorni a settimana e almeno 4 ore al giorno.
+- Il richiedente deve essere cittadino italiano o UE, oppure cittadino extra-UE con regolare permesso di soggiorno alla data di pubblicazione.
+- Sono esclusi i minori che nel 2026 hanno frequentato l'asilo nido comunale.
+
+**Misura e domanda**
+- Rimborso della differenza tra la retta annuale effettivamente sostenuta nel 2026 e la retta che la famiglia avrebbe sostenuto al nido comunale secondo la fascia ISEE e l'orario scelto.
+- Massimo 11 mensilità; spese riferite al periodo 01/01/2026–31/12/2026.
+- Compatibile con il Bonus nido INPS, che viene sottratto dal costo sostenuto prima del calcolo dell'eventuale differenza rimborsabile.
+- Scadenza: 09/12/2026. Modulo via e-mail a asilonido@comune.vittorio-veneto.tv.it, con ricevute/fatture, documento d'identità e attestazione ISEE; una domanda per ogni figlio.
+
+**Fonti**
+- Pagina comunale, aggiornata il 20/10/2026: https://www.comune.vittorio-veneto.tv.it/home/info/Asilo-nido/contributo2026.html
+- Avviso pubblico, protocollo 0040244/2026 del 19/10/2026: https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf
+- Consultate il 29/11/2026.
+
+## 3. Bando mini-alloggi ERP per anziani autosufficienti over 65 — Vittorio Veneto
+
+- Bando speciale 2026 per 18 mini-alloggi ERP in via Umberto Cosmo.
+- Requisito speciale: aver superato i 65 anni alla scadenza; autosufficienza clinicamente documentata. Per nuclei di due persone è sufficiente che almeno una abbia superato i 65 anni, alle condizioni di convivenza indicate nel bando.
+- ISEE-ERP non superiore a 22.990 euro.
+- Domande dal 09/11/2026 al 10/12/2026.
+- Presentazione cartacea presso il Comune, previo appuntamento con i Servizi Sociali al numero 0438 569319; il bando ammette anche raccomandata A/R che pervenga al Protocollo entro la scadenza.
+- Documenti indicati: documenti d'identità del nucleo, eventuali permessi di soggiorno, ISEE, certificato medico di autosufficienza e marca da bollo da 16 euro. Ulteriori documenti sono richiesti per eventuali punteggi.
+
+**Fonti**
+- Pagina comunale ERP, aggiornata il 06/11/2026: https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html
+- Bando speciale ERP 2026, protocollo 0042659/2026 del 05/11/2026: https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Aa1bf5de7-f287-413b-94eb-4f58fa222be6/BANDO_SPECIALE_ERP_2026_ANZIANI_OVER_65.pdf
+- Consultate il 29/11/2026.
+
+## 4. Dato da non inserire ancora
+
+La pagina comunale elenca anche un contributo 2026 per il trasporto scolastico di studenti con disabilità, con scadenza 30/11/2026, ma la pagina consultata espone solo titolo e scadenza e non rende leggibili requisiti, importi e modalità del bando allegato. Non inserire la misura finché non viene acquisito e verificato l'avviso completo.
+
+Pagina istituzionale: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html (ultima modifica indicata: 20/10/2026; consultata il 29/11/2026).
+
+## 5. Vincoli di integrazione
+
+- frontend/src/lib/bonus.ts è modificato dalla PR aperta #416 (Claude, Monza FNA): non toccarlo finché la PR resta aperta.
+- Non sono stati modificati file applicativi, stati delle richieste o recapiti; nessuna e-mail inviata.
+- Le schede Conegliano e Vittorio Veneto restano parziali; Susegana resta solo anagrafica. Queste nuove fonti non completano da sole i cinque campi obbligatori della issue #270.
+- Per Vittorio Veneto, prima di dichiarare la scheda completa, resta da verificare la resa visibile dell'avviso #270 e gli altri campi obbligatori.
+
+
+## 6. Oggetti TypeScript pronti per l'integrazione (non ancora applicati)
+
+**Attenzione:** il blocco seguente è una proposta da trasferire chirurgicamente in `frontend/src/lib/bonus.ts` solo quando la PR #416 non occuperà più il file. I 39 slug sono quelli trovati nel JSON dell'app; prima dell'integrazione confrontare i codici con il dataset ISTAT aggiornato al 21/02/2026. Non modificare ora il file applicativo.
+
+```ts
+{
+  id: "piave-servizi-liberalita-2026-2028",
+  regione: "Veneto",
+  comuni: [
+    "cappella-maggiore", "casale-sul-sile", "casier", "chiarano", "cimadolmo",
+    "codogne", "colle-umberto", "conegliano", "cordignano", "fontanelle",
+    "fregona", "gaiarine", "godega-di-sant-urbano", "gorgo-al-monticano",
+    "mansue", "marcon", "mareno-di-piave", "meolo", "monastier-di-treviso",
+    "motta-di-livenza", "oderzo", "ormelle", "orsago", "ponte-di-piave",
+    "portobuffole", "quarto-d-altino", "roncade", "salgareda",
+    "san-biagio-di-callalta", "san-fior", "san-pietro-di-feletto",
+    "san-polo-di-piave", "santa-lucia-di-piave", "san-vendemiano",
+    "sarmede", "silea", "susegana", "vazzola", "vittorio-veneto",
+  ],
+  titolo: "Liberalità Piave Servizi 2026–2028",
+  perChi: "Nuclei familiari residenti in uno dei 39 Comuni serviti da Piave Servizi, con ISEE valido non superiore a 16.000 euro e utenza idrica attiva, diretta o indiretta, secondo i requisiti del regolamento.",
+  cosa: "Contributo annuale: 5,08 euro per 1 componente; 10,16 euro per 2; 15,24 euro per 3; 20,32 euro per 4; 25,40 euro per 5; 30,48 euro per 6; 35,56 euro per 7 o più componenti. Per utenza diretta l'importo è accreditato nella prima bolletta utile; per utenza indiretta è erogato con modalità tracciabile.",
+  stato: "aperto",
+  quando: "Domanda distinta per ciascuna annualità 2026, 2027 e 2028, entro il 30 novembre dell'anno di riferimento.",
+  comeSiChiede: "Presentare ai Servizi Sociali del Comune di residenza il modulo, l'attestazione ISEE, il documento d'identità e l'ultima bolletta o il contratto. Il codice della fornitura è obbligatorio. Per modalità, orari e recapiti locali verificare la pagina del Comune: non presumere che l'invio e-mail sia ammesso.",
+  fonte: {
+    label: "Piave Servizi · Regolamento erogazione liberalità 2026–2028 e pagina Liberalità",
+    url: "https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_Liberalit%C3%A0PS_2026-2028.pdf",
+  },
+  verificatoIl: "29/11/2026",
+  nota: "La domanda è annuale. La scadenza per il 2026 è il 30/11/2026; per le annualità successive la scadenza è il 30 novembre del rispettivo anno. Verificare sempre le modalità locali presso il Comune.",
+},
+{
+  id: "vittorio-veneto-contributo-retta-prima-infanzia-2026",
+  regione: "Veneto",
+  comuni: ["vittorio-veneto"],
+  titolo: "Contributo rette servizi per la prima infanzia 2026 – Vittorio Veneto",
+  perChi: "Famiglie residenti a Vittorio Veneto con figlio residente di età compresa tra 3 e 36 mesi che nel 2026 frequenta un servizio educativo per la prima infanzia ammesso dall'avviso; si applicano anche i requisiti di cittadinanza o soggiorno indicati nel bando.",
+  cosa: "Rimborso dell'eventuale differenza tra la retta effettivamente sostenuta nel 2026 e quella che sarebbe stata applicata al nido comunale in base alla fascia ISEE e all'orario. Massimo 11 mensilità. Compatibile con Bonus nido INPS, che viene sottratto dal costo sostenuto.",
+  stato: "aperto",
+  quando: "Domanda entro il 09/12/2026; spese riferite al periodo 01/01/2026–31/12/2026.",
+  comeSiChiede: "Inviare il modulo e la documentazione richiesta dall'avviso a asilonido@comune.vittorio-veneto.tv.it. Una domanda per ogni figlio.",
+  fonte: {
+    label: "Comune di Vittorio Veneto · Avviso pubblico contributo rette prima infanzia 2026, prot. 0040244/2026 del 19/10/2026",
+    url: "https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf",
+  },
+  verificatoIl: "29/11/2026",
+},
+{
+  id: "vittorio-veneto-mini-alloggi-erp-anziani-2026",
+  regione: "Veneto",
+  comuni: ["vittorio-veneto"],
+  titolo: "Bando speciale mini-alloggi ERP per anziani autosufficienti over 65 – Vittorio Veneto",
+  perChi: "Persone con più di 65 anni alla scadenza del bando, autosufficienti secondo certificazione medica, con ISEE-ERP non superiore a 22.990 euro; per nuclei di due persone si applicano le condizioni specifiche del bando.",
+  cosa: "Assegnazione di uno dei 18 mini-alloggi ERP in via Umberto Cosmo, secondo requisiti e punteggi del bando speciale 2026.",
+  stato: "aperto",
+  quando: "Domande dal 09/11/2026 al 10/12/2026.",
+  comeSiChiede: "Presentare domanda cartacea al Comune previo appuntamento con i Servizi Sociali al numero 0438 569319, oppure inviarla con raccomandata A/R in modo che pervenga al Protocollo entro la scadenza. Allegare i documenti previsti dal bando.",
+  fonte: {
+    label: "Comune di Vittorio Veneto · Bando speciale ERP 2026, prot. 0042659/2026 del 05/11/2026",
+    url: "https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Aa1bf5de7-f287-413b-94eb-4f58fa222be6/BANDO_SPECIALE_ERP_2026_ANZIANI_OVER_65.pdf",
+  },
+  verificatoIl: "29/11/2026",
+},
+```
+
+**Nota di validazione prima del trasferimento:** verificare che la scadenza del contributo Piave sia resa come 30/11/2026 per l'annualità corrente e che l'app mostri correttamente le annualità successive senza lasciare la misura apparentemente scaduta dal 01/12/2026. I due bandi di Vittorio Veneto sono limitati al solo Comune. Non aggiungere il contributo trasporto scolastico finché non è disponibile il bando completo.
+
+
+## 7. Verifiche successive del 29/11/2026
+
+### Trasporto scolastico studenti con disabilità – Vittorio Veneto
+
+La pagina comunale dedicata ai contributi scolastici mostra ancora il testo **«Bando non ancora disponibile»** per il contributo al trasporto scolastico degli studenti con disabilità. La homepage riporta invece una scadenza al 30/11/2026. La discordanza non consente di ricostruire requisiti, importi, spese ammissibili o modalità di domanda. **Non inserire la misura in app** finché il bando ufficiale completo non viene pubblicato e acquisito.
+
+- Pagina ufficiale contributi economici: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html
+- Homepage comunale con scadenza visualizzata: https://www.comune.vittorio-veneto.tv.it/home
+- Consultate il 29/11/2026.
+
+### Contatti locali Piave Servizi
+
+- **Conegliano:** una pagina istituzionale comunale relativa a un precedente avviso indica l'Ufficio Servizi Sociali e l'indirizzo `servizisociali@comune.conegliano.tv.it`; un documento comunale sui buoni spesa riporta anche i numeri 0438/413488 e 0438/413212. Questi riferimenti confermano l'esistenza dell'ufficio, ma non attestano che l'e-mail sia il canale ammesso per la domanda Piave Servizi 2026. Non presentare l'indirizzo come canale di invio della liberalità.
+- Fonte istituzionale: https://www.comune.conegliano.tv.it/myportal/C_C957/api/content/download?id=67e68a723970fe0090a0aa69 (avviso comunale con recapito dell'Ufficio Servizi Sociali; consultato il 29/11/2026).
+- **Susegana:** la ricerca del 29/11/2026 ha restituito soltanto un documento comunale storico con un numero telefonico dei Servizi Sociali, non sufficiente a certificare recapiti e orari attuali. Non riutilizzare quei dati come recapito aggiornato e non dedurre un canale per la domanda.
+- Non sono state inviate richieste agli enti.
+
