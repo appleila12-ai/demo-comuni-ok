@@ -55,7 +55,9 @@ nessuna
 
 - Comuni completati in questa esecuzione: **0**.
 - Comuni chiusi integralmente in attesa di riscontro: **0**.
-- Schede parziali interessate: Vittorio Veneto; le altre classificazioni restano quelle del checkpoint condiviso.
+- Schede parziali nel lotto Veneto: **3** (Belluno, Conegliano, Vittorio Veneto).
+- Solo anagrafica: **1** (Susegana).
+- Richieste ufficiali senza risposta per campi specifici: **3 Comuni** (Belluno, Conegliano, Susegana); nessuno è chiuso integralmente in attesa.
 - Misura Piave documentata e riutilizzabile: **39 Comuni** (non conteggiati come 39 schede complete).
 - Obiettivo giornaliero: **0/20 Comuni completati**.
 - Nessuna email inviata; nessuna modifica UI; nessun merge o deploy.
