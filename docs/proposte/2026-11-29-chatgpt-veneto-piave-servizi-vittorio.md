@@ -106,7 +106,7 @@ Creare una sola voce regionale/comunale in frontend/src/lib/bonus.ts, con comuni
 - Rimborso della differenza tra la retta annuale effettivamente sostenuta nel 2026 e la retta che la famiglia avrebbe sostenuto al nido comunale secondo la fascia ISEE e l'orario scelto.
 - Massimo 11 mensilità; spese riferite al periodo 01/01/2026–31/12/2026.
 - Compatibile con il Bonus nido INPS, che viene sottratto dal costo sostenuto prima del calcolo dell'eventuale differenza rimborsabile.
-- Scadenza: 09/12/2026. Modulo via e-mail a asilonido@comune.vittorio-veneto.tv.it, con ricevute/fatture, documento d'identità e attestazione ISEE; una domanda per ogni figlio.
+- Scadenza: 09/12/2026. Compilare il modulo scaricabile dal sito comunale e allegare ricevute/fatture, documento d'identità e attestazione ISEE; una domanda per ogni figlio. Il bando non indica l'invio via e-mail come modalità di presentazione: l'indirizzo asilonido@comune.vittorio-veneto.tv.it è riportato all'art. 8 soltanto per informazioni.
 
 **Fonti**
 - Pagina comunale, aggiornata il 20/10/2026: https://www.comune.vittorio-veneto.tv.it/home/info/Asilo-nido/contributo2026.html
@@ -119,7 +119,7 @@ Creare una sola voce regionale/comunale in frontend/src/lib/bonus.ts, con comuni
 - Requisito speciale: aver superato i 65 anni alla scadenza; autosufficienza clinicamente documentata. Per nuclei di due persone è sufficiente che almeno una abbia superato i 65 anni, alle condizioni di convivenza indicate nel bando.
 - ISEE-ERP non superiore a 22.990 euro.
 - Domande dal 09/11/2026 al 10/12/2026.
-- Presentazione cartacea presso il Comune, previo appuntamento con i Servizi Sociali al numero 0438 569319; il bando ammette anche raccomandata A/R che pervenga al Protocollo entro la scadenza.
+- Presentazione cartacea presso il Comune, previo appuntamento con i Servizi Sociali al numero 0438 569319, oppure raccomandata A/R che pervenga al Protocollo entro la scadenza. **Discordanza della pagina web:** la pagina ERP aggiornata il 06/11/2026 riporta soltanto l’appuntamento; il bando integrale protocollato il 05/11/2026 ammette espressamente anche la raccomandata A/R. Per la modalità prevale il testo del bando; la pagina web va considerata incompleta.
 - Documenti indicati: documenti d'identità del nucleo, eventuali permessi di soggiorno, ISEE, certificato medico di autosufficienza e marca da bollo da 16 euro. Ulteriori documenti sono richiesti per eventuali punteggi.
 
 **Fonti**
@@ -135,7 +135,7 @@ Pagina istituzionale: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuol
 
 ## 5. Vincoli di integrazione
 
-- frontend/src/lib/bonus.ts è modificato dalla PR aperta #416 (Claude, Monza FNA): non toccarlo finché la PR resta aperta.
+- La PR #416 (Monza FNA) risulta **merged**; frontend/src/lib/bonus.ts non è più occupato da quella PR. Il file è comunque grande e l’operazione GitHub disponibile sostituisce il contenuto completo: in base al workflow non lo riscrivo. Gli oggetti restano nella proposta.
 - Non sono stati modificati file applicativi, stati delle richieste o recapiti; nessuna e-mail inviata.
 - Le schede Conegliano e Vittorio Veneto restano parziali; Susegana resta solo anagrafica. Queste nuove fonti non completano da sole i cinque campi obbligatori della issue #270.
 - Per Vittorio Veneto, prima di dichiarare la scheda completa, resta da verificare la resa visibile dell'avviso #270 e gli altri campi obbligatori.
@@ -182,7 +182,7 @@ Pagina istituzionale: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuol
   cosa: "Rimborso dell'eventuale differenza tra la retta effettivamente sostenuta nel 2026 e quella che sarebbe stata applicata al nido comunale in base alla fascia ISEE e all'orario. Massimo 11 mensilità. Compatibile con Bonus nido INPS, che viene sottratto dal costo sostenuto.",
   stato: "aperto",
   quando: "Domanda entro il 09/12/2026; spese riferite al periodo 01/01/2026–31/12/2026.",
-  comeSiChiede: "Inviare il modulo e la documentazione richiesta dall'avviso a asilonido@comune.vittorio-veneto.tv.it. Una domanda per ogni figlio.",
+  comeSiChiede: "Compilare il modulo scaricabile dal sito comunale e allegare ricevute/fatture, documento d'identità e attestazione ISEE. Il bando non specifica il canale di presentazione: l'indirizzo asilonido@comune.vittorio-veneto.tv.it è indicato all'art. 8 soltanto per informazioni; non presumere l'invio via e-mail.",
   fonte: {
     label: "Comune di Vittorio Veneto · Avviso pubblico contributo rette prima infanzia 2026, prot. 0040244/2026 del 19/10/2026",
     url: "https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf",
@@ -214,7 +214,7 @@ Pagina istituzionale: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuol
 
 ### Trasporto scolastico studenti con disabilità – Vittorio Veneto
 
-La pagina comunale dedicata ai contributi scolastici mostra ancora il testo **«Bando non ancora disponibile»** per il contributo al trasporto scolastico degli studenti con disabilità. La homepage riporta invece una scadenza al 30/11/2026. La discordanza non consente di ricostruire requisiti, importi, spese ammissibili o modalità di domanda. **Non inserire la misura in app** finché il bando ufficiale completo non viene pubblicato e acquisito.
+La pagina comunale dei contributi scolastici, aggiornata il 20/10/2026, ora elenca l’Avviso pubblico PDF (238,9 KB) e il Modulo domanda DOCX (26,9 KB), con scadenza 30/11/2026; la homepage conferma la stessa scadenza. La precedente frase «Bando non ancora disponibile» proveniva da un risultato di ricerca basato sulla versione del 22/06/2026 e va considerata superata. Il lettore non espone l’URL diretto degli allegati e non è stato possibile acquisirli: requisiti, importi, spese ammissibili e modalità restano non verificati. Non aggiungere dettagli oltre esistenza e scadenza.
 
 - Pagina ufficiale contributi economici: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html
 - Homepage comunale con scadenza visualizzata: https://www.comune.vittorio-veneto.tv.it/home
@@ -225,7 +225,9 @@ La pagina comunale dedicata ai contributi scolastici mostra ancora il testo **«
 - **Conegliano:** una pagina istituzionale comunale relativa a un precedente avviso indica l'Ufficio Servizi Sociali e l'indirizzo `servizisociali@comune.conegliano.tv.it`; un documento comunale sui buoni spesa riporta anche i numeri 0438/413488 e 0438/413212. Questi riferimenti confermano l'esistenza dell'ufficio, ma non attestano che l'e-mail sia il canale ammesso per la domanda Piave Servizi 2026. Non presentare l'indirizzo come canale di invio della liberalità.
 - Fonte istituzionale: https://www.comune.conegliano.tv.it/myportal/C_C957/api/content/download?id=67e68a723970fe0090a0aa69 (avviso comunale con recapito dell'Ufficio Servizi Sociali; consultato il 29/11/2026).
 - **Susegana:** la ricerca del 29/11/2026 ha restituito soltanto un documento comunale storico con un numero telefonico dei Servizi Sociali, non sufficiente a certificare recapiti e orari attuali. Non riutilizzare quei dati come recapito aggiornato e non dedurre un canale per la domanda.
-- Non sono state inviate richieste agli enti.
+Richieste inviate e verificate in Gmail; al 29/11/2026 non risultano risposte dalle caselle ufficiali:
+- **Conegliano**, 06/11/2026, a `servizisociali@comune.conegliano.tv.it`, oggetto «Verifica dei dati del Comune di Conegliano su TutelApp». Richiesti sede, telefono, email e orari dello sportello sociale; referente Legge 104/Progetto di vita; contributi comunali per persone con disabilità; indirizzo per scrivere al Comune. Per questi quesiti: **CHIUSO – IN ATTESA DI RISCONTRO**. La scheda non diventa completa.
+- **Susegana**, 20/11/2026, a `servizisociali@comune.susegana.tv.it`, oggetto «TutelApp – Susegana: verifica delle informazioni mancanti per i cittadini». Richiesti sede, telefono, orari e accesso ai Servizi Sociali; contributi comunali o dell’Ambito VEN-07 per disabilità e caregiver; indirizzo per scrivere al Comune; ufficio ticket. Per questi quesiti: **CHIUSO – IN ATTESA DI RISCONTRO**. Susegana resta solo anagrafica.
 
 
 
@@ -355,3 +357,28 @@ Dati ora documentati:
 - Trasporto sociale: servizio 2026–2029 destinato a persone anziane, con disabilità, fragili e minori; modalità di accesso dei cittadini non documentate nell'avviso per la selezione del gestore.
 
 La scheda di Vittorio Veneto resta **parziale**: non sono state modificate le schede applicative, non è stata verificata la UI #270 e non sono stati completati tutti i campi della scheda.
+
+
+## 8. Audit di coerenza con la scheda applicativa su main — 29/11/2026, ore 17:00
+
+Ho riletto frontend/src/config/comuni/demo/vittorio-veneto.ts su main (blob e2a3a2aa71e6d18df162cc1d29aa0d00316b83af). La verifica riguarda la scheda applicativa esistente, non una nuova modifica. Nessun file applicativo è stato cambiato.
+
+### Disallineamenti da correggere in una successiva modifica chirurgica
+
+1. **Recapiti dei Servizi Sociali:** la scheda usa 0438 569305 e orari tratti dalla pagina dell'Ufficio aggiornata il 10/11/2023. L'avviso comunale 2026 sul trasporto sociale indica invece 0438 569311 / 0438 569318 e conferma sociale@comune.vittorio-veneto.tv.it. Non ho trovato una conferma 2026 degli orari generali: sostituire il telefono con i recapiti 2026 e togliere gli orari vecchi finché non sono riconfermati. Fonte: https://www.comune.vittorio-veneto.tv.it/notizie/trasportosociale.html (22/09/2026; controllo 29/11/2026).
+
+2. **Contributo rette prima infanzia:** la card attuale afferma che la domanda va inviata a asilonido@comune.vittorio-veneto.tv.it. Il bando prot. 0040244/2026, art. 4, richiede modulo scaricato dal sito e documentazione; l'art. 8 pubblica la stessa email soltanto per informazioni e non la indica come canale di presentazione. La proposta è stata corretta sopra; la scheda applicativa resta da correggere. Fonte: https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf (prot. 0040244/2026 del 19/10/2026; controllo 29/11/2026).
+
+3. **Mini-alloggi ERP:** la card attuale dice «solo su appuntamento». Il PDF ufficiale prot. 0042659/2026, art. 3, consente sia la presentazione cartacea previo appuntamento sia l'invio con raccomandata A/R che pervenga al Protocollo entro la scadenza. La pagina ERP aggiornata il 06/11/2026 riporta soltanto l'appuntamento: le due fonti comunali sono discordanti. La card deve includere anche la raccomandata A/R, facendo riferimento al bando integrale. Fonte: https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Aa1bf5de7-f287-413b-94eb-4f58fa222be6/BANDO_SPECIALE_ERP_2026_ANZIANI_OVER_65.pdf (prot. 0042659/2026 del 05/11/2026; controllo 29/11/2026).
+
+4. **Bonus rifiuti SAVNO 2026:** la card «chiuso» è ancora presente nella scheda, ma la domanda è scaduta il 15/11/2026 e oggi sono trascorsi 14 giorni. Il workflow prevede la rimozione dopo 10 giorni dalla scadenza. La rimozione non è stata eseguita: non aggiungere ancora RIMOSSO: al registro finché il codice non viene effettivamente modificato.
+
+5. **Carta Dedicata a te 2026–2027:** la card esistente è già presente e riporta 500 euro per anno, ISEE fino a 15.000 euro, almeno tre componenti, selezione INPS senza domanda e primo utilizzo 2026 entro il 16/12. La pagina comunale, aggiornata il 03/11/2026 e ricontrollata il 29/11, precisa anche residenza in Italia, iscrizione anagrafica di tutti i componenti, criteri di priorità, esclusioni, ricarica 2027 da aprile e spesa dell'intero importo entro il 10/10/2027. La card già rinvia alla pagina per esclusioni e ritiro; non creare un duplicato in bonus.ts. Fonte: https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Contributi--assegni-e-sussidi-economici/Carta-acquisti-dedicata-a-te.html.
+
+6. **«Scrivi al tuo Comune»:** destinatari.ts usa la PEC comunale presente nell'elenco IPA del 20/10/2026. La homepage comunale consultata il 29/11/2026 conferma anche l'email ordinaria segreteria@comune.vittorio-veneto.tv.it, il centralino 0438 5691 e la stessa PEC. La PEC è un recapito istituzionale valido; la presenza dell'email ordinaria è registrata come alternativa ufficiale, senza cambiare il destinatario.
+
+7. **Trasporto scolastico studenti con disabilità:** la pagina aggiornata il 20/10/2026 conferma avviso PDF, modulo DOCX e scadenza 30/11/2026. L'URL diretto degli allegati non è esposto dal lettore e il tentativo di accesso diretto al sito dal container è fallito per DNS; non aggiungere requisiti, importi o canali di domanda.
+
+8. **Liberalità Piave Servizi:** la card attuale riporta telefono 0438 569318, ISEE fino a 16.000 euro, documenti, scadenza 30/11/2026 e orari di consegna a mano; questi dati corrispondono alla pagina comunale aggiornata il 28/10/2026. Non presumere un invio e-mail.
+
+**Limite operativo:** l'aggiornamento applicativo richiede modifiche chirurgiche ai file vittorio-veneto.ts e, per la rimozione SAVNO, la dichiarazione RIMOSSO:. L'azione GitHub disponibile sostituisce il file completo, quindi non ho modificato il codice. Nessun merge, deploy o invio email.
