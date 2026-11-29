@@ -60,3 +60,13 @@ nessuna
 - Verificato che la proposta copre 39/39 nomi dell'elenco Piave rispetto agli slug già presenti nel JSON dell'app. Il JSON del repository non sostituisce la verifica dei codici nell'elenco ISTAT aggiornato al 21/02/2026.
 - Il contributo trasporto scolastico per studenti con disabilità resta escluso: avviso completo non acquisito.
 - Prossimo passo: appena #416 è chiusa o non modifica più `bonus.ts`, riallineare il ramo a `main`, controllare il file aggiornato, inserire le tre voci senza sovrascrivere il file e lanciare i tre controlli Node.
+
+
+## Nuove verifiche istituzionali (29/11/2026)
+
+- Vittorio Veneto, trasporto scolastico studenti con disabilità: la pagina ufficiale contributi economici indica ancora «Bando non ancora disponibile», mentre la homepage mostra una scadenza 30/11/2026. Requisiti, importi e modalità non verificabili; misura esclusa dall'app in attesa del bando. Fonti: https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html e https://www.comune.vittorio-veneto.tv.it/home.
+- Conegliano: individuato su fonte comunale l'indirizzo dell'Ufficio Servizi Sociali `servizisociali@comune.conegliano.tv.it`; un altro documento comunale riporta i telefoni 0438/413488 e 0438/413212. I documenti non provano che questi siano i canali ammessi per la domanda Piave Servizi: non attribuire loro questa funzione.
+- Susegana: i risultati disponibili sono documenti storici; non si usano come recapiti attuali.
+- Nessuna email inviata; nessun Comune chiuso in attesa di riscontro.
+- La proposta contiene ora tre oggetti TypeScript pronti per l'integrazione, ma nessuno è stato trasferito nell'app perché la PR #416 di Claude modifica ancora `frontend/src/lib/bonus.ts`.
+
