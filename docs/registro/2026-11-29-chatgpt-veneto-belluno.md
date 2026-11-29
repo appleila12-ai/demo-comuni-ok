@@ -93,3 +93,8 @@ Sul ramo #417 `in-validazione.json` e `docs/informazioni-mancanti.md` mostrano a
 - GitHub Actions run #541: job `controlli` completato con successo. I log confermano `controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`. Il comando senza opzioni non è stato eseguito: clone locale fallito con `Could not resolve host: github.com`.
 - Netlify: deploy-preview #417 pronto per il commit codice `763d6b3359bb83334118adc8236c6daea310a17f` (alias https://deploy-preview-417--tutelappcomuni.netlify.app/). I deploy successivi sui commit solo documentali, incluso `c9c64ce`, sono stati annullati con errore «Canceled build due to no content change». Il lettore web e il container non riescono ad aprire il dominio; avviso visibile UI non verificato.
 - Nessun file applicativo modificato; nessun invio email, merge o deploy di produzione.
+
+
+### Archivio email Servizi Sociali — 29/11/2026
+
+Il CSV operativo `comuni-email-servizi-sociali-verifica.csv`, aggiornato/verificato il 27/11/2026, riporta Belluno (riga 138) con email Servizi Sociali vuota ed esito `NON TROVATA NELLA RICERCA INIZIALE`. La casella `info@comune.belluno.it` è il recapito generale per «Scrivi al tuo Comune», non il contatto dei Servizi Sociali. `ambitoven01@comune.belluno.it` è citata nell'avviso Fattore Famiglia 2025/26 per informazioni su quella specifica misura; non generalizzare. Non duplicare la richiesta del 16/11 a `poninclusione@comune.belluno.it`; attendere risposta.
