@@ -113,3 +113,10 @@ Il CSV operativo `comuni-email-servizi-sociali-verifica.csv`, aggiornato/verific
 ### Correzione puntuale data atto — 29/11/2026
 
 La data della determina 722/2026 riportata nella proposta è stata corretta da 13/08/2026 a **17/08/2026**, come da Amministrazione Trasparente del Comune: https://trasparenza.comune.belluno.it/L190/atto/lista/125307?activePage=184&idSezione=80&justGrid=1&menu=1&order=asc&search=&sort=oggetto (controllata il 29/11/2026).
+
+
+### Nuovo recapito diretto Servizi Sociali — 29/11/2026
+
+Trovata una fonte comunale più recente della riga archivio vuota: avviso Prot. 59437/2025 del 11/12/2025, che identifica l'Ufficio Sociale, politiche educative e giovanili, istruzione e pubblica **0437 913264** e **amministrazionepolitichesociali@comune.belluno.it**: https://www.comune.belluno.it/myportal/C_A757/api/content/download?id=693afd45f232a5008d52c9d2.
+Un rendiconto comunale del 08/04/2025 conferma Area Politiche Sociali, Piazza Duomo 2 e la stessa email, ma riporta numeri telefonici diversi (0437/913442 e 0437/913104): https://www.comune.belluno.it/myportal/C_A757/api/content/download?id=681b27f55c9bfb008bab572c.
+Proposta documentale per `belluno.ts`: indirizzo Piazza Duomo 2, telefono 0437 913264, email amministrazionepolitichesociali@comune.belluno.it; orari vuoti. Nessuna modifica applicativa perché il connettore sostituisce il file intero e il workflow richiede modifiche chirurgiche. La richiesta del 16/11 resta in attesa solo per conferma e orari. La riga CSV del 27/11 con email vuota è superata da questa fonte.
