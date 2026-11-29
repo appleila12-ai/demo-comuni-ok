@@ -27,3 +27,13 @@
 - Preparata la proposta puntuale in `docs/proposte/2026-11-29-veneto-ulss2-esenzione.md` per rendere esplicita la procedura nelle due schede già esistenti. Susegana resta solo anagrafica: nessuna scheda dichiarata completa.
 - Nessun file applicativo modificato: l'azione GitHub disponibile sostituisce file interi, mentre il workflow impone modifiche chirurgiche. La proposta è quindi documentale e resta da applicare con uno strumento capace di patch parziali.
 - Limite: l'apertura diretta delle pagine ULSS 2 ha restituito HTTP 403; contenuti e date sono stati verificati tramite risultati di ricerca delle pagine istituzionali. Nessuna email inviata.
+
+
+### Conteggio reale dell'esecuzione — 29/11/2026
+
+- Comuni completati: **0**.
+- CHIUSO – IN ATTESA DI RISCONTRO: **0 nuovi** (nessuna nuova prova di invio acquisita in questo giro).
+- Schede parziali: **2** (Conegliano, Vittorio Veneto).
+- Solo anagrafica: **1** (Susegana).
+- Avanzamento verso l'obiettivo giornaliero: **0/20 Comuni completati**. La ricerca ULSS 2 e la proposta documentale non sono conteggiate come Comuni completati.
+- Prossimo passo: applicare la proposta con modifica chirurgica ai due file comunali; verificare poi avviso visibile #270 e anteprima Netlify. Per Susegana completare la ricerca dei cinque campi senza dedurre completezza dalla sola fonte sanitaria.
