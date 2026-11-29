@@ -93,3 +93,15 @@ Fonte: https://www.comune.susegana.tv.it/myportal/C_L014/api/content/download?id
 - Comuni con richiesta ufficiale inviata e senza risposta trovata: Conegliano e Susegana (2); lo stato riguarda solo i dati richiesti e non certifica completezza.
 - Vittorio Veneto: nessuna richiesta ai Servizi Sociali comunali trovata; non è «in attesa».
 - Comuni completati rispetto all'obiettivo giornaliero: 0/20.
+
+
+## Checkpoint tecnico aggiornato — 29/11/2026, 14:xx CET
+
+- Head PR #417: `7c20c6619fb785b7abeebb55d69494011c5dc57d`.
+- HEAD `main` verificato via API commits: `4ab20ee93eb5d11334ac7776cc4202d39424ca35` (13:10:56 UTC).
+- Confronto esplicito tra main SHA e ramo PR: **35 commit ahead / 3 behind**; merge-base `36357bbc8da2526ab569cd3e420ee7fdfa117961`; diff attuale: 8 soli file documentali. La lista PR GitHub espone 49 file: conteggio non allineato alla comparazione corrente. Nessun merge; il ramo non è aggiornato con gli ultimi commit di main (#414, #420 e #419).
+- GitHub Actions run #549 sul merge ref della PR: job `controlli` success. Log: eseguiti `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`. Il comando senza opzioni non è nel workflow e non è stato eseguito localmente.
+- Netlify: ultimo deploy-preview pronto identificato `6b0bfb34619b28588a3660c8`, commit codice `763d6b3359bb83334118adc8236c6daea310a17f`; URL alias `https://deploy-preview-417--tutelappcomuni.netlify.app/`. Non è il commit documentale corrente. I deploy successivi dei soli documenti sono stati annullati con «Canceled build due to no content change».
+- Verifica visiva non riuscita: apertura web e download container della preview hanno restituito URL non accessibile / `Temporary failure in name resolution`. Avviso visibile UI #270 non verificato.
+- Nessun file applicativo modificato; nessuna email inviata; nessun merge o deploy di produzione.
+- Conteggio invariato: 0 Comuni completati / 20; Conegliano e Vittorio Veneto parziali; Susegana solo anagrafica; richieste inviate senza risposta per Conegliano e Susegana, limitatamente ai campi richiesti.
