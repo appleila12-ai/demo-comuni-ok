@@ -132,3 +132,12 @@ Fonte: https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-
 - Netlify Deploy Preview per lo stesso commit: **canceled** (deploy `6b0c6419a9f61a6ff8fe8d88`). Lo stato positivo del controllo combinato non equivale a una preview disponibile: non esiste un URL di anteprima da aprire e la verifica visiva UI #270 resta non eseguita.
 - Confronto aggiornato con main: **13 commit ahead / 0 behind**, quattro file documentali, nessun file applicativo modificato.
 - PR #423 resta in bozza. Nessun merge, pubblicazione o deploy manuale.
+
+
+## Esito finale controlli PR #423 — 29/11/2026, ore 19:05
+
+- Head PR: `0acf79b7d8a2a17f7e7b3095b3ccb56f3e6f339a`; confronto con main `a1e6677963bd0602f684fedb5c4b86d921849944`: **15 ahead / 0 behind**, quattro file documentali, nessun file applicativo.
+- GitHub Actions run **#567**: completato **success**. Job `controlli` riuscito; log: `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main`, `--classifica origin/main` eseguiti senza errore.
+- Netlify Deploy Preview sul commit `0acf79b`: **canceled** (deploy `6b0c6920746c2bad7a3376f8`). Il check di stato non fornisce una preview utilizzabile; nessuna verifica visiva dell'avviso #270.
+- Il comando locale senza opzioni non è stato eseguito: repository assente nell'ambiente locale. La verifica CI è quella sopra descritta.
+- PR #423 resta draft; nessun merge, pubblicazione o deploy manuale.
