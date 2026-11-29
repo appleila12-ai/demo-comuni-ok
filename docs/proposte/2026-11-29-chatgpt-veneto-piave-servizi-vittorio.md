@@ -106,7 +106,7 @@ Creare una sola voce regionale/comunale in frontend/src/lib/bonus.ts, con comuni
 - Rimborso della differenza tra la retta annuale effettivamente sostenuta nel 2026 e la retta che la famiglia avrebbe sostenuto al nido comunale secondo la fascia ISEE e l'orario scelto.
 - Massimo 11 mensilità; spese riferite al periodo 01/01/2026–31/12/2026.
 - Compatibile con il Bonus nido INPS, che viene sottratto dal costo sostenuto prima del calcolo dell'eventuale differenza rimborsabile.
-- Scadenza: 09/12/2026. Compilare il modulo scaricabile dal sito comunale e allegare ricevute/fatture, documento d'identità e attestazione ISEE; una domanda per ogni figlio. Il bando non indica l'invio via e-mail come modalità di presentazione: l'indirizzo asilonido@comune.vittorio-veneto.tv.it è riportato all'art. 8 soltanto per informazioni.
+- Scadenza: 09/12/2026. Compilare il modulo scaricabile dal sito comunale e allegare ricevute/fatture, documento d'identità e attestazione ISEE; una domanda per ogni figlio. La pagina comunale aggiornata il 20/10/2026 richiede di inviare il modulo via email entro il 09/12/2026 a asilonido@comune.vittorio-veneto.tv.it. Il PDF all'art. 4 non specifica il canale, ma all'art. 8 identifica l'Ufficio Asilo Nido e il recapito; per modalità e indirizzo prevale la pagina comunale, che li indica espressamente. Il modulo DOC da 77,8 KB non è stato acquisito e i suoi campi non sono verificati.
 
 **Fonti**
 - Pagina comunale, aggiornata il 20/10/2026: https://www.comune.vittorio-veneto.tv.it/home/info/Asilo-nido/contributo2026.html
