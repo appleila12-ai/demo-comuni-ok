@@ -32,8 +32,8 @@ nessuna
 - `node frontend/scripts/controlla-dati.js --classifica origin/main`: non eseguito localmente.
 - `node frontend/scripts/controlla-dati.js`: non eseguito localmente.
 - Motivo: repository non montato nel container; il tentativo di accesso con Git ha restituito `Could not resolve host: github.com` (exit 128). Non simulo l'esito.
-- GitHub Actions: in attesa dell'esecuzione sulla PR.
-- Anteprima Netlify: non ancora disponibile; nessuna modifica applicativa in questo ramo. Avviso visibile UI #270 non verificato.
+- GitHub Actions run #558 (commit `622df54499ff66a2ca640b71fcf343842e7c3cc8`): success; job `controlli`, passi «Rapporto completo» e «Confronto con il ramo di destinazione» conclusi con successo.
+- Anteprima Netlify: deploy-preview annullata con `Canceled build due to no content change` (deploy `6b0c4189dba4b0a6fb7e1a97`); nessuna URL di preview. Avviso visibile UI #270 non verificato.
 - `frontend/src/content/comuni-istat.json` letto su main: 7.857 record; i 39 nomi ufficiali Piave Servizi hanno 39/39 corrispondenze con gli slug presenti.
 - `frontend/src/lib/bonus.ts`: non modificato. Le azioni disponibili non permettono patch di singole righe: `update_file` richiede il file intero e `create_blob` crea un blob completo. Il workflow vieta di riscrivere il file grande; gli oggetti restano nella proposta.
 - `PUBBLICAZIONE_AUTOMATICA_DATI: no`: PR in bozza, nessun merge o deploy.
