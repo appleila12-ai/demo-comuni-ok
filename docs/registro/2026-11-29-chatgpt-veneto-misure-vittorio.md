@@ -61,3 +61,32 @@ nessuna
 - Misura Piave documentata e riutilizzabile: **39 Comuni** (non conteggiati come 39 schede complete).
 - Obiettivo giornaliero: **0/20 Comuni completati**.
 - Nessuna email inviata; nessuna modifica UI; nessun merge o deploy.
+
+
+## Ulteriori verifiche Vittorio Veneto — 29/11/2026
+
+### Servizi sociali e recapiti
+- Avviso comunale trasporto sociale 2026–2029: il servizio è rivolto ad anziani, persone con disabilità, persone fragili e minori. L'avviso è una selezione del gestore, non una domanda per i cittadini.
+- Contatti pubblicati nell'avviso 2026: Ufficio Servizi Sociali e Assistenziali, Via Carducci 28, `sociale@comune.vittorio-veneto.tv.it`, telefoni 0438 569311/318.
+- «Scrivi al tuo Comune»: `segreteria@comune.vittorio-veneto.tv.it`, centralino 0438 5691, PEC `pec.comune.vittorioveneto.tv@pecveneto.it`.
+- Orari generali del Comune/Servizi Sociali non inseriti: la pagina ufficio riporta ultima modifica 10/11/2023.
+- Fonti: https://www.comune.vittorio-veneto.tv.it/notizie/trasportosociale.html ; https://www.comune.vittorio-veneto.tv.it/home/amministrazione/aree_amministrative/Area-4.html
+
+### Esenzione ticket
+Sportello Amministrativo ULSS 2 — Vittorio Veneto: Piazza Foro Boario 9; 0438 665920; `amministrativo.vittorio@aulss2.veneto.it`; lun–ven 08:30–12:00; contatto telefonico 08:30–10:00; accesso previo appuntamento. La pagina elenca registrazione esenzioni patologia/reddito e i documenti richiesti. Non dichiara espressamente la gestione delle esenzioni per invalidità civile/da lavoro: la sezione ticket resta parziale fino a conferma.
+Fonte: https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo (aggiornamento indicato 20/03/2026; apertura diretta 403, dati disponibili nel risultato di ricerca istituzionale).
+
+### Altre misure e discrepanze
+- Bonus SAVNO 2026: ISEE €9.796–15.000, riduzione tariffaria; domanda entro 15/11/2026. Al 29/11 è scaduto da 14 giorni, quindi non va aggiunto ora all'app; resta registrato come bonus comunale individuato e scaduto. Fonte: https://www.comune.vittorio-veneto.tv.it/notizie/savno26.html
+- Trasporto extraurbano Val Lapisina: homepage con scadenza 30/11/2026, ma la scheda di servizio collegata è aggiornata 12/11/2025 e chiudeva il 30/11/2025 per gli anni scolastici 2024/25 e 2025/26. Discordanza aperta; non inserire requisiti o scadenze 2026. Fonti: https://www.comune.vittorio-veneto.tv.it/home ; https://servizi.comune.vittorio-veneto.tv.it/ServiziOnLine/Istanze/landingIstanza?Id=94
+- Trasporto scolastico studenti con disabilità: pagina aggiornata 20/10/2026, PDF avviso e DOCX modulo presenti, scadenza 30/11/2026; allegato non acquisito integralmente.
+- Trasporto sociale 2026–2029: servizio descritto per anziani, disabili, persone fragili e minori, ma l'avviso è rivolto a ODV/APS per la gestione; accesso per i cittadini non documentato.
+
+## Stato scheda e conteggio
+- Vittorio Veneto resta **parziale**: Servizi Sociali e recapiti ora documentati; sportello ULSS2 individuato, ma applicazione alle esenzioni per invalidità da confermare; bonus SAVNO scaduto; due pagine trasporto con allegati/discrepanze da risolvere.
+- Comuni completati oggi: **0**.
+- Comuni integralmente chiusi in attesa: **0**.
+- Schede parziali nel lotto: **3** (Belluno, Conegliano, Vittorio Veneto).
+- Solo anagrafica: **1** (Susegana).
+- Richieste ufficiali senza risposta per campi specifici: **3** (Belluno, Conegliano, Susegana).
+- Misura Piave documentata per 39 Comuni: non conteggiata come 39 schede complete.
