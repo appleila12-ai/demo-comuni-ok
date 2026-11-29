@@ -3,7 +3,7 @@
 - Data: 29/11/2026
 - Autore: ChatGPT
 - Ramo / PR: dati/2026-11-27-chatgpt-veneto-lotto-chiusura / #417
-- Classe prevista: A (solo documentazione/proposte; nessuna modifica applicativa).
+- Classe prevista: A (solo documentazione/proposte; nessuna modifica applicativa; classificazione automatica non eseguita).
 - Ambito: Veneto, con una misura riutilizzabile in 39 Comuni Piave Servizi e due misure specifiche di Vittorio Veneto.
 
 ## Cosa è cambiato
@@ -21,12 +21,13 @@ nessuna
 
 ## Controlli
 
-- node frontend/scripts/controlla-dati.js --confronta origin/main: non eseguito; repository non presente nel container e git clone non riuscito per errore DNS (Could not resolve host: github.com).
+- node frontend/scripts/controlla-dati.js --confronta origin/main: non eseguito; repository non presente nel container e git clone non riuscito: Could not resolve host: github.com.
 - node frontend/scripts/controlla-dati.js --classifica origin/main: non eseguito per lo stesso impedimento.
 - node frontend/scripts/controlla-dati.js: non eseguito per lo stesso impedimento.
-- GitHub Actions della PR #417 prima di questo aggiornamento: controllo controlli concluso con successo sul commit precedente 3ed41bf; da ripetere sul nuovo commit.
-- Anteprima Netlify precedente: deploy preview cancellata (stato neutral), quindi nessuna anteprima visiva verificabile in questo giro.
-- Nessun file applicativo modificato. La PR #416 di Claude tocca frontend/src/lib/bonus.ts; l'integrazione resta sospesa per evitare conflitti.
+- GitHub Actions, controllo controlli sul commit 11aeb7bfdceae7e0cf24cefa0a8a25ba61b546e6: success, 29/11/2026 10:17:56–10:18:04 UTC.
+- Netlify Deploy Preview sullo stesso commit: cancellata, stato neutral. Nessuna anteprima visiva disponibile/verificata.
+- Confronto main...branch: 7 commit ahead, 0 behind, 4 file cambiati; il diff corrente contiene soltanto i due nuovi documenti e i due documenti del lotto già aperto.
+- Nessun file applicativo modificato. La PR #416 di Claude resta aperta e tocca frontend/src/lib/bonus.ts; l'integrazione resta sospesa per evitare conflitti.
 
 ## Cosa manca
 
