@@ -28,6 +28,10 @@ Nessuna.
 - Anteprima Netlify: non disponibile/verificata per questa integrazione documentale.
 - Nessuna modifica UI, nessuna email inviata, nessun merge/deploy.
 
+## Integrazione verifica Fattore Famiglia
+
+Acquisita la determina comunale n. 303 del 01/04/2026 e l'avviso integrale: https://www.comune.belluno.it/myportal/C_A757/api/content/download?id=69ce8815bc6e45008ba3a99a. L'avviso riguardava servizi 0–3 anni frequentati dal 01/09/2025 al 31/08/2026; voucher 900–1.500 euro; ISEE ordinario 2026 fino a 22.000 euro e ISEE Fattore Famiglia fino a 15.000 euro; domande online 01/04–15/05/2026 con SPID/CIE. **Scaduto al 29/11/2026**; non inserirlo come aperto/attivo e non creare ora una voce chiusa oltre 10 giorni. Verificare un eventuale nuovo avviso 2026/2027.
+
 ## Cosa manca
 
 1. Avviso completo Fattore Famiglia 2026 e stato delle domande.
