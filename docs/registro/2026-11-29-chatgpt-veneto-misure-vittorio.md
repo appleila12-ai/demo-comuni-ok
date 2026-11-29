@@ -111,10 +111,10 @@ Fonte: https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-
 
 ### Stato e controlli
 - PR #416 (Monza FNA) risulta **merged**; bonus.ts non è più occupato da quella PR. Resta non modificato perché l'unico aggiornamento disponibile sostituisce il file intero.
-- PR #423: **9 commit ahead / 0 behind** rispetto a main a1e6677963bd0602f684fedb5c4b86d921849944; due soli documenti nella PR.
-- GitHub Actions run #562, job controlli: **success**, inclusi «Rapporto completo» e «Confronto con il ramo di destinazione».
-- Netlify Deploy Preview 6b0c4dff33d9c64a5cba836b: **canceled** («Canceled build due to no content change»); nessuna preview aggiornata da aprire. Avviso visibile UI #270 non verificato.
-- Test Node locali non eseguiti: tentativo di accesso al sito dal container fallito con Temporary failure in name resolution; si usa l'esito CI, senza simulare i tre comandi locali.
+- PR #423: **10 commit ahead / 0 behind** rispetto a main a1e6677963bd0602f684fedb5c4b86d921849944; head febb98bb4333b5402a03ce49bc05da3df093adc9; due soli documenti nella PR.
+- GitHub Actions run #563, job controlli: **success**, inclusi «Rapporto completo» e «Confronto con il ramo di destinazione».
+- Netlify Deploy Preview 6b0c4e3487b0a441ae505427 sul commit febb98bb4333b5402a03ce49bc05da3df093adc9: **canceled** («Canceled build due to no content change»); nessuna preview aggiornata da aprire. Avviso visibile UI #270 non verificato.
+- Test Node locali non eseguiti: il tentativo reale di git ls-remote https://github.com/appleila12-ai/demo-comuni-ok.git refs/heads/main è fallito con `fatal: unable to access 'https://github.com/appleila12-ai/demo-comuni-ok.git/': Could not resolve host: github.com` (exit 128). Non era disponibile un clone locale; si usa l'esito CI, senza simulare i tre comandi.
 - Nessuna modifica applicativa, nessuna email inviata, nessun merge o deploy.
 
 ### Conteggio reale del lotto
