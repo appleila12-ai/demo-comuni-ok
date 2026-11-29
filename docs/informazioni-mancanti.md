@@ -652,9 +652,9 @@ Generato da `docs/strumenti/completezza-comuni.js . --scrivi`.
 | Comune di San Benedetto del Tronto | AP | Marche | bonus comunali | Servizi Sociali del Comune | da chiedere | 2026-11-13 |
 | Comune di San Benedetto del Tronto | AP | Marche | servizi sociali (recapiti) | Servizi Sociali del Comune | da chiedere | 2026-11-13 |
 | Comune di San Benedetto del Tronto | AP | Marche | esenzione ticket | URP dell'azienda sanitaria | da chiedere | 2026-11-13 |
-| Comune di San Bonifacio | VR | Veneto | bonus comunali | Servizi Sociali del Comune | da chiedere | 2026-11-24 |
+| Comune di San Bonifacio | VR | Veneto | bonus comunali | Servizi Sociali del Comune | chiesto | 2026-11-29 |
 | Comune di San Bonifacio | VR | Veneto | esenzione ticket | URP dell'azienda sanitaria | da chiedere | 2026-11-24 |
-| Comune di San Donà di Piave | VE | Veneto | bonus comunali | Servizi Sociali del Comune | da chiedere | 2026-11-24 |
+| Comune di San Donà di Piave | VE | Veneto | bonus comunali | Servizi Sociali del Comune | chiesto | 2026-11-29 |
 | Comune di San Donà di Piave | VE | Veneto | servizi sociali (recapiti) | Servizi Sociali del Comune | da chiedere | 2026-11-24 |
 | Comune di San Donà di Piave | VE | Veneto | esenzione ticket | URP dell'azienda sanitaria | da chiedere | 2026-11-24 |
 | Comune di San Donato Milanese | MI | Lombardia | bonus comunali | Servizi Sociali del Comune | da chiedere | 2026-11-24 |
