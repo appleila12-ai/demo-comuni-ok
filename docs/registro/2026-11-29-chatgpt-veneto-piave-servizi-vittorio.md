@@ -10,10 +10,11 @@
 
 | Archivio | Voce (id / slug / nome) | Azione | Fonte (URL) | Data controllo | Stato verifica |
 |---|---|---|---|---|---|
-| proposta | liberalità-piave-servizi-2026-2028 | Nuova proposta per 39 Comuni serviti; importi, requisiti, scadenze e modalità ricavati dal regolamento | https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_Liberalit%C3%A0PS_2026-2028.pdf | 29/11/2026 | verificato |
+| proposta | liberalità-piave-servizi-2026-2028 | Nuova proposta per 39 Comuni; importi e requisiti dal regolamento; mappatura tecnica 39/39 sugli slug esistenti dell'app, da riallineare all'ISTAT 2026 prima dell'integrazione | https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_Liberalit%C3%A0PS_2026-2028.pdf | 29/11/2026 | verificato sul regolamento; slug tecnici non ancora certificati ISTAT 2026 |
 | proposta | vittorio-veneto-contributo-prima-infanzia-2026 | Nuova proposta: contributo rette 3–36 mesi, scadenza 09/12/2026 | https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf | 29/11/2026 | verificato |
 | proposta | vittorio-veneto-erp-anziani-2026 | Nuova proposta: 18 mini-alloggi per anziani autosufficienti over 65, scadenza 10/12/2026 | https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Aa1bf5de7-f287-413b-94eb-4f58fa222be6/BANDO_SPECIALE_ERP_2026_ANZIANI_OVER_65.pdf | 29/11/2026 | verificato |
 | verifica | vittorio-veneto-trasporto-scolastico-disabilita-2026 | Rilevato avviso con scadenza 30/11/2026; non inserito perché requisiti e modalità non verificati | https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html | 29/11/2026 | parziale, serve avviso completo |
+| verifica | liberalità-piave-servizi-2026-2028 | Verificata la modalità locale di presentazione a Vittorio Veneto (consegna a mano e orari); Conegliano e Susegana restano senza modalità locale puntuale | https://www.comune.vittorio-veneto.tv.it/notizie/bonusacqua.html | 29/11/2026 | Vittorio verificato; Conegliano/Susegana da approfondire |
 
 ## Rimozioni
 
@@ -25,16 +26,17 @@ nessuna
 - node frontend/scripts/controlla-dati.js --classifica origin/main: non eseguito per lo stesso impedimento.
 - node frontend/scripts/controlla-dati.js: non eseguito per lo stesso impedimento.
 - GitHub Actions, controllo controlli sul commit 11aeb7bfdceae7e0cf24cefa0a8a25ba61b546e6: success, 29/11/2026 10:17:56–10:18:04 UTC.
-- Netlify Deploy Preview sullo stesso commit: cancellata, stato neutral. Nessuna anteprima visiva disponibile/verificata.
+- Netlify Deploy Preview sul commit `c0d20f08e41f46d97176c46455f86000ba5ac673`: cancellata, stato neutral. Nessuna anteprima visiva disponibile/verificata.
+- GitHub Actions sul commit `c0d20f08e41f46d97176c46455f86000ba5ac673`: workflow «Controlli dati TutelApp» completato con esito `success`.
 - Confronto main...branch: 7 commit ahead, 0 behind, 4 file cambiati; il diff corrente contiene soltanto i due nuovi documenti e i due documenti del lotto già aperto.
 - Nessun file applicativo modificato. La PR #416 di Claude resta aperta e tocca frontend/src/lib/bonus.ts; l'integrazione resta sospesa per evitare conflitti.
 
 ## Cosa manca
 
-1. Integrare la liberalità Piave Servizi in bonus.ts con i 39 slug esatti, verificati sull'anagrafica ISTAT. Non applicare automaticamente a tutti i Comuni veneti.
-2. Integrare il contributo prima infanzia 2026 e il bando ERP 2026 nella voce dati appropriata di Vittorio Veneto, dopo la liberazione di bonus.ts.
+1. Integrare la liberalità Piave Servizi in `bonus.ts` con i 39 slug mappati, solo dopo il rilascio del file dalla PR #416 e il confronto dei codici/denominazioni con l'elenco ufficiale ISTAT 2026. Non applicare automaticamente a tutti i Comuni veneti.
+2. Integrare il contributo prima infanzia 2026 e il bando ERP 2026 nella voce dati appropriata di Vittorio Veneto, dopo la liberazione di `bonus.ts`.
 3. Acquisire il bando completo sul trasporto scolastico per studenti con disabilità; non inserire requisiti o importi dedotti dalla sola pagina riepilogativa.
-4. Verificare separatamente per Conegliano e Susegana la modalità locale di raccolta delle domande Piave Servizi e il recapito ufficiale dei Servizi Sociali.
+4. Verificare modalità, orari e recapito dedicato della liberalità Piave per Conegliano e Susegana; per Vittorio Veneto la consegna a mano e gli orari sono documentati.
 5. Verificare in UI l'avviso visibile della issue #270; non dichiarare complete Conegliano e Vittorio Veneto. Susegana resta solo anagrafica.
 6. Nessuna richiesta istituzionale è stata inviata in questo intervento; nessun Comune è chiuso in attesa di riscontro.
 
