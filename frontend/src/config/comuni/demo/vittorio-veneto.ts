@@ -10,7 +10,7 @@ import { INPS_TERZA_FASE } from "../percorso";
 // Esenzione per invalidità civile ULSS 2: https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-civile
 // Bonus acqua Piave Servizi 2026: pubblicazione 27/10/2026, aggiornamento 28/10/2026, verificato 19/11/2026.
 // https://www.comune.vittorio-veneto.tv.it/notizie/bonusacqua.html
-// Contributo rette prima infanzia 2026: pagina comunale aggiornata 20/10/2026, bando protocollato 19/10/2026; verificato 19/11/2026.
+// Contributo rette prima infanzia 2026: pagina comunale aggiornata 20/10/2026, bando protocollato 19/10/2026; verificato 29/11/2026.
 // https://www.comune.vittorio-veneto.tv.it/home/info/Asilo-nido/contributo2026.html
 // https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf
 // Famiglie fragili Regione Veneto: pagina aggiornata 26/02/2025, consultata 19/11/2026.
@@ -89,7 +89,7 @@ export const vittorioVeneto: ComuneConfig = {
     {
       icon: "school-outline",
       title: "Contributo rette prima infanzia 2026",
-      subtitle: "Per famiglie residenti con figli di 3–36 mesi iscritti nel 2026 a servizi educativi per l'infanzia. Rimborso parziale delle rette documentate, con esclusione del nido comunale. Domanda entro il 9/12/2026: modulo, ricevute, documento e ISEE a asilonido@comune.vittorio-veneto.tv.it.",
+      subtitle: "Per famiglie residenti con figli di 3–36 mesi iscritti nel 2026 a servizi educativi per almeno 5 giorni a settimana e 4 ore al giorno. Rimborso della differenza tra spese documentate e retta comunale di riferimento per fascia ISEE e orario, fino a 11 mensilità. Compatibile con Bonus nido INPS, detratto dalla spesa; escluso il nido comunale. Domanda entro il 9/12/2026 via email con modulo, ricevute/fatture, documento e ISEE a asilonido@comune.vittorio-veneto.tv.it.",
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/info/Asilo-nido/contributo2026.html" },
     },
     {
