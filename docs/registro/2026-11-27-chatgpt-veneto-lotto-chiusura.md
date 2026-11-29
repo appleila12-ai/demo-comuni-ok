@@ -18,3 +18,12 @@
 - Verificato il sito pubblico delle tre schede il 27/11/2026 e letto il pulsante in «Lettere pronte» per Conegliano.
 - Zero chiusure complete e zero chiusure in attesa registrate in questo giro. Nessuna rimozione e nessun invio.
 - Il clone HTTPS dell’ambiente ha richiesto credenziali. Controlli Node locali non eseguiti. Verificare Actions e anteprima della PR.
+
+
+## Aggiornamento 29/11/2026 — fonte ULSS 2 per esenzione ticket
+
+- Nuova verifica istituzionale: ULSS 2, [procedura per esenzione da invalidità civile](https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-civile), pagina indicata come aggiornata il 03/02/2026 e consultata il 29/11/2026. La procedura descrive l'esenzione per invalidità civile al 100%, codici C01/C02, richiesta online con SPID/CIE allegando il verbale oppure agli sportelli amministrativi; il codice deve essere presente sull'impegnativa prima dell'erogazione.
+- Le pagine ufficiali ULSS 2 elencano gli sportelli amministrativi di Conegliano e Vittorio Veneto; la pagina di continuità assistenziale di Conegliano include Susegana tra i Comuni afferenti.
+- Preparata la proposta puntuale in `docs/proposte/2026-11-29-veneto-ulss2-esenzione.md` per rendere esplicita la procedura nelle due schede già esistenti. Susegana resta solo anagrafica: nessuna scheda dichiarata completa.
+- Nessun file applicativo modificato: l'azione GitHub disponibile sostituisce file interi, mentre il workflow impone modifiche chirurgiche. La proposta è quindi documentale e resta da applicare con uno strumento capace di patch parziali.
+- Limite: l'apertura diretta delle pagine ULSS 2 ha restituito HTTP 403; contenuti e date sono stati verificati tramite risultati di ricerca delle pagine istituzionali. Nessuna email inviata.
