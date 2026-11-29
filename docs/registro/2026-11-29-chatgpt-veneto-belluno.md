@@ -98,3 +98,13 @@ Sul ramo #417 `in-validazione.json` e `docs/informazioni-mancanti.md` mostrano a
 ### Archivio email Servizi Sociali — 29/11/2026
 
 Il CSV operativo `comuni-email-servizi-sociali-verifica.csv`, aggiornato/verificato il 27/11/2026, riporta Belluno (riga 138) con email Servizi Sociali vuota ed esito `NON TROVATA NELLA RICERCA INIZIALE`. La casella `info@comune.belluno.it` è il recapito generale per «Scrivi al tuo Comune», non il contatto dei Servizi Sociali. `ambitoven01@comune.belluno.it` è citata nell'avviso Fattore Famiglia 2025/26 per informazioni su quella specifica misura; non generalizzare. Non duplicare la richiesta del 16/11 a `poninclusione@comune.belluno.it`; attendere risposta.
+
+
+### Chiusura checkpoint di questa esecuzione — 29/11/2026
+
+- Head PR #417 al termine delle modifiche documentali: `d54215e588b1c5125ddba58410e7cdd019769ea0`.
+- PR #417 resta draft/open; confronto con main: 26 ahead / 1 behind; 47 file nella lista PR contro 6 nel confronto dal merge-base. Disallineamento non risolto, nessun merge.
+- GitHub Actions run #543 sul commit `d54215e`: completato con successo (job `controlli`).
+- Netlify ha annullato il tentativo di deploy documentale per «no content change». L'ultima preview pronta resta quella del codice al commit `763d6b3`; la verifica visiva dell'avviso UI non è stata possibile.
+- Conteggio Belluno: 0 Comuni completi; 0 Comuni chiusi integralmente in attesa; 1 Comune parziale; 2 sezioni con richiesta inviata e in attesa; ticket ULSS ancora da richiedere.
+- Nessuna email inviata in questa esecuzione, nessuna modifica applicativa, nessun merge o deploy di produzione.
