@@ -90,3 +90,37 @@ Fonte: https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-
 - Solo anagrafica: **1** (Susegana).
 - Richieste ufficiali senza risposta per campi specifici: **3** (Belluno, Conegliano, Susegana).
 - Misura Piave documentata per 39 Comuni: non conteggiata come 39 schede complete.
+
+
+## Verifica supplementare — 29/11/2026, ore 17:00
+
+### Archivio richieste e risposte
+- Consultato nella Library il documento TutelApp_registro_risposte_enti.md (prima versione 12/11/2026): contiene otto casi letti l'11/11 e non registra risposte per i Comuni veneti di questo lotto. La ricerca nella Library non ha restituito una scheda classificata per Conegliano, Susegana o Belluno.
+- Verificata la prova di invio in Gmail con ricerca in:sent e lettura dei messaggi completi:
+  - **Conegliano:** richiesta inviata il 06/11/2026 a servizisociali@comune.conegliano.tv.it; oggetto «Verifica dei dati del Comune di Conegliano su TutelApp». Nessuna risposta dalla casella indicata al 29/11. Stato dei quesiti inviati: **CHIUSO – IN ATTESA DI RISCONTRO**.
+  - **Susegana:** richiesta inviata il 20/11/2026 a servizisociali@comune.susegana.tv.it; oggetto «TutelApp – Susegana: verifica delle informazioni mancanti per i cittadini». Nessuna risposta dalla casella indicata al 29/11. Stato dei quesiti inviati: **CHIUSO – IN ATTESA DI RISCONTRO**.
+  - **Belluno:** richieste inviate il 16/11/2026 a poninclusione@comune.belluno.it e il 19/11/2026 a ambitoven01@comune.belluno.it; nessuna risposta da queste caselle al 29/11. Stato dei quesiti inviati: **CHIUSO – IN ATTESA DI RISCONTRO**.
+- La chiusura riguarda soltanto le informazioni richieste e non fornite: non prova che servizi o contributi non esistano e non rende complete le schede. Susegana resta **solo anagrafica**.
+
+### Correzioni documentali e audit scheda Vittorio Veneto
+- Corretto nella proposta il canale del contributo rette prima infanzia: l'email dell'Ufficio Asilo Nido è un contatto informativo, non un canale di presentazione dichiarato dall'avviso.
+- Corretto il vecchio esito del trasporto scolastico disabili: la pagina comunale aggiornata 20/10/2026 elenca PDF e DOCX e la scadenza 30/11/2026; gli allegati non sono stati acquisiti.
+- Confermata una discordanza ERP: la pagina comunale del 06/11/2026 indica solo appuntamento, mentre il bando integrale prot. 0042659/2026 ammette anche raccomandata A/R. Per il contenuto della domanda prevale il bando; la pagina web è incompleta.
+- Audit di frontend/src/config/comuni/demo/vittorio-veneto.ts su main (blob e2a3a2aa71e6d18df162cc1d29aa0d00316b83af): telefono e orari dei Servizi Sociali derivano da pagina aggiornata nel 2023; la card nido dichiara un invio email non previsto dal bando; la card ERP omette la raccomandata A/R; la card SAVNO è ancora visibile 14 giorni dopo la scadenza e va rimossa secondo la regola dei 10 giorni. Le correzioni applicative non sono state eseguite perché lo strumento disponibile sostituisce il file completo.
+- Carta Dedicata a te 2026–2027: pagina comunale aggiornata il 03/11/2026 riletta; la card esistente è già presente, quindi non si crea un duplicato. Fonte: https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Contributi--assegni-e-sussidi-economici/Carta-acquisti-dedicata-a-te.html.
+
+### Stato e controlli
+- PR #416 (Monza FNA) risulta **merged**; bonus.ts non è più occupato da quella PR. Resta non modificato perché l'unico aggiornamento disponibile sostituisce il file intero.
+- PR #423: **7 commit ahead / 0 behind** rispetto a main a1e6677963bd0602f684fedb5c4b86d921849944; due soli documenti nella PR.
+- GitHub Actions run #561, job controlli: **success**, inclusi «Rapporto completo» e «Confronto con il ramo di destinazione».
+- Netlify Deploy Preview 6b0c429f28a1917d2a405d6c: **canceled** («Canceled build due to no content change»); nessuna preview aggiornata da aprire. Avviso visibile UI #270 non verificato.
+- Test Node locali non eseguiti: tentativo di accesso al sito dal container fallito con Temporary failure in name resolution; si usa l'esito CI, senza simulare i tre comandi locali.
+- Nessuna modifica applicativa, nessuna email inviata, nessun merge o deploy.
+
+### Conteggio reale del lotto
+- Comuni completati oggi: **0**.
+- Verifiche chiuse in attesa di riscontro per i quesiti inviati: **3** (Belluno, Conegliano, Susegana).
+- Schede con dati già presenti ma ancora parziali: **3** (Belluno, Conegliano, Vittorio Veneto).
+- Solo anagrafica: **1** (Susegana; compreso anche nei 3 casi in attesa).
+- Misura Piave documentata per 39 Comuni: non conteggiata come 39 schede complete.
+- Obiettivo giornaliero: **0/20 Comuni completati**.
