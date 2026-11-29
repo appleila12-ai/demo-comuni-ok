@@ -1,0 +1,48 @@
+# Veneto: nuove misure Piave Servizi e Vittorio Veneto
+
+- Data: 29/11/2026
+- Autore: ChatGPT
+- Ramo / PR: dati/2026-11-27-chatgpt-veneto-lotto-chiusura / #417
+- Classe prevista: A (solo documentazione/proposte; nessuna modifica applicativa).
+- Ambito: Veneto, con una misura riutilizzabile in 39 Comuni Piave Servizi e due misure specifiche di Vittorio Veneto.
+
+## Cosa è cambiato
+
+| Archivio | Voce (id / slug / nome) | Azione | Fonte (URL) | Data controllo | Stato verifica |
+|---|---|---|---|---|---|
+| proposta | liberalità-piave-servizi-2026-2028 | Nuova proposta per 39 Comuni serviti; importi, requisiti, scadenze e modalità ricavati dal regolamento | https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_Liberalit%C3%A0PS_2026-2028.pdf | 29/11/2026 | verificato |
+| proposta | vittorio-veneto-contributo-prima-infanzia-2026 | Nuova proposta: contributo rette 3–36 mesi, scadenza 09/12/2026 | https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf | 29/11/2026 | verificato |
+| proposta | vittorio-veneto-erp-anziani-2026 | Nuova proposta: 18 mini-alloggi per anziani autosufficienti over 65, scadenza 10/12/2026 | https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Aa1bf5de7-f287-413b-94eb-4f58fa222be6/BANDO_SPECIALE_ERP_2026_ANZIANI_OVER_65.pdf | 29/11/2026 | verificato |
+| verifica | vittorio-veneto-trasporto-scolastico-disabilita-2026 | Rilevato avviso con scadenza 30/11/2026; non inserito perché requisiti e modalità non verificati | https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html | 29/11/2026 | parziale, serve avviso completo |
+
+## Rimozioni
+
+nessuna
+
+## Controlli
+
+- node frontend/scripts/controlla-dati.js --confronta origin/main: non eseguito; repository non presente nel container e git clone non riuscito per errore DNS (Could not resolve host: github.com).
+- node frontend/scripts/controlla-dati.js --classifica origin/main: non eseguito per lo stesso impedimento.
+- node frontend/scripts/controlla-dati.js: non eseguito per lo stesso impedimento.
+- GitHub Actions della PR #417 prima di questo aggiornamento: controllo controlli concluso con successo sul commit precedente 3ed41bf; da ripetere sul nuovo commit.
+- Anteprima Netlify precedente: deploy preview cancellata (stato neutral), quindi nessuna anteprima visiva verificabile in questo giro.
+- Nessun file applicativo modificato. La PR #416 di Claude tocca frontend/src/lib/bonus.ts; l'integrazione resta sospesa per evitare conflitti.
+
+## Cosa manca
+
+1. Integrare la liberalità Piave Servizi in bonus.ts con i 39 slug esatti, verificati sull'anagrafica ISTAT. Non applicare automaticamente a tutti i Comuni veneti.
+2. Integrare il contributo prima infanzia 2026 e il bando ERP 2026 nella voce dati appropriata di Vittorio Veneto, dopo la liberazione di bonus.ts.
+3. Acquisire il bando completo sul trasporto scolastico per studenti con disabilità; non inserire requisiti o importi dedotti dalla sola pagina riepilogativa.
+4. Verificare separatamente per Conegliano e Susegana la modalità locale di raccolta delle domande Piave Servizi e il recapito ufficiale dei Servizi Sociali.
+5. Verificare in UI l'avviso visibile della issue #270; non dichiarare complete Conegliano e Vittorio Veneto. Susegana resta solo anagrafica.
+6. Nessuna richiesta istituzionale è stata inviata in questo intervento; nessun Comune è chiuso in attesa di riscontro.
+
+## Conteggio reale
+
+- Comuni completati: 0.
+- Comuni chiusi – verificato: 0.
+- Comuni chiusi – in attesa di riscontro: 0.
+- Schede parziali: 2 (Conegliano, Vittorio Veneto).
+- Solo anagrafica: 1 (Susegana).
+- Comuni con misura ufficiale individuata da riutilizzare: 39 (Piave Servizi; non conteggiati come schede completate).
+- Obiettivo giornaliero: 0/20 Comuni completati.
