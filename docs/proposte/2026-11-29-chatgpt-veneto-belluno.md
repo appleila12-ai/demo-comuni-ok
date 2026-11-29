@@ -126,3 +126,8 @@ In `frontend/src/config/comuni/destinatari.ts` la voce `belluno` usa attualmente
 - Schede parziali: 1 (Belluno, verifica documentale).
 - Solo anagrafica: 0 aggiuntivi.
 - Nessuna email inviata in questa esecuzione; nessun dato applicativo modificato; nessun merge o deploy.
+
+
+## Controllo archivio contatti sociali — 29/11/2026
+
+Il file operativo `comuni-email-servizi-sociali-verifica.csv` (Drive/Library, verifica 27/11/2026) contiene la riga 138 per Belluno con il campo «Email Servizi Sociali» vuoto e l'esito `NON TROVATA NELLA RICERCA INIZIALE`. Questo conferma che `info@comune.belluno.it` non va spacciata per email dei Servizi Sociali: è soltanto il recapito generale del Comune per «Scrivi al tuo Comune». La casella `ambitoven01@comune.belluno.it` compare nell'avviso Fattore Famiglia 2025/26 come contatto per quella misura specifica, non come indirizzo generale dei Servizi Sociali. La richiesta inviata il 16/11 a `poninclusione@comune.belluno.it` resta in attesa di risposta; non inviare duplicati e non compilare il campo email sociale con un recapito generico.
