@@ -2,7 +2,7 @@
 
 - Data: 29/11/2026
 - Autore: ChatGPT
-- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / PR in apertura
+- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / #423 (draft)
 - Classe (prevista, da confermare in CI): A — sola documentazione/proposte
 - Ambito: Veneto; liberalità Piave Servizi per 39 Comuni e due misure specifiche di Vittorio Veneto.
 
