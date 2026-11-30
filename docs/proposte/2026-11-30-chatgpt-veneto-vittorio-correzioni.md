@@ -12,23 +12,13 @@ L'azione GitHub disponibile per aggiornare un file usa la sostituzione integrale
 
 ## Verifiche e patch proposte
 
-### 1. Recapiti Servizi Sociali
+### 1. Recapiti generali e contatto specifico per il trasporto sociale
 
-Fonte comunale del 22/09/2026 sul trasporto sociale:
-https://www.comune.vittorio-veneto.tv.it/notizie/trasportosociale.html
+La pagina organizzativa dell'Ufficio Servizi Sociali e Assistenziali riporta il contatto generale **0438 569305**, email `sociale@comune.vittorio-veneto.tv.it`, PEC e orari lunedì, martedì, giovedì e venerdì 09:00–12:45, giovedì anche 15:00–17:30. Ultima modifica indicata: 10/11/2023. Fonte: https://www.comune.vittorio-veneto.tv.it/home/amministrazione/uffici/Ufficio-26.html.
 
-L'avviso indica:
-- sede: Via Giosuè Carducci 28, 31029 Vittorio Veneto;
-- email: `sociale@comune.vittorio-veneto.tv.it`;
-- telefoni: **0438 569311 / 0438 569318**.
+L'avviso comunale del 22/09/2026 per la selezione di un ente gestore del **trasporto sociale** riporta, per informazioni su quella specifica procedura, telefono **0438 569311 / 0438 569318**, email `sociale@comune.vittorio-veneto.tv.it` e sede Via Giosuè Carducci 28. L'avviso riguarda una convenzione con un ODV/APS per il periodo 01/11/2026–31/12/2029; la scadenza per manifestare interesse era 13/10/2026. Fonte: https://www.comune.vittorio-veneto.tv.it/notizie/trasportosociale.html.
 
-La pagina organizzativa usata in precedenza è aggiornata al 10/11/2023. Non trasferire i suoi orari come attuali: l'avviso 2026 non li conferma.
-
-Patch da applicare:
-- `telefono`: sostituire `0438 569305` con `0438 569311 / 0438 569318`;
-- `orari`: sostituire gli orari 2023 con `Contatta l'ufficio per conoscere gli orari aggiornati.`;
-- nel primo `PuntoSupporto`, aggiornare il sottotitolo con i due numeri e rimuovere gli orari non riconfermati;
-- azione telefonica: usare `0438569311` come primo recapito.
+**Conclusione:** non sostituire il telefono generale 0438 569305 con i numeri 569311/318, che sono pubblicati per informazioni sulla procedura del trasporto sociale. Gli orari generali restano quelli della pagina organizzativa aggiornata il 10/11/2023; la fonte 2026 non li aggiorna. Non creare una nuova card cittadino per il trasporto sociale finché non è identificato l'ente gestore e non sono pubblicate le modalità di accesso per i cittadini. Nessuna modifica applicativa proposta su questo punto.
 
 ### 2. Contributo rette prima infanzia 2026 — canale via email confermato; nessuna patch
 
@@ -67,7 +57,7 @@ Le due rimozioni **non sono state eseguite** e non vanno ancora dichiarate con `
 
 ## Prossimo passo
 
-Applicare solo le patch per recapiti, modalità ERP e rimozione delle card SAVNO/Val Lapisina con una patch parziale in un checkout locale; non modificare la card del contributo nido, il cui invio via email è confermato dalla pagina comunale. Aggiungere le righe `RIMOSSO:` al registro soltanto dopo le effettive rimozioni, quindi eseguire:
+Applicare solo la patch per la modalità ERP e la rimozione delle card SAVNO/Val Lapisina con una patch parziale in un checkout locale; non modificare i recapiti generali (0438 569305) né la card del contributo nido, il cui invio via email è confermato dalla pagina comunale. Non aggiungere la procedura di trasporto sociale ai cittadini finché non è identificato l'ente gestore. Aggiungere le righe `RIMOSSO:` al registro soltanto dopo le effettive rimozioni, quindi eseguire:
 ```
 node frontend/scripts/controlla-dati.js --confronta origin/main
 node frontend/scripts/controlla-dati.js --classifica origin/main
