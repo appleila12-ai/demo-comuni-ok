@@ -61,3 +61,15 @@ Aggiunta la proposta di testo per una card con etichetta esplicita «domande chi
 2. Acquisire il PDF dell'avviso e i termini di servizio se disponibili tramite download diretto o portale documentale.
 3. Proseguire la verifica degli allegati del bando trasporto scolastico per studenti con disabilità, che resta distinta e incompleta.
 4. Verificare a vista la UI e l'avviso accessibile della issue #270 quando la preview Netlify sarà accessibile.
+
+
+## Aggiornamento applicativo — 30/11/2026
+
+Il testo proposto è stato applicato alla scheda di Vittorio Veneto in `frontend/src/config/comuni/demo/vittorio-veneto.ts`, commit `7a9a496b5faed0aec3d2a09480324890a3dc1862`. La modifica aggiunge una voce separata «Trasporto extraurbano Val Lapisina 2026 (domande chiuse)», senza confonderla con il bando per studenti con disabilità e senza indicare importi non pubblicati.
+
+- GitHub Actions #593: success; il workflow ha eseguito `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify deploy del commit applicativo `6b0ccc634863d3ccffaa470e`: **ready**; preview `https://deploy-preview-423--tutelappcomuni.netlify.app`.
+- La preview non è stata ispezionabile visivamente: apertura browser non riuscita («URL non accessibile a questo strumento») e tentativo di download con `curl` fallito per risoluzione DNS. L'avviso UI della issue #270 resta quindi non verificato a vista.
+- Il commit documentale successivo `e5662302` ha generato un deploy separato cancellato da Netlify per «no content change»; non annulla lo stato ready del deploy applicativo precedente.
+
+Nessuna pubblicazione, merge o deploy manuale.
