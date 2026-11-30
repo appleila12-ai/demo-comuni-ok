@@ -75,3 +75,28 @@ Questa verifica descrive la procedura aziendale ULSS 2. Non attribuisce uno spor
 - Netlify Deploy Preview: **canceled** (deploy `6b0c6920746c2bad7a3376f8`); nessuna anteprima visiva disponibile.
 - Il comando locale senza opzioni non è stato eseguito perché il repository non è montato nell'ambiente locale.
 - PR #423 resta draft; nessuna modifica applicativa, nessun merge o deploy.
+
+
+
+## Aggiornamento — esenzioni per reddito e odontostomatologia ULSS 2 (30/11/2026)
+
+La pagina ufficiale ULSS 2 «Richiedere l'esenzione per reddito», aggiornata il 31/03/2026, amplia il quadro oltre alle categorie C01/C02 e L01–L04 già documentate. Elenca:
+
+- **E01** (ex 7R2): bambini sotto i 6 anni e persone oltre i 65 anni con reddito complessivo lordo familiare dell'anno precedente non superiore a 36.151,98 euro.
+- **E02** (ex 7R3): persone disoccupate che hanno già lavorato, iscritte al Centro per l'impiego e in cerca di nuova occupazione; reddito lordo fino a 8.263,32 euro, con maggiorazioni indicate dalla pagina per coniuge e figli a carico. L'esenzione si estende ai familiari fiscalmente a carico.
+- **E03** (ex 7R4): persone oltre i 65 anni titolari di assegno sociale e familiari fiscalmente a carico.
+- **E04** (ex 7R5): titolari di pensione minima oltre i 60 anni e familiari a carico, con reddito lordo familiare fino a 8.263,32 euro e maggiorazioni indicate dalla pagina.
+- **7RQ**: codice per l'accesso a prestazioni odontostomatologiche; la pagina indica reddito familiare lordo inferiore a 29.000 euro.
+- **6R0**: accesso a prestazioni odontoiatriche per vulnerabilità sociale, per residenti in Veneto tra 7 e 64 anni con reddito lordo familiare entro 8.263,32 euro, aumentabile secondo la composizione familiare. Per questa voce la pagina indica la consegna dell'autocertificazione allo sportello amministrativo distrettuale.
+
+Per E01, E03 ed E04 la pagina indica il portale Sistema Tessera Sanitaria con SPID oppure l'invio del modulo di autocertificazione e del documento identificativo a **esenzioni.reddito@aulss2.veneto.it**. Per E02 e 7RQ indica il portale con SPID, CIE o TS/CNS oppure lo stesso invio email. Il certificato deve essere presentato al medico prescrittore al momento della prescrizione; la pagina ricorda che va rinnovato alla scadenza riportata.
+
+La notizia ULSS 2 del 31/03/2026 conferma che dal 01/04/2026 i vecchi codici 7R2, 7R4 e 7R5 sono sostituiti rispettivamente da E01, E03 ed E04; i certificati 7RQ sono indicati come validi fino al 31/03/2027.
+
+**Limiti:** queste categorie da reddito/status sono distinte dalle esenzioni per invalidità civile C01/C02 e per invalidità/infortunio sul lavoro L01–L04. Non sono tutte le esenzioni esistenti e non rendono completa alcuna scheda comunale. L'apertura diretta della pagina ULSS 2 ha restituito HTTP 403 nell'ambiente di consultazione; il testo è stato acquisito dal risultato indicizzato del dominio istituzionale. Nessun dato è stato inserito nell'app.
+
+Fonti istituzionali consultate il 30/11/2026:
+- ULSS 2, «Richiedere l'esenzione per reddito» (ultimo aggiornamento 31/03/2026): https://www.aulss2.veneto.it/Richiedere-lesenzione-per-reddito
+- ULSS 2, «I nuovi certificati di esenzione per reddito scaricabili da domani», notizia del 31/03/2026: https://www.aulss2.veneto.it/I-nuovi-certificati-per-esenzione-per-reddito-scaricabili-da-domani
+
+Esito operativo: procedura ticket ULSS 2 più ampia e aggiornata documentata per il Veneto; nessun Comune completato.
