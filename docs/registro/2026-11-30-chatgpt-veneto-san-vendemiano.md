@@ -114,9 +114,9 @@ Non è stata creata una scheda selezionabile: mancano la rete associativa verifi
 ## Controlli
 
 - Proposta e registro aggiunti e riletti su GitHub.
-- GitHub Actions run #586 sul commit `e1b5e26075dd78cab26248811bb02b976e756571`: **success**. Il job `controlli` ha completato il rapporto `--max 25` e, nel passaggio di confronto PR, `--confronta origin/main` e `--classifica origin/main`.
+- GitHub Actions run #587 sul commit `0e0d138c1a872ee400337b46c41a638736e2ec2e`: **success**. Il job `controlli` ha completato il rapporto `--max 25` e, nel passaggio di confronto PR, `--confronta origin/main` e `--classifica origin/main`.
 - I tre tentativi locali (`--confronta origin/main`, `--classifica origin/main` e senza opzioni) sono falliti con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`: il container parte da `/` e non contiene il checkout.
-- Netlify per il commit documentale `e1b5e26`: deploy `6b0cc7b1e7baaccb21afced7` in stato error, messaggio «Canceled build due to no content change». Non è una preview valida.
+- Netlify per il commit documentale `0e0d138`: deploy `6b0cc82b49a8ee32742b7d32` in stato error, messaggio «Canceled build due to no content change». Non è una preview valida.
 - La preview dell'ultimo commit applicativo `6b2dad0` resta **ready**: https://6b0c933f03e14dad6e2ac3ad--tutelappcomuni.netlify.app/vittorio-veneto. Il browser restituisce «URL non accessibile a questo strumento»: non è stata verificata a vista; l'avviso UI #270 resta non verificato.
 - Nessuna modifica applicativa per San Vendemiano; nessuna email, merge, pubblicazione o deploy.
 
