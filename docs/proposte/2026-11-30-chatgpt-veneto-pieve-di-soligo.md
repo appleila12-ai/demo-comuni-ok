@@ -95,3 +95,18 @@ La Regione ha confermato per il 2026 le misure R.I.A., So.A. e povertà minorile
 `docs/proposte/2026-11-30-chatgpt-veneto-ria-soa-poverta-minorile-2026.md`.
 
 Per Pieve di Soligo la pagina regionale è applicabile tramite i Servizi Sociali; le determine comunali 657/2026 e 716/2026 documentano casi specifici, non un bando aperto. Non indicare importi o soglie ISEE non pubblicati.
+
+
+## Verifica incrociata dei recapiti — 30/11/2026
+
+Una notizia istituzionale pubblicata il 20/11/2026 e aggiornata alle 09:36, relativa all'incontro pubblico del 27/11/2026 sui nuovi servizi sanitari e sociali per le famiglie fragili, è gestita dai Servizi Sociali e riporta nuovamente:
+- telefono: 0438 985342;
+- email: sociali@comunepievedisoligo.it.
+
+Questo riscontro recente conferma che i due recapiti dell'ufficio erano utilizzati anche in una comunicazione comunale del novembre 2026. La notizia non pubblica orari di sportello: gli orari riportati sopra restano quelli della pagina organizzativa aggiornata il 29/12/2025 e non sono stati riconfermati da questa fonte.
+
+Fonte: Comune di Pieve di Soligo, «Prendersi cura di se stessi e dei famigliari fragili», pubblicata il 20/11/2026 e aggiornata il 20/11/2026:
+https://www.comune.pievedisoligo.tv.it/novita/prendersi-di-cura-di-se-stessi-e-dei-famigliari-fragili/
+Consultata il 30/11/2026.
+
+Nessuna nuova misura economica o nuova modalità di accesso è dedotta da questa notizia; lo stato della scheda resta solo anagrafica.
