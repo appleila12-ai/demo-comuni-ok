@@ -130,3 +130,12 @@ Fonti:
 - https://www.comune.godegadisanturbano.tv.it/it/vivere/748343
 
 La casella è documentata; non è stata inserita in `destinatari.ts` e non è stata creata una scheda comunale. Godega resta solo anagrafica.
+
+## Controlli tecnici — aggiornamento 30/11/2026
+
+- Commit applicativi non modificati; l'intervento su Godega riguarda solo proposta e registro.
+- GitHub Actions run [#46457871319](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46457871319): job `controlli` **success**. I log confermano `controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify deploy-preview sul commit `5a9a24e4a08e33d8bff3c0d3fcca45aa499afdef`: deploy `6b0d9edb8e713e631b786a18`, annullato con «Canceled build due to no content change» perché il commit è documentale. L'ultima preview applicativa pronta resta il deploy `6b0d97321d6429fe9902f515` sul commit `af04aa0ad9f800b6b901fb84e4e023e10ada17b8`.
+- Il browser non apre la preview né lo screenshot: l'avviso visibile #270 non è verificato a vista.
+- I tre comandi Node locali continuano a fallire con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js` perché il checkout non è montato nella directory `/`.
+- Godega resta solo anagrafica; nessun Comune completato. Nessuna email inviata, nessuna modifica a file applicativi o protetti, nessun merge o deploy manuale.
