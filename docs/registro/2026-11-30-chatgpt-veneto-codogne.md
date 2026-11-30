@@ -17,7 +17,7 @@
 | Pasti a domicilio | Codognè | Verifica destinatari, procedura e tariffa | https://www.comune.codogne.tv.it/servizio/pasti-a-domicilio/ | 30/11/2026 | Pagina attiva; tariffa annuale non acquisita |
 | Centri di sollievo | Codognè | Verifica requisiti, sede e orari pubblicati | https://www.comune.codogne.tv.it/servizio/i-centri-di-sollievo/ | 30/11/2026 | Pagina attiva; ultimo aggiornamento 22/09/2023, orari da riconfermare |
 | Contributo ICD | Codognè | Verifica domanda online e requisiti | https://www.comune.codogne.tv.it/servizio/presentare-domanda-per-un-contributo/ | 30/11/2026 | Pagina attiva; ultimo aggiornamento 17/03/2025, annualità/importi 2026 da verificare |
-| Bonus idrico 2026 | Codognè | Verifica requisiti, documenti, scadenza e modalità | https://www.comune.codogne.tv.it/novita/agevolazioni-economiche-per-la-spesa-del-servizio-idrico-integrato-per-gli-utenti-domestici-in-disagio-economico-anno-2026/ | 30/11/2026 | Termine 30/11; pagina indica consegna personale, modulo ammette email/PEC/fax/posta; uffici annunciati chiusi il 30/11 |
+| Bonus idrico 2026 | Codognè | Verifica requisiti, documenti, scadenza e modalità | https://www.comune.codogne.tv.it/novita/agevolazioni-economiche-per-la-spesa-del-servizio-idrico-integrato-per-gli-utenti-domestici-in-disagio-economico-anno-2026/ | 30/11/2026 | Termine 30/11; pagina indica consegna personale; PDF principale non acquisito; delega solo per consegna tramite incaricato; uffici annunciati chiusi il 30/11 |
 | Bonus rifiuti 2026 | Codognè | Verifica requisiti e scadenza | https://www.comune.codogne.tv.it/novita/agevolazioni-economiche-per-il-servizio-di-gestione-dei-rifiuti-anno-2026/ | 30/11/2026 | Procedura comunale scaduta il 15/11/2026 |
 | Misure regionali | ATS VEN_07 | Verifica quota DGR 1266 e perimetro DGR 1421 | https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDgr.aspx?id=595534 | 30/11/2026 | Quota ATS documentata; avviso operativo locale 2026 non reperito |
 | Ticket | ULSS 2 / Codognè | Verifica C01/C02, L01–L04 e Casa della Comunità | https://www.aulss2.veneto.it/Casa-della-Comunita-di-Codogne | 30/11/2026 | Pagine ULSS 2 con 403; non provato che PUA/CUP rilasci esenzioni |
@@ -42,7 +42,7 @@ Nessuna.
 ## Cosa manca
 
 1. **ATS VEN_07 / Codognè:** reperire l'avviso operativo 2026 collegato alla DGR 1266/2026 (criteri, destinatari, apertura, scadenze, modulistica) sul sito dell'Ambito o dei Comuni capofila.
-2. **Agevolazione idrica 2026:** chiarire con fonte ufficiale il canale valido, perché la pagina comunale indica consegna personale, il modulo ammette invio via email/PEC/fax/posta e l'avviso del 18/11 annuncia la chiusura di tutti gli uffici il 30/11. Non affermare proroghe o canali certi senza conferma.
+2. **Agevolazione idrica 2026:** acquisire il PDF principale della domanda (web: «Cache miss»; download: fallito) e chiarire con fonte ufficiale se sia ammesso un canale diverso dalla consegna personale. Il PDF di delega disciplina soltanto la consegna tramite incaricato; l'avviso del 18/11 annuncia la chiusura di tutti gli uffici il 30/11. Non affermare proroghe o canali remoti senza conferma.
 3. **Tariffe:** acquisire il regolamento tariffario vigente per trasporto sociale, assistenza domiciliare e pasti a domicilio.
 4. **Trasporto sociale:** riacquisire il testo completo della pagina comunale (timeout) e il regolamento per persone fragili.
 5. **Telesoccorso/telecontrollo:** riacquisire la pagina di dettaglio (timeout) e verificare requisiti, costi e recapiti.
@@ -64,7 +64,7 @@ grazie di cuore per le informazioni pubblicate sul sito comunale: sono molto uti
 
 Avremmo bisogno di alcuni chiarimenti per evitare di riportare indicazioni incomplete:
 
-1. Per l'agevolazione idrica 2026, il modulo allegato ammette l'invio via email o PEC, mentre la pagina comunale indica la consegna personale. Poiché il 30 novembre gli uffici risultano chiusi per la festa patronale, quale modalità è stata ritenuta valida per le domande entro la scadenza?
+1. Per l'agevolazione idrica 2026, la pagina comunale indica la consegna personale e collega anche un modulo di delega; il PDF principale della domanda non è stato acquisito. Poiché il 30 novembre gli uffici risultano chiusi per la festa patronale, è stato previsto un canale alternativo o una proroga per le domande?
 2. È già disponibile l'avviso operativo 2026 dell'ATS VEN_07 per le misure regionali a favore delle famiglie fragili? In caso affermativo, quali sono i requisiti, i destinatari, le modalità e le scadenze?
 3. Potete confermare le tariffe aggiornate e le modalità di accesso per trasporto sociale, assistenza domiciliare e pasti a domicilio?
 4. La Casa della Comunità di Codognè gestisce anche le pratiche di esenzione ticket per invalidità o tali pratiche fanno capo ad altri sportelli ULSS 2?
