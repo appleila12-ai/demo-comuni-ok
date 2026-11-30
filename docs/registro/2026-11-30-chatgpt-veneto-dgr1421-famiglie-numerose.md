@@ -57,3 +57,10 @@ Nessuna.
 - Nuova misura regionale documentata in proposta: 1.
 - Email inviate: 0.
 - Pubblicazioni o merge: 0.
+
+
+## Aggiornamento controlli — 30/11/2026
+
+- GitHub Actions run #670 sul commit `3775fe9f880deff0b6769a0af8f58558584fcc1a`: **success**. Il job ha completato il rapporto dati e il confronto con il ramo di destinazione. In questo run non compare un passaggio separato `--classifica`; non lo considero eseguito.
+- Netlify deploy preview `6b0dd9e17c1c47c2d94b1b18` del commit documentale: annullato per `Canceled build due to no content change`. Il preview applicativo precedente `6b0dd8612b3c9b342a369183` sul commit `c5fa51d` resta `ready`.
+- Il browser non apre né la home né la pagina `/treviso`: verifica visiva non eseguita. La sola documentazione DGR 1421 non modifica il bundle applicativo.
