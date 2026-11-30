@@ -141,3 +141,12 @@ https://servizionline.comune.pievedisoligo.tv.it/c026057/zf/index.php/atti-ammin
 
 Le determine nn. 690 e 691 sono individuate nell'elenco ufficiale:
 https://servizionline.comune.pievedisoligo.tv.it/c026057/zf/index.php/atti-amministrativi/determine/index/table-determine-public-page/1
+
+
+## Aggiornamento — conferma recente dei recapiti (30/11/2026)
+
+Consultata la notizia istituzionale del Comune pubblicata il 20/11/2026 e aggiornata alle 09:36, relativa all'incontro del 27/11/2026 «Prendersi cura di se stessi e dei famigliari fragili». La pagina è gestita dai Servizi Sociali e riporta telefono **0438 985342** ed email **sociali@comunepievedisoligo.it**. Conferma quindi l'uso recente dei recapiti già presenti nella pagina organizzativa. Non riporta orari di sportello: gli orari della pagina aggiornata il 29/12/2025 restano da riconfermare.
+
+Fonte: https://www.comune.pievedisoligo.tv.it/novita/prendersi-di-cura-di-se-stessi-e-dei-famigliari-fragili/ (consultata il 30/11/2026; ultimo aggiornamento indicato 20/11/2026, ore 09:36).
+
+La notizia non costituisce un nuovo bonus o un avviso di contributo. Pieve di Soligo resta **solo anagrafica**; non sono stati inviati messaggi e non è stata modificata la scheda applicativa.
