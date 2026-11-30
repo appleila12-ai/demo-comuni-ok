@@ -16,8 +16,9 @@ import { INPS_TERZA_FASE } from "../percorso";
 // Famiglie fragili Regione Veneto: pagina aggiornata 26/02/2025, consultata 19/11/2026.
 // https://www.regione.veneto.it/web/sociale/famiglie-fragili
 // Solo orientamento, nessun bando 2026 aperto confermato.
-// Mini alloggi ERP anziani autosufficienti 65+: pagina comunale aggiornata 06/11/2026, consultata 19/11/2026.
-// https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html
+// Mini alloggi ERP over 65: bando speciale 2026, prot. 0042659/2026 del 05/11/2026, verificato 30/11/2026.
+// https://atertv.it/wp-content/uploads/2026/11/ERP_2026_OVER_65-VITTORIO-VENETO.pdf
+// Pagina comunale informativa: https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html
 // Trasporto scolastico studenti con disabilità: pagina comunale aggiornata 20/10/2026, verificata 20/11/2026.
 // https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html
 // Scheda parziale: altri bonus regionali, comunali/Ambito e destinatario Scrivi al Comune da verificare; avviso UI da controllare.
@@ -54,8 +55,7 @@ export const vittorioVeneto: ComuneConfig = {
 
   // Carta Dedicata a te 2026–2027: pagina comunale aggiornata 03/11/2026, verificata 20/11/2026.
   // https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Contributi--assegni-e-sussidi-economici/Carta-acquisti-dedicata-a-te.html
-  // Bonus SAVNO 2026: pubblicato 23/09/2026, domande scadute 15/11/2026; verificato 20/11/2026.
-  // https://www.comune.vittorio-veneto.tv.it/notizie/savno26.html
+    // https://www.comune.vittorio-veneto.tv.it/notizie/savno26.html
   // ULSS 2, esenzione per invalidità/infortunio sul lavoro: pagina aggiornata 03/02/2026; verifica 19/11/2026.
   // https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-e-infortunio-sul-lavoro
   puntiSupporto: [
@@ -78,24 +78,10 @@ export const vittorioVeneto: ComuneConfig = {
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Contributi--assegni-e-sussidi-economici/Carta-acquisti-dedicata-a-te.html" },
     },
     {
-      icon: "receipt-outline",
-      title: "Bonus rifiuti SAVNO 2026 (chiuso)",
-      subtitle: "Riduzione della tariffa rifiuti per utenze domestiche residenti con ISEE tra 9.796 e 15.000 euro. Le domande per il 2026 sono scadute il 15/11/2026. Per eventuali nuove edizioni chiedi ai Servizi Sociali.",
-      action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/notizie/savno26.html" },
-    },
-    {
       icon: "bus-outline",
       title: "Trasporto scolastico studenti con disabilità 2026",
       subtitle: "Il Comune ha pubblicato un bando per contributi economici al trasporto scolastico di studenti con disabilità. Domande entro il 30/11/2026. Consulta l’avviso e il modulo sulla pagina ufficiale per requisiti e modalità di richiesta.",
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html" },
-    },
-    // Contributo trasporto extraurbano Val Lapisina: istanza aggiornata 20/10/2026, verificata 30/11/2026.
-    // Domande concluse il 30/11/2026 alle ore 00:00; la pagina non indica importi individuali.
-    {
-      icon: "bus-outline",
-      title: "Trasporto extraurbano Val Lapisina 2026 (domande chiuse)",
-      subtitle: "Per studenti residenti nel quartiere Val Lapisina iscritti nell'a.s. 2025/2026 e/o 2026/2027 a scuole di Vittorio Veneto o località limitrofe (per queste ultime, solo la tratta fino a Vittorio Veneto) che utilizzano il trasporto extraurbano e hanno pagato l'abbonamento annuale. Il contributo copre la differenza tra tariffa urbana ed extraurbana. Occorre documentare le spese dal 01/01/2026 e conservare gli originali. ISEE non richiesto. Domanda online con SPID/CIE e allegato PDF; termine concluso il 30/11/2026 alle ore 00:00. Misura distinta dal contributo per studenti con disabilità. Per eventuali nuove edizioni: Servizi Scolastici, 0438 569310, scuola@comune.vittorio-veneto.tv.it.",
-      action: { type: "web", value: "https://servizi.comune.vittorio-veneto.tv.it/ServiziOnLine/Istanze/landingIstanza?Id=94" },
     },
     {
       icon: "water-outline",
@@ -112,7 +98,7 @@ export const vittorioVeneto: ComuneConfig = {
     {
       icon: "home-outline",
       title: "Mini alloggi comunali per anziani 2026",
-      subtitle: "Bando speciale per anziani autosufficienti con almeno 65 anni. Domande dal 9/11 al 10/12/2026, solo su appuntamento con l'Ufficio Servizi Sociali: 0438 569319 (lun–ven 9:00–13:00, gio anche 15:00–17:00). Per informazioni: ufficiocasa@comune.vittorio-veneto.tv.it. Verifica nel bando tutti i requisiti.",
+      subtitle: "Bando speciale per la graduatoria di 18 mini-alloggi ERP, destinato ad anziani autosufficienti che abbiano superato 65 anni. ISEE-ERP 2026 non superiore a 22.990 euro. Domande dal 9/11 al 10/12/2026: presentazione cartacea in Comune previo appuntamento con i Servizi Sociali (0438 569319), oppure raccomandata A/R che deve pervenire al Protocollo entro la scadenza. Consulta il bando completo per gli altri requisiti e gli allegati.",
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html" },
     },
     {

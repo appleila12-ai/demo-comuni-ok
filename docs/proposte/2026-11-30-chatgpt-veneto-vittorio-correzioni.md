@@ -64,3 +64,13 @@ node frontend/scripts/controlla-dati.js --classifica origin/main
 node frontend/scripts/controlla-dati.js
 ```
 Verificare Actions, anteprima Netlify e avviso UI #270. Nessuna email, merge o deploy è autorizzata da questo intervento.
+
+
+## Aggiornamento 30/11/2026 — patch applicata alla scheda
+
+La patch è stata applicata nella PR #423 al file `frontend/src/config/comuni/demo/vittorio-veneto.ts`:
+- aggiornata la card del bando speciale ERP over 65: ora indica i 18 mini-alloggi, il limite ISEE-ERP di 22.990 euro e le due modalità ammesse (consegna cartacea previo appuntamento oppure raccomandata A/R ricevuta dal Protocollo entro il 10/12/2026), sulla base del bando integrale prot. 0042659/2026;
+- rimossa la card Bonus SAVNO 2026, il cui termine era il 15/11/2026 e risultava superato da oltre 10 giorni;
+- rimossa la card Val Lapisina 2026: la homepage comunale mostrava il 30/11/2026, ma la procedura collegata non ha consentito una nuova verifica e la documentazione già acquisita nella proposta indica annualità 2025. Non sono trasferiti in app requisiti o scadenze 2026 non documentati.
+
+Non sono stati modificati il contatto generale dei Servizi Sociali, gli orari, la card del contributo rette prima infanzia né la misura Piave Servizi. Vittorio Veneto resta una scheda **parziale**.
