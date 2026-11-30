@@ -80,6 +80,14 @@ export const vittorioVeneto: ComuneConfig = {
       subtitle: "Il Comune ha pubblicato un bando per contributi economici al trasporto scolastico di studenti con disabilità. Domande entro il 30/11/2026. Consulta l’avviso e il modulo sulla pagina ufficiale per requisiti e modalità di richiesta.",
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html" },
     },
+    // Contributo trasporto extraurbano Val Lapisina: istanza aggiornata 20/10/2026, verificata 30/11/2026.
+    // Domande concluse il 30/11/2026 alle ore 00:00; la pagina non indica importi individuali.
+    {
+      icon: "bus-outline",
+      title: "Trasporto extraurbano Val Lapisina 2026 (domande chiuse)",
+      subtitle: "Per studenti residenti nel quartiere Val Lapisina iscritti nell'a.s. 2025/2026 e/o 2026/2027 a scuole di Vittorio Veneto o località limitrofe (per queste ultime, solo la tratta fino a Vittorio Veneto) che utilizzano il trasporto extraurbano e hanno pagato l'abbonamento annuale. Il contributo copre la differenza tra tariffa urbana ed extraurbana. Occorre documentare le spese dal 01/01/2026 e conservare gli originali. ISEE non richiesto. Domanda online con SPID/CIE e allegato PDF; termine concluso il 30/11/2026 alle ore 00:00. Misura distinta dal contributo per studenti con disabilità. Per eventuali nuove edizioni: Servizi Scolastici, 0438 569310, scuola@comune.vittorio-veneto.tv.it.",
+      action: { type: "web", value: "https://servizi.comune.vittorio-veneto.tv.it/ServiziOnLine/Istanze/landingIstanza?Id=94" },
+    },
     {
       icon: "water-outline",
       title: "Bonus acqua Piave Servizi 2026",
