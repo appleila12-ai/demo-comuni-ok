@@ -46,3 +46,10 @@ Nessuna.
 4. Aggiornare la fonte del destinatario URP in `destinatari.ts` quando il file non sarà più occupato.
 5. Verificare in anteprima il testo visibile dell'avviso #270; la scheda resta parziale e `daVerificare: true`.
 
+
+
+## Aggiornamento controlli — 30/11/2026
+
+- GitHub Actions run #668 sul commit applicativo `c5fa51da106d65bf549ae34dfe394eff58d63efe`: **success**. Il job ha eseguito `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`, tutti con esito positivo.
+- Netlify deploy preview `6b0dd8612b3c9b342a369183`: **ready**, alias https://deploy-preview-423--tutelappcomuni.netlify.app. Il browser non apre né la pagina `/treviso` né la home («URL non accessibile via questo strumento»); la verifica visiva e l'avviso accessibile #270 non sono quindi eseguiti.
+- I tre comandi Node non sono stati eseguiti localmente: il clone del repository è fallito con `Could not resolve host: github.com`.
