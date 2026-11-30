@@ -81,6 +81,7 @@ Fonti:
 - informativa comunale, protocollo 12845/2026, 26/10/2026: https://www.comune.codogne.tv.it/wp-content/uploads/2026/10/AGEVOLAZIONI-ECONOMICHE-UTENZE-ACQUA-ANNO-2026.pdf
 - modulo Piave Servizi, protocollo Piave Servizi (U) n. 0029805/2026 del 21/10/2026: https://www.comune.codogne.tv.it/wp-content/uploads/2026/10/Domanda.pdf
 - delega per consegna tramite incaricato: https://www.comune.codogne.tv.it/wp-content/uploads/2026/10/Delega-per-la-consegna-della-domanda.pdf
+- pagina generale Centralino–Protocollo (aggiornata 14/10/2026): https://www.comune.codogne.tv.it/amministrazione/unita_organizzativa/centralino-protocollo/
 
 Il PDF principale `Domanda.pdf` non è stato acquisito (web: «Cache miss»; download: fallito). Il PDF di delega è stato letto: disciplina la consegna da parte di un incaricato e non prova l'accettazione di email, PEC, fax o posta per questa specifica misura.
 
