@@ -46,3 +46,25 @@ RIMOSSO: Bonus rifiuti SAVNO 2026 (chiuso); Trasporto extraurbano Val Lapisina 2
 
 Nessuna email inviata; nessun merge, pubblicazione o deploy di produzione.
 
+
+
+## Controlli finali e confronto nazionale — 30/11/2026
+
+- GitHub Actions run #46451884892 sul commit applicativo `af04aa0ad9f800b6b901fb84e4e023e10ada17b8`: **success**.
+- GitHub Actions run #46452258231 sul successivo commit documentale `7cea76e61e49d50a3ea8a0c939bc5c1335ddffc3`: **success**, job `controlli`.
+- Netlify Deploy Preview del commit applicativo `af04aa0`: **ready**, alias https://deploy-preview-423--tutelappcomuni.netlify.app.
+- Il deploy del commit solo documentale `7cea76e` è stato annullato con «Deploy Preview canceled / no content change»; la preview pronta resta quella del commit applicativo, che contiene le modifiche alla scheda.
+- Tentata apertura della pagina `/vittorio-veneto` e dello screenshot automatico: URL non accessibile via browser; `curl` nel container fallisce con `Could not resolve host`. La verifica visiva della pagina e dell'avviso UI #270 resta non eseguita.
+- I tre comandi locali `--confronta origin/main`, `--classifica origin/main` e senza opzioni sono stati tentati con Node v22.16.0: tutti falliscono con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js` perché il checkout non è montato. GitHub Actions ha eseguito il job `controlli` con esito positivo.
+- Confronto del ramo con `main` SHA `cf984306f1ba596cf744f149236ae9f8787a7dfa`: 97 commit ahead / 0 behind; 42 file modificati nella PR #423.
+
+### Copertura anagrafica nazionale
+
+- Istat, pagina «Codici delle unità amministrative», aggiornamento al 21/02/2026 e pagina aggiornata il 26/02/2026: **7.894 Comuni**. Fonte: https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/
+- `frontend/src/content/comuni-istat.json` su `main`, blob `a8f5a455605b6e641cd83c80b730d97a389e232f`: **7.857 record, 7.857 codici univoci, 0 duplicati; 424 con flag ha_scheda=1 e 7.433 con flag 0**.
+- Differenza numerica: **37 codici** rispetto al totale Istat. Il confronto codice-per-codice già registrato nel checkpoint PR #423 del 30/11 attribuisce 12 codici al Piemonte e 25 al Trentino-Alto Adige; questa ripartizione non è stata riacquisita in questo passaggio.
+- Il permalink Istat XLSX https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.xlsx è stato tentato: il browser restituisce «Unsupported content-type» e il download nel container fallisce. SITUAS richiede JavaScript e non ha restituito un export leggibile. Il confronto aggiornato dei 37 codici resta quindi da riacquisire.
+- Il flag `ha_scheda=1` indica la presenza di una scheda, **non** la sua completezza. Il totale nazionale completo/parziale non è certificabile dal flag e senza il controllo UI #270; non attribuisco un numero nazionale di schede complete sulla base di questo dato.
+
+Nessun aggiornamento manuale dell'anagrafica JSON o degli script protetti.
+
