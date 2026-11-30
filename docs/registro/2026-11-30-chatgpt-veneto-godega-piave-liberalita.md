@@ -74,3 +74,14 @@ nessuna
 - Schede parziali nell'attuale lotto VEN_07: 3 (Belluno, Conegliano, Vittorio Veneto).
 - Solo anagrafica nell'attuale lotto documentato: 6 (Susegana, San Vendemiano, Pieve di Soligo, Godega di Sant'Urbano, Farra di Soligo, Santa Lucia di Piave).
 - Comuni completati oggi rispetto all'obiettivo: 0/20. La nuova verifica riguarda una misura applicabile a Godega, ma non completa la scheda.
+
+
+## Esito controlli successivi — 30/11/2026, ore 17:58
+
+- Head della PR #423 dopo i due nuovi documenti: `41655f16c9db30ec78270999f60aff206a17c182`; confronto con `main`: 109 ahead, 0 behind.
+- GitHub Actions run [#46468060156](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46468060156): **success** sul commit del registro. Log letti: `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main` completati senza errori.
+- Il comando completo senza opzioni non è stato eseguito in questo ambiente; il workflow CI esegue il rapporto `--max 25`. Il container locale non contiene il checkout, come già documentato.
+- Netlify ha annullato i due deploy documentali più recenti con «Canceled build due to no content change». L'ultima anteprima pronta resta [deploy-preview-423](https://deploy-preview-423--tutelappcomuni.netlify.app), sul commit applicativo `933e9b3d493f5f87b615d9c8b761bc4dffdcef5c`. Il confronto con l'head attuale mostra solo file `docs/`: il codice è invariato rispetto a quella preview. L'apertura della pagina Godega e dello screenshot via browser ha restituito «URL non accessibile»; l'avviso visibile #270 non è verificato a vista.
+- Ricerca Library per archivio classificato delle richieste/risposte: trovato il CSV dei recapiti, non l'archivio delle corrispondenze. I connettori Drive non sono esposti in questa sessione.
+- Tentativo Gmail `search_threads` per Godega e per i recapiti pubblicati: il connettore ha restituito oggetti vuoti senza campi `threads`; non è quindi possibile trarre una conclusione sull'eventuale corrispondenza pregressa. Nessuna email inviata in questa esecuzione.
+- Nessuna modifica applicativa, nessun merge, nessuna pubblicazione o deploy manuale.
