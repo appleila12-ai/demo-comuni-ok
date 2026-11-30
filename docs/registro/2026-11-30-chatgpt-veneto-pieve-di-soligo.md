@@ -106,3 +106,26 @@ Fonte: https://www.comune.pievedisoligo.tv.it/
 - Comuni completati: 0.
 - Comuni chiusi interamente in attesa di riscontro: 0.
 - Pieve di Soligo: solo anagrafica, non parziale.
+
+
+## Aggiornamento regionale R.I.A., So.A. e povertà minorile — 30/11/2026
+
+La DGR Veneto n. 1130 del 22/09/2025 conferma per l'annualità 2026 tre misure regionali: Reddito di Inclusione Attiva (R.I.A.), Sostegno all'Abitare (So.A.) e interventi di contrasto alla povertà minorile. La pagina regionale consultata il 30/11/2026 chiarisce che:
+- R.I.A. di sostegno: persone in disagio sociale/economico non immediatamente collocabili al lavoro; progetto di attivazione presso enti pubblici/privati, con contributo economico fino a 6 mesi, rinnovabile per ulteriori 6 mesi o più secondo valutazione sociale.
+- R.I.A. di inserimento: progetto personalizzato formativo e/o occupazionale, contributo per massimo 12 mesi, corrispondente alla durata del progetto.
+- So.A.: nuclei in precarietà abitativa sulla prima casa, compresi alloggi ERP; supporto a utenze, spese condominiali, manutenzione e locazione, anche per morosità documentata o in anticipo per prevenire situazioni più gravi.
+- Povertà minorile: interventi prioritariamente per minori 3–17 anni e famiglie, tramite attività educative, culturali, sportive e di socializzazione; accesso subordinato alla presa in carico dei Servizi Sociali.
+
+La DGR non indica importi individuali standard né una soglia ISEE unica per tutte le misure. L'accesso è tramite Servizi Sociali e progetto personalizzato; non presentare queste misure come bonus automatici o con importi certi.
+
+Per Pieve di Soligo, le determine n. 657 del 15/09/2026 e n. 716 del 05/10/2026 (oltre alle n. 690 e 691 del 25/09/2026) documentano impegni per contributi a famiglie con minori nell'ambito RIA XII / povertà minorile 2026/2027. Sono atti relativi a singoli casi, non bandi aperti al pubblico. La delibera n. 114/2026 sul protocollo Estenergy resta distinta e non dettagliata.
+
+Fonte regionale:
+- https://www.regione.veneto.it/web/rete-degli-urp-del-veneto/nuove-misure-contrasto-poverta
+- https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=565579
+- https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDecreto.aspx?id=571773
+Fonti comunali:
+- https://servizionline.comune.pievedisoligo.tv.it/c026057/zf/index.php/atti-amministrativi/determine/dettaglio/atto/GTlRFM0E5RT0-H
+- https://servizionline.comune.pievedisoligo.tv.it/c026057/zf/index.php/atti-amministrativi/determine/dettaglio/atto/GTlRFM0E5RT0-H
+
+La misura regionale è ora documentata nella proposta condivisa `docs/proposte/2026-11-30-chatgpt-veneto-ria-soa-poverta-minorile-2026.md`. Il file applicativo condiviso `frontend/src/lib/bonus.ts` non viene modificato: è un archivio di circa 204 KB e il connettore non offre un'operazione di patch parziale; la proposta resta pronta per una modifica sicura in checkout.
