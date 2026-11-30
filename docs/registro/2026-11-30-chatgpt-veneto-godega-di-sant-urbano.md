@@ -108,9 +108,9 @@ Mancano: elenco completo delle associazioni, avviso operativo ATS VEN_07 per DGR
 ## Controlli
 
 - Proposta e registro documentale aggiunti alla PR #423; nessuna modifica applicativa.
-- GitHub Actions #611 sul commit `f34d1ae6963c6b2a2febb69d909cae3e85443556`: **success**. I log confermano esecuzione di `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`; il workflow non esegue il comando completo senza opzioni. L'output riepilogativo della classe non è stato recuperato, quindi non viene dichiarata una classe certificata.
+- GitHub Actions #612 sul commit `c3f15eeb81015555cf71a231338ba5f0e0a06707`: **success**. I log confermano esecuzione di `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`; il workflow non esegue il comando completo senza opzioni. L'output riepilogativo della classe non è stato recuperato, quindi non viene dichiarata una classe certificata.
 - I tre comandi locali `--confronta origin/main`, `--classifica origin/main` e senza opzioni sono stati tentati: tutti falliscono con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`, perché il container è in `/` e non contiene il checkout.
-- Netlify ha annullato il deploy preview del commit documentale `f34d1ae6` (deploy `6b0d2284d876322dbbf92e43`) con «Canceled build due to no content change»: nessuna preview nuova. Il precedente deploy applicativo ready `6b0d12b89486b9c9e49f459d` è basato sul commit `a9c945a`; le pagine verificate non sono accessibili al browser e l'avviso visibile #270 non è stato controllato a vista.
+- Netlify ha annullato il deploy preview del commit documentale `c3f15eeb` (deploy `6b0d22e98d3a435a8d50bdce`) con «Canceled build due to no content change»: nessuna preview nuova. Il precedente deploy applicativo ready `6b0d12b89486b9c9e49f459d` è basato sul commit `a9c945a`; le pagine verificate non sono accessibili al browser e l'avviso visibile #270 non è stato controllato a vista.
 - Nessun controllo aggirato. Nessuna email, merge, pubblicazione o deploy manuale.
 
 ## Conteggio
