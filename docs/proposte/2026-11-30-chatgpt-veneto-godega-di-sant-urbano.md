@@ -132,7 +132,7 @@ La pagina ufficiale dell'**Ufficio Segreteria – Protocollo – Informazioni al
 Fonti:
 - Ufficio Segreteria – Protocollo – Informazioni al pubblico (ultimo aggiornamento 29/01/2026): https://comune.godegadisanturbano.tv.it/it/unita_organizzative/ufficio-segreteria-protocollo-informazioni-al-pubblico
 - Municipio (ultimo aggiornamento 12/03/2024): https://comune.godegadisanturbano.tv.it/it/vivere/748343
-Consultate il 30/11/2026.
+Consultate il 30/11/2026. La casella ordinaria è stata aggiunta come destinatario di Godega in `frontend/src/config/comuni/destinatari.ts` sul ramo della PR #423 (tipo `ordinaria`); non è ancora presente su `main`.
 
 ## 8. Stato e lacune — issue #270
 
@@ -140,13 +140,14 @@ Godega di Sant'Urbano resta **solo anagrafica**:
 - record ISTAT 026033, slug `godega-di-sant-urbano`, `ha_scheda=0`;
 - `frontend/src/config/comuni/demo/godega-di-sant-urbano.ts` assente su `main`;
 - nessun import/voce in `frontend/src/config/comuni/demo/index.ts`;
-- nessuna voce in `frontend/src/config/comuni/destinatari.ts`.
+- voce `godega-di-sant-urbano` aggiunta in `frontend/src/config/comuni/destinatari.ts` sul ramo PR #423; non ancora su `main`.
 
 Non è una scheda parziale e non può essere conteggiata come completa. Prima di creare la scheda selezionabile restano da:
 1. ottenere l'elenco completo e aggiornato delle associazioni comunali, sportive e ricreative; la pagina pubblica non è un albo nominativo completo;
 2. verificare se l'ATS VEN_07 ha pubblicato l'avviso operativo 2026 per la DGR 1266;
 3. verificare le categorie di esenzione ticket pertinenti oltre a quelle ULSS 2 già documentate;
-4. verificare la resa visibile dell'avviso accessibile #270 su una preview;
-5. valutare se usare la PEC generale nel campo destinatario o acquisire una casella ordinaria del protocollo/URP.
+4. verificare la resa visibile dell'avviso accessibile #270 su una preview.
+
+La scheda comunale non è stata creata: restano da completare i dati mancanti e il passaggio previsto da `segna-scheda.js --scrivi`. Il checkout non è disponibile nell'ambiente locale; non è stato eseguito alcun aggiornamento manuale dell'anagrafica.
 
 Nessuna richiesta email è stata inviata e non esiste prova di una richiesta pendente. Non usare «CHIUSO – IN ATTESA DI RISCONTRO». Non scrivere che i bonus comunali non esistono: sono state individuate misure comunali 2026, alcune già scadute e una misura ERP attiva.
