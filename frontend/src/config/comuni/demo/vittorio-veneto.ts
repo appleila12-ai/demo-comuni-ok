@@ -3,9 +3,7 @@ import { INPS_TERZA_FASE } from "../percorso";
 
 // Comune di Vittorio Veneto (TV) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (20 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Recapiti Servizi Sociali: avviso comunale sul trasporto sociale del 22/09/2026, che conferma sede, email e telefoni 0438 569311 / 0438 569318; non pubblica orari di sportello.
-// https://www.comune.vittorio-veneto.tv.it/notizie/trasportosociale.html
-// La pagina organizzativa del 10/11/2023 non viene usata per gli orari attuali.
+// Fonti ufficiali consultate il 18/11/2026: ufficio Servizi Sociali e Assistenziali, aggiornato 10/11/2023.
 // https://www.comune.vittorio-veneto.tv.it/home/amministrazione/uffici/Ufficio-26.html
 // Esenzione ticket per patologia ULSS 2, aggiornamento 28/03/2024.
 // https://www.aulss2.veneto.it/Richiedere-lesenzione-per-patologia
@@ -39,10 +37,10 @@ export const vittorioVeneto: ComuneConfig = {
   ente: "Servizi Sociali",
   responsabile: "Servizi Sociali e Assistenziali",
   indirizzo: "Via Giosuè Carducci 28, 31029 Vittorio Veneto (TV)",
-  telefono: "0438 569311 / 0438 569318",
+  telefono: "0438 569305",
   email: "sociale@comune.vittorio-veneto.tv.it",
   pec: "pec.comune.vittorioveneto.tv@pecveneto.it",
-  orari: "Contatta l'ufficio per conoscere gli orari aggiornati.",
+  orari: "Lun, Mar, Gio e Ven 9:00–12:45; Gio anche 15:00–17:30",
   sitoWeb: "https://www.comune.vittorio-veneto.tv.it/home/amministrazione/uffici/Ufficio-26.html",
 
   logo: null,
@@ -64,8 +62,8 @@ export const vittorioVeneto: ComuneConfig = {
     {
       icon: "people-outline",
       title: "Servizi Sociali del Comune",
-      subtitle: "Via Giosuè Carducci 28 · Tel. 0438 569311 / 0438 569318. Contatta l'ufficio per gli orari aggiornati.",
-      action: { type: "tel", value: "0438569311" },
+      subtitle: "Via Giosuè Carducci 28 · Tel. 0438 569305 · Lun, Mar, Gio, Ven 9:00–12:45; Gio 15:00–17:30",
+      action: { type: "tel", value: "0438569305" },
     },
     {
       icon: "people-outline",
@@ -80,10 +78,24 @@ export const vittorioVeneto: ComuneConfig = {
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Contributi--assegni-e-sussidi-economici/Carta-acquisti-dedicata-a-te.html" },
     },
     {
+      icon: "receipt-outline",
+      title: "Bonus rifiuti SAVNO 2026 (chiuso)",
+      subtitle: "Riduzione della tariffa rifiuti per utenze domestiche residenti con ISEE tra 9.796 e 15.000 euro. Le domande per il 2026 sono scadute il 15/11/2026. Per eventuali nuove edizioni chiedi ai Servizi Sociali.",
+      action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/notizie/savno26.html" },
+    },
+    {
       icon: "bus-outline",
       title: "Trasporto scolastico studenti con disabilità 2026",
       subtitle: "Il Comune ha pubblicato un bando per contributi economici al trasporto scolastico di studenti con disabilità. Domande entro il 30/11/2026. Consulta l’avviso e il modulo sulla pagina ufficiale per requisiti e modalità di richiesta.",
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html" },
+    },
+    // Contributo trasporto extraurbano Val Lapisina: istanza aggiornata 20/10/2026, verificata 30/11/2026.
+    // Domande concluse il 30/11/2026 alle ore 00:00; la pagina non indica importi individuali.
+    {
+      icon: "bus-outline",
+      title: "Trasporto extraurbano Val Lapisina 2026 (domande chiuse)",
+      subtitle: "Per studenti residenti nel quartiere Val Lapisina iscritti nell'a.s. 2025/2026 e/o 2026/2027 a scuole di Vittorio Veneto o località limitrofe (per queste ultime, solo la tratta fino a Vittorio Veneto) che utilizzano il trasporto extraurbano e hanno pagato l'abbonamento annuale. Il contributo copre la differenza tra tariffa urbana ed extraurbana. Occorre documentare le spese dal 01/01/2026 e conservare gli originali. ISEE non richiesto. Domanda online con SPID/CIE e allegato PDF; termine concluso il 30/11/2026 alle ore 00:00. Misura distinta dal contributo per studenti con disabilità. Per eventuali nuove edizioni: Servizi Scolastici, 0438 569310, scuola@comune.vittorio-veneto.tv.it.",
+      action: { type: "web", value: "https://servizi.comune.vittorio-veneto.tv.it/ServiziOnLine/Istanze/landingIstanza?Id=94" },
     },
     {
       icon: "water-outline",
@@ -94,13 +106,13 @@ export const vittorioVeneto: ComuneConfig = {
     {
       icon: "school-outline",
       title: "Contributo rette prima infanzia 2026",
-      subtitle: "Per famiglie residenti con figli di 3–36 mesi iscritti nel 2026 a servizi educativi per almeno 5 giorni a settimana e 4 ore al giorno. Rimborso della differenza tra spese documentate e retta comunale di riferimento per fascia ISEE e orario, fino a 11 mensilità. Compatibile con Bonus nido INPS, detratto dalla spesa; escluso il nido comunale. Domanda entro il 9/12/2026 con modulo scaricato dal sito, ricevute/fatture, documento e ISEE. L'avviso non specifica il canale di trasmissione; email e telefono dell'Ufficio Asilo Nido sono indicati solo per informazioni (0438 569310; asilonido@comune.vittorio-veneto.tv.it).",
+      subtitle: "Per famiglie residenti con figli di 3–36 mesi iscritti nel 2026 a servizi educativi per almeno 5 giorni a settimana e 4 ore al giorno. Rimborso della differenza tra spese documentate e retta comunale di riferimento per fascia ISEE e orario, fino a 11 mensilità. Compatibile con Bonus nido INPS, detratto dalla spesa; escluso il nido comunale. Domanda entro il 9/12/2026 via email con modulo, ricevute/fatture, documento e ISEE a asilonido@comune.vittorio-veneto.tv.it.",
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/info/Asilo-nido/contributo2026.html" },
     },
     {
       icon: "home-outline",
       title: "Mini alloggi comunali per anziani 2026",
-      subtitle: "Bando speciale per anziani autosufficienti con almeno 65 anni. Domande dal 9/11 al 10/12/2026. Presenta la domanda in Comune previo appuntamento con i Servizi Sociali (0438 569319) oppure inviala con raccomandata A/R, che deve arrivare al Protocollo entro la scadenza. Per informazioni: ufficiocasa@comune.vittorio-veneto.tv.it. Verifica nel bando tutti i requisiti.",
+      subtitle: "Bando speciale per anziani autosufficienti con almeno 65 anni. Domande dal 9/11 al 10/12/2026, solo su appuntamento con l'Ufficio Servizi Sociali: 0438 569319 (lun–ven 9:00–13:00, gio anche 15:00–17:00). Per informazioni: ufficiocasa@comune.vittorio-veneto.tv.it. Verifica nel bando tutti i requisiti.",
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html" },
     },
     {
