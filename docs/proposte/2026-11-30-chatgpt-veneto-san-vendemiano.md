@@ -10,14 +10,14 @@
 
 ## 1. Servizi Sociali — recapito aggiornato
 
-La pagina ufficiale dell'Ufficio Servizi Sociali, aggiornata il 23/11/2026, indica:
+La pagina ufficiale dell'Ufficio Servizi Sociali, ultima modifica 14/05/2026, indica:
 - sede: Via Alcide De Gasperi 55, 31020 San Vendemiano (TV);
-- telefono: 0438 1914280;
+- telefono: 0438 408960 (recapito riportato nella pagina dell'ufficio);
 - email: servizisociali@comune.sanvendemiano.tv.it;
 - ricevimento solo previo appuntamento, da richiedere per telefono o email;
 - competenze dichiarate: servizio sociale professionale, assistenza ad anziani e persone in difficoltà, nuclei familiari fragili, minori, invalidità, contributi, assistenza domiciliare, pasti caldi, telesoccorso e telecontrollo.
 
-La pagina precedente del 14/05/2026 riportava il numero 0438 408960. Per la proposta si usa il recapito della pagina più recente (23/11/2026); non si trasferisce il numero precedente.
+Il bando ERP 2026, pubblicato il 05/11/2026, riporta come riferimento telefonico del Servizio il numero 0438 1914280 e conferma l'email servizisociali@comune.sanvendemiano.tv.it. La pagina generale dell'ufficio, aggiornata il 14/05/2026, riporta invece 0438 408960. Per la procedura ERP si usa il recapito specifico del bando (0438 1914280); la discordanza va mantenuta nel registro e non risolta per analogia.
 
 Fonte: Comune di San Vendemiano, Ufficio Servizi Sociali:
 https://www.comune.sanvendemiano.tv.it/home/amministrazione/uffici/Ufficio-7.html
@@ -112,7 +112,7 @@ Lettura: 30/11/2026.
 - Famiglie fragili 2025, DGR 585/2025: avviso locale con termine per le domande 15/11/2025; non è il programma DGR 1266/2026.
   https://www.comune.sanvendemiano.tv.it/dam/jcr%3A86b2f0c0-4eff-4f67-aebc-25dae4ddf901/All.%20A%20Schema%20di%20avviso%20pubblico%20famiglie%20fragili%202025%20-%20Comune%20di%20San%20Vendemiano.pdf
 - Voucher prima infanzia programma 2025, DGR 1054/2025: domande dal 01/04 al 15/05/2026; termine trascorso.
-  https://www.comune.sanvendemiano.tv.it/notizie/Voucher-asili-nido-anno-2025.html
+  https://www.comune.conegliano.tv.it/myportal/C_C957/api/content/download?id=69ca4fcdf00987008b10c9e6
 
 ## 5. Ticket sanitario — riuso della verifica ULSS 2
 
