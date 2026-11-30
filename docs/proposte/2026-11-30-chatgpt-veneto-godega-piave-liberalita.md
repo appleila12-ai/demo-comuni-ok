@@ -87,3 +87,16 @@ Per i nuclei familiari residenti a Godega di Sant'Urbano con ISEE valido non sup
 - Non è stata inviata alcuna email e non è stata verificata una richiesta pregressa a Godega. Non usare «CHIUSO – IN ATTESA DI RISCONTRO».
 - Restano da verificare: elenco completo delle associazioni comunali, avviso operativo ATS VEN_07 per le misure regionali, ulteriori categorie ticket e avviso UI visibile richiesto dalla issue #270.
 - Nessun Comune completato da questo addendum; la ricerca non trasforma la scheda in completa.
+
+
+## Rettifica della fonte per il contatto dei Servizi Sociali — 30/11/2026
+
+La pagina comunale «Contributo per la frequenza dei centri estivi – Estate 2026» citata nella prima versione restituisce ora HTTP 410 quando aperta direttamente; non va mantenuta come unica prova del recapito.
+
+Il recapito dell'Ufficio Servizi Sociali è confermato anche dalla pagina istituzionale dell'ufficio, indicata come aggiornata il 24/03/2025, che pubblica telefono 0438 433008 ed email `assistenza.sociale@comunegodega.tv.it`:
+https://www.comune.godegadisanturbano.tv.it/it/unita_organizzative/ufficio-servizi-sociali
+
+Una seconda pagina comunale, «Bonus Rifiuti Urbani», aggiornata il 27/08/2026, conferma che la stessa email era ammessa per l'invio delle domande SAVNO 2026; tale indicazione vale per quella procedura, non per la liberalità Piave:
+https://www.comune.godegadisanturbano.tv.it/it/news/119668/bonus-rifiuti-urbani
+
+**Conclusione invariata:** l'email è un recapito istituzionale dell'Ufficio Servizi Sociali, ma non è stata trovata una fonte che ne confermi l'uso per presentare la domanda Piave Servizi. Il regolamento indica i Servizi Sociali comunali; per il canale locale specifico occorre chiedere all'ufficio. Nessuna email è stata inviata.
