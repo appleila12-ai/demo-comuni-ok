@@ -129,7 +129,7 @@ Fonti:
 - https://comune.godegadisanturbano.tv.it/it/unita_organizzative/ufficio-segreteria-protocollo-informazioni-al-pubblico
 - https://www.comune.godegadisanturbano.tv.it/it/vivere/748343
 
-La casella è documentata; non è stata inserita in `destinatari.ts` e non è stata creata una scheda comunale. Godega resta solo anagrafica.
+La casella ordinaria è stata aggiunta in `frontend/src/config/comuni/destinatari.ts` sul ramo PR #423 (tipo `ordinaria`), con fonte istituzionale e data. Non è ancora su `main` e non è stata creata una scheda comunale. Godega resta solo anagrafica.
 
 ## Controlli tecnici — aggiornamento 30/11/2026
 
@@ -139,3 +139,13 @@ La casella è documentata; non è stata inserita in `destinatari.ts` e non è st
 - Il browser non apre la preview né lo screenshot: l'avviso visibile #270 non è verificato a vista.
 - I tre comandi Node locali continuano a fallire con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js` perché il checkout non è montato nella directory `/`.
 - Godega resta solo anagrafica; nessun Comune completato. Nessuna email inviata, nessuna modifica a file applicativi o protetti, nessun merge o deploy manuale.
+
+
+## Aggiornamento dati — destinatario «Scrivi al tuo Comune» (30/11/2026)
+
+Aggiunta in modo chirurgico la voce `godega-di-sant-urbano` in `frontend/src/config/comuni/destinatari.ts` sul ramo PR #423:
+- email ordinaria: `segreteria@comunegodega.tv.it`;
+- fonte: Ufficio Segreteria–Protocollo–Informazioni al pubblico, pagina aggiornata 29/01/2026 e letta 30/11/2026;
+- PEC generale `comunegodega@pec.it` mantenuta distinta e non usata come recapito ordinario.
+
+Modifica effettuata con Git Data API su una sola voce, senza riscrivere il file e senza toccare `bonus.ts`. Il file non è modificato da altre PR aperte. La scheda Comune resta non creata: mancano elenco associazioni completo, verifica operativa ATS VEN_07, ulteriore verifica ticket e prova UI #270; il passaggio `segna-scheda.js --scrivi` non è stato eseguito. Nessuna email inviata.
