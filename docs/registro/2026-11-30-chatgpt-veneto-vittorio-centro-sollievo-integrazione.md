@@ -34,3 +34,14 @@ Nessuna.
 ## Mail da inviare (bozze)
 
 Nessuna preparata o inviata in questo intervento.
+
+---
+
+## Aggiornamento controlli — 30/11/2026, ore 07:03
+
+- Commit applicativo: `a9c945aa819baff066637225a70bde3e1f4c4690`.
+- GitHub Actions run **#606**: `controlli` concluso con **success**. Il log conferma l'esecuzione di `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`, senza errori.
+- Netlify Deploy Preview sul commit applicativo: **success**; alias `https://deploy-preview-423--tutelappcomuni.netlify.app`.
+- Tentativo di apertura di `/vittorio-veneto` tramite browser: errore «URL non accessibile via questo strumento». La build è riuscita, ma la verifica visiva dell'avviso UI richiesto dalla issue #270 resta **non eseguita**.
+- Il controllo completo senza opzioni non risulta eseguito da CI; il job usa `--max 25` e i due controlli di confronto/classificazione.
+- PR #423 resta **draft**. Nessun merge, pubblicazione o invio email.
