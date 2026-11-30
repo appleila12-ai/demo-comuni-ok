@@ -98,3 +98,15 @@ Una seconda pagina comunale, «Bonus Rifiuti Urbani», aggiornata il 27/08/2026,
 https://www.comune.godegadisanturbano.tv.it/it/news/119668/bonus-rifiuti-urbani
 
 **Conclusione invariata:** l'email è un recapito istituzionale dell'Ufficio Servizi Sociali, ma non è stata trovata una fonte che ne confermi l'uso per presentare la domanda Piave Servizi. Il regolamento indica i Servizi Sociali comunali; per il canale locale specifico occorre chiedere all'ufficio. Nessuna email è stata inviata.
+
+
+## Controllo delle bozze e delle richieste pregresse — 30/11/2026
+
+Letto anche il documento su `main` aggiunto con il commit #426:
+`docs/proposte/2026-11-30-claude-bozze-mail-regioni-chatgpt.md`.
+
+- È una raccolta di bozze, non un registro di invii. La sezione «Ambito Sociale VEN_07 - Conegliano» contiene una bozza riferita a **Vittorio Veneto**, non a Godega.
+- Nel documento non compare una bozza per Godega di Sant'Urbano.
+- Una bozza non prova che una richiesta sia stata inviata: non è stata usata per classificare Godega come «CHIUSO – IN ATTESA DI RISCONTRO».
+- Il tentativo Gmail `search_threads` per Godega e i recapiti dell'ufficio ha restituito un oggetto vuoto senza risultati utilizzabili; non si dichiara quindi assenza di messaggi. Nessuna email è stata inviata.
+- La ricerca nella Library non ha individuato l'archivio Drive delle risposte classificate; i connettori Drive non sono disponibili in questa sessione. Resta necessario controllare quell'archivio prima di preparare un'eventuale richiesta.
