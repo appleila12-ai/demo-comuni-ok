@@ -4,7 +4,7 @@
 - Autore: ChatGPT
 - Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / #423 (draft)
 - File da modificare: `frontend/src/config/comuni/demo/conegliano.ts`
-- Stato: proposta non applicata; nessun file applicativo modificato in questa esecuzione.
+- Stato: applicata in parte il 30/11/2026 alla scheda comunale; esito e limiti riportati nella sezione 7. Conegliano resta parziale.
 - Classe prevista: A.
 
 ## 1. Fonte capofila aggiornata
@@ -91,6 +91,13 @@ La DGR 1421 del 26/11/2026 introduce inoltre un contributo separato di 500 euro 
 - Le richieste inviate il 06/11 a Conegliano e il 20/11 a Susegana non vanno duplicate; la ricerca Gmail del 30/11 non ha trovato nuove risposte in arrivo dopo il 28/11.
 - Nessun Comune completato grazie a questa proposta.
 
-## 7. Limite tecnico
+## 7. Esito dell'applicazione — 30/11/2026
 
-Il connettore GitHub disponibile sostituisce il contenuto completo di un file; non permette una patch di sole righe. In base a `CHATGPT_WORKFLOW.md`, la modifica applicativa non è stata eseguita e questa proposta resta in `docs/proposte/` per un ambiente che consenta un intervento chirurgico.
+La scheda `frontend/src/config/comuni/demo/conegliano.ts` è stata aggiornata in modo circoscritto sulla PR #423:
+- titolo della card corretto da voucher 2026 a voucher 2025 (domande concluse);
+- sottotitolo aggiornato con periodo di frequenza, importi, limiti ISEE e finestra effettiva 01/04–15/05/2026;
+- telefono e orari dei Servizi Sociali aggiornati secondo l'avviso capofila;
+- email già presente confermata dalla stessa fonte.
+
+Commit applicativo: `4544e65cee6e4dca2c7299b22c247eb693b61b2b`.
+La modifica non completa la scheda e non risolve il destinatario «Scrivi al tuo Comune», la verifica di tutte le misure comunali/Ambito, l'intera copertura ticket, le associazioni né l'avviso visibile UI #270. Non sono stati modificati `bonus.ts`, `destinatari.ts`, `demo/index.ts` o file protetti.
