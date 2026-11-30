@@ -45,3 +45,21 @@ Nessuna preparata o inviata in questo intervento.
 - Tentativo di apertura di `/vittorio-veneto` tramite browser: errore «URL non accessibile via questo strumento». La build è riuscita, ma la verifica visiva dell'avviso UI richiesto dalla issue #270 resta **non eseguita**.
 - Il controllo completo senza opzioni non risulta eseguito da CI; il job usa `--max 25` e i due controlli di confronto/classificazione.
 - PR #423 resta **draft**. Nessun merge, pubblicazione o invio email.
+
+---
+
+## Nota ambiente locale — 30/11/2026
+
+Tentati realmente i tre comandi Node richiesti:
+- `node frontend/scripts/controlla-dati.js --confronta origin/main`
+- `node frontend/scripts/controlla-dati.js --classifica origin/main`
+- `node frontend/scripts/controlla-dati.js`
+
+Node è presente (`v22.16.0`), ma tutti e tre terminano con codice 1 e lo stesso errore:
+
+```
+Error: Cannot find module '/frontend/scripts/controlla-dati.js'
+code: MODULE_NOT_FOUND
+```
+
+La directory corrente è `/` e il checkout del repository non è montato. I controlli non sono stati aggirati; fanno fede i controlli GitHub Actions riusciti registrati sopra.
