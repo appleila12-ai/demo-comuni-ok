@@ -60,7 +60,7 @@ Consultate il 30/11/2026.
 
 ### 4. ATS VEN_07 e misure regionali
 
-Godega è compreso nell'elenco regionale dei 28 Comuni dell'ATS VEN_07. DGR 1266/2026 assegna all'Ambito 174.316,93 euro complessivi, non un importo individuale; non è stato acquisito un avviso operativo locale 2026 per Godega. DGR 1130/2025 prevede per il 2026 R.I.A., So.A. e interventi di contrasto alla povertà minorile tramite Servizi Sociali e progetti personalizzati. La sperimentazione separata di 500 euro della DGR 1421/2026 non include VEN_07.
+Godega è compreso nell'elenco regionale dei 28 Comuni dell'ATS VEN_07. DGR 1266/2026 assegna all'Ambito 174.316,93 euro complessivi per la linea famiglie fragili, non un importo individuale; non è stato acquisito un avviso operativo locale 2026 per Godega. DGR 1130/2025 prosegue per il 2026 R.I.A., So.A. e interventi di contrasto alla povertà minorile, ma richiama 21 ATS; DGR 1266/2026 e il nuovo elenco regionale utilizzano 24 ATS. Il download dell'Allegato B della DGR 1130/2025 è andato in timeout: non è stata verificata la continuità tra il vecchio perimetro e l'attuale VEN_07. Non attribuire a Godega una quota o l'applicabilità locale di R.I.A./So.A./povertà minorile senza tale verifica. La sperimentazione separata di 500 euro della DGR 1421/2026 individua gli ATS VEN_09, VEN_26, VEN_06, VEN_12 e VEN_08, non VEN_07.
 
 Fonti:
 - https://burv-be.regione.veneto.it/api/PublicAtti/594404/DownloadAttachmentAtto/ALLEGATO%20A.PDF
