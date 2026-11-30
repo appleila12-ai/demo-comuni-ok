@@ -85,3 +85,16 @@ nessuna
 - Ricerca Library per archivio classificato delle richieste/risposte: trovato il CSV dei recapiti, non l'archivio delle corrispondenze. I connettori Drive non sono esposti in questa sessione.
 - Tentativo Gmail `search_threads` per Godega e per i recapiti pubblicati: il connettore ha restituito oggetti vuoti senza campi `threads`; non è quindi possibile trarre una conclusione sull'eventuale corrispondenza pregressa. Nessuna email inviata in questa esecuzione.
 - Nessuna modifica applicativa, nessun merge, nessuna pubblicazione o deploy manuale.
+
+
+## Rettifica della fonte per il contatto dei Servizi Sociali — 30/11/2026
+
+La pagina comunale «Contributo per la frequenza dei centri estivi – Estate 2026» citata nella prima versione restituisce ora HTTP 410 quando aperta direttamente; non va mantenuta come unica prova del recapito.
+
+Il recapito dell'Ufficio Servizi Sociali è confermato anche dalla pagina istituzionale dell'ufficio, indicata come aggiornata il 24/03/2025, che pubblica telefono 0438 433008 ed email `assistenza.sociale@comunegodega.tv.it`:
+https://www.comune.godegadisanturbano.tv.it/it/unita_organizzative/ufficio-servizi-sociali
+
+Una seconda pagina comunale, «Bonus Rifiuti Urbani», aggiornata il 27/08/2026, conferma che la stessa email era ammessa per l'invio delle domande SAVNO 2026; tale indicazione vale per quella procedura, non per la liberalità Piave:
+https://www.comune.godegadisanturbano.tv.it/it/news/119668/bonus-rifiuti-urbani
+
+**Conclusione invariata:** l'email è un recapito istituzionale dell'Ufficio Servizi Sociali, ma non è stata trovata una fonte che ne confermi l'uso per presentare la domanda Piave Servizi. Il regolamento indica i Servizi Sociali comunali; per il canale locale specifico occorre chiedere all'ufficio. Nessuna email è stata inviata.
