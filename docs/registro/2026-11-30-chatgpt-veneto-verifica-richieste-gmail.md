@@ -50,3 +50,15 @@ Non è stata inviata alcuna email e non è stata modificata alcuna classificazio
 4. Verificare a vista l'avviso accessibile della issue #270 nell'anteprima Netlify quando le pagine saranno accessibili.
 
 Nessuna email inviata; nessun merge, pubblicazione o deploy manuale.
+
+
+## Controlli tecnici — 30/11/2026, ore 16:57 CET
+
+- Commit di questo registro: `45fec73c037267915ee43da4283bb2fabf9bef83`.
+- Confronto `main...branch`: **99 commit ahead / 0 behind**; PR #423 open/draft, **43 file** modificati.
+- GitHub Actions run [#46457104688](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46457104688), job `controlli`: **success**. Il log conferma Node 22 e l'esecuzione di `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`. Il workflow non esegue il comando senza opzioni.
+- I tre tentativi locali (confronta, classifica e senza opzioni) sono stati eseguiti con Node v22.16.0 dalla directory `/` e tutti hanno restituito `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`: il checkout non è montato nell'ambiente.
+- Netlify ha annullato il deploy documentale del commit `45fec73` (deploy `6b0d9deb247cc2f3a84670b7`) con «Canceled build due to no content change». Non è una build applicativa fallita.
+- Ultima anteprima applicativa pronta: deploy [`6b0d97321d6429fe9902f515`](https://app.netlify.com/sites/769d1855-67d1-4812-935e-f7a53992b0cb/deploys/6b0d97321d6429fe9902f515), stato **ready**, sul commit applicativo `af04aa0ad9f800b6b901fb84e4e023e10ada17b8`; alias https://deploy-preview-423--tutelappcomuni.netlify.app.
+- Tentativi di apertura via browser della pagina `/vittorio-veneto` e dell'URL diretto di deploy: «URL non accessibile via questo strumento». Anche il link screenshot restituisce URL non accessibile. L'anteprima è pronta, ma non verificata visivamente; l'avviso UI richiesto dalla issue #270 resta non verificato.
+- Nessuna email inviata, nessun merge, pubblicazione o deploy manuale.
