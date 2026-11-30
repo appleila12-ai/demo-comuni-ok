@@ -128,7 +128,7 @@ export const COSA_CAMBIA_GIA = [
 ];
 
 export const AUSILI_LEA_2026 = [
-  "Il decreto del 3 agosto 2026 aggiorna l'elenco degli ausili forniti dal Servizio sanitario: ne inserisce di nuovi (elenco 1 e elenco 2B), cambia nomi, descrizioni e codici di altri ed elimina alcune voci",
+  "I decreti del 2026 aggiornano il nomenclatore degli ausili del Servizio sanitario. Aggiungono voci negli elenchi 1 e 2B e modificano o eliminano alcune voci esistenti",
   "Cambia la definizione di ausilio «su misura» (riferimento al regolamento europeo sui dispositivi medici) e cambiano le modalità con cui l'ASL fornisce gli ausili",
   "Gli ausili monouso (ad esempio per incontinenza e stomie) hanno correzioni a nomi e descrizioni",
   "Per il tuo ausilio, chiedi allo specialista prescrittore di verificare insieme a te l’indicazione clinica e il codice del nomenclatore aggiornato",

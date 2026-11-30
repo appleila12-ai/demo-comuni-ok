@@ -157,7 +157,7 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
                 <Pressable
                   accessibilityRole="button"
                   onPress={preparaDomandaSuccessiva}
-                  style={styles.chip}
+                  style={[styles.chip, styles.domandaSuccessiva]}
                 >
                   <Text style={styles.chipText}>Fai un’altra domanda su questa esenzione</Text>
                 </Pressable>
@@ -267,6 +267,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 7,
   },
+  domandaSuccessiva: { maxWidth: "100%", flexShrink: 1 },
   chipText: { fontSize: 13, color: colors.onSurface, fontWeight: "600" },
   risultati: { marginTop: spacing.md, gap: spacing.sm },
   risposta: { borderRadius: radius.md, padding: spacing.md },
