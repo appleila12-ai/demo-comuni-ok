@@ -104,11 +104,24 @@ La scadenza della procedura comunale è trascorsa il 15/11/2026. La pagina non s
 https://www.comune.codogne.tv.it/novita/agevolazioni-economiche-per-il-servizio-di-gestione-dei-rifiuti-anno-2026/
 Fonte: Comune di Codognè, 28/08/2026; consultata il 30/11/2026.
 
-### 3.3 Carta Dedicata a Te 2026
+### 3.4 Altre misure comunali per famiglie — istruzione
 
-Il Comune ha pubblicato il 05/11/2026 l'avviso relativo all'elenco dei beneficiari della Carta Dedicata a Te 2026, misura nazionale per l'acquisto di beni alimentari di prima necessità, con importo indicato nella pagina comunale pari a 500 euro. È una misura nazionale, non un bonus istituito dal Comune; non copiare nell'archivio TutelApp nominativi o codici presenti nell'elenco dei beneficiari.
-https://www.comune.codogne.tv.it/novita/carta-dedicata-a-te-elenco-dei-beneficiari-2026/
-Consultata il 30/11/2026.
+**Borse di studio comunali per merito 2025/2026.** Il Comune ha pubblicato il 05/10/2026 un bando per residenti che hanno concluso la scuola secondaria di primo grado con voto 10 e si sono iscritti al primo anno della secondaria di secondo grado, oppure che hanno concluso la secondaria di secondo grado con almeno 90/100 e si sono iscritti al primo anno universitario. Importi pubblicati: 125 euro per il primo caso e 250 euro per il secondo. La pagina dettagliata riporta scadenza 31/10/2026; la homepage comunale indicizzata riporta invece 09/11/2026. Entrambe le date sono trascorse al 30/11/2026; la discordanza va conservata nel registro, non presentare il bando come aperto.
+https://www.comune.codogne.tv.it/novita/borse-di-studio-comunali-per-merito-anno-scolastico-2025-2026/
+Fonte: Comune di Codognè, 05/10/2026; consultata il 30/11/2026.
+
+**Contributo «Obiettivo istruzione» 2026/2027.** L'indice delle notizie del Comune (12/10/2026) elenca un contributo per tutte le famiglie residenti con studenti iscritti alla classe prima della scuola secondaria di primo grado di Codognè. La pagina di dettaglio non è stata recuperata e non sono noti importo, requisiti ulteriori, modalità e scadenza. È una misura da approfondire; non inserirla in app finché non è disponibile la fonte completa.
+https://www.comune.codogne.tv.it/novita/
+Fonte: indice ufficiale delle notizie, consultato il 30/11/2026.
+
+### 3.3 Carta Dedicata a Te 2026–2027
+
+Il Comune ha pubblicato il 05/11/2026 l'avviso relativo all'elenco dei beneficiari della Carta Dedicata a Te 2026. È una misura nazionale, non un bonus istituito dal Comune. L'INPS indica un contributo di **500 euro per ciascuna annualità** 2026 e 2027 (1.000 euro complessivi nel biennio), con prima ricarica dal 04/11/2026 e seconda tranche da aprile 2027; una sola lista dei beneficiari vale per entrambe le annualità. L'ISEE ordinario non deve superare 15.000 euro; i beneficiari sono individuati dall'INPS senza domanda e sono previste esclusioni per chi riceve altre misure di sostegno indicate dall'Istituto. Per conservare la quota 2026, il primo acquisto va effettuato entro il 16/12/2026.
+
+Fonti:
+- Comune di Codognè, elenco beneficiari pubblicato il 05/11/2026: https://www.comune.codogne.tv.it/novita/carta-dedicata-a-te-elenco-dei-beneficiari-2026/
+- INPS, «Carta “Dedicata a te”: modalità operative per il 2026-2027», pubblicazione 24/09/2026: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.09.carta-dedicata-a-te-modalit-operative-per-il-2026-2027.html
+Consultate il 30/11/2026. Non copiare nell'archivio TutelApp nominativi o codici presenti nell'elenco dei beneficiari.
 
 ## 4. Misure regionali e ATS VEN_07
 
