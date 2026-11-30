@@ -54,3 +54,15 @@ Servizio gratuito per persone anziane con diagnosi di decadimento cognitivo liev
 Vittorio Veneto resta **parziale**: questo servizio aggiunge una risorsa documentata per anziani e caregiver, ma non completa i cinque requisiti della issue #270.
 
 Prima di riportare orari o modalità di accesso come correnti serve una pubblicazione aggiornata del Comune o una conferma dell'operatore. Nessun dato dubbio è proposto per l'app.
+
+---
+
+## Aggiornamento operativo 30/11/2026 — integrazione applicativa
+
+Il punto di supporto «Centro di Sollievo “Le Farfalle”» è stato inserito chirurgicamente in `frontend/src/config/comuni/demo/vittorio-veneto.ts` sulla PR #423. Il testo conserva il carattere gratuito del servizio, il destinatario, le attività documentate e il contatto pubblico; non espone il giovedì 9:00–12:00 come orario attuale, perché la pagina successiva del 21/09/2026 conferma la riapertura ma non aggiorna gli orari.
+
+Fonti riaperte e verificate il 30/11/2026:
+- https://www.comune.vittorio-veneto.tv.it/notizie/cs58_Riparte-il-Centro-di-Sollievo--Le-Farfalle-.html
+- https://www.comune.vittorio-veneto.tv.it/notizie/papaveri.html
+
+Vittorio Veneto resta **parziale**: l'integrazione non completa i cinque requisiti della issue #270. Nessuna email inviata.

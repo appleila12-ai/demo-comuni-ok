@@ -21,6 +21,9 @@ import { INPS_TERZA_FASE } from "../percorso";
 // Trasporto scolastico studenti con disabilità: pagina comunale aggiornata 20/10/2026, verificata 20/11/2026.
 // https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html
 // Scheda parziale: altri bonus regionali, comunali/Ambito e destinatario Scrivi al Comune da verificare; avviso UI da controllare.
+// Centro di Sollievo “Le Farfalle”: riapertura confermata dal Comune il 10/04/2026 e il 21/09/2026; verificato 30/11/2026.
+ // https://www.comune.vittorio-veneto.tv.it/notizie/cs58_Riparte-il-Centro-di-Sollievo--Le-Farfalle-.html
+ // https://www.comune.vittorio-veneto.tv.it/notizie/papaveri.html
 export const vittorioVeneto: ComuneConfig = {
   slug: "vittorio-veneto",
   tipo: "comune",
@@ -61,6 +64,12 @@ export const vittorioVeneto: ComuneConfig = {
       title: "Servizi Sociali del Comune",
       subtitle: "Via Giosuè Carducci 28 · Tel. 0438 569305 · Lun, Mar, Gio, Ven 9:00–12:45; Gio 15:00–17:30",
       action: { type: "tel", value: "0438569305" },
+    },
+    {
+      icon: "people-outline",
+      title: "Centro di Sollievo “Le Farfalle”",
+      subtitle: "Servizio gratuito per famiglie del territorio con una persona anziana con diagnosi di decadimento cognitivo lieve o lieve/moderato, senza necessità di assistenza sanitaria. Offre accoglienza, stimolazione cognitiva e socializzazione; su richiesta, un punto di ascolto psicologico per i familiari. Sede a Serravalle, presso il Patronato Borsoi. Per informazioni su giorni e accesso: Medi@età, 393 935 2595. Gli orari attuali non sono confermati.",
+      action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/notizie/cs58_Riparte-il-Centro-di-Sollievo--Le-Farfalle-.html" },
     },
     {
       icon: "card-outline",

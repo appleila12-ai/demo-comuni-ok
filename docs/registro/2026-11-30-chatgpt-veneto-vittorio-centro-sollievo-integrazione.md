@@ -1,0 +1,36 @@
+# Vittorio Veneto — integrazione del Centro di Sollievo “Le Farfalle”
+
+- Data: 30/11/2026
+- Autore: ChatGPT
+- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / #423
+- Classe (da `--classifica origin/main`): A prevista (scheda comunale); esito automatico da leggere sui controlli della PR
+
+## Cosa è cambiato
+
+| Archivio | Voce (id / slug / nome) | Azione | Fonte (URL) | Data controllo | Stato verifica |
+|---|---|---|---|---|---|
+| Scheda Comune | vittorio-veneto | Aggiunto un punto di supporto per il Centro di Sollievo “Le Farfalle”, servizio gratuito per persone anziane con decadimento cognitivo e famiglie/caregiver | https://www.comune.vittorio-veneto.tv.it/notizie/cs58_Riparte-il-Centro-di-Sollievo--Le-Farfalle-.html | 30/11/2026 | verificato |
+| Scheda Comune | vittorio-veneto | Confermata la riapertura e il ruolo del Centro; non riportati come correnti gli orari iniziali del giovedì, perché la pagina successiva non li aggiorna | https://www.comune.vittorio-veneto.tv.it/notizie/papaveri.html | 30/11/2026 | verificato con limite esplicito |
+
+## Rimozioni
+
+Nessuna.
+
+## Controlli
+
+- Patch preparata sul blob della versione corrente del ramo e applicata con commit basato sull'head verificato; nessuna riscrittura manuale da versione precedente.
+- `node frontend/scripts/controlla-dati.js --confronta origin/main`: da verificare nel workflow GitHub della PR.
+- `node frontend/scripts/controlla-dati.js --classifica origin/main`: da verificare nel workflow GitHub della PR.
+- `node frontend/scripts/controlla-dati.js`: non eseguito localmente in questa sessione; il checkout non è disponibile nell'ambiente. Non aggirati i controlli.
+- Anteprima Netlify e avviso UI #270: da verificare dopo la nuova build; la verifica visiva precedente non era accessibile al browser.
+
+## Cosa manca
+
+1. Confermare con una pagina aggiornata del Comune o con il gestore i giorni, gli orari e le modalità attuali di accesso; non è stata inviata alcuna email.
+2. Verificare visivamente nella nuova anteprima l'avviso accessibile richiesto dalla issue #270.
+3. Completare gli altri requisiti comunali ancora mancanti: bonus comunali/Ambito, esenzione ticket con riferimento territoriale puntuale e destinatario «Scrivi al tuo Comune».
+4. Vittorio Veneto resta **scheda parziale**; il punto aggiunto non è un bonus economico e non rende completa la scheda.
+
+## Mail da inviare (bozze)
+
+Nessuna preparata o inviata in questo intervento.
