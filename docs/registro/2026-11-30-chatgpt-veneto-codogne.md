@@ -42,7 +42,7 @@ Nessuna.
 ## Cosa manca
 
 1. **ATS VEN_07 / Codognè:** reperire l'avviso operativo 2026 collegato alla DGR 1266/2026 (criteri, destinatari, apertura, scadenze, modulistica) sul sito dell'Ambito o dei Comuni capofila.
-2. **Agevolazione idrica 2026:** acquisire il PDF principale della domanda (web: «Cache miss»; download: fallito) e chiarire con fonte ufficiale se sia ammesso un canale diverso dalla consegna personale. Il PDF di delega disciplina soltanto la consegna tramite incaricato; l'avviso del 18/11 annuncia la chiusura di tutti gli uffici il 30/11. Non affermare proroghe o canali remoti senza conferma.
+2. **Agevolazione idrica 2026:** acquisire il PDF principale della domanda (web: «Cache miss»; download: fallito) e chiarire con fonte ufficiale se sia ammesso un canale diverso dalla consegna personale. La pagina generale del Protocollo comunale (aggiornata 14/10/2026) descrive la ricezione di corrispondenza via email/PEC/fax, ma non conferma che questa specifica domanda sia ammessa con tali canali. Il PDF di delega disciplina soltanto la consegna tramite incaricato; l'avviso del 18/11 annuncia la chiusura di tutti gli uffici il 30/11. Non affermare proroghe o canali remoti senza conferma.
 3. **Tariffe:** acquisire il regolamento tariffario vigente per trasporto sociale, assistenza domiciliare e pasti a domicilio.
 4. **Trasporto sociale:** riacquisire il testo completo della pagina comunale (timeout) e il regolamento per persone fragili.
 5. **Telesoccorso/telecontrollo:** riacquisire la pagina di dettaglio (timeout) e verificare requisiti, costi e recapiti.
