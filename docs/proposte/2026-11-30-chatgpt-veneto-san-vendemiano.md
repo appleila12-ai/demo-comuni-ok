@@ -62,7 +62,7 @@ Il bando comunale per l'assegnazione degli alloggi ERP 2026:
 - prevede ulteriori 5 punti per persona singola/nucleo con progetto personalizzato dei Servizi Sociali in cui la soluzione abitativa sia essenziale, oppure 7 punti per nucleo con minori nelle medesime condizioni;
 - richiede la documentazione delle condizioni di disabilità e delle barriere, che non può essere sostituita da autocertificazione nei casi indicati dal bando.
 
-La domanda si presenta tramite il portale regionale ERP. I soli residenti a San Vendemiano possono chiedere assistenza ATER per compilazione e caricamento, su appuntamento al 349 9814718; il bando indica inoltre il Servizio comunale al numero 0438 1914280. Non è un contributo in denaro: è un bando per l'assegnazione di alloggi e punteggi di graduatoria.
+La domanda si presenta tramite il portale regionale ERP e richiede una marca da bollo da 16 euro. I soli residenti a San Vendemiano possono chiedere assistenza ATER per compilazione e caricamento, su appuntamento al 349 9814718; il bando indica inoltre il Servizio comunale al numero 0438 1914280. Non è un contributo in denaro: è un bando per l'assegnazione di alloggi e punteggi di graduatoria.
 
 Fonte:
 https://www.comune.sanvendemiano.tv.it/dam/jcr%3A9b3e5a75-5cf1-4343-95cf-59055ab96f34/Bando%20ERP%202026%20Comune%20di%20San%20Vendemiano.pdf
@@ -150,7 +150,7 @@ Non aggiungere associazioni per analogia o sulla base di sole menzioni in eventi
 
 San Vendemiano è **solo anagrafica**, non scheda parziale:
 - ISTAT 026076, slug `san-vendemiano`, `ha_scheda=0`;
-- nessun file `san-vendemiano.ts` su `main) o sul ramo PR #423;
+- nessun file `san-vendemiano.ts` su `main` o sul ramo PR #423;
 - nessuna importazione in `frontend/src/config/comuni/demo/index.ts`;
 - nessuna voce in `frontend/src/config/comuni/destinatari.ts`.
 
