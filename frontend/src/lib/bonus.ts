@@ -1309,12 +1309,12 @@ export const BONUS: Bonus[] = [
     quando:
       "Le nuove domande si accolgono fino a esaurimento delle risorse e comunque non oltre il 31/12/2027. Hanno la precedenza i progetti già in corso al 30/06/2026. Il documento consultato non indica una data di apertura né di scadenza.",
     comeSiChiede:
-      "La domanda si presenta al Comune di residenza. Dettagli e moduli sono nell'Avviso d'Ambito pubblicato dall'Ufficio di Piano (tel. 039 2372074, ufficiodipiano@ambitodimonza.it).",
+      "La domanda si presenta al Comune di residenza. Avviso e moduli (domanda e autodichiarazione caregiver) sono sulla pagina dell'Ambito. Informazioni: Servizio Sociale del Comune di residenza oppure Ufficio di Piano, tel. 039 2372074 / 039 2372020, ufficiodipiano@ambitodimonza.it.",
     fonte: {
-      label: "Ambito di Monza · Piano Operativo FNA 2026-2027 (pubblicato dal Comune di Brugherio)",
-      url: "https://brugherio-api.municipiumapp.it/s3/947/allegati/doc-pubbl/sociali/determina-1597.pdf",
+      label: "Ambito di Monza · Accesso al Fondo Non Autosufficienza ex Misura B2 (Avviso pubblicato il 01/09/2026)",
+      url: "https://www.ambitodimonza.it/servizi/notizie/notizie_fase02.aspx?ID=10766",
     },
-    verificatoIl: "25/11/2026",
+    verificatoIl: "30/11/2026",
     nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. Mancano in app le soglie ISEE e gli importi: li trovi nell'Avviso d'Ambito. Le date di apertura e chiusura dell'Avviso non sono ancora confermate dall'Ufficio di Piano: chiedile all'ufficio (tel. 039 2372074) prima di preparare la domanda.",
   },
   {
