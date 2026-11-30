@@ -36,7 +36,7 @@ L'Area Servizi alla Persona del Comune elenca tra le proprie competenze Segretar
 ## Applicazione delle regole condivise
 
 - **Issue #262:** nessuna richiesta informativa sui dati comunali risulta inviata. Non usare «CHIUSO – IN ATTESA DI RISCONTRO». Non duplicare la comunicazione già presente nel thread.
-- **Issue #270:** Monselice è solo anagrafica; non è una scheda completa né parziale nell'app. Il flag `ha_scheda=0) non dice nulla sull'esistenza dei servizi o dei diritti.
+- **Issue #270:** Monselice è solo anagrafica; non è una scheda completa né parziale nell'app. Il flag `ha_scheda=0`) non dice nulla sull'esistenza dei servizi o dei diritti.
 - **Issue #267:** riscontro e prossimo passo sono registrati qui per evitare che un'altra sessione ripeta la stessa comunicazione.
 - Nessuna email inviata da ChatGPT; nessun dato applicativo modificato; nessun merge o deploy.
 
