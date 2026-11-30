@@ -169,3 +169,13 @@ Stato effettivo:
 - nessuna modifica a `bonus.ts`, `destinatari.ts`, workflow o UI;
 - nessuna email inviata, nessun merge o deploy;
 - Vittorio Veneto resta **parziale**; la verifica visiva dell'avviso #270 resta da eseguire su una preview accessibile.
+
+
+## Controlli aggiornati — 30/11/2026, ore 12:10
+
+- Head PR #423: `fb8d78ea551f7bbe32b5c87f8cb4acd3d3e89164`; confronto `main...branch`: 79 commit ahead, 0 behind, 37 file modificati.
+- GitHub Actions run #46406620796, job `controlli`: **success** alle 11:09:26 UTC.
+- Netlify deploy preview #`6b0d59578ce7220015ec5248`: **ready** alle 11:10:23 UTC. URL: https://deploy-preview-423--tutelappcomuni.netlify.app.
+- Verifica visiva: apertura browser di `/vittorio-veneto` e `/conegliano` restituisce «URL non accessibile via questo strumento». La preview è pronta ma non verificata a vista; avviso accessibile della issue #270 non verificato.
+- Node locale: tutti e tre i comandi `--confronta origin/main`, `--classifica origin/main` e senza opzioni falliscono con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js` (Node v22.16.0, container in `/`). Il tentativo `git clone` è fallito con `Could not resolve host: github.com`.
+- Nessuna email inviata; nessun merge o deploy manuale. La preview è un deploy automatico di anteprima, non una pubblicazione in produzione.
