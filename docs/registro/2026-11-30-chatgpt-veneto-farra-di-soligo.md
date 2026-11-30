@@ -60,3 +60,13 @@ Nessuna.
 ## Prossimo passo
 
 Completare la ricerca sugli atti dell'Albo e sull'avviso operativo ATS VEN_07, quindi verificare i Comuni successivi dell'Ambito in ordine di popolazione senza duplicare le fonti regionali già acquisite.
+
+
+## Esito successivo — 30/11/2026, ore 10:48–10:55
+
+- Commit più recente della PR: c8e771ae6da479f89d256af346be6bcbd89cc374.
+- GitHub Actions run #623: **success**. Job «controlli» completato; i passaggi «Rapporto completo (errori, copertura, coda di lavoro)» e «Confronto con il ramo di destinazione (solo PR)» sono success. In questo run non compare un passaggio separato di classificazione.
+- Netlify Deploy Preview sul commit c8e771ae: deploy 6b0d4a486bf28b337353c60f, stato error, messaggio «Canceled build due to no content change». Non è una preview valida del commit documentale.
+- Esiste una preview precedente pronta per la stessa PR: deploy 6b0d12b89486b9c9e49f459d, stato ready, basata sul commit applicativo a9c945aa819baff066637225a70bde3e1f4c4690. I tentativi di apertura delle pagine /vittorio-veneto e /conegliano restituiscono «URL non accessibile via questo strumento»: l'avviso visibile #270 non è stato verificato a vista.
+- PR #423 resta draft, mergeable, 71 commit ahead / 0 behind, 36 file modificati (34 documenti e 2 schede comunali). La base è main cf984306f1ba596cf744f149236ae9f8787a7dfa.
+- Nessuna modifica applicativa, nessun invio email, nessuna richiesta inviata, nessun merge o deploy manuale.
