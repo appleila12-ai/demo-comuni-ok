@@ -1,8 +1,6 @@
 // Aggiornamento LEA 2026: solo ciò che è scritto nei testi ufficiali letti il 30/11/2026.
 // Fonti primarie: Gazzetta Ufficiale n. 227 del 30/09/2026 (DPCM 7 agosto 2026, DM 3 agosto 2026) e
 // allegati consolidati pubblicati dal Ministero della Salute (Allegato 7 malattie rare, Allegato 8 malattie croniche).
-// Cosa NON c'è qui (non verificato, mai da inserire senza fonte): durata degli attestati, procedure delle singole
-// Regioni, elenco dei nuovi ausili (allegato C), nuove modalità di erogazione (allegato V). Vedi docs/proposte/.
 
 export const DATA_VERIFICA_LEA_2026 = "30/11/2026";
 export const DECORRENZA_LEA_2026 = "30 ottobre 2026";
@@ -21,8 +19,12 @@ export const FONTI_LEA_2026 = {
     url: "https://www.salute.gov.it/new/it/news-e-media/notizie/lea-pubblicati-gu-i-decreti-di-aggiornamento/",
   },
   malattieRare: {
-    label: "Ministero della Salute: esenzioni per malattie rare",
-    url: "https://www.salute.gov.it/new/it/tema/esenzioni-dal-ticket/esenzioni-malattie-rare/",
+    label: "Ministero della Salute e ISS: Portale delle Malattie Rare",
+    url: "https://www.malattierare.gov.it/esenzioni",
+  },
+  umbria2: {
+    label: "USL Umbria 2: aggiornamento dei codici e delle prestazioni",
+    url: "https://www.uslumbria2.it/notizie/esenzioni-per-patologia-aggiornamento-codici-e-prestazioni-informazioni-alla-cittadinanza",
   },
 } as const;
 
@@ -42,6 +44,7 @@ export type NuovaEsenzione = {
   codice: string;
   nome: string;
   requisito: string;
+  durata: string;
   prestazioni: string[];
 };
 
@@ -50,17 +53,19 @@ export const NUOVE_ESENZIONI: NuovaEsenzione[] = [
   {
     codice: "068.729.0",
     nome: "Sindrome fibromialgica",
-    requisito: "Solo le forme molto severe, con punteggio FIQR superiore a 82. Non vale per ogni diagnosi di fibromialgia.",
+    requisito: "L’esenzione riguarda le forme molto severe, con punteggio FIQR superiore a 82.",
+    durata: "Durata minima dell’attestato: 2 anni.",
     prestazioni: [
       "Visita di controllo, ogni 12 mesi",
-      "Rieducazione motoria in gruppo: un ciclo di 10 sedute, ogni 12 mesi",
-      "Visita psichiatrica di controllo, ogni 12 mesi (nell'allegato è collegata alla presenza di una condizione psichiatrica)",
+      "Rieducazione motoria in gruppo: un ciclo di 10 sedute da 60 minuti, fino a 6 persone per gruppo, ogni 12 mesi",
+      "Visita psichiatrica di controllo, ogni 12 mesi (in presenza di una condizione psichiatrica concomitante)",
     ],
   },
   {
     codice: "069.705.83",
     nome: "Idrosadenite cronica suppurativa",
-    requisito: "Solo lo stadio III della malattia (classificazione di Hurley).",
+    requisito: "L’esenzione riguarda lo stadio III della classificazione di Hurley.",
+    durata: "Attestato a durata illimitata.",
     prestazioni: [
       "Visita di controllo, 3 volte l'anno",
       "Medicazioni avanzate, ogni 12 mesi: fino a 16 per ogni ferita semplice, oppure fino a 40 per ogni ferita complessa",
@@ -69,10 +74,13 @@ export const NUOVE_ESENZIONI: NuovaEsenzione[] = [
   {
     codice: "070.031.0",
     nome: "Malattia polmonare da micobatteri non tubercolari",
-    requisito: "Nell'allegato non sono indicati limiti di gravità.",
+    requisito: "Chiedi allo specialista di certificare la diagnosi per l’ASL.",
+    durata: "Durata minima dell’attestato: 2 anni.",
     prestazioni: [
       "Visita di controllo, ogni 6 mesi",
-      "Esami del sangue e microbiologici elencati nell'allegato, ogni 6 mesi",
+      "Esami del sangue ogni 6 mesi: ALT, AST, bilirubina reflex, creatinina, gamma GT, elettroforesi delle proteine, emocromo con formula, urea, proteina C reattiva e VES",
+      "Esami microbiologici ogni 6 mesi: antibiogramma dei micobatteri da coltura, ricerca dei micobatteri su campioni biologici, identificazione della specie da coltura ed esami colturali dell’espettorato e del broncolavaggio",
+      "Prelievo venoso e prelievo microbiologico, ogni 6 mesi",
     ],
   },
 ];
@@ -88,50 +96,65 @@ export type MalattiaRara = { codice: string; nome: string; nota?: string };
 // Allegato 7 (malattie rare) consolidato dal Ministero, letto il 30/11/2026.
 export const MALATTIE_RARE_2026: MalattiaRara[] = [
   { codice: "RN0071", nome: "Spina bifida, nelle forme cliniche di meningocele e mielomeningocele" },
-  { codice: "RG0041", nome: "Malattia di Kawasaki, limitatamente alle classi di rischio AHA III-IV-V", nota: "esenzione da riconfermare dopo 5 anni" },
+  { codice: "RG0041", nome: "Malattia di Kawasaki, limitatamente alle classi di rischio AHA III-IV-V", nota: "il Portale delle Malattie Rare indica una riconferma dopo 5 anni" },
   { codice: "RG0130", nome: "Sindrome sistemica da aumentata permeabilità capillare (malattia di Clarkson)" },
   { codice: "RFG102", nome: "Encefalopatie di sviluppo ed epilettiche (gruppo di malattie, tra cui Dravet, West, Lennox-Gastaut, Landau-Kleffner)" },
   { codice: "RIG030", nome: "Malattie autoimmuni del fegato (gruppo di malattie: colangite biliare primitiva, colangite sclerosante primitiva, epatite autoimmune)" },
   { codice: "RNG140", nome: "Dermatosi acantolitiche autosomiche dominanti del calcio-ATPasi (gruppo: Hailey-Hailey, Darier)" },
-  { codice: "RI0090", nome: "Insufficienza intestinale cronica benigna, limitatamente alle forme cliniche di tipo II e III", nota: "esenzione da riconfermare dopo 2 anni per le forme irreversibili" },
+  { codice: "RI0090", nome: "Insufficienza intestinale cronica benigna, limitatamente alle forme cliniche di tipo II e III", nota: "il Portale delle Malattie Rare indica una riconferma dopo 2 anni per le forme irreversibili" },
 ];
 
 export const COME_SI_OTTIENE_RARA = [
   "Il diritto all'esenzione lo riconosce l'ASL di residenza, sulla base della diagnosi certificata da un Centro di riferimento della Rete nazionale per le malattie rare esperto di quella malattia o del suo gruppo",
-  "Il codice dell'esenzione per le malattie rare comincia con la lettera R",
+  "Puoi cercare il centro competente sul Portale delle Malattie Rare o chiamare il Telefono Verde Malattie Rare dell’ISS all’800 89 69 49",
+  "Anche una malattia non nominata nell’elenco può rientrare in un gruppo esente. Il Centro della Rete verifica se è il tuo caso",
   "Se il nome sul certificato non coincide con quello dell'elenco, chiedi al Centro che ha fatto la diagnosi a quale voce o gruppo corrisponde la tua malattia",
 ];
 
+export const CODICI_RARI_DI_GRUPPO = ["RFG102", "RIG030", "RNG140"];
+export const NOTA_GRUPPO_RARO =
+  "Se hai già un codice per la stessa diagnosi, chiedi al Centro della Rete e alla tua ASL quale codice usare. Il nuovo gruppo può includere condizioni già coperte da un altro codice.";
+
+export const PRESTAZIONI_RARE =
+  "L’esenzione copre le prestazioni appropriate per cura, monitoraggio e prevenzione degli aggravamenti. Se uno specialista del SSN formula un sospetto, copre anche gli accertamenti diagnostici eseguiti nella Rete nazionale.";
+
+export const CODICE_RCG084 =
+  "Dal 30 ottobre 2026 la USL Umbria 2 segnala la chiusura di RCG084 (malattie perossisomiali) nel proprio catalogo. Se hai questo codice sull’attestato, chiedi al Centro malattie rare che ti segue e alla tua ASL come risulta registrata la tua diagnosi e se serve aggiornare l’attestato.";
+
 export const COSA_CAMBIA_GIA = [
-  "I testi dei decreti non prevedono regole transitorie: dicono solo che entrano in vigore il 30° giorno dopo la pubblicazione, cioè il 30 ottobre 2026",
-  "Nei testi letti non c'è scritto che le esenzioni già rilasciate decadano o che vadano rifatte, né che si aggiornino da sole",
-  "Per alcune malattie già esenti le visite e gli esami coperti sono cambiati: ne sono state aggiunte e ne sono state tolte, secondo gli elenchi dell'Allegato 8 (fogli D3 e D4)",
-  "Cosa vale per il tuo attestato (scadenza, aggiornamento del codice) lo decide la tua Regione con la tua ASL: prima di rifarlo, chiedi allo sportello o al medico di famiglia",
+  "Dal 30 ottobre 2026 possono cambiare le prestazioni coperte anche se hai già un’esenzione. Il medico che le prescrive può controllare quali rientrano nel tuo codice",
+  "Prima di rifare il certificato, comunica il codice e la scadenza del tuo attestato allo sportello esenzioni della tua ASL. Chiedi se l’attestato è ancora utilizzabile, se serve una ristampa o se occorre un aggiornamento",
+  CODICE_RCG084,
 ];
 
 export const AUSILI_LEA_2026 = [
   "Il decreto del 3 agosto 2026 aggiorna l'elenco degli ausili forniti dal Servizio sanitario: ne inserisce di nuovi (elenco 1 e elenco 2B), cambia nomi, descrizioni e codici di altri ed elimina alcune voci",
   "Cambia la definizione di ausilio «su misura» (riferimento al regolamento europeo sui dispositivi medici) e cambiano le modalità con cui l'ASL fornisce gli ausili",
   "Gli ausili monouso (ad esempio per incontinenza e stomie) hanno correzioni a nomi e descrizioni",
-  "Chi ha diritto agli ausili e come si chiedono resta quanto spiegato in questa pagina; gli elenchi aggiornati sono negli allegati del Ministero",
+  "Per il tuo ausilio, chiedi allo specialista prescrittore di verificare insieme a te l’indicazione clinica e il codice del nomenclatore aggiornato",
 ];
 
-export const NOTA_AUSILI_NON_VERIFICATO =
-  "Non abbiamo ancora controllato voce per voce quali ausili sono nuovi o cambiati, né le nuove modalità di fornitura. Prima di comprare qualcosa, chiedi al medico specialista che prescrive se l'ausilio che ti serve è nell'elenco aggiornato e all'ASL come si chiede.";
+export const PROSSIMO_PASSO_AUSILI =
+  "Prima di acquistare l’ausilio, chiedi allo specialista prescrittore di verificare se è nel nomenclatore aggiornato e all’ufficio di assistenza protesica della tua ASL come ottenerlo.";
 
 // Fonti regionali istituzionali che confermano la decorrenza. Altre Regioni: nessuna scheda verificata.
 export const NOTE_REGIONALI_LEA_2026: Record<string, { testo: string; label: string; url: string }> = {
+  veneto: {
+    testo: "Il Veneto ha aggiornato il nomenclatore regionale di specialistica ambulatoriale dal 30 ottobre 2026. Per sapere se una prestazione è esente, chiedi al medico di verificare prescrizione e codice di esenzione.",
+    label: "Regione Veneto: aggiornamento del nomenclatore",
+    url: "https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=595159",
+  },
   toscana: {
-    testo: "La Regione Toscana indica che dal 30 ottobre 2026 si applicano le nuove esenzioni ed è in vigore il nuovo nomenclatore regionale delle prestazioni specialistiche.",
+    testo: "In Toscana le nuove esenzioni si applicano dal 30 ottobre 2026. Per visite ed esami in esenzione vale l’elenco in vigore nel momento della prescrizione.",
     label: "Regione Toscana: esenzioni",
     url: "https://www.regione.toscana.it/-/esenzioni",
   },
   lombardia: {
     testo: "Regione Lombardia indica che le nuove disposizioni sui LEA entrano in vigore dal 30 ottobre 2026.",
     label: "Regione Lombardia: ticket ed esenzioni",
-    url: "https://www.regione.lombardia.it/wps/portal/istituzionale/HP/DettaglioRedazionale/servizi-e-informazioni/cittadini/salute-e-prevenzione/prenotazioni-ticket-e-tempi-di-attesa/ticket-ed-esenzioni1/ticket-ed-esenzioni1",
+    url: "https://www.regione.lombardia.it/sanita/ticket-ed-esenzioni/ticket-esenzioni-prestazioni-ssr",
   },
 };
 
 export const NOTA_TERRITORIO_LEA_2026 =
-  "Il decreto è nazionale. Come si registra l'esenzione, a quale sportello e con quali moduli lo stabilisce la tua azienda sanitaria: li trovi nella scheda del tuo territorio qui sotto, dove è stata verificata.";
+  "Le disposizioni LEA valgono in Italia. La tua azienda sanitaria indica sportello, documenti e modalità per la richiesta.";

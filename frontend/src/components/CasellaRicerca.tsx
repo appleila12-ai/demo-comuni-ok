@@ -1,7 +1,7 @@
 // Casella "Scrivi cosa ti serve": la risposta compare subito, con il bottone
 // per la pagina giusta. Quello che si scrive non esce dal telefono.
 
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import Ionicons from "@react-native-vector-icons/ionicons";
 import { useRouter } from "expo-router";
@@ -9,6 +9,7 @@ import { useRouter } from "expo-router";
 import { colors, fonts, radius, spacing } from "@/src/theme";
 import { comune } from "@/src/config/comune";
 import { ESEMPI, STRUMENTI, cerca } from "@/src/lib/ricerca";
+import { cercaLea } from "@/src/lib/ricercaLea2026";
 import { BottoneSalva } from "@/src/components/BottoneSalva";
 import { dimenticaRicerca, leggiRicerca, salvaRicerca } from "@/src/lib/riprendi";
 import { useNomeUtente } from "@/src/lib/nomeUtente";
@@ -20,7 +21,26 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
   const router = useRouter();
   const nome = useNomeUtente();
   const [testo, setTesto] = useState("");
-  const risultati = useMemo(() => (testo.trim().length >= 3 ? cerca(testo) : []), [testo]);
+  const input = useRef<TextInput>(null);
+  const [precedenteLea, setPrecedenteLea] = useState<string>();
+  const rispostaLea = useMemo(
+    () => testo.trim().length >= 3 ? cercaLea(testo, precedenteLea) : undefined,
+    [testo, precedenteLea],
+  );
+  const risultati = useMemo(() => {
+    if (testo.trim().length < 3) return [];
+    const risultatiRicerca = cerca(testo);
+    if (!rispostaLea) return risultatiRicerca;
+    const routeLea = rispostaLea.route.split("?")[0];
+    return [rispostaLea, ...risultatiRicerca.filter(({ route }) => route !== routeLea)].slice(0, 5);
+  }, [testo, rispostaLea]);
+  const codiceLea = rispostaLea?.codiceLea;
+  const preparaDomandaSuccessiva = () => {
+    if (!codiceLea) return;
+    setPrecedenteLea(codiceLea);
+    setTesto("");
+    input.current?.focus();
+  };
   // L'ultima ricerca resta solo su questo telefono, per poterla riprendere
   const [ultima, setUltima] = useState<string | null>(null);
 
@@ -42,6 +62,7 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
       <View style={styles.inputRiga}>
         <Ionicons name="search" size={20} color={colors.onSurfaceSecondary} />
         <TextInput
+          ref={input}
           value={testo}
           onChangeText={setTesto}
           placeholder="Scrivi cosa ti serve…"
@@ -52,7 +73,10 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
           testID={`${testID}-input`}
         />
         {testo ? (
-          <Pressable accessibilityRole="button" onPress={() => setTesto("")} hitSlop={10} accessibilityLabel="Cancella">
+          <Pressable accessibilityRole="button" onPress={() => {
+            setTesto("");
+            setPrecedenteLea(undefined);
+          }} hitSlop={10} accessibilityLabel="Cancella">
             <Ionicons name="close-circle" size={20} color={colors.onSurfaceSecondary} />
           </Pressable>
         ) : null}
@@ -86,6 +110,15 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
         </View>
       )}
 
+      {precedenteLea && testo.trim().length < 3 ? (
+        <View style={styles.riprendi} accessibilityLiveRegion="polite">
+          <Text style={styles.riprendiText}>Altra domanda sull’esenzione {precedenteLea}</Text>
+          <Pressable accessibilityRole="button" onPress={() => setPrecedenteLea(undefined)}>
+            <Text style={styles.chipText}>Nuova ricerca</Text>
+          </Pressable>
+        </View>
+      ) : null}
+
       {/* Esempi da toccare */}
       {testo.trim().length < 3 && (
         <View style={styles.esempi}>
@@ -108,7 +141,7 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
       {/* Risposta */}
       {testo.trim().length >= 3 && risultati.length > 0 && (
         <View style={styles.risultati} testID={`${testID}-risultati`}>
-          <View style={[styles.risposta, { backgroundColor: t.warmSoft }]}>
+          <View style={[styles.risposta, { backgroundColor: t.warmSoft }]} accessibilityLiveRegion={rispostaLea ? "polite" : undefined}>
             <Text style={styles.rispostaTitolo}>{risultati[0].titolo}</Text>
             <Text style={styles.rispostaTesto}>{risultati[0].testo}</Text>
             <View style={styles.rigaBottoni}>
@@ -120,6 +153,15 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
                 <Text style={styles.btnText}>{risultati[0].bottone}</Text>
                 <Ionicons name="arrow-forward" size={16} color="#FFFFFF" />
               </Pressable>
+              {codiceLea ? (
+                <Pressable
+                  accessibilityRole="button"
+                  onPress={preparaDomandaSuccessiva}
+                  style={styles.chip}
+                >
+                  <Text style={styles.chipText}>Fai un’altra domanda su questa esenzione</Text>
+                </Pressable>
+              ) : null}
               <BottoneSalva
                 conTesto
                 elemento={{ id: `risposta:${risultati[0].id}`, titolo: risultati[0].titolo, sotto: risultati[0].testo, route: risultati[0].route }}

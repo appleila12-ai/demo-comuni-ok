@@ -13,6 +13,8 @@ import {
   NUORO_FONTE,
   NUORO_MAIL,
   NUORO_NOTA_MANCA,
+  NUORO_ORARIO_PATOLOGIA,
+  NUORO_SEDE_URL,
   NUORO_SPORTELLO,
   NUORO_TELEFONI,
   NUORO_UFFICIO,
@@ -31,7 +33,7 @@ export function EsenzioneNuoro() {
       sottotitoloSalvato="Cosa portare e dove andare (ASL Nuoro)"
     >
       <Intro>
-        L&apos;esenzione per patologia cronica si chiede all&apos;{NUORO_UFFICIO}, alla {NUORO_SPORTELLO}.
+        L&apos;esenzione per patologia cronica si chiede all&apos;{NUORO_UFFICIO}, presso la {NUORO_SPORTELLO}.
       </Intro>
 
       <NovitaLea2026 />
@@ -58,6 +60,13 @@ export function EsenzioneNuoro() {
           </Text>
         ))}
         <Text style={paginaStili.testo}>{NUORO_APPUNTAMENTO}</Text>
+        <Text style={paginaStili.testo}>Orari per l’esenzione per patologia. {NUORO_ORARIO_PATOLOGIA}.</Text>
+        <Bottone
+          label="Sede e orari sul sito ASL Nuoro, verificati il 30/11/2026"
+          variante="vuoto"
+          icon="open-outline"
+          onPress={() => apri(NUORO_SEDE_URL)}
+        />
       </View>
       <Avviso>{NUORO_NOTA_MANCA}</Avviso>
 

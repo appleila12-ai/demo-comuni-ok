@@ -3,6 +3,7 @@
 
 import React, { useState } from "react";
 import { Linking, StyleSheet, Text, View } from "react-native";
+import { useLocalSearchParams } from "expo-router";
 
 import { colors, spacing } from "@/src/theme";
 import { comune } from "@/src/config/comune";
@@ -17,7 +18,9 @@ import {
   INTRO_LEA_2026,
   MALATTIE_RARE_2026,
   NON_AUTOMATICA,
-  NOTA_AUSILI_NON_VERIFICATO,
+  NOTA_GRUPPO_RARO,
+  PRESTAZIONI_RARE,
+  PROSSIMO_PASSO_AUSILI,
   NOTA_ESENZIONE_PRESTAZIONI,
   NOTA_TERRITORIO_LEA_2026,
   NOTE_REGIONALI_LEA_2026,
@@ -41,7 +44,9 @@ function Punti({ voci }: { voci: string[] }) {
 }
 
 export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
-  const [caso, setCaso] = useState<CasoLea2026 | undefined>(solo);
+  const { lea } = useLocalSearchParams<{ lea?: string }>();
+  const [scelta, setScelta] = useState<CasoLea2026>();
+  const caso = solo ?? scelta ?? CASI_LEA_2026.find(({ id }) => id === lea)?.id;
   const regione = (comune.regione || "").toLowerCase();
   const notaRegione = NOTE_REGIONALI_LEA_2026[regione];
 
@@ -58,7 +63,7 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
               domanda="Qual è il tuo caso?"
               opzioni={CASI_LEA_2026}
               valore={caso}
-              onScegli={setCaso}
+              onScegli={setScelta}
               testID="lea-2026-caso"
             />
           </View>
@@ -73,6 +78,7 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
                 {e.nome} · codice {e.codice}
               </Text>
               <Text style={paginaStili.testo}>{e.requisito}</Text>
+              <Text style={paginaStili.testo}>{e.durata}</Text>
               <Text style={[paginaStili.testo, { marginTop: spacing.sm }]}>Visite ed esami esenti:</Text>
               <Punti voci={e.prestazioni} />
             </View>
@@ -105,11 +111,11 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
             <Punti voci={COME_SI_OTTIENE_RARA} />
           </View>
           <Avviso>
-            Per le malattie rare le prestazioni esenti non sono elencate una per una: comprendono quelle appropriate per
-            diagnosi, cura e controllo della malattia accertata.
+            {PRESTAZIONI_RARE}
           </Avviso>
+          <Avviso>{NOTA_GRUPPO_RARO}</Avviso>
           <Bottone
-            label="Elenco malattie rare (Ministero della Salute)"
+            label="Portale delle Malattie Rare (Ministero e ISS)"
             variante="vuoto"
             icon="open-outline"
             onPress={() => apri(FONTI_LEA_2026.malattieRare.url)}
@@ -121,6 +127,12 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
       {caso === "gia" ? (
         <View style={paginaStili.card} testID="lea-2026-gia">
           <Punti voci={COSA_CAMBIA_GIA} />
+          <Bottone
+            label={FONTI_LEA_2026.umbria2.label}
+            variante="vuoto"
+            icon="open-outline"
+            onPress={() => apri(FONTI_LEA_2026.umbria2.url)}
+          />
         </View>
       ) : null}
 
@@ -129,16 +141,22 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
           <View style={paginaStili.card}>
             <Punti voci={AUSILI_LEA_2026} />
           </View>
-          <Avviso>{NOTA_AUSILI_NON_VERIFICATO}</Avviso>
+          <Avviso>{PROSSIMO_PASSO_AUSILI}</Avviso>
         </View>
       ) : null}
 
       {caso ? (
         <>
           {notaRegione ? (
-            <Avviso>
-              {notaRegione.testo}
-            </Avviso>
+            <>
+              <Avviso>{notaRegione.testo}</Avviso>
+              <Bottone
+                label={notaRegione.label}
+                variante="vuoto"
+                icon="open-outline"
+                onPress={() => apri(notaRegione.url)}
+              />
+            </>
           ) : null}
           <Text style={paginaStili.testo}>{NOTA_TERRITORIO_LEA_2026}</Text>
           <Bottone

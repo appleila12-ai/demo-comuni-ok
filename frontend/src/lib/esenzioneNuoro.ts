@@ -9,7 +9,9 @@ export const NUORO_DATA_RISPOSTA = "29/10/2026";
 export const NUORO_UFFICIO = "Ufficio Scelta e Revoca dell'ASL Nuoro";
 export const NUORO_MAIL = "sceltaerevoca.nuoro@aslnuoro.it";
 export const NUORO_TELEFONI = ["0784 240026", "0784 240029", "0784 240151"];
-export const NUORO_SPORTELLO = "Casa di Comunità, Via Brigata Sassari, Nuoro";
+export const NUORO_SPORTELLO = "Casa della Comunità San Francesco, via Brigata Sassari angolo via Amerigo Demurtas, Nuoro";
+export const NUORO_ORARIO_PATOLOGIA = "Da lunedì a venerdì, dalle 8.30 alle 12.30";
+export const NUORO_SEDE_URL = "https://www.asl3nuoro.it/strutture/ufficio-scelta-e-revoca-del-medico-sede-nuoro/";
 
 export const NUORO_COSA_PORTARE = [
   "Certificato dello specialista con il codice della malattia cronica",
@@ -25,7 +27,7 @@ export const NUORO_COME_SI_PRESENTA = [
 export const NUORO_APPUNTAMENTO = "Non serve l'appuntamento e il certificato di esenzione viene rilasciato subito.";
 
 export const NUORO_NOTA_MANCA =
-  "L'ASL non ha indicato orari degli sportelli né cosa serva per l'invalidità, per i minori o se va un'altra persona al posto tuo: chiedilo all'ufficio prima di andare.";
+  "Per l’esenzione per invalidità o per verificare i documenti necessari per minori e deleghe, chiedi all’ufficio prima di andare.";
 
 export const NUORO_FONTE =
   "ASL Nuoro · risposta scritta dell'URP del 29/10/2026 e pagina \"Scelta e revoca del medico\"";
