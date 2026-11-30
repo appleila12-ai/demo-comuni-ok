@@ -87,3 +87,11 @@ Prima di creare la scheda applicativa restano da:
 Il file `frontend/src/lib/bonus.ts` è un archivio regionale condiviso di circa 204 KB; non contiene la voce Buono Libri 2026/2027. Non viene modificato con uno strumento che richiede la sostituzione integrale del file. L'edizione Buono Libri è inoltre scaduta da oltre 10 giorni e non deve essere reintrodotta come misura attiva.
 
 Nessun Comune completato sulla base di questa ricerca.
+
+
+## Aggiornamento R.I.A., So.A. e povertà minorile 2026 — 30/11/2026
+
+La Regione ha confermato per il 2026 le misure R.I.A., So.A. e povertà minorile con DGR n. 1130 del 22/09/2025. I dettagli riutilizzabili in tutte le schede venete sono nella proposta regionale:
+`docs/proposte/2026-11-30-chatgpt-veneto-ria-soa-poverta-minorile-2026.md`.
+
+Per Pieve di Soligo la pagina regionale è applicabile tramite i Servizi Sociali; le determine comunali 657/2026 e 716/2026 documentano casi specifici, non un bando aperto. Non indicare importi o soglie ISEE non pubblicati.

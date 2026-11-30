@@ -129,3 +129,15 @@ Fonti comunali:
 - https://servizionline.comune.pievedisoligo.tv.it/c026057/zf/index.php/atti-amministrativi/determine/dettaglio/atto/GTlRFM0E5RT0-H
 
 La misura regionale è ora documentata nella proposta condivisa `docs/proposte/2026-11-30-chatgpt-veneto-ria-soa-poverta-minorile-2026.md`. Il file applicativo condiviso `frontend/src/lib/bonus.ts` non viene modificato: è un archivio di circa 204 KB e il connettore non offre un'operazione di patch parziale; la proposta resta pronta per una modifica sicura in checkout.
+
+
+## Correzione fonte determina 716 — 30/11/2026
+
+Il collegamento individuale corretto alla Determina n. 716 del 05/10/2026 è:
+https://servizionline.comune.pievedisoligo.tv.it/c026057/zf/index.php/atti-amministrativi/determine/dettaglio/atto/GTlRFNU61ST0-H
+
+Il collegamento individuale della Determina n. 657 del 15/09/2026 resta:
+https://servizionline.comune.pievedisoligo.tv.it/c026057/zf/index.php/atti-amministrativi/determine/dettaglio/atto/GTlRFM0E5RT0-H
+
+Le determine nn. 690 e 691 sono individuate nell'elenco ufficiale:
+https://servizionline.comune.pievedisoligo.tv.it/c026057/zf/index.php/atti-amministrativi/determine/index/table-determine-public-page/1

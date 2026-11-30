@@ -45,3 +45,12 @@ La ricerca nel file `frontend/src/lib/bonus.ts` su main non trova le voci R.I.A.
 - Comuni completati da questa verifica: 0.
 - Comuni chiusi in attesa di riscontro: 0.
 - La misura non rende completa alcuna scheda comunale.
+
+
+## Correzione collegamento determina 716 — 30/11/2026
+
+Il link individuale corretto della Determina n. 716 del 05/10/2026 è:
+https://servizionline.comune.pievedisoligo.tv.it/c026057/zf/index.php/atti-amministrativi/determine/dettaglio/atto/GTlRFNU61ST0-H
+
+La Determina n. 657 del 15/09/2026 è invece:
+https://servizionline.comune.pievedisoligo.tv.it/c026057/zf/index.php/atti-amministrativi/determine/dettaglio/atto/GTlRFM0E5RT0-H
