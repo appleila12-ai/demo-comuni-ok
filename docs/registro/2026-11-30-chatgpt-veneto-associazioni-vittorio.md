@@ -43,3 +43,15 @@ Tutte le pagine e il PDF sono stati consultati il 30/11/2026.
 ## Prossimo passo
 
 Applicare la patch proposta in `frontend/src/lib/associazioni.ts` in un ambiente con modifica parziale, poi eseguire i tre controlli Node e verificare la pagina Vittorio Veneto nell'anteprima, inclusa la segnalazione visibile richiesta dalla issue #270.
+
+
+## Esito controlli — 30/11/2026
+
+- Commit verificato: `4a44092318fc4c57e8f036dedabf970e8b4f12a7`.
+- PR #423: open/draft, 54 commit ahead / 0 behind, 27 file modificati al momento del controllo.
+- GitHub Actions run #601: job `controlli` completato con esito `success`. Dal log risultano eseguiti `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify Deploy Preview: stato combinato `success`; deploy associato: https://app.netlify.com/projects/tutelappcomuni/deploys/6b0ce92a03e14dad6e3fab54.
+- Tentativo di apertura della preview `https://deploy-preview-423--tutelappcomuni.netlify.app/vittorio-veneto`: il browser restituisce «URL non accessibile via questo strumento». La presenza dell'avviso visibile richiesta dalla issue #270 non è quindi verificata a vista.
+- Controlli locali: Node v22.16.0 disponibile, ma il container è in `/` e non contiene il checkout; i tre comandi locali terminano con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`. Fa fede la CI riuscita.
+- Il comando senza opzioni non è stato eseguito dalla CI.
+- Nessun Comune completato; Vittorio Veneto resta parziale. Nessuna email, pubblicazione, merge o deploy manuale.
