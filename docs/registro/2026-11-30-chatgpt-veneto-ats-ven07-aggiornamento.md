@@ -171,12 +171,13 @@ Stato effettivo:
 - Vittorio Veneto resta **parziale**; la verifica visiva dell'avviso #270 resta da eseguire su una preview accessibile.
 
 
-## Controlli aggiornati — 30/11/2026, ore 12:12
+## Controlli aggiornati — 30/11/2026, ore 12:16
 
-- Head PR #423: `70785f2c102517eb04823abdae54b7c3ce0c344c`; confronto `main...branch`: 80 commit ahead, 0 behind, 37 file modificati.
-- GitHub Actions run #46406930398, job `controlli`: **success** alle 11:11:20 UTC.
-- Netlify ha annullato il tentativo sul nuovo head, deploy `6b0d59cb786e8e34b24a975c`, con errore esplicito **«Canceled build due to no content change»**: il commit aggiunge solo documentazione.
-- Resta pronta la preview `6b0d59578ce7220015ec5248`, costruita sul commit precedente `fb8d78ea551f7bbe32b5c87f8cb4acd3d3e89164`, il cui contenuto applicativo è identico all'head corrente: https://deploy-preview-423--tutelappcomuni.netlify.app.
+- Head PR #423 al controllo: `91bd958a6588c151096235cafb71e85e183cf9e9`; confronto `main...branch`: 83 commit ahead, 0 behind, 37 file modificati.
+- GitHub Actions run #46407649488, job `controlli`: **success** alle 11:15:51 UTC. Il log è stato letto: CI ha eseguito `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`, tutti con successo.
+- Netlify ha annullato il tentativo documentale sul head, deploy `6b0d5ad9dc900497684ada60`, con «Canceled build due to no content change».
+- Resta pronta la preview `6b0d59578ce7220015ec5248`, costruita sul commit applicativo precedente e con codice identico al head controllato: https://deploy-preview-423--tutelappcomuni.netlify.app.
 - Verifica visiva: apertura browser di `/vittorio-veneto` e `/conegliano` restituisce «URL non accessibile via questo strumento». La preview è pronta ma non verificata a vista; avviso accessibile della issue #270 non verificato.
-- Node locale: tutti e tre i comandi `--confronta origin/main`, `--classifica origin/main` e senza opzioni falliscono con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js` (Node v22.16.0, container in `/`). Il tentativo `git clone` è fallito con `Could not resolve host: github.com`.
+- Node locale: i tre comandi `--confronta origin/main`, `--classifica origin/main` e senza opzioni falliscono con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js` (Node v22.16.0, container in `/`). Il tentativo `git clone` è fallito con `Could not resolve host: github.com`; anche il download del file XLSX ISTAT non è riuscito.
 - Nessuna email inviata; nessun merge o deploy manuale. La preview è un deploy automatico di anteprima, non una pubblicazione in produzione.
+
