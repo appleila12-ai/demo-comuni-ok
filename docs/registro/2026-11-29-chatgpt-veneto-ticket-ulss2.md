@@ -65,3 +65,24 @@ Fonte istituzionale: ULSS 2, «Sportelli Amministrativi di Distretto — Pieve d
 - Solo anagrafica: 1 (Susegana).
 - Nuove verifiche puntuali: procedura ticket per invalidità civile al 100% e sportello locale documentati per Conegliano e Vittorio Veneto; non sono due schede complete.
 - Obiettivo giornaliero: 0/20 Comuni completati.
+
+
+
+## Aggiornamento — sportello amministrativo ULSS 2 di Farra di Soligo (30/11/2026)
+
+La pagina ufficiale ULSS 2 «Sportelli Amministrativi di Distretto — Pieve di Soligo», aggiornata il **20/03/2026**, elenca anche lo **Sportello Amministrativo Farra di Soligo**:
+
+- sede: Casa della Comunità, Via dei Bert 44, 31010 Farra di Soligo (TV);
+- segreteria: **0438 664366**;
+- email: **amministrativo.pieve@aulss2.veneto.it**;
+- orario: lunedì–venerdì 08:00–12:30;
+- accesso: **solo previo appuntamento**.
+
+La stessa pagina elenca tra le attività degli sportelli la registrazione delle esenzioni per patologia e reddito. Il recapito di Farra è distinto dagli sportelli di Conegliano e Vittorio Veneto già riportati in questo registro.
+
+L'apertura diretta della pagina ha restituito HTTP 403 nell'ambiente di consultazione; i dati sopra sono riportati dal contenuto indicizzato della pagina ufficiale. La pagina non elenca uno sportello a Susegana: non attribuire automaticamente a Susegana il recapito di Farra senza una fonte che confermi il distretto competente.
+
+Fonte istituzionale, consultata il 30/11/2026:
+https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo
+
+Esito: nuovo recapito amministrativo locale verificato per Farra di Soligo; nessuna modifica applicativa e nessun Comune completato.
