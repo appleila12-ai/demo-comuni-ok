@@ -100,3 +100,15 @@ Fonti istituzionali consultate il 30/11/2026:
 - ULSS 2, «I nuovi certificati di esenzione per reddito scaricabili da domani», notizia del 31/03/2026: https://www.aulss2.veneto.it/I-nuovi-certificati-per-esenzione-per-reddito-scaricabili-da-domani
 
 Esito operativo: procedura ticket ULSS 2 più ampia e aggiornata documentata per il Veneto; nessun Comune completato.
+
+
+## Rettifica URL e soglia 6R0 — 30/11/2026
+
+Rettifica del collegamento riportato nella sezione precedente: l'URL corretto della notizia ULSS 2 del 31/03/2026 è:
+https://www.aulss2.veneto.it/I-nuovi-certificati-di-esenzione-per-reddito-scaricabili-da-domani
+
+Il link scritto nella prima integrazione ometteva la parola «di». La notizia conferma la sostituzione, dal 01/04/2026, dei codici 7R2, 7R4 e 7R5 con E01, E03 ed E04 e la validità dei certificati 7RQ fino al 31/03/2027.
+
+Precisazione della soglia **6R0** riportata nella pagina ULSS 2 aggiornata il 31/03/2026: reddito complessivo lordo familiare non superiore a **8.263,32 euro**, elevato a **11.362,05 euro** in presenza del coniuge e aumentato di **516,46 euro per ogni figlio a carico**. La prestazione riguarda l'accesso a cure odontoiatriche per vulnerabilità sociale, per residenti in Veneto di età compresa tra 7 e 64 anni.
+
+Fonti: pagina ULSS 2 «Richiedere l'esenzione per reddito» e notizia del 31/03/2026, consultate il 30/11/2026. La pagina generale continua a restituire 403 all'apertura diretta; non è stata inserita alcuna voce applicativa.
