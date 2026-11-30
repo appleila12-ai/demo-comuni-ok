@@ -54,3 +54,12 @@ La richiesta ai Servizi Sociali di Conegliano del 06/11/2026 risulta già inviat
 ## Stato finale del Comune
 
 Conegliano resta **parziale**. La correzione di questa card e dei recapiti non certifica i cinque campi obbligatori. Nessun Comune completato con questo intervento. Nessuna email inviata, nessuna pubblicazione, nessun merge o deploy manuale.
+
+
+## Esito controlli successivo — 30/11/2026
+
+- GitHub Actions run **#599** sul commit head `babe67ee90210c2bc47e51dc105ec125fe4bfa15`: **success**.
+- Netlify Deploy Preview del commit applicativo `4544e65cee6e4dca2c7299b22c247eb693b61b2b`: **ready**, deploy `6b0cd9b4b4654e9a3813c36f`.
+- Netlify Deploy Preview del commit head `babe67ee90210c2bc47e51dc105ec125fe4bfa15`: **ready**, deploy `6b0cd9dbc0995a029cd9ad97`; alias `https://deploy-preview-423--tutelappcomuni.netlify.app`.
+- Il tentativo di aprire `/conegliano` nella preview restituisce «URL non accessibile a questo strumento»: l'avviso visibile UI #270 non è stato verificato a vista.
+- Il container non contiene il checkout (`pwd=/`, file `frontend/scripts/controlla-dati.js` assente); i controlli Node locali non sono stati eseguiti. GitHub Actions resta l'esito CI disponibile.
