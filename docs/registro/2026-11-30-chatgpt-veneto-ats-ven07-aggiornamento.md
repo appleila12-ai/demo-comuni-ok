@@ -163,7 +163,7 @@ La patch completa proposta, con fonti, sostituzioni e motivazioni, è ora docume
 
 Stato effettivo:
 - recapiti e orari della scheda applicativa: ancora quelli del blob originale;
-- canale della domanda nido: la card applicativa conserva il testo precedente, da correggere;
+- canale della domanda nido: la card applicativa che indica invio via email è corretta; la pagina comunale aggiornata il 20/10/2026 conferma l'invio a asilonido@comune.vittorio-veneto.tv.it entro il 09/12/2026. Nessuna correzione richiesta.
 - modalità ERP: la card applicativa conserva il testo precedente, da correggere;
 - card SAVNO e Val Lapisina: ancora presenti;
 - nessuna modifica a `bonus.ts`, `destinatari.ts`, workflow o UI;
