@@ -25,7 +25,9 @@ RIMOSSO: Bonus rifiuti SAVNO 2026 (chiuso); Trasporto extraurbano Val Lapisina 2
 - `node frontend/scripts/controlla-dati.js --confronta origin/main`: non eseguibile localmente; Node v22.16.0 presente, ma il file non è montato (`MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`).
 - `node frontend/scripts/controlla-dati.js --classifica origin/main`: stesso errore locale.
 - `node frontend/scripts/controlla-dati.js`: stesso errore locale.
-- GitHub Actions e anteprima Netlify da ricontrollare sul nuovo commit; non dichiarati anticipatamente.
+- GitHub Actions run #46451884892 sul commit `af04aa0ad9f800b6b901fb84e4e023e10ada17b8`: **success**, job `controlli` completato.
+- Netlify Deploy Preview `6b0d97321d6429fe9902f515`: **ready**, alias https://deploy-preview-423--tutelappcomuni.netlify.app. L'apertura della pagina `/vittorio-veneto` e dello screenshot automatico non è riuscita: browser e `curl` restituiscono URL non accessibile / errore DNS. La verifica visiva UI #270 resta non eseguita.
+- Il ramo era 96 commit ahead / 0 behind rispetto a `main` al momento della verifica del commit applicativo.
 
 ## Cosa manca
 
@@ -43,3 +45,4 @@ RIMOSSO: Bonus rifiuti SAVNO 2026 (chiuso); Trasporto extraurbano Val Lapisina 2
 - Obiettivo giornaliero: 0/20 Comuni completati.
 
 Nessuna email inviata; nessun merge, pubblicazione o deploy di produzione.
+

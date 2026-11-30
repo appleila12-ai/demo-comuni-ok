@@ -4,11 +4,11 @@
 - Autore: ChatGPT
 - Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / #423 (draft)
 - File interessato: `frontend/src/config/comuni/demo/vittorio-veneto.ts`
-- Stato: **proposta non applicata**. La scheda su GitHub è stata verificata e il blob corrente è quello originale `058758759a4006aaaf929edf3cfb6666c8ca9647`.
+- Stato: **patch applicata il 30/11/2026** nella PR #423; esito e controlli sono registrati in `docs/registro/2026-11-30-chatgpt-veneto-vittorio-correzioni.md`.
 
-## Motivo del blocco tecnico
+## Blocco tecnico iniziale (superato il 30/11/2026)
 
-L'azione GitHub disponibile per aggiornare un file usa la sostituzione integrale del contenuto. Il workflow vieta di riscrivere il file della scheda invece di applicare una patch chirurgica. Un tentativo di sostituzione integrale è stato annullato immediatamente: commit `fbe1fccd0f181a44ddc4dd10782dc18ff45f09db`, ripristino chirurgico del blob precedente con commit `3330c340770ba69633506ffa10990f2a8bf74e28`. La verifica successiva ha confermato che il blob è tornato esattamente a `058758759a4006aaaf929edf3cfb6666c8ca9647`. Nessuna modifica applicativa è quindi rimasta.
+L'azione GitHub disponibile per aggiornare un file usa la sostituzione integrale del contenuto. Il workflow vieta di riscrivere il file della scheda invece di applicare una patch chirurgica. Un tentativo di sostituzione integrale è stato annullato immediatamente: commit `fbe1fccd0f181a44ddc4dd10782dc18ff45f09db`, ripristino chirurgico del blob precedente con commit `3330c340770ba69633506ffa10990f2a8bf74e28`. La verifica successiva ha confermato che il blob è tornato esattamente a `058758759a4006aaaf929edf3cfb6666c8ca9647`. Nessuna modifica applicativa è quindi rimasta. Il blocco è stato superato usando la Git Data API: il file è stato letto dal ramo, modificato sostituendo soltanto i blocchi interessati e committato sullo stesso ramo con controllo dell'hash atteso. Il resto del file è rimasto invariato.
 
 ## Verifiche e patch proposte
 
@@ -57,13 +57,14 @@ Le due rimozioni **non sono state eseguite** e non vanno ancora dichiarate con `
 
 ## Prossimo passo
 
-Applicare solo la patch per la modalità ERP e la rimozione delle card SAVNO/Val Lapisina con una patch parziale in un checkout locale; non modificare i recapiti generali (0438 569305) né la card del contributo nido, il cui invio via email è confermato dalla pagina comunale. Non aggiungere la procedura di trasporto sociale ai cittadini finché non è identificato l'ente gestore. Aggiungere le righe `RIMOSSO:` al registro soltanto dopo le effettive rimozioni, quindi eseguire:
-```
-node frontend/scripts/controlla-dati.js --confronta origin/main
-node frontend/scripts/controlla-dati.js --classifica origin/main
-node frontend/scripts/controlla-dati.js
-```
-Verificare Actions, anteprima Netlify e avviso UI #270. Nessuna email, merge o deploy è autorizzata da questo intervento.
+La patch ERP e le due rimozioni sono già state applicate alla scheda e verificate nel commit `af04aa0ad9f800b6b901fb84e4e023e10ada17b8`.
+
+Restano da risolvere:
+1. Acquisire e leggere l'avviso e il modulo del trasporto scolastico per studenti con disabilità, pubblicati dal Comune con scadenza 30/11/2026; gli allegati non sono stati acquisiti.
+2. Verificare visivamente l'avviso accessibile della issue #270 in una preview accessibile.
+3. Completare le sezioni mancanti della scheda di Vittorio Veneto: ulteriori misure comunali e di Ambito, ticket per invalidità civile/da lavoro e destinatario «Scrivi al tuo Comune».
+
+Nessuna email, merge o pubblicazione è autorizzata.
 
 
 ## Aggiornamento 30/11/2026 — patch applicata alla scheda
