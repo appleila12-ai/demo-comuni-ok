@@ -80,9 +80,11 @@ Fonti:
 - avviso comunale, 28/10/2026: https://www.comune.codogne.tv.it/novita/agevolazioni-economiche-per-la-spesa-del-servizio-idrico-integrato-per-gli-utenti-domestici-in-disagio-economico-anno-2026/
 - informativa comunale, protocollo 12845/2026, 26/10/2026: https://www.comune.codogne.tv.it/wp-content/uploads/2026/10/AGEVOLAZIONI-ECONOMICHE-UTENZE-ACQUA-ANNO-2026.pdf
 - modulo Piave Servizi, protocollo Piave Servizi (U) n. 0029805/2026 del 21/10/2026: https://www.comune.codogne.tv.it/wp-content/uploads/2026/10/Domanda.pdf
-- delega: https://www.comune.codogne.tv.it/wp-content/uploads/2026/10/Delega-per-la-consegna-della-domanda.pdf
+- delega per consegna tramite incaricato: https://www.comune.codogne.tv.it/wp-content/uploads/2026/10/Delega-per-la-consegna-della-domanda.pdf
 
-**Incoerenza procedurale rilevante.** La pagina comunale afferma che la domanda va presentata personalmente all'Ufficio Servizi Sociali. Il modulo allegato, nella nota finale relativa all'art. 38 del D.P.R. 445/2000, ammette invece la sottoscrizione e l'invio all'ufficio competente via fax, email, PEC, tramite incaricato o a mezzo posta. L'intestazione del modulo riporta l'email dell'Ufficio Servizi Sociali e la PEC comunale.
+Il PDF principale `Domanda.pdf` non è stato acquisito (web: «Cache miss»; download: fallito). Il PDF di delega è stato letto: disciplina la consegna da parte di un incaricato e non prova l'accettazione di email, PEC, fax o posta per questa specifica misura.
+
+**Incoerenza procedurale rilevante, non risolta.** La pagina comunale afferma che la domanda va presentata personalmente all'Ufficio Servizi Sociali. Il Comune collega anche un modulo di delega per la consegna, che permette a un incaricato di consegnare la domanda, ma non documenta un invio a distanza. Il PDF principale della domanda non è stato acquisito: l'apertura web ha restituito «Cache miss» e il download è fallito. Non è quindi verificato se quel modulo contenga ulteriori modalità di trasmissione. La pagina del Centralino–Protocollo descrive la ricezione generale della corrispondenza anche tramite email/PEC/fax, ma non prova che questa specifica domanda possa essere presentata con tali canali. Non attribuire una modalità remota alla misura senza una conferma specifica.
 
 La stessa data di scadenza è interessata da un avviso comunale pubblicato il 18/11/2026: lunedì 30/11/2026 tutti gli uffici comunali restano chiusi al pubblico; la sola reperibilità dell'Anagrafe dalle 9:00 alle 11:00 è limitata alle denunce di morte in scadenza. La pagina di chiusura è stata trovata nella ricerca del sito istituzionale, ma l'apertura diretta ha restituito timeout.
 
@@ -90,7 +92,7 @@ Fonte chiusura:
 https://www.comune.codogne.tv.it/novita/30-novembre-2026-chiusura-uffici-per-festa-patronale/
 Data avviso: 18/11/2026. Esito apertura diretta 30/11/2026: timeout.
 
-Alla verifica del 30/11/2026 alle ore 20:10, il termine è quello odierno e gli uffici risultano annunciati chiusi. **Non è stata acquisita una conferma comunale specifica sul canale alternativo da utilizzare in questa circostanza.** Non affermare che la scadenza sia stata prorogata e non presentare come certo un canale diverso da quello chiaramente indicato dall'ente. Questa incongruenza va segnalata e chiarita prima di riportare la procedura in app come univoca.
+Alla verifica del 30/11/2026 alle ore 20:10, il termine è quello odierno e gli uffici risultano annunciati chiusi. **Non è stata acquisita una conferma comunale specifica di un canale alternativo** e il modulo principale non è stato leggibile. La sola delega non prova che la domanda possa essere inviata a distanza. Non affermare che la scadenza sia stata prorogata e non presentare come certo un canale diverso dalla consegna personale indicata nell'avviso. Questa criticità va segnalata e chiarita prima di riportare la procedura in app come univoca.
 
 ### 3.2 Agevolazione rifiuti 2026 — scaduta
 
@@ -200,7 +202,7 @@ Codognè resta **solo anagrafica**. Non esiste una scheda comunale dedicata e no
 
 Prima di creare la scheda occorre:
 1. reperire l'avviso operativo ATS VEN_07 per DGR 1266/2026;
-2. risolvere la discordanza tra presentazione personale e invio via email/PEC per la liberalità idrica e documentare l'esito della chiusura degli uffici il 30/11/2026;
+2. acquisire il PDF principale della domanda idrica e chiarire con fonte ufficiale se sia ammesso un canale diverso dalla consegna personale, dato che gli uffici risultano chiusi il 30/11/2026;
 3. verificare importi e regolamento tariffario aggiornato per trasporto, assistenza domiciliare e pasti;
 4. acquisire il testo completo del trasporto sociale e del telesoccorso/telecontrollo (timeout);
 5. verificare l'annualità 2026 e la disponibilità finanziaria della misura regionale ICD;
