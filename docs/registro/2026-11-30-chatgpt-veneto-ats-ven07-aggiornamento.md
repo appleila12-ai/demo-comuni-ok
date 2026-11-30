@@ -150,3 +150,24 @@ La verifica ATS e le nuove fonti non incrementano il conteggio dei Comuni comple
 3. Cercare l'avviso operativo 2026 DGR 1266 dell'ATS VEN_07 e riutilizzare la mappatura dei 28 Comuni solo per la corretta attribuzione territoriale.
 4. Per ciascun Comune, verificare separatamente Servizi Sociali, bonus comunali, ticket, associazioni e destinatario «Scrivi al tuo Comune». Nessuna scheda è completa per il solo fatto di appartenere a VEN_07.
 5. Verificare visivamente l'avviso UI richiesto dalla issue #270 quando la preview sarà accessibile.
+
+
+## Aggiornamento applicativo Vittorio Veneto — 30/11/2026
+
+Nel file `frontend/src/config/comuni/demo/vittorio-veneto.ts` della PR draft #423 sono state applicate le seguenti correzioni, mantenendo la scheda **parziale** e dimostrativa:
+
+1. **Servizi Sociali:** aggiornati telefono e sottotitolo a **0438 569311 / 0438 569318**, sede Via Giosuè Carducci 28 ed email già documentata. Fonte: avviso comunale sul trasporto sociale del 22/09/2026, https://www.comune.vittorio-veneto.tv.it/notizie/trasportosociale.html. Gli orari della pagina del 10/11/2023 non sono stati riconfermati: la scheda ora invita a contattare l'ufficio per conoscere gli orari aggiornati.
+2. **Contributo rette prima infanzia 2026:** rimossa l'affermazione non provata che la domanda vada inviata via email. L'art. 4 dell'avviso prot. 0040244/2026 del 19/10/2026 richiede il modulo scaricato dal sito e la documentazione; l'art. 8 indica email e telefono solo per informazioni e non specifica il canale di presentazione. Fonte: https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf.
+3. **Mini-alloggi ERP over 65:** corretta la card per includere entrambe le modalità del bando prot. 0042659/2026: presentazione in Comune previo appuntamento oppure raccomandata A/R che deve pervenire al Protocollo entro la scadenza del 10/12/2026. Fonte: https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Aa1bf5de7-f287-413b-94eb-4f58fa222be6/BANDO_SPECIALE_ERP_2026_ANZIANI_OVER_65.pdf.
+
+### RIMOSSO
+
+- `RIMOSSO: punto-supporto-vittorio-veneto-bonus-savno-2026` — card SAVNO 2026, scadenza 15/11/2026; rimossa dopo i 10 giorni successivi alla scadenza previsti dal workflow. Fonte: https://www.comune.vittorio-veneto.tv.it/notizie/savno26.html.
+- `RIMOSSO: punto-supporto-vittorio-veneto-trasporto-val-lapisina-2026` — la homepage comunale mostra la scadenza 30/11/2026, ma la scheda di servizio collegata è ancora riferita al 2025 e non documenta requisiti o procedura 2026. La card è stata rimossa per non presentare come attuale un'informazione discordante. Fonti: https://www.comune.vittorio-veneto.tv.it/home e https://servizi.comune.vittorio-veneto.tv.it/ServiziOnLine/Istanze/landingIstanza?Id=94.
+
+### Misure lasciate in scheda con limiti espliciti
+
+- Il contributo per trasporto scolastico di studenti con disabilità resta indicato come avviso comunale con scadenza 30/11/2026; la pagina mostra PDF e DOCX ma i collegamenti diretti agli allegati non sono esposti dal lettore. Requisiti, importi e canale di domanda non sono stati inventati.
+- La liberalità Piave Servizi resta visibile con scadenza 30/11/2026; la pagina locale non indica un'ora limite, quindi non ne viene dedotta una.
+
+La modifica è limitata al file comunale già incluso nella PR #423. Non sono stati toccati `bonus.ts`, `destinatari.ts`, file protetti, workflow o UI. Nessuna email inviata; nessun merge o deploy. La verifica visiva dell'avviso #270 resta da eseguire su una preview accessibile.
