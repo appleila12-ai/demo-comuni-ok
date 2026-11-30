@@ -10,7 +10,7 @@
 
 L'azione GitHub disponibile per aggiornare un file usa la sostituzione integrale del contenuto. Il workflow vieta di riscrivere il file della scheda invece di applicare una patch chirurgica. Un tentativo di sostituzione integrale è stato annullato immediatamente: commit `fbe1fccd0f181a44ddc4dd10782dc18ff45f09db`, ripristino chirurgico del blob precedente con commit `3330c340770ba69633506ffa10990f2a8bf74e28`. La verifica successiva ha confermato che il blob è tornato esattamente a `058758759a4006aaaf929edf3cfb6666c8ca9647`. Nessuna modifica applicativa è quindi rimasta.
 
-## Patch proposta
+## Verifiche e patch proposte
 
 ### 1. Recapiti Servizi Sociali
 
@@ -30,14 +30,14 @@ Patch da applicare:
 - nel primo `PuntoSupporto`, aggiornare il sottotitolo con i due numeri e rimuovere gli orari non riconfermati;
 - azione telefonica: usare `0438569311` come primo recapito.
 
-### 2. Contributo rette prima infanzia 2026 — canale non specificato
+### 2. Contributo rette prima infanzia 2026 — canale via email confermato; nessuna patch
 
 Avviso comunale prot. 0040244/2026 del 19/10/2026:
 https://www.comune.vittorio-veneto.tv.it/dam/jcr%3Ac6fb6b43-2b83-424d-afb9-206c17e6809c/AVVISO%20PUBBLICO%20CONTR%20NIDI.pdf
 
-L'art. 4 (pagine 3–4) richiede il modulo scaricato dal sito, documentazione delle spese, documento d'identità e ISEE entro il 09/12/2026. Non specifica il canale di trasmissione. L'art. 8 indica telefono 0438 569310 ed email `asilonido@comune.vittorio-veneto.tv.it` per **informazioni**.
+L'art. 4 (pagine 3–4) richiede il modulo scaricato dal sito, documentazione delle spese, documento d'identità e ISEE entro il 09/12/2026. La pagina comunale aggiornata il 20/10/2026 specifica che il modulo va compilato e inviato via email entro il 09/12/2026 a `asilonido@comune.vittorio-veneto.tv.it`. L'art. 8 del PDF indica inoltre il telefono 0438 569310 e la stessa email per informazioni. La pagina completa il canale operativo non esplicitato nell'art. 4.
 
-Patch proposta: togliere dalla card l'affermazione «via email» e dire che il canale di presentazione non è specificato dall'avviso; lasciare telefono ed email soltanto come contatti informativi.
+Nessuna patch richiesta: la card applicativa già indica correttamente l'invio via email. Non trasformare il recapito in un semplice contatto informativo: la pagina comunale lo indica come canale di presentazione.
 
 ### 3. Mini-alloggi ERP anziani over 65 — modalità aggiuntiva
 
@@ -67,7 +67,7 @@ Le due rimozioni **non sono state eseguite** e non vanno ancora dichiarate con `
 
 ## Prossimo passo
 
-Applicare solo le righe sopra con una patch parziale in un checkout locale, aggiungere le righe `RIMOSSO:` al registro soltanto dopo le effettive rimozioni, quindi eseguire:
+Applicare solo le patch per recapiti, modalità ERP e rimozione delle card SAVNO/Val Lapisina con una patch parziale in un checkout locale; non modificare la card del contributo nido, il cui invio via email è confermato dalla pagina comunale. Aggiungere le righe `RIMOSSO:` al registro soltanto dopo le effettive rimozioni, quindi eseguire:
 ```
 node frontend/scripts/controlla-dati.js --confronta origin/main
 node frontend/scripts/controlla-dati.js --classifica origin/main
