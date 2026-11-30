@@ -6,6 +6,7 @@ import { Linking, StyleSheet, Text, View } from "react-native";
 import { colors, spacing } from "@/src/theme";
 import type { SchedaEsenzioneAsl } from "@/src/lib/esenzioneAslRisposte";
 import { Avviso, Bottone, Intro, Pagina, paginaStili } from "@/src/components/Pagina";
+import { NovitaLea2026 } from "@/src/components/NovitaLea2026";
 
 const apri = (url: string) => Linking.openURL(url).catch(() => {});
 
@@ -17,6 +18,8 @@ export function EsenzioneAsl({ scheda }: { scheda: SchedaEsenzioneAsl }) {
       sottotitoloSalvato={`Dove chiedere l'esenzione (${scheda.asl})`}
     >
       <Intro>{scheda.intro}</Intro>
+
+      <NovitaLea2026 />
 
       {scheda.comeSiPresenta ? (
         <>

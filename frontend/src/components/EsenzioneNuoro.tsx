@@ -19,6 +19,7 @@ import {
   NUORO_URL,
 } from "@/src/lib/esenzioneNuoro";
 import { Avviso, Bottone, Intro, Pagina, paginaStili } from "@/src/components/Pagina";
+import { NovitaLea2026 } from "@/src/components/NovitaLea2026";
 
 const apri = (url: string) => Linking.openURL(url).catch(() => {});
 
@@ -32,6 +33,8 @@ export function EsenzioneNuoro() {
       <Intro>
         L&apos;esenzione per patologia cronica si chiede all&apos;{NUORO_UFFICIO}, alla {NUORO_SPORTELLO}.
       </Intro>
+
+      <NovitaLea2026 />
 
       <Text style={paginaStili.titoloSezione} accessibilityRole="header">
         Cosa portare
