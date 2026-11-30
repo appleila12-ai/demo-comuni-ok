@@ -67,7 +67,7 @@ Lettura: 30/11/2026.
 
 ### 3. Servizi locali
 
-L'avviso sul servizio gratuito pannolini/pannoloni comprende famiglie con bambini sotto i tre anni e persone adulte/anziane con necessità medio-lunga (incontinenza, stomie ecc.). Le date di ritiro dei contenitori personali (22–26/01/2026) sono trascorse; la pagina non descrive una nuova procedura. Il servizio non è classificato come bonus monetario né presentato come nuova domanda aperta.
+L'avviso sul servizio gratuito pannolini/pannoloni comprende famiglie con bambini sotto i tre anni e persone adulte/anziane con necessità medio-lunga (incontinenza, stomie ecc.); il diritto è valido fino alla decadenza della necessità o del diritto. Le date di ritiro dei contenitori personali (22–26/01/2026) sono trascorse e i contenitori collettivi sono stati rimossi dal 16/02/2026. Per informazioni l'avviso indica il numero verde 800 098 288, interno 1, e l'Ecosportello Conegliano/San Vendemiano 0438 1711060, aperto lunedì, martedì, mercoledì e venerdì 09:00–13:00, mercoledì e giovedì 14:00–18:00. La procedura per il primo ritiro dopo gennaio 2026 non è specificata. Il servizio non è un bonus monetario e non si inventano nuove date di consegna.
 
 Fonte: https://www.comune.sanvendemiano.tv.it/notizie/Servizio-pannolini---pannoloni.html
 Lettura: 30/11/2026.
