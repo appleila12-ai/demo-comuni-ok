@@ -119,3 +119,14 @@ Mancano: elenco completo delle associazioni, avviso operativo ATS VEN_07 per DGR
 - Godega di Sant'Urbano: solo anagrafica, proposta documentale pronta.
 - Schede complete aggiunte: 0.
 - Nessuna email inviata.
+
+
+## Aggiornamento — destinatario ordinario per «Scrivi al tuo Comune» (30/11/2026)
+
+La ricerca sulle pagine istituzionali ha individuato la casella ordinaria **segreteria@comunegodega.tv.it** nell'Ufficio Segreteria – Protocollo – Informazioni al pubblico, pagina aggiornata il 29/01/2026. L'ufficio gestisce anche comunicazioni generiche, segnalazioni e reclami. La pagina Municipio conferma la stessa email e distingue la PEC generale `comunegodega@pec.it`. La proposta viene quindi corretta: usare l'indirizzo ordinario per «Scrivi al tuo Comune» e conservare la PEC come recapito separato.
+
+Fonti:
+- https://comune.godegadisanturbano.tv.it/it/unita_organizzative/ufficio-segreteria-protocollo-informazioni-al-pubblico
+- https://www.comune.godegadisanturbano.tv.it/it/vivere/748343
+
+La casella è documentata; non è stata inserita in `destinatari.ts` e non è stata creata una scheda comunale. Godega resta solo anagrafica.
