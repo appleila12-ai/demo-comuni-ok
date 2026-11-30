@@ -127,10 +127,12 @@ Fonti:
 
 ## 7. «Scrivi al tuo Comune»
 
-La homepage ufficiale espone la PEC generale `comunegodega@pec.it` e il centralino 0438 430140. Non è stata individuata sulla homepage una casella ordinaria generica del Comune. Per il campo «Scrivi al tuo Comune» la PEC è l'unico recapito generale documentato in questa verifica; tipo di indirizzo: PEC.
+La pagina ufficiale dell'**Ufficio Segreteria – Protocollo – Informazioni al pubblico**, aggiornata il 29/01/2026, indica la casella ordinaria `segreteria@comunegodega.tv.it` e i numeri 0438 430140, 0438 430480 e 0438 430481. L'ufficio gestisce anche comunicazioni generiche, segnalazioni e reclami: la casella ordinaria è quindi il recapito più adatto per «Scrivi al tuo Comune». La pagina ufficiale del Municipio conferma la stessa email e distingue la PEC `comunegodega@pec.it`, da non confondere con la casella ordinaria.
 
-Fonte: https://www.comune.godegadisanturbano.tv.it/it
-Consultata il 30/11/2026.
+Fonti:
+- Ufficio Segreteria – Protocollo – Informazioni al pubblico (ultimo aggiornamento 29/01/2026): https://comune.godegadisanturbano.tv.it/it/unita_organizzative/ufficio-segreteria-protocollo-informazioni-al-pubblico
+- Municipio (ultimo aggiornamento 12/03/2024): https://comune.godegadisanturbano.tv.it/it/vivere/748343
+Consultate il 30/11/2026.
 
 ## 8. Stato e lacune — issue #270
 
