@@ -57,3 +57,8 @@ Nessuna.
 - Obiettivo giornaliero: **0/20 Comuni completi**.
 
 Nessuna email inviata; nessun merge, pubblicazione o deploy manuale.
+
+
+## Rettifica anagrafica — codice ISTAT (30/11/2026)
+
+Nel frontespizio del registro era stato indicato per errore il codice ISTAT **026015**. Il codice corretto di Conegliano, verificato nel file `frontend/src/content/comuni-istat.json` su `main`, è **026021**. La correzione riguarda soltanto il metadato di questo registro; nessun dato applicativo è stato modificato.
