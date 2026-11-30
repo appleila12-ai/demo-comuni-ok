@@ -1,0 +1,120 @@
+# Godega di Sant'Urbano — prima verifica comunale e bando ERP 2026
+
+- Data: 30/11/2026
+- Autore: ChatGPT
+- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / #423 (draft)
+- Classe prevista: A — documentazione e proposta; da confermare con i controlli automatici.
+- Comune: Godega di Sant'Urbano (TV), ATS VEN_07 – Conegliano
+- Codice ISTAT: 026033; slug: `godega-di-sant-urbano`
+- Stato: solo anagrafica; proposta di scheda preparata, non attivata.
+- Nessuna email inviata; nessuna pubblicazione, merge o deploy.
+
+## Cosa è cambiato
+
+Aggiunta la proposta documentale:
+`docs/proposte/2026-11-30-chatgpt-veneto-godega-di-sant-urbano.md`.
+
+### 1. Servizi Sociali
+
+La pagina ufficiale dell'Ufficio Servizi Sociali documenta servizio sociale professionale, segretariato sociale, assistenza domiciliare, pasti a domicilio, trasporto sociale, telesoccorso, telecontrollo, ICD, contributo per barriere architettoniche, assegno di maternità e integrazione delle rette residenziali.
+
+Recapiti verificati:
+- Via Roma 75, 31010 Godega di Sant'Urbano (TV);
+- 0438 433008;
+- assistenza.sociale@comunegodega.tv.it.
+
+Fonti:
+- https://www.comune.godegadisanturbano.tv.it/it/unita_organizzative/ufficio-servizi-sociali
+- https://comune.godegadisanturbano.tv.it/it/news/119668/bonus-rifiuti-urbani
+- https://www.comune.godegadisanturbano.tv.it/it/news/bando-alloggi-erp-2026-comune-di-godega-di-santurbano?type=3
+Consultate il 30/11/2026.
+
+### 2. Bando ERP 2026 — misura attiva dal 30/11
+
+Individuato il bando approvato con Determinazione n. 93 del 24/11/2026:
+- domande online sul Portale ERP regionale con SPID/CIE;
+- finestra indicata dalla pagina comunale e dalla copertina PDF: 30/11/2026 ore 08:00 – 29/12/2026 ore 12:00;
+- ISEE-ERP massimo 22.990 euro;
+- bollo 16 euro salvo esenzione;
+- punteggio 3 punti per invalidità superiore ai due terzi, 5 punti per disabilità grave ex art. 3, comma 3, L. 104/1992 (punteggi alternativi), 1–3 punti per età 65–75, 3 punti oltre 75, 2 punti per barriere architettoniche nell'alloggio di persona con disabilità motoria.
+
+**Discordanza nel PDF:** il paragrafo 6 indica apertura il 29/11/2026 alle 08:00, mentre la pagina comunale e la copertina riportano 30/11/2026 alle 08:00. La scadenza finale del 29/12 alle 12:00 coincide. La proposta segue la pagina e la copertina, conservando la discordanza.
+
+Fonti:
+- https://www.comune.godegadisanturbano.tv.it/it/news/bando-alloggi-erp-2026-comune-di-godega-di-santurbano?type=3
+- https://www.comune.godegadisanturbano.tv.it/s3/3173/allegati/bando_erp_2026_.pdf
+Consultate il 30/11/2026.
+
+### 3. Altre misure comunali individuate
+
+- Bonus rifiuti ARERA 2026: riduzione del 25% per ISEE fino a 9.796 euro (nuclei fino a tre figli a carico) o fino a 20.000 euro (almeno quattro figli); erogazione indicata come automatica tramite SGATE.
+- Bonus SAVNO 2026: riduzione del 50% della quota fissa per ISEE 9.796–15.000 euro; domanda entro 15/11/2026, quindi edizione chiusa.
+- Contributo centri estivi 2026: domande 26/08–16/10/2026; importo in funzione di settimane e frequenza, senza importo standard nel testo accessibile; edizione chiusa.
+
+Fonti:
+- https://comune.godegadisanturbano.tv.it/it/news/119668/bonus-rifiuti-urbani
+- https://www.comune.godegadisanturbano.tv.it/it/news/contributo-per-la-frequenza-dei-centri-estivi-estate-2026
+- https://www.bacinosp.it/ae00819/zf/index.php/atti-generali/index/dettaglio-atto/atto/22
+- https://www.bacinosp.it/ae00819/zf/index.php/atti-amministrativi/delibere/dettaglio/atto/GTVRJMk35PT0-H
+Consultate il 30/11/2026.
+
+### 4. ATS VEN_07 e misure regionali
+
+Godega è compreso nell'elenco regionale dei 28 Comuni dell'ATS VEN_07. DGR 1266/2026 assegna all'Ambito 174.316,93 euro complessivi, non un importo individuale; non è stato acquisito un avviso operativo locale 2026 per Godega. DGR 1130/2025 prevede per il 2026 R.I.A., So.A. e interventi di contrasto alla povertà minorile tramite Servizi Sociali e progetti personalizzati. La sperimentazione separata di 500 euro della DGR 1421/2026 non include VEN_07.
+
+Fonti:
+- https://burv-be.regione.veneto.it/api/PublicAtti/594404/DownloadAttachmentAtto/ALLEGATO%20A.PDF
+- https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDgr.aspx?id=595534
+- https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=565579
+- https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=597705
+Consultate il 30/11/2026. Dettagli riutilizzati dalla proposta regionale già presente nella PR #423.
+
+### 5. Ticket e servizi sanitari
+
+La Casa della Comunità di Codognè serve anche Godega di Sant'Urbano. Per le esenzioni ULSS 2 già documentate: C01/C02 per invalidità civile al 100%; L01–L04 per invalidità/infortunio sul lavoro. Non sono tutte le possibili esenzioni.
+
+Fonti:
+- https://www.aulss2.veneto.it/Casa-della-Comunita-di-Codogne
+- https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-civile
+- https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-e-infortunio-sul-lavoro
+Consultate il 30/11/2026.
+
+### 6. Rete locale
+
+La pagina ULSS 2 del Distretto Pieve di Soligo elenca a Godega il Centro Sollievo gestito da Medi@età ODV, gratuito per persone con demenza o decadimento cognitivo lieve/moderato e famiglie, in Via del Millennio 2. La pagina è aggiornata al 12/08/2024: telefoni e orari non vengono trasferiti in una card attiva senza nuova verifica. Il sito comunale descrive l'Ufficio Sport e Tempo libero – Associazionismo e il servizio di iscrizione all'Albo, ma non pubblica un elenco nominativo completo.
+
+Fonti:
+- https://www.aulss2.veneto.it/Centri-Sollievo-Pieve-di-Soligo
+- https://www.comune.godegadisanturbano.tv.it/index.php/it/topics/associazioni
+- https://comune.godegadisanturbano.tv.it/it/unita_organizzative/ufficio-sport-e-tempo-libero-associazionismo
+Consultate il 30/11/2026.
+
+### 7. «Scrivi al tuo Comune»
+
+La homepage ufficiale espone PEC generale `comunegodega@pec.it` e centralino 0438 430140. Non è stata individuata una casella ordinaria generale; la PEC è l'unico indirizzo generico documentato in questa verifica.
+
+Fonte: https://www.comune.godegadisanturbano.tv.it/it
+Consultata il 30/11/2026.
+
+## Stato scheda e limiti
+
+Godega di Sant'Urbano è **solo anagrafica**:
+- record 026033, slug `godega-di-sant-urbano`, `ha_scheda=0`;
+- file `frontend/src/config/comuni/demo/godega-di-sant-urbano.ts` assente;
+- nessuna voce in `demo/index.ts` o `destinatari.ts`.
+
+Mancano: elenco completo delle associazioni, avviso operativo ATS VEN_07 per DGR 1266/2026, verifica delle ulteriori categorie ticket, controllo visivo dell'avviso #270 e decisione sul destinatario (PEC generale o casella ordinaria del protocollo). Nessuna richiesta è stata inviata: non usare lo stato «CHIUSO – IN ATTESA DI RISCONTRO».
+
+## Controlli
+
+- Proposta e registro documentale aggiunti alla PR #423; nessuna modifica applicativa.
+- Classificazione prevista A documentale, da confermare con i controlli CI.
+- Il container non contiene il checkout; i comandi locali non sono eseguibili: errore già osservato nella sessione `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`.
+- Nessun controllo aggirato. Nessuna email, merge, pubblicazione o deploy manuale.
+
+## Conteggio
+
+- Comuni completati in questa esecuzione: 0.
+- Godega di Sant'Urbano: solo anagrafica, proposta documentale pronta.
+- Schede complete aggiunte: 0.
+- Nessuna email inviata.
