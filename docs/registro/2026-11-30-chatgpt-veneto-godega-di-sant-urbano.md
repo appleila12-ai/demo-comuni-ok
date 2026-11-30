@@ -149,3 +149,13 @@ Aggiunta in modo chirurgico la voce `godega-di-sant-urbano` in `frontend/src/con
 - PEC generale `comunegodega@pec.it` mantenuta distinta e non usata come recapito ordinario.
 
 Modifica effettuata con Git Data API su una sola voce, senza riscrivere il file e senza toccare `bonus.ts`. Il file non è modificato da altre PR aperte. La scheda Comune resta non creata: mancano elenco associazioni completo, verifica operativa ATS VEN_07, ulteriore verifica ticket e prova UI #270; il passaggio `segna-scheda.js --scrivi` non è stato eseguito. Nessuna email inviata.
+
+
+## Esito dopo l'inserimento del destinatario — 30/11/2026
+
+- Head PR al controllo: `933e9b3d493f5f87b615d9c8b761bc4dffdcef5c`, 106 ahead / 0 behind, 44 file. La voce Godega in `destinatari.ts` è stata verificata sul ramo e ha blob `a2c6400faaaf30e2046747813b760902bca237f0`.
+- GitHub Actions run [#46459469335](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46459469335): **success**; log conferma rapporto `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify preview **ready**: deploy [`6b0da092aa2403d764a2b7cc`](https://app.netlify.com/projects/tutelappcomuni/deploys/6b0da092aa2403d764a2b7cc), costruito sul commit `bf7d6eb0218dd16beb77da3f87dfcaebbe88a771` che contiene la voce destinatario. Alias: https://deploy-preview-423--tutelappcomuni.netlify.app.
+- Tentativo di apertura della pagina con `?comune=godega-di-sant-urbano`: URL non accessibile via browser. Nessuno screenshot disponibile. La verifica visuale dell'avviso #270 resta **non verificata**.
+- I tre comandi Node locali non sono eseguibili: `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js` (checkout assente in `/`).
+- Nessun file scheda Godega creato; nessun `segna-scheda.js --scrivi`; Godega resta solo anagrafica. Nessuna email, merge, pubblicazione o deploy manuale.
