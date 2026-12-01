@@ -1,5 +1,5 @@
 codice_istat,comune,provincia,regione,lat,lon,slug,ha_scheda,metodo_coordinate,coordinate_centroid_inside
-005010,Bruno,AT,Piemonte,44.7968,8.4472,bruno,0,centroide poligono comunale, true
+005010,Bruno,AT,Piemonte,44.7968,8.4472,bruno,0,centroide poligono comunale,true
 005013,Calamandrana,AT,Piemonte,44.7349,8.3362,calamandrana,0,centroide poligono comunale,true
 005027,Castelletto Molina,AT,Piemonte,44.744,8.431,castelletto-molina,0,centroide poligono comunale,true
 005029,Castelnuovo Belbo,AT,Piemonte,44.8052,8.415,castelnuovo-belbo,0,centroide poligono comunale,true
