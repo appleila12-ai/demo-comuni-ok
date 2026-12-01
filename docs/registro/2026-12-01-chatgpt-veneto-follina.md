@@ -50,3 +50,14 @@ Fonti consultate il 01/12/2026:
 - https://www.comune.follina.tv.it/home/vivere/associazioni.html
 
 Stato invariato: Follina PARZIALE; solo anagrafica su main, nessuna scheda applicativa. Nessuna email inviata. Restano da verificare misure ATS, procedura locale ticket, attualità/attività delle associazioni, destinatario applicativo e avviso UI #270.
+
+
+## Addendum verificabile — 01/12/2026, supporto psicologico DesTEENazione
+
+La notizia comunale «Progetto DesTEENazione – Desideri in Azione», pubblicata il 21/09/2026 nella sezione Assistenza sociale/Integrazione sociale, documenta uno spazio gratuito di accompagnamento e consulenza psicologica rivolto a ragazze e ragazzi 11–21 anni e a genitori o figure adulte di riferimento. Per i giovani sono indicati ascolto e supporto su crescita, emozioni, relazioni, scuola e vita quotidiana; per gli adulti confronto sulle sfide della crescita e della relazione con i figli. Prenotazione tramite QR sul volantino o contatto diretto con le psicologhe.
+
+La pagina non espone recapiti diretti, sede degli incontri, criteri territoriali o disponibilità residua. Non si aggiungono contatti né si dichiara il servizio prenotabile senza ulteriore conferma.
+
+Fonte: https://www.comune.follina.tv.it/notizie/Progetto-Desteenazione.html — Comune di Follina, pubblicata/aggiornata 21/09/2026; consultata 01/12/2026.
+
+Stato invariato: Follina PARZIALE, solo anagrafica su main; 0 Comuni completati, 0 chiusi integralmente in attesa. Nessuna modifica applicativa, email, merge o pubblicazione.
