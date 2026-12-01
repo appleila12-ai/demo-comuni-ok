@@ -86,3 +86,17 @@ Nessuna. I bandi scaduti sono registrati nel dossier, non aggiunti alla scheda a
 ## Prossimo passo
 
 Completare i punti mancanti per Colle Umberto e Mareno; poi proseguire con i Comuni successivi di VEN_07, riutilizzando le fonti regionali e ULSS 2 già verificate. Nessun contatto, modifica applicativa o pubblicazione senza le rispettive verifiche e autorizzazioni.
+
+
+## Aggiornamento verificabile — assistenza domiciliare (01/12/2026)
+
+| Archivio | Voce | Azione | Fonte (URL) | Data controllo | Stato verifica |
+|---|---|---|---|---|---|
+| Servizi sociali | assistenza domiciliare e servizio sociale associato | individuato affidamento in accordo quadro per Colle Umberto, Cappella Maggiore e Sarmede dal 01/10/2026 al 30/09/2029; CIG BD24880DA1 | https://www.comune.colle-umberto.tv.it/novita/procedura-negoziata-senza-bando-ex-art-50-comma-1-lett-e-del-d-lgs-n-36-2023-per-laffidamento-in-accordo-quadro-del-servizio-di-assistenza-domiciliare-dei-comuni-di-colle-umberto-capp/ | 01/12/2026 | servizio/affidamento documentato; requisiti e accesso mancanti |
+| Tariffe | assistenza domiciliare | individuata delibera di Giunta n. 164 del 18/11/2026 con aggiornamento tariffe dal 01/01/2027 | https://servizionline.comune.colle-umberto.tv.it/zf/index.php/atti-amministrativi/delibere | 01/12/2026 | titolo e data indicizzati; testo integrale non acquisito per timeout; importi non verificati |
+
+### Esito
+
+Nuova evidenza istituzionale utile per la sezione Servizi Sociali: l'assistenza domiciliare è oggetto di un accordo quadro comunale 2026–2029 condiviso con Cappella Maggiore e Sarmede. La delibera n. 164/2026 annuncia l'aggiornamento tariffario dal 01/01/2027, ma non è stato possibile leggere il testo integrale. Non sono stati aggiunti importi, requisiti o modalità d'accesso alla proposta app.
+
+Conteggi: 0 Comuni completi; 0 chiusi in attesa di riscontro; 1 ricognizione comunale parziale aggiornata (Colle Umberto). Nessuna email inviata; nessuna modifica applicativa; nessuna pubblicazione.
