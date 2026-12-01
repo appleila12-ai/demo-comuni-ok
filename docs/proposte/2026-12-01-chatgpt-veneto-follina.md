@@ -78,3 +78,17 @@ Fonti ufficiali consultate il 01/12/2026:
 - Comune di Follina, Associazioni: https://www.comune.follina.tv.it/home/vivere/associazioni.html
 
 **Effetto sullo stato:** Follina resta parziale e solo anagrafica su main. Queste informazioni completano la ricognizione documentale dei servizi e individuano associazioni da verificare, ma non chiudono il controllo di misure ATS, procedura ticket locale, attività associative attuali, destinatario applicativo, né la verifica visiva dell'avviso #270. Nessuna scheda applicativa modificata e nessuna email inviata.
+
+
+## Addendum verificabile — 01/12/2026, supporto psicologico DesTEENazione
+
+Il Comune di Follina ha pubblicato il 21/09/2026, nella sezione Assistenza sociale/Integrazione sociale, la notizia «Progetto DesTEENazione – Desideri in Azione». La pagina descrive uno **spazio gratuito di accompagnamento e consulenza psicologica** rivolto a ragazze e ragazzi dagli 11 ai 21 anni e a genitori o figure adulte di riferimento.
+
+- Per adolescenti: ascolto, confronto e supporto su crescita, emozioni, relazioni, scuola e difficoltà della vita quotidiana.
+- Per genitori e adulti di riferimento: confronto e supporto sulle sfide della crescita e della relazione con i figli.
+- Prenotazione: QR code sul volantino allegato oppure contatto diretto con le psicologhe; i recapiti sono rinviati ai singoli volantini.
+- La pagina non specifica il luogo degli incontri, i criteri territoriali di accesso, la disponibilità di appuntamenti o i recapiti diretti delle professioniste. Non vengono quindi aggiunti indirizzi, telefoni o email né si dichiara che vi siano posti disponibili.
+
+Fonte ufficiale: Comune di Follina, «Progetto DesTEENazione – Desideri in Azione», pubblicata e aggiornata il 21/09/2026: https://www.comune.follina.tv.it/notizie/Progetto-Desteenazione.html. Consultata il 01/12/2026.
+
+**Effetto sullo stato:** nuova evidenza di un servizio di supporto psicologico pubblicato dal Comune; non è un contributo economico e non colma le lacune su misure ATS, procedura ticket locale, rete associativa e verifica visiva dell'avviso #270. Follina resta parziale e solo anagrafica su main; nessuna scheda applicativa modificata, nessuna email inviata.
