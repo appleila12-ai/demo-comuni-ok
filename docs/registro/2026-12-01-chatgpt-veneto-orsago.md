@@ -61,3 +61,12 @@ Tutte le pagine sono state consultate il 01/12/2026. Le fonti regionali ATS già
 - Anteprima Netlify: da verificare dopo il nuovo commit; nessun deploy o pubblicazione manuale eseguiti.
 - Classe prevista: A (soli documenti); nessuna modifica a dati o UI.
 - Nessun merge, nessun invio email.
+
+
+## Esito controlli successivo al commit
+
+- Ultimo commit della ricognizione: `0ee7349434e3481db7715abb78d14e24ad219658`.
+- GitHub Actions: run **46581962413**, job **controlli**, conclusione **success**. Sono passati il rapporto `controlla-dati.js --max 25`, il confronto `--confronta origin/main` e la classificazione `--classifica origin/main`. Il comando senza opzioni non è stato eseguito da questo workflow.
+- Netlify: il tentativo sul commit corrente è stato annullato con il messaggio **“Canceled build due to no content change”**; non è un errore di compilazione. L'ultimo deploy-preview pronto per il ramo è il deploy **6b0e2b7a547731df96d3f3d8**, creato il 01/12/2026 alle 02:05, sul commit precedente `2d33b205321adca4fd10c3987b5d60f2132f6958`. URL: https://6b0e2b7a547731df96d3f3d8--tutelappcomuni.netlify.app/
+- La pagina e lo screenshot della preview non sono risultati apribili tramite il browser disponibile; il deploy risulta comunque `ready` su Netlify. Nessuna modifica applicativa è stata fatta in questo intervento.
+- PR #423 resta aperta; nessun merge, nessuna pubblicazione e nessuna email.
