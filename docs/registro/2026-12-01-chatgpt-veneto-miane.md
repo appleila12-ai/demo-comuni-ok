@@ -16,7 +16,7 @@
 - Buono Scuola 2025/26: domanda 08/06–30/06, chiusa; sostegno anche per attività didattica di supporto a studenti con disabilità L.104.
 - Voucher prima infanzia annualità 2025: 900–1.500 euro, ISEE ordinario/corrente fino a 22.000 euro; domande 01/04–15/05/2026, chiuse.
 - Soggiorni climatici 2026: termine 19/07, trascorso.
-- Ticket: procedure ULSS 2 C01/C02 e L01–L04 riutilizzate; sede non attribuita.
+- Ticket: procedure ULSS 2 C01/C02 e L01–L04 riutilizzate; DGR Veneto 1241/2026 e nuovi LEA in vigore dal 30/10/2026. La pagina generale Esenzione ticket su main mostra l'informazione LEA nazionale e la nota regionale Veneto anche per Comuni senza scheda ticket locale; procedura ULSS 2 specifica per Miane ancora da verificare.
 - Destinatario ordinario candidato: protocollo@comune.miane.tv.it.
 - Nessuna richiesta inviata; non usare «CHIUSO – IN ATTESA DI RISCONTRO».
 
@@ -41,9 +41,9 @@
 
 ## Controlli
 
-- `controlla-dati.js --confronta origin/main`: non eseguibile localmente. Tentativo reale con Node v22.16.0 dalla directory `/`: `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (exit 1), checkout assente.
-- Controllo su GitHub: [run 46627450950](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46627450950) — success; rapporto `--max 25`, confronto e classificazione eseguiti nel job. Il run è precedente agli ultimi aggiornamenti di registro.
-- Anteprima Netlify: preview precedente ready sul commit `c5fa51d`, ma non verificata a vista; deploy documentali annullati per assenza di contenuto applicativo nuovo.
+- Tentativi locali con Node v22.16.0 dalla directory `/`: `node frontend/scripts/controlla-dati.js --confronta origin/main`, `--classifica origin/main` e senza opzioni. Tutti e tre falliscono con `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (exit 1), perché il checkout non è presente nel container.
+- Controllo su GitHub: [run 46629241072](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46629241072) — success. Il job ha eseguito il rapporto completo e il confronto con il ramo di destinazione. **Non** contiene uno step `--classifica`; la classificazione è stata solo tentata localmente ed è fallita per l'assenza del checkout.
+- Anteprima Netlify: deploy documentale [6b0ea3c2c5c654f27badf57a](https://app.netlify.com/sites/769d1855-67d1-4812-935e-f7a53992b0cb/deploys/6b0ea3c2c5c654f27badf57a) annullato per assenza di contenuto applicativo nuovo; preview precedente ready sul commit `c5fa51d`, ma non verificata a vista.
 
 ## Mail da inviare (bozze)
 
