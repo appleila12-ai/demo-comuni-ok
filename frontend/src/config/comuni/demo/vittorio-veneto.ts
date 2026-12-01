@@ -25,7 +25,7 @@ import { INPS_TERZA_FASE } from "../percorso";
 // Centro di Sollievo “Le Farfalle”: riapertura confermata dal Comune il 10/04/2026 e il 21/09/2026; verificato 30/11/2026.
  // https://www.comune.vittorio-veneto.tv.it/notizie/cs58_Riparte-il-Centro-di-Sollievo--Le-Farfalle-.html
  // https://www.comune.vittorio-veneto.tv.it/notizie/papaveri.html
-export const vittorioVeneto: ComuneConfig = {
+// Sportello amministrativo ULSS 2 Vittorio Veneto: registrazione esenzioni patologia/reddito; ultimo aggiornamento 20/03/2026, verificato 01/12/2026.\n// https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo\nexport const vittorioVeneto: ComuneConfig = {
   slug: "vittorio-veneto",
   tipo: "comune",
   nome: "Comune di Vittorio Veneto",
@@ -111,6 +111,12 @@ export const vittorioVeneto: ComuneConfig = {
       title: "Ambito VEN-07 · Voucher prima infanzia 2026 (chiuso)",
       subtitle: "Il bando 2026 dell’Ambito VEN-07 prevedeva un contributo per servizi per la prima infanzia. Le domande si sono chiuse il 15 maggio 2026: non è possibile presentare una nuova domanda per questa edizione. Per eventuali nuove aperture contatta i Servizi Sociali del Comune.",
       action: { type: "web", value: "https://www.comune.conegliano.tv.it/myportal/C_C957/api/content/download?id=69ca4fcdf00987008b10c9e6" },
+    },
+    {
+      icon: "medkit-outline",
+      title: "ULSS 2 · Sportello amministrativo Vittorio Veneto",
+      subtitle: "Per registrare esenzioni per patologia o reddito e svolgere pratiche amministrative del Servizio sanitario. Piazza Foro Boario 9, 31029 Vittorio Veneto · Tel. 0438 665920 · amministrativo.vittorio@aulss2.veneto.it. Lun–Ven 8:30–12:00; contatto telefonico lun–ven 8:30–10:00. Accesso su appuntamento. Per la registrazione porta documento d'identità, tessera sanitaria cartacea e, secondo il caso, certificazione medica o autocertificazione del reddito/stato di disoccupazione.",
+      action: { type: "web", value: "https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo" },
     },
     {
       icon: "medkit-outline",
