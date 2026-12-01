@@ -122,3 +122,8 @@ La lettura dell'Avviso integrale (35 pagine) aggiunge requisiti operativi non vi
 - Atti di approvazione: A.D. 01747 del 09/11/2026 e A.D. 01749 del 09/11/2026, consultati tramite le pagine regionali sopra.
 
 **Impatto sulla proposta:** nessun dato applicativo è stato modificato. La futura patch deve mantenere esplicita la non cumulabilità tra le due misure, riportare le soglie ISEE distinte per adulti/minori e non presentare gli importi mensili del Patto di Cura come garantiti a chiunque presenti domanda. Il file `frontend/src/lib/bonus.ts` resta occupato dalla PR #427 e non viene toccato.
+
+
+### Stato tecnico aggiornato — 01/12/2026
+
+Il ramo è stato riallineato a `main` con merge commit `285ae9aced5ca0f191af9c8bef4394df48616bf9`. Il confronto diretto `main...dati/2026-12-01-chatgpt-scadenze-lombardia-puglia` restituisce 10 commit avanti, 0 indietro e soltanto i due documenti di questa proposta come differenze effettive. La PR #427 resta aperta e continua a modificare `frontend/src/lib/bonus.ts`: il file applicativo rimane quindi bloccato per questa lavorazione.
