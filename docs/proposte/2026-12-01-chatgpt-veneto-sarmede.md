@@ -201,3 +201,15 @@ Il recapito dei Servizi Sociali `servizisociali@comune.sarmede.tv.it` è distint
 - Associazioni: ricognizione incompleta.
 - “Scrivi al tuo Comune”: indirizzo ordinario candidato verificato.
 - Stato complessivo: **PARZIALE**. Nessuna scheda completa conteggiata.
+
+## 10. Addendum — avviso comunale Bonus acqua 2026 (01/12/2026)
+
+La pagina comunale dedicata, pubblicata/aggiornata il 10/11/2026, conferma espressamente la liberalità Piave Servizi per Sarmede: ISEE non superiore a €16.000, residenza nel Comune e contratto idrico domestico residente o utenza condominiale con residenza coincidente con il punto di fornitura. La domanda richiedeva ISEE, documento e ultima bolletta; era ammesso l'invio a servizisociali@comune.sarmede.tv.it oppure la consegna a mano previo appuntamento. Termine: 30/11/2026, quindi scaduto al controllo del 01/12/2026.
+
+L'avviso indica come recapito informativo il numero 0438 582740, mentre la pagina dell'Ufficio Assistenza Sociale (aggiornata 10/10/2025) riporta 0438 582770. La discrepanza resta aperta: non scegliere arbitrariamente un numero. L'email dell'ufficio è invece confermata dall'avviso 2026.
+
+L'avviso non riporta gli importi individuali: non copiarli da altri Comuni e non inserirli senza il regolamento allegato integrale.
+
+Fonte: Comune di Sarmede, «Bonus acqua 2026», 10/11/2026: https://www.comune.sarmede.tv.it/index.php/it/news/2075698 (consultata 01/12/2026).
+
+Stato invariato: Sarmede resta PARZIALE; nessuna richiesta inviata, nessuna modifica applicativa.
