@@ -21,7 +21,7 @@ import { INPS_TERZA_FASE } from "../percorso";
 // https://www.regione.veneto.it/web/sociale/famiglie-fragili
 // Solo orientamento, nessun bando 2026 aperto confermato.
 // Scheda parziale: bonus regionali, comunali/Ambito e destinatario Scrivi al Comune da verificare.
-export const conegliano: ComuneConfig = {
+// Sportello amministrativo ULSS 2 Conegliano: registrazione esenzioni patologia/reddito; ultimo aggiornamento 20/03/2026, verificato 01/12/2026.\n// https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo\nexport const conegliano: ComuneConfig = {
   slug: "conegliano",
   tipo: "comune",
   nome: "Comune di Conegliano",
@@ -81,6 +81,12 @@ export const conegliano: ComuneConfig = {
       title: "Ambito VEN-07 · Voucher prima infanzia 2025 (chiuso)",
       subtitle: "Voucher 2025 per servizi educativi 0–3 anni frequentati dal 01/09/2025 al 31/08/2026 per almeno due mesi, anche non consecutivi. Contributo da 900 a 1.500 euro per minore in base all’ISEE minorenni ricalcolato con le scale DGR 1054/2025; ISEE ordinario/corrente massimo 22.000 euro e valore ricalcolato massimo 15.000 euro. Domande online dal 01/04 al 15/05/2026: termine scaduto. Il budget di 138.649 euro era assegnato all’intero ATS VEN-07, non al singolo Comune. La misura non è aperta.",
       action: { type: "web", value: "https://www.comune.conegliano.tv.it/myportal/C_C957/api/content/download?id=69ca4fcdf00987008b10c9e6" },
+    },
+    {
+      icon: "medkit-outline",
+      title: "ULSS 2 · Sportello amministrativo Conegliano",
+      subtitle: "Per registrare esenzioni per patologia o reddito e svolgere pratiche amministrative del Servizio sanitario. Via Galvani 4, 31015 Conegliano · Tel. 0438 663920 · amministrativo.conegliano@aulss2.veneto.it. Lun 9:00–12:00 e 15:00–17:00; mar 9:00–12:00; mer 9:00–12:00 e 15:00–17:00; gio e ven 9:00–12:00. Accesso senza appuntamento. Per la registrazione porta documento d'identità, tessera sanitaria cartacea e, secondo il caso, certificazione medica o autocertificazione del reddito/stato di disoccupazione.",
+      action: { type: "web", value: "https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo" },
     },
     {
       icon: "medkit-outline",
