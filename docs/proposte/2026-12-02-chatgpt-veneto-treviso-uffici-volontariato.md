@@ -1,0 +1,87 @@
+# Treviso — uffici sociali, ATS VEN 9 e Albo del Volontariato Singolo
+
+- Data verifica: 02/12/2026
+- Autore: ChatGPT
+- Ramo: `dati/2026-12-02-chatgpt-veneto-treviso-servizi`
+- PR: nessuna aperta; lo slot Veneto resta occupato dalla PR #423 (draft)
+- Comune: Treviso (TV), slug `treviso`
+- Stato su `main`: scheda parziale; questa ricognizione è documentale e non la rende completa.
+- File applicativo interessato in futuro: `frontend/src/config/comuni/demo/treviso.ts` (già modificato dalla PR #423: non toccare finché la PR resta aperta).
+
+## 1. Organizzazione dei servizi sociali e dell'ATS VEN 9
+
+Il documento comunale **«Competenze e attribuzioni della struttura organizzativa del Comune di Treviso»**, denominato «competenze dei settori ottobre 2026», alle pagine 25–26 descrive in modo aggiornato le responsabilità del Settore Servizi Sociali, Scolastici e Politiche per lo Sport:
+
+- **Servizio Sociale Professionale:** segretariato sociale, servizio sociale professionale, analisi dei bisogni, raccolta e istruttoria delle domande socio-assistenziali, progetti individuali, rapporti con volontariato, associazioni ed enti del Terzo settore, coordinamento del servizio domiciliare e valutazioni ICD.
+- **Supporto amministrativo domiciliarità e residenzialità:** procedimenti per contributi alle famiglie (assegni di maternità, nuclei familiari numerosi e altri contributi), servizi di assistenza domiciliare, ricoveri e verifiche della capacità economica.
+- **Ufficio Amministrativo Sociale Territoriale:** istruttorie e verifiche per domande ICD, rette per persone con disabilità e salute mentale, erogazioni economiche e assistenza domiciliare.
+- **Servizio Ambito ATS VEN 9 e nuove progettualità:** responsabilità delle progettualità e dei finanziamenti assegnati a Treviso quale Comune capofila; supervisione e rendicontazione di progetti nazionali e regionali, con esempi espliciti RIA, Assegno di inclusione, contrasto alla povertà, famiglie fragili e Fattore Famiglia.
+- **Servizio Sport:** rapporti con le associazioni sportive, assegnazione degli spazi, promozione delle attività e concessione di contributi alle associazioni sportive.
+
+Fonte: Comune di Treviso, «Competenze e attribuzioni della struttura organizzativa del Comune di Treviso», pagine 25–26:
+https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=6148af24c20eae0150dbcf69#page=25
+
+Consultata il 02/12/2026. Il documento chiarisce le competenze degli uffici, ma non fornisce in queste pagine un nuovo recapito pubblico o un orario di sportello. Non sostituisce i recapiti già verificati nella scheda e nel registro del 30/11/2026.
+
+## 2. Albo comunale del Volontariato Singolo
+
+La pagina ufficiale del Comune descrive un servizio comunale di volontariato individuale, distinto dall'elenco delle associazioni:
+
+- attività ammesse: accompagnamento e trasporto, piccole commissioni, assistenza alle persone, sostegno a iniziative culturali, sportive e ricreative, animazione per giovani e supporto ad altri servizi comunali;
+- possono presentare domanda le persone maggiorenni residenti in un Comune italiano, in possesso dei requisiti indicati nella pagina;
+- la pagina precisa che possono iscriversi anche persone con invalidità civile o disabilità, purché idonee a svolgere l'incarico;
+- il Comune assegna un referente e sostiene la copertura assicurativa e infortunistica dell'attività;
+- iscrizione tramite modulo online o domanda cartacea; la pagina indica anche le sedi comunali per la consegna;
+- contatti pubblicati: 0422 658721, 0422 658337, 0422 658606; `voluntariosingolo@comune.treviso.it`.
+
+Fonte: Comune di Treviso, «Albo del Volontariato Singolo»:
+https://www2.comune.treviso.it/albovolontari/index.php
+
+Consultata il 02/12/2026. La pagina non espone una data di ultimo aggiornamento: i recapiti sono quindi documentati come pubblicati al momento della consultazione, non come confermati da una risposta recente dell'ufficio.
+
+**Proposta applicativa:** aggiungere un punto di supporto informativo con titolo «Albo del Volontariato Singolo», descrivendo le attività, la possibilità di candidatura delle persone con disabilità se idonee e il contatto pubblico. Non presentarlo come associazione, servizio di assistenza domiciliare o contributo economico.
+
+Bozza del punto da valutare, da integrare chirurgicamente in `puntiSupporto` solo quando il file non sarà più occupato:
+
+```ts
+{
+  icon: "people-outline",
+  title: "Comune di Treviso · Albo del Volontariato Singolo",
+  subtitle: "Per partecipare ad attività di aiuto alle persone, accompagnamento, trasporto, piccole commissioni e iniziative culturali, sportive e ricreative. Possono candidarsi anche persone con disabilità, se idonee all'incarico. Informazioni: 0422 658721 / 658337 / 658606 · voluntariosingolo@comune.treviso.it.",
+  action: { type: "web", value: "https://www2.comune.treviso.it/albovolontari/index.php" },
+},
+```
+
+## 3. Centri estivi e camp sportivi — evidenza storica 2026
+
+L'avviso comunale prot. 104313 del 16/04/2026, approvato con determinazione n. 619 del 15/04/2026, ha disciplinato l'Albo degli enti gestori di centri estivi e camp sportivi per l'estate 2026. L'avviso richiedeva:
+
+- accoglienza di minori con bisogni specifici, inclusi quelli con disabilità;
+- per i minori con disabilità grave ai sensi dell'art. 3, comma 3, L. 104/1992, accoglienza previa azione concordata con il Servizio Età Evolutiva ULSS 2;
+- sedi prive di barriere architettoniche;
+- per i residenti a Treviso con ISEE non superiore a 7.000 euro, possibilità di frequenza gratuita fino a tre settimane, con contributo comunale versato direttamente al gestore;
+- tariffe settimanali massime differenziate in base alla durata e alla presenza del servizio mensa.
+
+L'avviso dichiara che l'Albo ha validità annuale per l'estate 2026 e fissava al 04/05/2026 il termine per le domande. **La misura è storica e conclusa: non va mostrata come aperta, non prova l'esistenza di un contributo attivo per l'estate 2027 e non va inserita come bonus attuale.** È utile come precedente istituzionale per ricontrollare la nuova edizione quando sarà pubblicata.
+
+Fonte: Comune di Treviso, avviso pubblico «Albo enti gestori di centri estivi e camp sportivi – estate 2026», prot. 104313 del 16/04/2026:
+https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=69e0c77e20c417008bd2015e#page=1
+
+Consultato il 02/12/2026.
+
+## 4. Coordinamento con le verifiche già presenti
+
+- La PR #423 contiene già modifiche alla scheda `treviso.ts`, alla scheda di Conegliano, Vittorio Veneto e al file condiviso `destinatari.ts`. Non modificare questi file mentre la PR è aperta.
+- Il registro `docs/registro/2026-11-30-chatgpt-veneto-treviso-ulss2-sportello.md` documenta lo sportello ULSS 2 Treviso Sud, il contatto sociale, il destinatario URP già presente e la ricerca sui bonus comunali.
+- Le misure regionali DGR 1266/2026 e DGR 1421/2026 per ATS VEN_09 sono già trattate nei documenti regionali della PR #423 e nel dossier Mogliano. Non duplicare gli importi d'Ambito come contributi individuali.
+- La richiesta del 06/11/2026 a `sociale@comune.treviso.it`, oggetto «Verifica dei dati del Comune di Treviso su TutelApp», è presente in Gmail (thread `1a1ac85b8444ca44`). Il thread contiene il messaggio inviato e nessuna risposta; non è stato inviato alcun nuovo messaggio il 02/12. L'attesa riguarda soltanto i quattro quesiti della richiesta, non rende completa la scheda.
+- La ricerca dell'elenco comunale delle associazioni con recapiti aggiornati non è conclusa. L'Albo del Volontariato Singolo non è un elenco di associazioni e non colma questa lacuna.
+
+## 5. Stato e limiti
+
+- Nuova evidenza comunale verificata: organizzazione dei servizi sociali e ATS VEN 9, Albo del Volontariato Singolo e precedente inclusivo dei centri estivi 2026.
+- Modifiche applicative: nessuna.
+- Comuni completati: 0.
+- Treviso: resta PARZIALE.
+- Nessun Comune chiuso integralmente in attesa di riscontro.
+- Nessuna email inviata, nessuna pubblicazione, nessun merge o deploy.
