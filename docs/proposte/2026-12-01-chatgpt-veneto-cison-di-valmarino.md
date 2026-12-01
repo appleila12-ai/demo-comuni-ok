@@ -19,9 +19,9 @@ Consultata il 01/12/2026; pagina aggiornata 08/10/2025.
 
 - **Bonus rifiuti SAVNO 2026:** agevolazione pari al 50% della parte fissa della tariffa per residenti con ISEE valido tra 9.796 e 15.000 euro. Domande entro il 15/11/2026; la procedura è scaduta. Il Comune descrive l'invio tramite CAF CGIL/CISL/UIL per gli ISEE elaborati da tali CAF, oppure la domanda ai Servizi Sociali negli altri casi.
   Fonte: https://www.comune.cisondivalmarino.tv.it/notizie/Bonus-rifiuti-2026.html
-- **Voucher prima infanzia annualità 2025:** contributo regionale da 900 a 1.500 euro per frequenza 0–3 anni nel periodo 01/09/2025–31/08/2026; domande 01/04–15/05/2026. Procedura chiusa; non trasferire i parametri alla nuova annualità.
+- **Voucher prima infanzia annualità 2025:** contributo regionale da 900 a 1.500 euro per frequenza 0–3 anni nel periodo 01/09/2025–31/08/2026; ISEE ordinario non superiore a 22.000 euro; domande online 01/04–15/05/2026. Procedura chiusa; non trasferire questi parametri alla nuova annualità 2026/2027.
   Fonte: https://www.comune.cisondivalmarino.tv.it/notizie/Voucher-PrimaInfanzia-2025.html
-- **Buono Libri 2026/2027:** avviso comunale con termine 09/10/2026 ore 14:00; procedura conclusa.
+- **Buono Libri 2026/2027:** studenti residenti in Veneto con ISEE 2025 tra 0 e 15.748,78 euro; massimali 200 euro (fascia fino a 10.632,94) e 150 euro (fascia successiva, compatibilmente con le risorse). Domanda online 14/09–09/10/2026 ore 14:00 con SPID/CIE/CNS e consegna al Comune della domanda firmata e dei documenti richiesti. Procedura chiusa.
   Fonte: https://www.comune.cisondivalmarino.tv.it/notizie/Contributo-regionale-Buono-Libri-2026-2027.html
 - Il progetto «Da 0 a 1000» ha pubblicato attività gratuite per il periodo settembre–novembre 2026; il programma pubblicato non prova da solo che gli interventi siano ancora prenotabili dopo novembre.
   Fonte: https://www.comune.cisondivalmarino.tv.it/notizie/Da-0-a-1000--un-villaggio-a-sostegno-della-genitorialit--2026.html
