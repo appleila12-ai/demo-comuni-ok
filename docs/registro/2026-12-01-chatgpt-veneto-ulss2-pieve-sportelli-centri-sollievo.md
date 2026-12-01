@@ -50,3 +50,25 @@ Nessuna.
 - Obiettivo giornaliero: **0/20 Comuni completati**.
 
 Nessuna email inviata, nessuna richiesta duplicata, nessun merge, pubblicazione o deploy manuale.
+
+
+## Aggiornamento verificato — 01/12/2026, ore 02:05 CET
+
+### Correzione del conteggio anagrafico
+La voce «7 Comuni solo anagrafica» sopra si riferiva a un sottoinsieme precedente e non al totale del gruppo documentale. Verifica diretta su `main` con `fetch_file` dei percorsi `frontend/src/config/comuni/demo/<slug>.ts`: **11 file assenti** per Susegana, San Vendemiano, Pieve di Soligo, Godega di Sant'Urbano, Farra di Soligo, Santa Lucia di Piave, Codognè, Gaiarine, Cordignano, Fregona e Monselice. L'assenza del file non certifica l'assenza di diritti. Restano presenti su `main` i file scheda di Belluno, Conegliano, Vittorio Veneto e Treviso; i checkpoint precedenti li classificano come quattro schede parziali.
+
+### Controlli sul nuovo head
+- Head: `9e5d58a796b37951ba6d157831116110a12e22d1`; confronto `main...branch`: **153 ahead / 0 behind**; PR #423 open/draft, 68 file.
+- GitHub Actions [run #46549991582](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46549991582): **completed / success** sul nuovo head. Il workflow `.github/workflows/controlli-dati.yml` conferma rapporto `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- I comandi locali restano non eseguiti: checkout assente nel container.
+- Netlify ha annullato il deploy documentale `6b0e1c68201e7ee74fa1c3ea` («Canceled build due to no content change»). La preview applicativa pronta resta quella del commit `c5fa51d`; apertura browser di home, `/cordignano` e `/susegana` non accessibile, quindi verifica visiva e avviso UI #270 non eseguiti.
+
+### Conteggio reale aggiornato
+- Comuni completati oggi: **0/20**.
+- Comuni interamente chiusi in attesa di riscontro: **0**.
+- Schede app parziali già censite: **4** (Belluno, Conegliano, Vittorio Veneto, Treviso).
+- Comuni del gruppo documentale senza file scheda su main: **11** (elenco sopra).
+- Ricognizioni documentali parziali aggiunte oggi prima di questo addendum: **3** (Gaiarine, Cordignano, Fregona).
+- Susegana mantiene una richiesta già inviata il 20/11, limitata ai dati chiesti; non è una chiusura dell'intera scheda.
+
+Nessuna email, nessuna modifica applicativa, nessun merge, pubblicazione o deploy manuale.
