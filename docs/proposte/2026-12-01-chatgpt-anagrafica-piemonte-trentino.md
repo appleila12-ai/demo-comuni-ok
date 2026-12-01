@@ -173,3 +173,22 @@ Manifesto CSV pronto per l'importazione autorizzata:
 `docs/proposte/2026-12-01-chatgpt-anagrafica-37-coordinate-derivate.csv`.
 
 **Questo addendum sostituisce il precedente blocco relativo al mancato recupero delle coordinate.** Le coordinate sono ora disponibili e verificate; resta il blocco procedurale: `comuni-istat.json` è un file a riga singola che l'INDICE-ARCHIVI vieta di modificare a mano, mentre `frontend/scripts/` è protetto. Non ho modificato il JSON né gli script e non ho inserito i 37 record. Per completare l'importazione serve un metodo autorizzato o l'esplicito permesso di intervenire sullo script protetto.
+
+## Addendum 01/12/2026 — ricontrollo diretto SITUAS e anagrafica main
+
+Ricontrollo eseguito dopo l'allineamento del ramo a `main`:
+
+- Pagina ISTAT: 7.894 Comuni dal 21/02/2026; aggiornamento pagina 26/02/2026.
+- Export ufficiale SITUAS “Elenco dei codici e delle denominazioni delle unità territoriali — Data Indagine 18/11/2026”, recuperato dalla Library e letto programmaticamente: **7.894 record e 7.894 codici `PRO_COM_T` univoci**.
+- `frontend/src/content/comuni-istat.json` su `main`, blob `a8f5a455605b6e641cd83c80b730d97a389e232f`: **7.857 record, 7.857 codici univoci, 7.857 slug univoci**; `ha_scheda=1`: 424; `ha_scheda=0`: 7.433.
+- Manifesto CSV: 37 righe, 37 codici univoci e 37 slug univoci; tutti i 37 codici sono assenti dal JSON su `main` e presenti nell'export SITUAS. Ripartizione: **12 Piemonte** (provincia di Asti) e **25 Trentino-Alto Adige** (provincia di Trento).
+- Nessun codice extra nel manifesto; nessuno dei 37 record è stato importato.
+
+La pagina ISTAT consultata il 01/12/2026 conferma il totale di 7.894 e il riferimento temporale 21/02/2026:
+https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/
+
+Il flag `ha_scheda=1` resta soltanto un indicatore di presenza di un file scheda: **non** è un conteggio di schede complete. Il totale nazionale completo/parziale/chiuso non è certificato da questo controllo.
+
+Limite di perimetro: il confronto delle sette Regioni assegnate è documentato nella proposta; le altre tredici Regioni, assegnate a Claude, non sono state ricontrollate codice-per-codice in questa esecuzione. La parità numerica non basta a certificare la corrispondenza dei codici.
+
+Nessuna modifica a `comuni-istat.json`, agli script protetti o all'app; l'importazione resta bloccata dalla procedura autorizzata richiesta dall'INDICE-ARCHIVI.
