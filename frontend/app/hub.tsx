@@ -21,8 +21,12 @@ import { HA_BACKEND } from "@/src/config/servizi";
 import { prossimoPasso, type Suggerimento } from "@/src/lib/prossimoPasso";
 import { PROGETTO_KEY } from "@/src/lib/progetto";
 import { useNomeUtente } from "@/src/lib/nomeUtente";
+import { leggiRicerca } from "@/src/lib/riprendi";
+import { cerca, chiarimento } from "@/src/lib/ricerca";
 
 const MOMENTO_KEY = "tutelapp:hub:momento";
+// Ultima tappa aperta dalla mappa: serve per ritrovare il punto a cui si era arrivati. Resta solo su questo dispositivo.
+const ULTIMA_TAPPA_KEY = "tutelapp:hub:ultima-tappa";
 // Chiavi già usate da La mia pratica e Il mio verbale (qui si leggono soltanto, mai si scrivono).
 // `storage` aggiunge da solo il suffisso del Comune attivo (@slug): i dati restano separati.
 const TRACKER_KEY = "tutelapp:tracker";
@@ -67,7 +71,7 @@ const TAPPE: Tappa[] = [
   {
     id: "diagnosi",
     titolo: "Dopo la diagnosi",
-    testo: "Esenzione dal ticket, malattia al lavoro, sportello sociale: le prime cose da sapere.",
+    testo: "Esenzione dal ticket, malattia e permessi Legge 104, sportello sociale: le prime cose da sapere.",
     icon: "leaf-outline",
     color: topics.percorso,
     principale: { label: "Primi passi", route: "/primi-passi" },
@@ -151,6 +155,11 @@ export default function Hub() {
   const [ignorato, setIgnorato] = useState(false);
   const [nonSo, setNonSo] = useState(false);
   const [tappaAperta, setTappaAperta] = useState<string | null>(null);
+  // «Vedi tutto il percorso»: la mappa delle sei tappe, chiusa finché non serve
+  const [percorsoAperto, setPercorsoAperto] = useState(false);
+  const [ultimaTappa, setUltimaTappa] = useState<string | null>(null);
+  // Il bisogno detto in Home («Di cosa hai bisogno?»): una sola azione consigliata
+  const [bisogno, setBisogno] = useState<{ titolo: string; riga: string; route: string; bottone: string } | null>(null);
 
   useEffect(() => {
     (async () => {
@@ -171,6 +180,24 @@ export default function Hub() {
           storage.getItem<string>(PROGETTO_KEY, ""),
         ]);
         if (active) setSuggerimento(prossimoPasso({ tracker, verbale, progetto }));
+        const ultima = await storage.getItem<string>(ULTIMA_TAPPA_KEY, "");
+        const ric = await leggiRicerca();
+        let b: typeof bisogno = null;
+        if (ric) {
+          const r = cerca(ric.testo)[0];
+          // Se la richiesta era ambigua non si sceglie al posto della persona: resta la mappa
+          if (r && !chiarimento(ric.testo)) {
+            const prima = r.testo.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? r.testo;
+            b = { titolo: r.titolo, riga: prima, route: r.route, bottone: r.bottone };
+          }
+        }
+        if (active) {
+          const valida = TAPPE.some((t) => t.id === ultima) ? ultima : null;
+          setUltimaTappa(valida);
+          // Al ritorno da una scheda la mappa si riapre dov'era
+          if (valida) setPercorsoAperto(true);
+          setBisogno(b);
+        }
       })();
       return () => {
         active = false;
@@ -214,10 +241,17 @@ export default function Hub() {
     togliScelta();
     setIgnorato(false);
     setNonSo(true);
+    setPercorsoAperto(true);
   };
 
-  const partenza = momento ? PARTENZA[momento] : null;
+  const partenza = ultimaTappa ?? (momento ? PARTENZA[momento] : null);
   const vai = (route: string) => router.push(route as any);
+  // Dalla mappa: si ricorda da quale tappa si è partiti, così al ritorno la si ritrova
+  const vaiTappa = (idTappa: string, route: string) => {
+    setUltimaTappa(idTappa);
+    storage.setItem(ULTIMA_TAPPA_KEY, idTappa);
+    vai(route);
+  };
 
   return (
     <SafeAreaView style={styles.safe} edges={["top", "bottom"]}>
@@ -258,7 +292,38 @@ export default function Hub() {
         </View>
 
         {/* 1 — Il prossimo passo utile (uno solo, mai obbligatorio) */}
-        {suggerimento && !ignorato && (
+        {/* 0 — Se conosciamo il bisogno, una sola azione consigliata */}
+        {bisogno && (!suggerimento || suggerimento.predefinito || suggerimento.tipo === "neutro") && !ignorato && (
+          <View style={styles.passoBox} testID="hub-bisogno">
+            <Text style={styles.passoEtichetta}>PER QUELLO CHE HAI CERCATO</Text>
+            <Text style={styles.passoTitolo} accessibilityRole="header" testID="hub-bisogno-titolo">
+              {bisogno.titolo}
+            </Text>
+            <Text style={styles.passoMotivo}>{bisogno.riga}</Text>
+            <Pressable
+              onPress={() => vai(bisogno.route)}
+              style={({ pressed }) => [styles.passoVai, pressed && { opacity: 0.85 }]}
+              accessibilityRole="button"
+              accessibilityLabel={bisogno.bottone}
+              testID="hub-bisogno-vai"
+            >
+              <Text style={styles.passoVaiText}>{bisogno.bottone}</Text>
+              <Ionicons name="arrow-forward" size={16} color="#FFFFFF" />
+            </Pressable>
+            <Pressable
+              onPress={() => setIgnorato(true)}
+              hitSlop={8}
+              style={styles.passoIgnora}
+              accessibilityRole="button"
+              accessibilityLabel="Nascondi il suggerimento e scegli tu"
+              testID="hub-bisogno-ignora"
+            >
+              <Text style={styles.passoIgnoraText}>Non adesso, scelgo io</Text>
+            </Pressable>
+          </View>
+        )}
+
+        {suggerimento && !ignorato && !(bisogno && (suggerimento.predefinito || suggerimento.tipo === "neutro")) && (
           <View
             style={[styles.passoBox, suggerimento.tipo === "neutro" && styles.passoBoxNeutro]}
             testID="hub-prossimo-passo"
@@ -300,6 +365,24 @@ export default function Hub() {
         )}
 
         {/* 2 — Se preferisci, scegli tu da dove partire (facoltativo) */}
+        <Pressable
+          onPress={() => setPercorsoAperto((o) => !o)}
+          style={({ pressed }) => [styles.tuttoPercorso, pressed && { opacity: 0.9 }]}
+          accessibilityRole="button"
+          accessibilityState={{ expanded: percorsoAperto }}
+          accessibilityLabel="Vedi tutto il percorso: le sei tappe"
+          testID="hub-vedi-tutto"
+        >
+          <Ionicons name="map-outline" size={20} color={colors.brandPrimaryDark} />
+          <View style={styles.flex}>
+            <Text style={styles.tuttoPercorsoTitolo}>Vedi tutto il percorso</Text>
+            <Text style={styles.tuttoPercorsoSub}>Le sei tappe, nell&apos;ordine che preferisci</Text>
+          </View>
+          <Ionicons name={percorsoAperto ? "chevron-up" : "chevron-down"} size={18} color={colors.brandPrimaryDark} />
+        </Pressable>
+
+        {percorsoAperto && (
+          <View testID="hub-percorso">
         <Text style={styles.sectionLabel}>SE PREFERISCI, SCEGLI TU DA DOVE PARTIRE</Text>
         <View style={styles.momenti} testID="hub-filter-card">
           {MOMENTI.map((m) => {
@@ -380,13 +463,13 @@ export default function Hub() {
                 </View>
                 <View style={[styles.tappaCard, qui && styles.tappaCardQui]}>
                   <Pressable
-                    onPress={() => vai(t.principale.route)}
+                    onPress={() => vaiTappa(t.id, t.principale.route)}
                     style={({ pressed }) => pressed && { opacity: 0.85 }}
                     accessibilityRole="button"
                     accessibilityLabel={`Tappa ${i + 1}: ${t.titolo}. ${t.principale.label}`}
                     testID={`hub-card-${t.id}`}
                   >
-                    {qui && <Text style={styles.tappaQui}>SEI QUI</Text>}
+                    {qui && <Text style={styles.tappaQui}>{ultimaTappa === t.id ? "ULTIMA APERTA" : "SEI QUI"}</Text>}
                     <View style={styles.tappaHead}>
                       <Ionicons name={t.icon} size={18} color={t.color.main} />
                       <Text style={styles.tappaTitolo}>{t.titolo}</Text>
@@ -420,7 +503,7 @@ export default function Hub() {
                           {t.altri.map((l) => (
                             <Pressable
                               key={l.route}
-                              onPress={() => vai(l.route)}
+                              onPress={() => vaiTappa(t.id, l.route)}
                               hitSlop={6}
                               accessibilityRole="link"
                               style={styles.tappaLink}
@@ -438,6 +521,9 @@ export default function Hub() {
             );
           })}
         </View>
+
+          </View>
+        )}
 
         {/* Valutazioni già fatte */}
         {history.length > 0 && (
@@ -595,6 +681,20 @@ const styles = StyleSheet.create({
   momentoTitle: { fontSize: 15.5, fontWeight: "800", color: colors.onSurface, lineHeight: 20 },
   momentoSub: { fontSize: 12.5, lineHeight: 17, color: colors.onSurfaceSecondary, marginTop: 2 },
   tappe: { marginBottom: spacing.lg },
+  tuttoPercorso: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: spacing.md,
+    backgroundColor: colors.surface,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: radius.lg,
+    padding: spacing.md,
+    minHeight: 60,
+    marginBottom: spacing.md,
+  },
+  tuttoPercorsoTitolo: { fontFamily: fonts.serif, fontSize: 16, fontWeight: "700", color: colors.onSurface },
+  tuttoPercorsoSub: { fontSize: 12, lineHeight: 17, color: colors.onSurfaceTertiary, marginTop: 1 },
   tappaRiga: { flexDirection: "row", gap: spacing.md },
   tappaSx: { alignItems: "center", width: 30 },
   tappaNum: { width: 30, height: 30, borderRadius: 15, alignItems: "center", justifyContent: "center" },
