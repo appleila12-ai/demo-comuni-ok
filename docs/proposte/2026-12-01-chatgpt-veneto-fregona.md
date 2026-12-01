@@ -229,3 +229,26 @@ L'archivio Google Drive «TutelApp – banca dati enti» è identificato nel con
 - Nessuna richiesta istituzionale inviata; nessuna email duplicata; nessuna modifica a schede, `bonus.ts`, `destinatari.ts`, anagrafica o UI.
 - Non usare «nessun bonus comunale specifico individuato» come dichiarazione definitiva: sono state individuate misure comunali 2026, ora scadute, e restano atti sociali da approfondire.
 - Prossimo passo: acquisire i testi integrali degli atti comunali 2026 su assistenza economica e SAD, verificare l'avviso operativo VEN_07, completare l'elenco associazioni e risolvere il recapito ULSS 2. Solo dopo, valutare la creazione della scheda e verificare l'avviso visibile in UI richiesto dalla issue #270.
+
+
+### 3.5 Assistenza domiciliare e trasporto — aggiornamento documentale 01/12/2026
+
+Un controllo più puntuale della sezione comunale di Amministrazione Trasparente ha individuato tre atti 2026 specifici:
+- 02/03/2026: «REGOLAMENTO COMUNALE SERVIZI SOCIALI. AGGIORNAMENTO PARAMETRI ASSISTENZA ECONOMICA ANNO 2026»;
+- 02/03/2026: «AGGIORNAMENTO PARAMETRI SERVIZIO ASSISTENZA DOMICILIARE - ANNO 2026»;
+- 24/06/2026: «PROSECUZIONE SERVIZIO DI ASSISTENZA DOMICILIARE - AGGIORNAMENTO PARAMETRI DI CONTRIBUZIONE DAL SECONDO SEMESTRE 2026».
+
+La pagina di trasparenza espone titolo e data di pubblicazione, ma il lettore web non ha restituito il testo integrale o gli allegati dei tre atti. Non si inseriscono quindi soglie ISEE, tariffe orarie o quote di compartecipazione finché non viene acquisito il testo aggiornato.
+
+È stato inoltre letto il modulo comunale «Modulo richiesta Servizio Assistenza Domiciliare – SAD»:
+- consente di chiedere assistenza domiciliare e servizio di trasporto;
+- permette di rinunciare alla dichiarazione ISEE accettando la compartecipazione al 100% della spesa, oppure di chiedere una valutazione familiare, economica e patrimoniale per determinare una tariffa ridotta;
+- richiede, tra gli allegati, attestazione ISEE, eventuali entrate aggiuntive, certificazioni di invalidità e documentazione utile a valutare il bisogno.
+
+Il modulo non mostra una data di aggiornamento e contiene campi/termini normativi risalenti; non viene considerato prova sufficiente delle condizioni operative correnti. Serve recuperare gli atti 2026 e verificare se il modulo è ancora quello in uso.
+
+Fonti istituzionali consultate il 01/12/2026:
+- Comune di Fregona, Amministrazione Trasparente – Provvedimenti organi di indirizzo politico (atti pubblicati 02/03/2026 e 24/06/2026): https://servizi.comune.fregona.tv.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idsezioneam=86
+- Comune di Fregona, modulo richiesta SAD: https://www.comune.fregona.tv.it/dam/jcr%3A8cfd195d-31a4-46de-8d07-3a2ca5844aa3/Modulo%20richiesta%20servizio%20assistenza%20domiciliare%20-%20SAD.pdf
+
+**Esito:** nuova pista documentale verificata, ma nessun parametro 2026 utilizzabile per l'app. Fregona resta PARZIALE.
