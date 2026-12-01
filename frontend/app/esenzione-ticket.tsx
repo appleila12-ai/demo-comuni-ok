@@ -34,6 +34,7 @@ import { Avviso, Bottone, Intro, Pagina, Scelte, paginaStili } from "@/src/compo
 import { EsenzioneGenova } from "@/src/components/EsenzioneGenova";
 import { EsenzioneNuoro } from "@/src/components/EsenzioneNuoro";
 import { EsenzioneAsl } from "@/src/components/EsenzioneAsl";
+import { NovitaLea2026 } from "@/src/components/NovitaLea2026";
 import { ESENZIONE_ASL } from "@/src/lib/esenzioneAslRisposte";
 
 const apri = (url: string) => Linking.openURL(url).catch(() => {});
@@ -98,6 +99,7 @@ export default function EsenzioneTicket() {
             allo sportello dell&apos;azienda sanitaria prima di andare.
           </Avviso>
         ) : null}
+        <NovitaLea2026 />
         <Bottone
           label={comune.esenzioneTicket.label}
           icon="open-outline"
@@ -119,6 +121,8 @@ export default function EsenzioneTicket() {
         l&apos;invalidità viene registrata sul libretto sanitario. Scegli il tuo caso e vedi cosa
         portare.
       </Intro>
+
+      <NovitaLea2026 />
 
       <View style={paginaStili.card}>
         <Scelte<CasoEsenzione>

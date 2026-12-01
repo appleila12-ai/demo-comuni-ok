@@ -20,6 +20,7 @@ import {
   URL_SEDI_ASL3,
 } from "@/src/lib/esenzioneAsl3";
 import { Avviso, Bottone, Intro, Pagina, paginaStili } from "@/src/components/Pagina";
+import { NovitaLea2026 } from "@/src/components/NovitaLea2026";
 
 const apri = (url: string) => Linking.openURL(url).catch(() => {});
 const chiama = (n: string) => apri(`tel:${n.replace(/[^\d+]/g, "")}`);
@@ -48,6 +49,8 @@ export function EsenzioneGenova() {
         L&apos;esenzione per patologia cronica o malattia rara si chiede agli Sportelli Anagrafe
         dell&apos;ASL 3. Qui trovi cosa portare e le sedi con gli orari.
       </Intro>
+
+      <NovitaLea2026 />
 
       <Text style={paginaStili.titoloSezione} accessibilityRole="header">
         Patologia cronica: cosa portare

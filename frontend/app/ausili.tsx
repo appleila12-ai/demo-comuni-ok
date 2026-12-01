@@ -9,6 +9,7 @@ import { spacing } from "@/src/theme";
 import { comune } from "@/src/config/comune";
 import { useSezione } from "@/src/lib/statistiche";
 import { Avviso, Bottone, Intro, Pagina, paginaStili } from "@/src/components/Pagina";
+import { NovitaLea2026 } from "@/src/components/NovitaLea2026";
 import { fattoCapoAsl5 } from "@/src/lib/esenzioneAsl5";
 import {
   COME_SI_PRESENTA_AUSILI_ASL5,
@@ -149,6 +150,8 @@ export default function Ausili() {
         Il Servizio sanitario garantisce protesi, ortesi e ausili a chi ne ha diritto. Prima di comprare un ausilio
         da solo, chiedi al medico specialista se rientra tra quelli forniti dal Servizio sanitario.
       </Intro>
+
+      <NovitaLea2026 solo="ausili" />
 
       <Text style={paginaStili.titoloSezione} accessibilityRole="header">
         Chi ha diritto
