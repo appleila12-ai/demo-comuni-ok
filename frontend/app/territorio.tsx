@@ -15,7 +15,7 @@ import {
 } from "react-native";
 import { SafeAreaView, useSafeAreaInsets } from "react-native-safe-area-context";
 import Ionicons from "@react-native-vector-icons/ionicons";
-import { useRouter } from "expo-router";
+import { useLocalSearchParams, useRouter } from "expo-router";
 import * as Print from "expo-print";
 import * as Sharing from "expo-sharing";
 import * as FileSystem from "expo-file-system/legacy";
@@ -36,6 +36,7 @@ import { comune } from "@/src/config/comune";
 import { useSezione } from "@/src/lib/statistiche";
 import { HeaderComune } from "@/src/components/HeaderComune";
 import { AvantiTappa } from "@/src/components/AvantiTappa";
+import { AiutiPerBisogno } from "@/src/components/AiutiPerBisogno";
 
 const ALTRI_CONTATTI = [
   { icon: "call-outline", title: "INPS — 803 164", subtitle: "Gratuito da telefono fisso · Lun–Ven 8–20, Sab 8–14", type: "tel", value: "803164" },
@@ -76,6 +77,7 @@ export default function Territorio() {
   // La regione è sempre quella del Comune (non si sceglie a mano)
   const regione = comune.regione;
   const [downloading, setDownloading] = useState(false);
+  const { bisogno } = useLocalSearchParams<{ bisogno?: string }>();
 
 
   const portal = REGIONAL_PORTALS[regione];
@@ -224,6 +226,9 @@ export default function Territorio() {
             )}
           </View>
         </View>
+
+        {/* I bisogni, con il primo contatto (si apre da solo quello scelto in Home) */}
+        <AiutiPerBisogno aperto={typeof bisogno === "string" ? bisogno : null} />
 
         {/* Unioni: il municipio di residenza */}
         <PaeseCard testID="territorio-paese" />

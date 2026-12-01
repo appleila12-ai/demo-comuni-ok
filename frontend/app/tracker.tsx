@@ -28,6 +28,7 @@ import { comune } from "@/src/config/comune";
 import { ComuneLogo } from "@/src/components/ComuneLogo";
 import { HeaderComune } from "@/src/components/HeaderComune";
 import { ScadenzeSezione } from "@/src/components/ScadenzeSezione";
+import { QualePratica } from "@/src/components/QualePratica";
 import { SezioniBar } from "@/src/components/SezioniBar";
 import { VaultSection } from "@/src/components/VaultSection";
 import { listReports, Report } from "@/src/lib/reports";
@@ -491,6 +492,11 @@ export default function Tracker() {
         </View>
 
         {/* Intro */}
+        <QualePratica
+          tappeSegnate={STAGES.filter((st) => entries[st.id].done).length}
+          tappeTotali={STAGES.length}
+        />
+
         <Text style={styles.introLabel}>{heading}</Text>
         <Text style={styles.introTitle}>
           Ecco a che punto è il tuo percorso
