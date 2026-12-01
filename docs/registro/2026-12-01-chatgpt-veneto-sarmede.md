@@ -69,3 +69,11 @@ Nessuna email inviata o preparata. Non è stato usato lo stato “CHIUSO – IN 
 ## Prossimo passo
 
 Recuperare gli atti e le pagine telematiche comunali non accessibili, ottenere l'albo associazioni e la conferma ULSS 2 sullo sportello competente. Solo dopo si potrà valutare una scheda applicativa, previa verifica di tutti i campi obbligatori e dell'avviso visibile richiesto dall'issue #270.
+
+## Addendum 01/12/2026 — avviso Bonus acqua e recapito sociale
+
+- Verificato l'avviso comunale Bonus acqua 2026, pubblicato/aggiornato il 10/11/2026: ISEE ≤ €16.000, residenza a Sarmede, utenza idrica domestica residente o condominiale con residenza coincidente; documenti richiesti: ISEE, documento e ultima bolletta; invio email a servizisociali@comune.sarmede.tv.it o consegna previo appuntamento.
+- Termine annualità 2026: 30/11/2026, scaduto al controllo 01/12/2026. La pagina non riporta importi individuali; nessun importo inserito.
+- Nuova discrepanza da risolvere: l'avviso 2026 indica 0438 582740, la pagina ufficio aggiornata 10/10/2025 indica 0438 582770. L'email è confermata dall'avviso 2026.
+- Fonte: https://www.comune.sarmede.tv.it/index.php/it/news/2075698 (consultata 01/12/2026).
+- Stato resta PARZIALE; nessuna richiesta inviata, nessuna modifica applicativa.
