@@ -70,3 +70,12 @@ Tutte le pagine sono state consultate il 01/12/2026. Le fonti regionali ATS già
 - Netlify: il tentativo sul commit corrente è stato annullato con il messaggio **“Canceled build due to no content change”**; non è un errore di compilazione. L'ultimo deploy-preview pronto per il ramo è il deploy **6b0e2b7a547731df96d3f3d8**, creato il 01/12/2026 alle 02:05, sul commit precedente `2d33b205321adca4fd10c3987b5d60f2132f6958`. URL: https://6b0e2b7a547731df96d3f3d8--tutelappcomuni.netlify.app/
 - La pagina e lo screenshot della preview non sono risultati apribili tramite il browser disponibile; il deploy risulta comunque `ready` su Netlify. Nessuna modifica applicativa è stata fatta in questo intervento.
 - PR #423 resta aperta; nessun merge, nessuna pubblicazione e nessuna email.
+
+
+### Addendum tecnico — ultimo controllo della sessione
+
+- Commit aggiornamento registro: `32f12199aab72da46693ed0b0e45aa3a9a5abf16`.
+- GitHub Actions run **46582212176** (n. 707): job `controlli` concluso **success** anche sul commit di aggiornamento del registro.
+- Netlify ha annullato il deploy-preview associato al commit con `Canceled build due to no content change`; non è stato un errore di compilazione.
+- L'ultimo deploy-preview pronto resta `6b0e2b7a547731df96d3f3d8`, sullo stesso ramo ma su un commit precedente; nessun contenuto applicativo è cambiato in questa sessione.
+- Il browser disponibile non ha aperto né l'URL della preview né lo screenshot: lo stato `ready` è verificato dal connettore Netlify, ma la verifica visiva non è stata completata.
