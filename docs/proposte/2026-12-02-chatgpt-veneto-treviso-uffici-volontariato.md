@@ -180,3 +180,26 @@ https://www2.comune.treviso.it/trasparenza/determine.php?cercaAnno=&cercaNome=&c
 «Per le persone anziane accolte in strutture residenziali, il Comune prevede un procedimento per valutare l'eventuale integrazione della retta. Requisiti e importo a carico del Comune sono valutati dai Servizi Sociali in base alla situazione della persona e alle regole comunali.»
 
 Non riportare nella scheda cittadino gli stanziamenti complessivi di bilancio (€ 235.000 o € 810.000) come se fossero importi individuali. Non indicare soglie ISEE o scadenze: le fonti consultate non le specificano per il 2026.
+
+
+## 9. ISRAA — Centro Diurno Alzheimer, SAPA e Rete Alzheimer
+
+La Carta dei Servizi delle «Residenze per Anziani Città di Treviso», approvata dal CdA ISRAA con delibera n. 24 del 22/04/2024, documenta:
+
+- **Centro Diurno Alzheimer** presso la Residenza Altinia, per anziani non autosufficienti con deterioramento cognitivo o Alzheimer; la Carta indica 10 posti e accesso secondo il regolamento ULSS 2 per i servizi semiresidenziali.
+- **SAPA – Sezione Alta Protezione Alzheimer**: 15 posti, ricovero temporaneo fino a 60 giorni secondo graduatoria e regolamento ULSS 2.
+- Per l'accesso residenziale/semiresidenziale convenzionato, la prima domanda va presentata al distretto socio-sanitario con scheda SVAMA; dopo la valutazione U.V.M.D. e l'impegnativa ULSS 2, si completa la domanda presso la struttura scelta.
+- Assistenti sociali ISRAA: sede amministrativa, Borgo Mazzini 48, lun–ven 09:00–12:30 e giovedì 15:00–17:00, telefono **0422 414729**, in alternativa **0422 414728** e **0422 414748**; presso le Residenze per Anziani Città di Treviso, **0422 414401**.
+- La Carta indica che il Centro Diurno può comprendere trasporto da/per il domicilio, compatibilmente con luogo di residenza e disponibilità ISRAA.
+
+Fonti:
+- ISRAA, «Carta dei Servizi — Residenze per Anziani Città di Treviso», approvata 22/04/2024, pagine 10 e 17:
+https://trasparenza.israa.it/file/carta_servizi_sedi/2024%20Carta%20dei%20servizi%20RACT.pdf#page=17
+- Portale ufficiale ISRAA, sezione «Attività», consultato il 02/12/2026:
+https://trasparenza.israa.it/
+
+**Orario Centro Diurno DISCORDANTE:** la Carta 2024 riporta 07:00–19:00, mentre la pagina ufficiale ISRAA attualmente indicizzata riporta 07:30–19:00 (in un'altra sezione del portale 07:45–19:00). Non riportare un orario in app finché non viene chiarito con una fonte più recente.
+
+La pagina ISRAA descrive inoltre il **Centro Specialistico Demenze (CSD)**, attivo presso la sede delle Residenze, con attività territoriali e gestione della «Rete Alzheimer» in collaborazione o su incarico dell'ULSS 2. Il recapito specifico del CSD non è riportato nel contenuto reperito; per informazioni generali il portale ISRAA indica centralino **0422 4146** e `info@israa.it`.
+
+**Punto di supporto proposto:** «ISRAA · Centro Diurno Alzheimer e Rete Alzheimer», con descrizione del servizio, accesso tramite ULSS 2/SVAMA e recapito delle assistenti sociali ISRAA. Non indicare disponibilità immediata, rette, orari del Centro Diurno o trasporto garantito.
