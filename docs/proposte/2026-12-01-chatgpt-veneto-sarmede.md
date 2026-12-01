@@ -213,3 +213,30 @@ L'avviso non riporta gli importi individuali: non copiarli da altri Comuni e non
 Fonte: Comune di Sarmede, «Bonus acqua 2026», 10/11/2026: https://www.comune.sarmede.tv.it/index.php/it/news/2075698 (consultata 01/12/2026).
 
 Stato invariato: Sarmede resta PARZIALE; nessuna richiesta inviata, nessuna modifica applicativa.
+## 11. Addendum — regolamento Piave Servizi 2026–2028 letto integralmente (01/12/2026)
+
+È stato aperto e letto il PDF ufficiale del regolamento, approvato dal CdA Piave Servizi il 13/10/2026 e pubblicato nella pagina del gestore aggiornata il 19/10/2026. Il documento chiarisce gli importi che l'avviso comunale non esponeva: sono annuali e dipendono dal numero dei componenti del nucleo familiare anagrafico residenti presso l'utenza, con ISEE in corso di validità non superiore a €16.000.
+
+| Componenti del nucleo | Importo annuale |
+|---:|---:|
+| 1 | €5,08 |
+| 2 | €10,16 |
+| 3 | €15,24 |
+| 4 | €20,32 |
+| 5 | €25,40 |
+| 6 | €30,48 |
+| 7 o più | €35,56 |
+
+Per l'utenza diretta il richiedente deve essere intestatario del contratto domestico residente attivo, residente all'indirizzo di fornitura e componente del nucleo ISEE. Per l'utenza indiretta-condominiale deve risiedere all'indirizzo di fornitura ed essere componente del nucleo ISEE. Il modulo deve riportare il codice della fornitura; vanno allegati ISEE, documento d'identità e ultima bolletta (o contratto se non è ancora arrivata la prima bolletta). I Servizi Sociali comunali verificano e certificano le domande; Piave Servizi eroga in bolletta agli utenti diretti e tramite bonifico/assegno agli indiretti. La liberalità è annuale, non mensile.
+
+Il regolamento copre le annualità 2026, 2027 e 2028 e fissa il 30 novembre di ciascun anno come termine per la domanda. Per Sarmede, l'avviso comunale acquisito riguarda l'annualità 2026, già scaduta il 30/11/2026. La previsione regolamentare per gli anni successivi non equivale a un avviso comunale 2027 già pubblicato: non presentare ora una finestra aperta.
+
+**Rettifica del recapito telefonico:** la pagina ufficiale dell'Ufficio Assistenza Sociale, aggiornata il 15/10/2026, riporta il numero diretto **0438 582770**. La stessa pagina distingue il contatto generale del Comune/centralino **0438 582740** (sezione «Contatta il comune»), numero ripreso anche nell'avviso Bonus acqua 2026. La precedente annotazione di discordanza va quindi letta come distinzione tra linea diretta dell'ufficio e centralino, non come due numeri concorrenti dello stesso tipo.
+
+Fonti ufficiali consultate il 01/12/2026:
+- Piave Servizi, «Liberalità Piave Servizi per utenti deboli del servizio idrico integrato – anni 2026, 2027 e 2028», pagina aggiornata 19/10/2026: https://www.piaveservizi.eu/home/Servizi/agevolazioni/liberalitaPS.html
+- Regolamento Piave Servizi 2026–2028, approvato dal CdA il 13/10/2026, artt. 2–6, in particolare art. 5.1 e tabella importi, pp. 2–4: https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_Liberalit%C3%A0PS_2026-2028.pdf
+- Comune di Sarmede, Ufficio Assistenza Sociale, ultimo aggiornamento 15/10/2026: https://comune.sarmede.tv.it/it/unita_organizzative/ufficio-assistenza-sociale
+- Comune di Sarmede, «Bonus acqua 2026», 10/11/2026: https://comune.sarmede.tv.it/it/news/bonus-acqua-2026
+
+Stato: Sarmede resta PARZIALE. L'avviso 2026 e gli importi sono ora documentati, ma restano da verificare i procedimenti comunali generici, l'albo associazioni, il dettaglio locale delle misure ATS e lo sportello ULSS 2 competente. Nessuna modifica applicativa, nessuna richiesta inviata, nessuna email inviata.
