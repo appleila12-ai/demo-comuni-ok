@@ -63,3 +63,12 @@ Fonti (consultate 01/12/2026):
 - https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo — aggiornamento ULSS 2 20/03/2026.
 
 Stato Comune: **parziale**; nessuna richiesta ufficiale inviata; non applicabile “CHIUSO – IN ATTESA DI RISCONTRO”; nessuna modifica applicativa o pubblicazione. Restano da verificare la sede effettivamente utilizzabile per Miane, le altre lacune indicate nella proposta e l'avviso visibile #270.
+
+
+### Integrazione ticket — L01–L04, 01/12/2026
+
+Verificata anche la procedura ULSS 2 per invalidità/infortunio sul lavoro: L01 80–100%, L02 67–79%, L03 1–66%; L04 temporanea per il periodo dell'infortunio/malattia professionale, con certificato INAIL da presentare al medico che inserisce “INAIL” nell'impegnativa. Per L01–L03 la domanda della tessera con esenzione è online SPID/CIE o presso gli sportelli amministrativi distrettuali; per l'accesso di persona occorrono certificato della commissione INAIL e documento d'identità. La pagina non identifica lo sportello specifico per Miane.
+
+Fonte ULSS 2, consultata 01/12/2026, ultimo aggiornamento 03/02/2026: https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-e-infortunio-sul-lavoro
+
+Stato Miane invariato: **parziale**. Ticket C01/C02 e L01–L04 ora documentati a livello aziendale/distretto; resta non attribuita una sede esclusiva per Miane. Nessuna modifica applicativa, richiesta o pubblicazione.
