@@ -77,3 +77,13 @@ Recuperare gli atti e le pagine telematiche comunali non accessibili, ottenere l
 - Nuova discrepanza da risolvere: l'avviso 2026 indica 0438 582740, la pagina ufficio aggiornata 10/10/2025 indica 0438 582770. L'email è confermata dall'avviso 2026.
 - Fonte: https://www.comune.sarmede.tv.it/index.php/it/news/2075698 (consultata 01/12/2026).
 - Stato resta PARZIALE; nessuna richiesta inviata, nessuna modifica applicativa.
+
+## Addendum 01/12/2026 — regolamento Piave Servizi letto integralmente e recapiti chiariti
+
+- Aperto e letto il PDF ufficiale Piave Servizi, approvato dal CdA il 13/10/2026. Per ISEE in corso di validità ≤ €16.000, la liberalità annuale è: 1 componente €5,08; 2 €10,16; 3 €15,24; 4 €20,32; 5 €25,40; 6 €30,48; 7 o più €35,56.
+- Gli importi sono annuali, non mensili, e si riferiscono ai componenti del nucleo familiare anagrafico residenti presso l'utenza. Per l'utenza diretta il richiedente deve essere intestatario del contratto domestico residente attivo, residente all'indirizzo di fornitura e componente del nucleo ISEE; per l'indiretta deve risiedere all'indirizzo del condominio ed essere componente del nucleo ISEE.
+- Domanda ai Servizi Sociali comunali entro il 30 novembre di ogni anno 2026–2028, con codice fornitura, ISEE, documento e ultima bolletta (o contratto se non è ancora stata emessa la prima bolletta). La domanda 2026 è scaduta il 30/11/2026; il regolamento non prova che il Comune abbia già pubblicato l'avviso per il 2027.
+- Rettifica telefonica: 0438 582770 è il numero diretto dell'Ufficio Assistenza Sociale (pagina aggiornata 15/10/2026); 0438 582740 è il centralino/contatto generale del Comune, riportato anche nell'avviso Bonus acqua 2026. Non si tratta di due numeri discordanti dello stesso ufficio.
+- Fonti consultate il 01/12/2026: https://www.piaveservizi.eu/home/Servizi/agevolazioni/liberalitaPS.html ; regolamento PDF https://www.piaveservizi.eu/dam/jcr%3A443fb888-bfad-43ae-a07e-fc10eddebc05/0_Regolamento_Liberalit%C3%A0PS_2026-2028.pdf ; https://comune.sarmede.tv.it/it/unita_organizzative/ufficio-assistenza-sociale ; https://comune.sarmede.tv.it/it/news/bonus-acqua-2026.
+- Correzione della precedente nota: la pagina comunale dell'avviso non esponeva la tabella degli importi; la tabella è stata recuperata dal regolamento ufficiale allegato sul sito del gestore. La nota precedente non va quindi interpretata come assenza di importi nel regolamento.
+- Stato resta PARZIALE; nessuna modifica applicativa, nessuna richiesta o email inviata.
