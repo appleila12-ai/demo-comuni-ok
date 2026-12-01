@@ -127,3 +127,10 @@ La lettura dell'Avviso integrale (35 pagine) aggiunge requisiti operativi non vi
 ### Stato tecnico aggiornato — 01/12/2026
 
 Il ramo è stato riallineato a `main` con merge commit `285ae9aced5ca0f191af9c8bef4394df48616bf9`. Il confronto diretto `main...dati/2026-12-01-chatgpt-scadenze-lombardia-puglia` restituisce 10 commit avanti, 0 indietro e soltanto i due documenti di questa proposta come differenze effettive. La PR #427 resta aperta e continua a modificare `frontend/src/lib/bonus.ts`: il file applicativo rimane quindi bloccato per questa lavorazione.
+
+
+### Controlli conclusivi — 01/12/2026 15:10
+
+- GitHub Actions run [46664210447](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46664210447): **success**, job `controlli` completato; rapporto completo e confronto con il ramo di destinazione superati.
+- Netlify Deploy Preview #429: **annullata**. Il deploy `6b0ed520d48b307862dc3a2a` riporta l'errore esatto `Canceled build due to no content change`. È una PR solo documentale: non esiste una nuova preview applicativa da collaudare e non viene dichiarata alcuna verifica visiva.
+- Disallineamento metadati PR da risolvere prima di un eventuale merge: il confronto diretto fra `main` corrente e il ramo restituisce 12 commit avanti, 0 indietro e due soli file documentali; l'API della PR continua invece a riportare base SHA `cf984306f1ba596cf744f149236ae9f8787a7dfa` e 31 file modificati. Nessun merge eseguito.
