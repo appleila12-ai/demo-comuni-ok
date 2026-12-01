@@ -58,3 +58,11 @@ Limiti:
 - Comuni chiusi integralmente in attesa: 0.
 - Nuove ricognizioni documentali parziali: 1 (Vazzola).
 - Schede app modificate: 0.
+
+
+## Addendum controlli — 01/12/2026
+
+- GitHub Actions run **#728**, sul head PR #423 f41a8f8b10837a13a5c8b0472703971f1b5d6989: job controlli **success**, rapporto completo e confronto PR completati.
+- I tre comandi Node locali sono stati tentati ma non eseguibili: MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js, perché il container non contiene il checkout.
+- Il deploy Netlify documentale 6b0e8405556fac77207590d2 è stato annullato con «Canceled build due to no content change». La preview applicativa precedente della PR #423 resta sul commit c5fa51d (deploy 6b0dd8612b3c9b342a369183), ma il browser non riesce ad aprire le pagine; nessuna verifica visiva UI #270 dichiarata.
+- Nessuna modifica applicativa, nessuna email, nessun merge o deploy manuale.
