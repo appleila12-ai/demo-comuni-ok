@@ -47,3 +47,30 @@ Nessuna.
 - Comuni solo anagrafica nel lotto #423: +1 (Gaiarine); non è stata creata una scheda.
 - Obiettivo giornaliero: 0/20 Comuni completi.
 - Nessuna email, nessuna modifica applicativa, nessun merge o deploy.
+
+
+## Addendum — nuove verifiche istituzionali (01/12/2026)
+
+| Archivio | Voce | Azione | Fonte (URL) | Data controllo | Stato verifica |
+|---|---|---|---|---|---|
+| bonus comunale | Borse di studio comunali 2026 | registrati importi, destinatari e procedura; termine 30/11/2026 trascorso | https://www.comune.gaiarine.tv.it/notizie/BORSE-DI-STUDIO-COMUNALI-2026.html | 01/12/2026 | bando documentato, non più aperto |
+| servizi/territorio | Tessiamo Legami | registrata iniziativa ULSS 2 nel Distretto Pieve di Soligo; nessun evento indicato a Gaiarine | https://www.comune.gaiarine.tv.it/notizie/TESSIAMO-LEGAMI.html | 01/12/2026 | iniziativa distrettuale temporanea, non servizio comunale continuativo |
+| associazioni | Lista e contatti associazioni attive nel territorio | individuato PDF comunale 76,8 KB aggiornato 15/10/2026; contenuto non acquisito | https://www.comune.gaiarine.tv.it/home/vivere/Associazioni~Associazione-14~.html | 01/12/2026 | fonte individuata, elenco non ancora verificato |
+| anziani | Card Over 65 | verificata pagina con tessera e sconti; ultimo aggiornamento 25/07/2024 | https://www.comune.gaiarine.tv.it/home/vivere/card-over-65.html | 01/12/2026 | fonte storica; attività corrente non confermata |
+
+### Esito aggiornato
+
+- La nuova borsa di studio è chiusa dal 30/11/2026; non viene presentata come opportunità attiva.
+- «Tessiamo Legami» è un'iniziativa del Distretto Pieve di Soligo per la settimana 27/11–04/12/2026; non viene attribuita a Gaiarine come servizio locale.
+- La pagina associazioni rinvia a un PDF aggiornato, ma il contenuto non è stato acquisito: la rete associativa resta incompleta.
+- La Card Over 65 ha una pagina non aggiornata dal 2024: continuità e negozi aderenti attuali da verificare.
+
+## Controlli e conteggio dopo l'addendum
+
+- PR #423 resta aperta e draft; nessun nuovo ramo o PR creato.
+- Nessun file applicativo, protetto, anagrafico o UI modificato.
+- Nessuna email inviata; nessuna richiesta dichiarata in attesa di riscontro.
+- Comune completato: 0.
+- Comune chiuso integralmente in attesa di riscontro: 0.
+- Dossier comunale parziale aggiornato in questa esecuzione: 1 (Gaiarine).
+- Stato Gaiarine: solo anagrafica su main (ha_scheda=0), non scheda app e non completo.
