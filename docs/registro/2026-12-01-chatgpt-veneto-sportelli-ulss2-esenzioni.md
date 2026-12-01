@@ -41,9 +41,9 @@ La pagina ULSS 2 elenca separatamente le procedure per invalidità civile e inva
 
 - Commit applicativo Conegliano: `0a782d6750ea3738b7f74b7c0844a5d673ac4c88`.
 - Commit applicativo Vittorio Veneto: `b5d17d66f4d21dedea4ab62d8f1dbd2033d1ac14`.
-- GitHub Actions sul nuovo head: da verificare dopo il push del registro.
-- Controlli locali Node: non eseguiti in questo passaggio.
-- Netlify preview: non verificata a vista; l'avviso UI #270 resta non verificato.
+- GitHub Actions run [#46754977290](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46754977290), job `controlli`: **success** sul commit `13956d34e2a08997649a059e9ad6ee07a766715c`. Il log conferma `controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main` completati senza errori.
+- Controlli locali Node: tutti e tre tentati (`--confronta origin/main`, `--classifica origin/main`, senza opzioni); tutti terminati con exit code 1, Node v22.16.0, `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'`, perché il checkout non è presente nel container.
+- Netlify deploy preview `6b0f43561e2aaee6afbb9ecd` sul commit `13956d3`: stato `building` all'ultima lettura; alias https://deploy-preview-423--tutelappcomuni.netlify.app. I tentativi di apertura di `/conegliano` e `/vittorio-veneto` restituiscono «URL non accessibile via questo strumento»: anteprima non verificata a vista e avviso UI #270 non verificato.
 
 ## Cosa manca
 
