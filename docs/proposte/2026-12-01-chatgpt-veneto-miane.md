@@ -76,3 +76,31 @@ Fonti:
 La pagina generale «Esenzione ticket» su `main` contiene già il blocco informativo nazionale LEA 2026; la disciplina e il contenuto nazionale sono quindi riutilizzabili per Miane e per tutti i Comuni del Veneto anche quando la scheda comunale è ancora parziale. Questo non sostituisce la procedura locale ULSS 2: per Miane restano da verificare sportello competente, documenti, modalità di registrazione e contatti specifici. La preview della PR #423 è basata su una versione precedente a `main` e non consente di verificare visivamente il nuovo blocco.
 
 La ricognizione resta **PARZIALE**; non è stata creata una scheda applicativa né dichiarata la completezza dei cinque requisiti della issue #270.
+
+
+## Addendum 01/12/2026 — Esenzione per invalidità civile e sportelli ULSS 2
+
+La procedura ULSS 2 per l'esenzione da invalidità civile è ora documentata:
+
+- Per il codice **C01**: invalidità civile al 100% senza indennità di accompagnamento, nei casi descritti dall'Azienda.
+- Per il codice **C02**: invalidità civile al 100% con indennità di accompagnamento, nei casi descritti dall'Azienda.
+- Occorre acquisire il verbale della commissione medico-legale. La richiesta della Tessera Sanitaria Regionale con l'esenzione può essere fatta online con SPID o CIE, allegando il verbale, oppure di persona presso gli sportelli amministrativi distrettuali, portando il verbale.
+- Il codice deve essere riportato dal medico prescrittore sull'impegnativa al momento della prescrizione: non può essere aggiunto dopo l'emissione.
+
+La pagina ULSS 2 degli **Sportelli Amministrativi del Distretto Pieve di Soligo**, aggiornata il 20/03/2026, elenca tre sedi:
+
+| Sede | Recapito | Orari pubblicati | Accesso |
+|---|---|---|---|
+| Farra di Soligo, Casa della Comunità, Via dei Bert 44 | 0438 664366 · amministrativo.pieve@aulss2.veneto.it | lun–ven 08:00–12:30 | Solo su prenotazione |
+| Conegliano, Via Galvani 4 | 0438 663920 · amministrativo.conegliano@aulss2.veneto.it | lun 09:00–12:00 e 15:00–17:00; mar 09:00–12:00; mer 09:00–12:00 e 15:00–17:00; gio–ven 09:00–12:00 | Accesso senza appuntamento |
+| Vittorio Veneto, Piazza Foro Boario 9 | 0438 665920 · amministrativo.vittorio@aulss2.veneto.it | lun–ven 08:30–12:00; contatto telefonico 08:30–10:00 | Previo appuntamento |
+
+La stessa pagina indica tra le attività degli sportelli la registrazione delle esenzioni per patologia/reddito. La pagina C01/C02 rimanda agli sportelli amministrativi distrettuali per la richiesta dell'esenzione da invalidità civile.
+
+**Limite da rispettare:** le pagine consultate non associano Miane a una singola sede amministrativa in modo esclusivo. Non presentare Farra di Soligo come sportello assegnato a Miane; indicare le sedi distrettuali ufficiali e chiedere conferma alla ULSS 2 prima di attribuire una sede specifica. Questa verifica riguarda C01/C02; non estende automaticamente la procedura alle esenzioni L01–L04.
+
+Fonti istituzionali consultate il 01/12/2026:
+- ULSS 2, “Richiedere l'esenzione per invalidità civile” (ultimo aggiornamento 03/02/2026): https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-civile
+- ULSS 2, “Sportelli Amministrativi di Distretto - Pieve di Soligo” (ultimo aggiornamento 20/03/2026): https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo
+
+La scheda resta **PARZIALE**: nessuna modifica applicativa, nessuna richiesta ufficiale inviata e nessuna completezza dei cinque requisiti #270 dichiarata.
