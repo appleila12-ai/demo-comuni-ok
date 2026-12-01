@@ -252,3 +252,20 @@ Fonti istituzionali consultate il 01/12/2026:
 - Comune di Fregona, modulo richiesta SAD: https://www.comune.fregona.tv.it/dam/jcr%3A8cfd195d-31a4-46de-8d07-3a2ca5844aa3/Modulo%20richiesta%20servizio%20assistenza%20domiciliare%20-%20SAD.pdf
 
 **Esito:** nuova pista documentale verificata, ma nessun parametro 2026 utilizzabile per l'app. Fregona resta PARZIALE.
+
+
+### 6.1 Attività motoria e associazioni sportive — «Ridatti una mossa»
+
+La notizia istituzionale del Comune, pubblicata l'11/06/2026 e aggiornata il 23/06/2026, documenta l'adesione di Fregona al progetto ULSS 2 «Ridatti una mossa». La pagina descrive attività motorie all'aperto con partecipazione gratuita, subordinata alla sottoscrizione di una tessera assicurativa da 10 euro. Per Fregona elenca:
+- calcio camminato — ASD Cappella Maggiore/Fregona;
+- gruppo di cammino — Consulta dello Sport;
+- karate — ASD Ren Bu Kan Dojo;
+- orienteering — ASD Orienteering Tarzo;
+- pallavolo — ASD Pallavolo Cappella Maggiore/Fregona/Sarmede;
+- yoga — Sandra Collodel.
+
+La pagina rimanda al calendario ULSS 2 e a una locandina comunale. L'apertura della pagina ULSS 2 ha restituito HTTP 403 e il calendario allegato non è stato acquisito; non sono quindi riportati giorni, orari o disponibilità attuali. La notizia prova che queste realtà erano coinvolte nell'iniziativa 2026, ma non costituisce un elenco completo delle associazioni del Comune né prova che tutte le attività siano ancora prenotabili al 01/12/2026.
+
+Fonte: Comune di Fregona, «RIDATTI UNA MOSSA», pubblicata 11/06/2026, aggiornata 23/06/2026:
+https://www.comune.fregona.tv.it/notizie/RIDATTI-UNA-MOSSA.html
+Consultata il 01/12/2026.
