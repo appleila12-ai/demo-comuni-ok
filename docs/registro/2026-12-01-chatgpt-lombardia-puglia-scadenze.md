@@ -56,3 +56,19 @@ Tutte le fonti sopra sono state consultate il 01/12/2026.
 4. Verificare l'app pubblicata dal browser prima di preparare un post con bonus nominativi.
 
 Nessuna email inviata e nessuna pubblicazione Facebook effettuata.
+
+
+## Integrazione verifica Puglia — 01/12/2026
+
+Sono stati letti integralmente gli Avvisi regionali e le FAQ delle due misure 2027–2029, senza modificare `bonus.ts`:
+
+- **Sostegno Familiare 2027–2028:** due sezioni per età (<70 anni e da 70 anni); sia persona sia caregiver devono essere vivi e residenti in Puglia. UVM/PAI, una delle condizioni dell'art. 3 D.M. FNA 2016, indennità di accompagnamento o condizione alternativa DPCM 159/2013; ISEE massimo €60.000 adulti e €80.000 minori. FAQ: ISEE ordinario ammesso, sociosanitario ristretto non obbligatorio; i nuovi richiedenti sono valutati dall'UVM dopo esito positivo dell'istruttoria e se potenzialmente finanziabili. Domanda online 17/11 ore 12–17/12 ore 12; atto di impegno del caregiver e documento d'identità obbligatori. €700 mensili per 24 mesi, fino a €16.800; graduatoria e risorse limitate. FAQ: compatibile con Home Care Premium e ADI; sospensione dal 31° giorno di ricovero con eccezione documentata per assistenza continua necessaria.
+- **Patto di Cura 2027–2029:** requisiti ISEE €60.000 adulti / €80.000 minori, disabilità gravissima secondo D.M. FNA 2016 e indennità/condizione alternativa DPCM 159/2013; esclusi beneficiari PRO.V.I./Dopo di Noi e richiedenti Sostegno Familiare. Contratto di almeno 12 mesi, livelli CSuper/D/DSuper, minimo 24 ore settimanali (104 mensili) non convivente oppure 33 ore settimanali (143 mensili) convivente. Fino a €1.290 mensili per assunzione diretta o €1.340 tramite Agenzia autorizzata, per 27 mensilità 01/01/2027–31/03/2029. Pagamenti tracciabili e IBAN intestato/cointestato al beneficiario. Se il contratto è già stipulato va allegato con comunicazione INPS; se non c'è ancora, la domanda non riceve il punteggio del criterio contratto. Domande 17/11 ore 12–17/12 ore 12; annullamento entro 17/12 ore 11.
+- Per la stessa persona è possibile presentare una sola delle due domande; la piattaforma blocca la seconda. Il possesso dei requisiti non garantisce il finanziamento: l'Ambito istruisce e concede nei limiti delle risorse assegnate.
+
+**Fonti aggiunte (consultate 01/12/2026):**
+- Avviso Sostegno Familiare: https://europuglia.regione.puglia.it/documents/63821/13764759/Allegato%2B1_AVVISO%2BPUBBLICO_.pdf/b98ae1a5-2ef5-e655-2ecc-9848513baea0?t=1794932818121
+- FAQ Sostegno Familiare: https://europuglia.regione.puglia.it/documents/63821/13764759/faq%2Bsostegno.pdf/4061b8f1-8954-7ca6-7b12-398a9415280b?t=1795080501886
+- Pagina e Avviso Patto di Cura: https://cral.regione.puglia.it/web/welfare-diritti-e-cittadinanza/-/patto-di-cura-2027-2029-al-via-le-domande-dal-17-novembre ; https://cral.regione.puglia.it/documents/63821/13764701/Allegato%2B1_Avviso%2BPatto%2Bdi%2BCura_27_29.pdf/2c75f460-4a4c-beab-eb33-4e9c944274d3?t=1794932538799
+
+**Stato:** verifica documentale regionale aggiornata; nessuna modifica applicativa, nessuna email, nessun merge/pubblicazione. Il file `bonus.ts` resta non modificabile finché la PR #427 è aperta.
