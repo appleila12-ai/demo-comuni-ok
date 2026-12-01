@@ -54,3 +54,23 @@
 - Netlify: il deploy documentale del commit `c016692befb9230e7b2ab3f451dbd530f9c169a4` è stato annullato con `Canceled build due to no content change`; non è una nuova preview pronta. L'ultima preview pronta è il deploy `6b0dd8612b3c9b342a369183`, sul commit applicativo `c5fa51da106d65bf549ae34dfe394eff58d63efe` (30/11/2026, 20:11 UTC); i commit successivi sono documentali. L'URL `https://deploy-preview-423--tutelappcomuni.netlify.app` e lo screenshot non sono accessibili al browser di verifica; la UI visibile e l'avviso #270 non sono stati verificati a vista.
 - Test locali non eseguiti: nel container non è presente il repository e `frontend/scripts/controlla-dati.js` non è disponibile.
 - Nessuna modifica applicativa, email, merge o deploy manuale.
+
+
+## Addendum verificabile — 01/12/2026, assistenza economica e SAD
+
+Nuovo controllo della pagina comunale di Amministrazione Trasparente:
+- 02/03/2026: atto «REGOLAMENTO COMUNALE SERVIZI SOCIALI. AGGIORNAMENTO PARAMETRI ASSISTENZA ECONOMICA ANNO 2026»;
+- 02/03/2026: atto «AGGIORNAMENTO PARAMETRI SERVIZIO ASSISTENZA DOMICILIARE - ANNO 2026»;
+- 24/06/2026: atto «PROSECUZIONE SERVIZIO DI ASSISTENZA DOMICILIARE - AGGIORNAMENTO PARAMETRI DI CONTRIBUZIONE DAL SECONDO SEMESTRE 2026».
+
+Il contenuto integrale e gli allegati non sono stati acquisiti dal lettore web. Non vengono riportati importi, soglie ISEE o tariffe: la presenza di questi atti prova che i parametri sono stati aggiornati nel 2026, non quali siano i valori.
+
+Letto anche il modulo comunale SAD: prevede la richiesta di assistenza domiciliare e trasporto; consente di rinunciare all'ISEE accettando la compartecipazione al 100%, oppure chiedere valutazione socio-economica per una tariffa ridotta; richiede ISEE, eventuali entrate aggiuntive e certificazioni/documenti sul bisogno. Il modulo non espone una data di aggiornamento e contiene riferimenti normativi datati, quindi non è stato assunto come procedura corrente senza riconferma.
+
+Fonti lette il 01/12/2026:
+- https://servizi.comune.fregona.tv.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idsezioneam=86
+- https://www.comune.fregona.tv.it/dam/jcr%3A8cfd195d-31a4-46de-8d07-3a2ca5844aa3/Modulo%20richiesta%20servizio%20assistenza%20domiciliare%20-%20SAD.pdf
+
+**Nuovo prossimo passo:** recuperare gli allegati degli atti comunali del 02/03/2026 e 24/06/2026 e confermare con la pagina/ufficio se il modulo SAD pubblicato è ancora in uso. Fino ad allora restano non verificati i parametri economici correnti e le modalità aggiornate del trasporto sociale.
+
+Stato invariato: Fregona PARZIALE; 0 Comuni completati, 0 chiusi integralmente in attesa, nessuna scheda applicativa modificata, nessuna email inviata.
