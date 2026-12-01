@@ -85,3 +85,31 @@ Consultato il 02/12/2026.
 - Treviso: resta PARZIALE.
 - Nessun Comune chiuso integralmente in attesa di riscontro.
 - Nessuna email inviata, nessuna pubblicazione, nessun merge o deploy.
+
+
+## 6. Orientamento ULSS 2 e recapito per la disabilità — nuova verifica
+
+La pagina ufficiale **Contatti AULSS 2** indica un riferimento aggiornato per orientamento sui servizi sanitari e socio-sanitari:
+
+- URP Treviso Nord e Treviso Sud: **0422 322922**, dal lunedì al venerdì, 08:30–16:00.
+- L'URP dichiara di orientare i cittadini su servizi, percorsi, modalità di accesso e diritti.
+- Accesso in presenza: URP Ca' Foncello, Piazzale Ospedale 1, lun–ven 09:00–12:00; URP Borgo Cavalli 42, lun–ven 08:00–16:00.
+
+Fonte: AULSS 2, «Contatti»:
+https://www.aulss2.veneto.it/Contatti
+
+Consultata il 02/12/2026; il risultato ufficiale indica ultimo aggiornamento circa sei mesi prima della consultazione. L'apertura diretta della pagina ha restituito HTTP 403, quindi il contenuto è stato letto dal risultato indicizzato del dominio ufficiale. È un recapito URP generale, distinto dallo Sportello Amministrativo Treviso già presente nella scheda.
+
+**Punto di supporto proposto:** «ULSS 2 · URP Treviso Nord e Sud», con il numero e gli orari sopra, collegato alla pagina ufficiale Contatti. Non sostituisce il recapito del Servizio Disabilità né quello dello Sportello Amministrativo.
+
+### Servizio Disabilità Treviso — contatto da riverificare
+
+La pagina ULSS 2 «Disabilità – Treviso Sud» elenca il Servizio Disabilità Treviso in Via Biscaro 35, tel. 0422 323388, email `segdirpolodisa@aulss2.veneto.it`. La pagina risulta aggiornata al 21/11/2023; l'apertura diretta ha restituito HTTP 403. Un elenco ufficiale delle sedi ULSS 2 per il periodo 2025–2027 conferma che Via Biscaro 35 è una sede ambulatoriale, ma non conferma il numero e l'email del servizio.
+
+Fonti:
+- https://www.aulss2.veneto.it/Disabilit-Treviso-Sud
+- https://www.aulss2.veneto.it/trasparenza/bando_apridoc/id/11116/allegato/14613#page=2
+
+**Non inserire ancora il telefono e l'email del Servizio Disabilità nella scheda**: il recapito è una pista ufficiale ma datata. In assenza di una conferma aggiornata, usare l'URP AULSS 2 per orientamento, senza confondere i due uffici.
+
+La pagina «Centri Sollievo – Treviso Sud» non è stata recuperata: l'apertura ha restituito HTTP 403 e la ricerca mirata non ha restituito un elenco verificabile di sedi del Distretto Sud. Non si dichiara quindi la presenza o l'assenza di un Centro Sollievo a Treviso città.
