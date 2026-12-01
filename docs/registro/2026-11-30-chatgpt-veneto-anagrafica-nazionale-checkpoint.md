@@ -60,3 +60,29 @@ Conteggio dei record già presenti nel JSON applicativo su `main`, filtrati per 
 5. Verificare visivamente l'avviso UI #270 prima di certificare la completezza.
 
 Nessuna modifica a `comuni-istat.json`, nessuna email, nessun merge o deploy.
+
+ 
+## Verifica codice-per-codice ISTAT/SITUAS — Veneto (01/12/2026)
+
+- Fonte di lavoro: esportazione JSON SITUAS ISTAT con **Data Indagine 18/11/2026**, archiviata nella Library; la pagina ufficiale ISTAT rinvia al report SITUAS per l'elenco corrente delle unità territoriali: https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/ (pagina consultata il 01/12/2026; riporta 7.894 Comuni dal 21/02/2026).
+- Conteggio sull'esportazione SITUAS: **7.894** occorrenze del campo PRO_COM_T a sei cifre. Il conteggio è coerente con il totale pubblicato da ISTAT; la verifica di unicità nazionale e il confronto con l'app per tutte le Regioni restano da eseguire.
+- Per **Veneto** sono state isolate tutte le righe con DEN_REG = Veneto: **559 codici ISTAT, 559 univoci**.
+- Confronto con frontend/src/content/comuni-istat.json su main (blob a8f5a455605b6e641cd83c80b730d97a389e232f): **559 record veneti, 559 codici univoci; 0 codici ISTAT mancanti e 0 codici extra** rispetto all'esportazione SITUAS.
+- Tra i 559 record veneti dell'app: **21** hanno ha_scheda=1, **538** hanno ha_scheda=0. Il flag indica solo la presenza della scheda e non certifica la completezza dei cinque requisiti della issue #270.
+
+### Impatto sui conteggi nazionali
+
+- Totale ISTAT pubblicato: **7.894**.
+- Record app su main: **7.857**, tutti con codice univoco secondo il controllo già registrato il 30/11.
+- Differenza numerica: **37**; non è ancora possibile chiamarli tutti «Comuni mancanti», perché il confronto codice-per-codice nazionale e la ricerca di eventuali codici extra/soppressi non sono conclusi.
+- La copertura anagrafica del Veneto è invece **verificata al 100%: 559/559**. La differenza nazionale di 37 non deriva dal Veneto.
+- La tabella di assegnazione del 11/11 attribuisce a ChatGPT **4.041** Comuni; il conteggio dell'attuale JSON app nelle sette Regioni assegnate è **4.031**. Scarto **10** da localizzare nel confronto delle altre sei Regioni; non assumere che sia un elenco di dieci Comuni mancanti.
+- Schede complete/parziali nazionali: **non ricavabili** dal solo ha_scheda. Per il lotto PR #423 restano 4 schede parziali (Belluno, Conegliano, Vittorio Veneto, Treviso), 0 complete e 0 Comuni interamente chiusi in attesa di riscontro; i 3 quesiti con invio Gmail documentato restano limitati a Belluno, Conegliano e Susegana.
+
+### Prossimo passo
+
+1. Ripetere il confronto codice-per-codice per Lombardia, Piemonte, Trentino-Alto Adige, Friuli-Venezia Giulia, Puglia e Valle d'Aosta, mantenendo distinti codici mancanti, codici extra e fusioni/soppressioni.
+2. Dopo il confronto delle sette Regioni, completare il confronto nazionale delle restanti Regioni con Claude, senza toccare le sue assegnazioni.
+3. Non modificare a mano comuni-istat.json: l'INDICE-ARCHIVI lo vieta. Prima di un'importazione serve individuare il flusso/script previsto e mantenere la deduplicazione per codice ISTAT.
+
+Nessuna modifica applicativa, nessuna email, nessun merge o deploy. La verifica anagrafica non incrementa il conteggio dei Comuni completi.
