@@ -127,3 +127,35 @@ Il sito comunale pubblica info@comune.gaiarine.tv.it come contatto generale e ga
 - Nessuna richiesta istituzionale inviata; non applicare lo stato «CHIUSO – IN ATTESA DI RISCONTRO».
 - Nessuna modifica a schede, `bonus.ts`, `destinatari.ts`, anagrafica o UI.
 - Nessun Comune completato.
+
+
+## Aggiornamento documentale — 01/12/2026
+
+### Borse di studio comunali 2026 — annualità chiusa
+
+Il Comune ha pubblicato il 18/11/2026 un bando di borse di studio per merito riferito all'anno scolastico 2025/2026, riservato a studenti residenti a Gaiarine almeno dal 01/09/2025:
+- €200 per diploma di scuola secondaria di primo grado con voto finale 10/10 o superiore;
+- €200 per studenti della secondaria di secondo grado promossi con media almeno 8,5/10, escluso il voto di religione;
+- €300 per diploma di scuola secondaria di secondo grado con voto finale 100/100 o superiore.
+Domanda e documenti potevano essere inviati all'Ufficio Scolastico, Cultura e Biblioteca via email a info@comune.gaiarine.tv.it o consegnati al Protocollo dal 20/11 al 30/11/2026. La scadenza è trascorsa il 30/11/2026: la misura non va mostrata come aperta. L'erogazione era subordinata all'assenza di debiti verso il Comune e, se le richieste avessero superato lo stanziamento, gli importi sarebbero stati riproporzionati.
+
+Fonte: Comune di Gaiarine, «Borse di studio comunali 2026», pubblicata e aggiornata il 18/11/2026:
+https://www.comune.gaiarine.tv.it/notizie/BORSE-DI-STUDIO-COMUNALI-2026.html
+Consultata il 01/12/2026.
+
+### Iniziativa distrettuale «Tessiamo Legami» — non è un servizio comunale di Gaiarine
+
+Il Comune ha rilanciato il 26/11/2026 il programma della U.O.C. Disabilità e Non Autosufficienza ULSS 2, realizzato con associazioni di familiari, ETS e Fondazione di Comunità, per la settimana 27/11–04/12/2026 nel Distretto di Pieve di Soligo. Il calendario pubblicato comprende eventi a Orsago, Santa Lucia di Piave, Conegliano, Vittorio Veneto e Susegana, oltre a una staffetta nelle strutture residenziali del Distretto. Non è indicato un evento a Gaiarine né una modalità di accesso a servizi continuativi: si registra come iniziativa distrettuale temporanea, non come servizio o contributo attribuibile al Comune.
+
+Fonte: Comune di Gaiarine, «Tessiamo Legami», pubblicata il 26/11/2026 e aggiornata il 27/11/2026:
+https://www.comune.gaiarine.tv.it/notizie/TESSIAMO-LEGAMI.html
+Consultata il 01/12/2026.
+
+### Associazioni e Card Over 65 — stato delle fonti
+
+- La pagina comunale delle associazioni rinvia a un documento «Lista e contatti associazioni attive nel territorio», PDF di 76,8 KB, con ultima modifica indicata al 15/10/2026. Il contenuto del PDF non è stato acquisito in questa verifica: non copiare nomi o recapiti da elenchi precedenti e non dichiarare completata la rete associativa.
+  Fonte: https://www.comune.gaiarine.tv.it/home/vivere/Associazioni~Associazione-14~.html
+- La pagina «Card Over 65» descrive una tessera nominativa per residenti che hanno compiuto 65 anni e sconti presso esercizi aderenti, ma risulta aggiornata al 25/07/2024. Non è stata trovata una conferma 2026 degli esercizi aderenti o della continuità dell'iniziativa: non presentarla come attiva senza un aggiornamento ufficiale.
+  Fonte: https://www.comune.gaiarine.tv.it/home/vivere/card-over-65.html
+
+Consultate il 01/12/2026. Nessuna modifica applicativa proposta sulla base di queste sole pagine.
