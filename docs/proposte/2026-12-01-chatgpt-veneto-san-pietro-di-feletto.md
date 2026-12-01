@@ -127,8 +127,10 @@ Fonti:
 
 Il Comune ha pubblicato una locandina per soggiorni climatici 2026 a Jesolo, Bellaria-Igea Marina, Alleghe e Abano Terme. Le date e i termini d'iscrizione della locandina sono tutti trascorsi al 01/12/2026. Si tratta di un servizio/attività a pagamento, non di un bonus.
 
-Fonte PDF: https://www.comune.sanpietrodifeletto.tv.it/wp-content/uploads/2025/03/LOCANDINA-soggiorni-climatici-2026.pdf
-Consultato il 01/12/2026.
+Fonti:
+- Pagina comunale: https://www.comune.sanpietrodifeletto.tv.it/novita/soggiorni-climatici-2025/ — pubblicata 20/04/2026, scaduta 20/07/2026, aggiornata 16/04/2026.
+- Locandina: https://www.comune.sanpietrodifeletto.tv.it/wp-content/uploads/2025/03/LOCANDINA-soggiorni-climatici-2026.pdf
+Consultate il 01/12/2026.
 
 ## 5. Misure economiche locali e regionali con scadenze documentate
 
@@ -154,8 +156,8 @@ Consultati il 01/12/2026.
 
 La pagina comunale delle novità elenca un avviso pubblicato il 30/09/2026 per agevolazioni economiche sulla tariffa dei rifiuti domestici, con termine 15/11/2026. Al 01/12/2026 la finestra è chiusa. Il dettaglio dell'avviso, i requisiti e l'importo non sono stati acquisiti da una fonte leggibile: non indicare importi, soglie ISEE o modalità non documentate.
 
-Fonte: https://www.comune.sanpietrodifeletto.tv.it/novita/
-Consultata il 01/12/2026; risultato comunale indicizzato con avviso del 30/09/2026.
+Fonti comunali: https://www.comune.sanpietrodifeletto.tv.it/novita/?tipo=news e https://www.comune.sanpietrodifeletto.tv.it/argomento/gestione-rifiuti/
+Il risultato ufficiale indicizzato riporta l'avviso del 30/09/2026 e la scadenza 15/11/2026. L'apertura diretta della pagina Novità ha restituito timeout. Consultate il 01/12/2026.
 
 ### Bonus Bebè comunale 2025 — edizione scaduta
 
