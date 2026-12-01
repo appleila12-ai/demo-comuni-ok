@@ -67,3 +67,16 @@ Nessuna email, nessuna modifica a file protetti, nessun merge o deploy.
 - Sul commit `65248a8` non è ancora restituito un workflow run. L'ultimo controllo GitHub Actions disponibile resta il run 46644913973, concluso success con `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
 - Netlify deploy preview `6b0ebbb13febad69bb2e9e3d`: stato error, build annullata per «Canceled build due to no content change». Nessuna nuova preview; UI #270 non verificata.
 - Nessun file applicativo modificato; nessun rebase, merge o deploy.
+
+
+## Ricontrollo nazionale — 01/12/2026
+
+- ISTAT: 7.894 Comuni (aggiornamento 21/02/2026; pagina aggiornata 26/02/2026).
+- Export SITUAS Data Indagine 18/11/2026, letto dal file JSON conservato in Library: 7.894 record e 7.894 codici `PRO_COM_T` univoci.
+- JSON applicativo `main`: 7.857 record, 7.857 codici univoci, 7.857 slug univoci; 424 flag `ha_scheda=1`, 7.433 flag 0.
+- Manifesto 37 coordinate: 37 righe/codici/slug univoci; tutti i 37 codici sono presenti in SITUAS e assenti dal JSON main. Ripartizione confermata: 12 Piemonte e 25 Trentino-Alto Adige.
+- Schede complete: non deducibili dai flag; nessuna delle 37 anagrafiche è stata importata.
+
+Fonte ISTAT: https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/ (consultata 01/12/2026). Export SITUAS Data Indagine 18/11/2026 nella Library TutelApp. JSON app: blob `a8f5a455605b6e641cd83c80b730d97a389e232f`.
+
+Limite: non è stata verificata codice-per-codice la quota assegnata a Claude; non dichiarare completata la copertura nazionale. Il blocco d'importazione resta: JSON anagrafica non modificabile a mano e `frontend/scripts/` protetto. Nessuna modifica applicativa, nessun merge o deploy.
