@@ -57,3 +57,24 @@ Le tre pagine ULSS 2 sui ticket sono già state lette nella proposta condivisa `
 3. Verifica locale ICD e modalità di accesso ticket.
 4. Controllo archivio Drive prima di eventuali richieste; nessuna email inviata.
 5. Scheda applicativa e avviso visibile #270 non verificati: Comune parziale.
+
+
+## Addendum verificabile — 01/12/2026, servizi sociali e rete associativa
+
+Riletta integralmente la pagina comunale dei Servizi Sociali, che indica come ultimo aggiornamento il 25/08/2026. La pagina consente di precisare le seguenti condizioni, senza dedurre requisiti non pubblicati:
+
+- **Assistenza domiciliare:** rivolta a persone non autosufficienti con rilevanti bisogni di cura; comprende igiene e cura personale, pulizia domestica, consegna della spesa e accompagnamento. Può integrarsi con interventi medici e infermieristici ULSS 2. È prevista compartecipazione dell'utente in relazione alle disponibilità economiche del nucleo (ISEE); la pagina non pubblica la tariffa.
+- **Pasti caldi a domicilio:** per persone anche temporaneamente impossibilitate a muoversi o in difficoltà nella preparazione dei pasti; di norma dal lunedì al venerdì a pranzo, esclusi festivi. Il Comune indica per il 2026 un costo di **6,57 euro per pasto**, a carico dell'utente; il menù è scelto settimanalmente.
+- **Telesoccorso/telecontrollo:** apparecchio collegato al telefono domestico, centrale operativa attiva 24 ore su 24 e controllo settimanale del funzionamento; la pagina dichiara il servizio gratuito.
+- **Contributo per eliminazione barriere architettoniche:** la pagina comunale indica lavori su edifici privati o autovetture; domanda con verbale di riconoscimento L. 104/1992 e preventivo, da presentare prima dell'inizio dei lavori. Non sono indicati in questa pagina importi, scadenze o disponibilità 2026: non aggiungerli.
+- **Tessera di agevolazione tariffaria del trasporto pubblico:** la pagina indica un onere a carico dell'utente pari al 20%, o al 5% per alcune categorie; elenca tra i potenziali beneficiari pensionati con condizioni economiche specifiche, persone con invalidità almeno 67%, ciechi, sordomuti, minori beneficiari di indennità e genitori di minori con disabilità. La pagina non riporta la procedura e la documentazione completa: non dedurle.
+- **Inserimento in casa di riposo o centro diurno:** domanda inoltrata al Distretto tramite i Servizi Sociali del Comune di residenza.
+- **Assegno di maternità comunale:** la pagina riporta per il 2026 413,10 euro per cinque mensilità, domanda entro sei mesi dalla nascita, concessione comunale e liquidazione INPS. La soglia economica è descritta solo come valore aggiornato annualmente: non è riportato un importo ISEE/ISE e non viene aggiunto.
+
+La pagina comunale delle associazioni elenca realtà nelle sezioni sociale, sport, cultura e promozione socio-culturale. Tra i nomi potenzialmente pertinenti per la rete TutelApp compaiono AUSER Follina, Associazione Bambini Sindrome di Rett, AIL, Via di Natale 2, AIDO, AVIS, Associazione Ricreativa Anziani Sanavalle, Associazione Sportiva Dilettantistica Follinese, Gruppo Sportivo Valsana, APS Tre Ponti, Sprint Vidor La Vallata, Run for Mike ASD, Nova Virtus e La Croda ASD. La pagina non espone una data di aggiornamento né conferma attività attuali, servizi specifici per i cittadini o adesione a TutelApp: i nomi sono registrati come elenco pubblicato dal Comune, non come associazioni aderenti o servizi attivi verificati. Non si trasferiscono recapiti personali presenti nella pagina.
+
+Fonti ufficiali consultate il 01/12/2026:
+- Comune di Follina, Servizi Sociali (ultimo aggiornamento 25/08/2026): https://www.comune.follina.tv.it/home/amministrazione/uffici/Ufficio-4.html
+- Comune di Follina, Associazioni: https://www.comune.follina.tv.it/home/vivere/associazioni.html
+
+**Effetto sullo stato:** Follina resta parziale e solo anagrafica su main. Queste informazioni completano la ricognizione documentale dei servizi e individuano associazioni da verificare, ma non chiudono il controllo di misure ATS, procedura ticket locale, attività associative attuali, destinatario applicativo, né la verifica visiva dell'avviso #270. Nessuna scheda applicativa modificata e nessuna email inviata.
