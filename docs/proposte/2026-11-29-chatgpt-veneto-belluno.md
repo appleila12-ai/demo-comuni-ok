@@ -188,7 +188,7 @@ Fonte: https://www.aulss1.veneto.it/news-esenzioni-ticket-guida-pratica-marzo (p
 
 La DGR Veneto n. 201 del 24/03/2026, BUR n. 36 del 25/03/2026, assegna **€48.251,87 all'ATS VEN_01, capofila Comune di Belluno**, per attivare un nuovo Centro per la Famiglia nel Comune di Cibiana di Cadore. È una risorsa di rete/informazione territoriale, non un contributo individuale; la deliberazione non prova da sola che il Centro sia già operativo né pubblica orari o modalità di accesso. Non presentarlo come sportello già aperto a Belluno città.
 
-Fonti: https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=595? (non usare: identificativo non verificato); BUR n. 36 del 25/03/2026, Allegato C, pag. 1: https://bur.regione.veneto.it/BurvServices/pubblica/stampapdfburv.aspx?date=25%2F03%2F2026&num=36#page=144 (consultato 01/12/2026).
+- Regione del Veneto, DGR n. 201 del 24/03/2026, BUR n. 36 del 25/03/2026: testo del provvedimento, pag. 125, https://bur.regione.veneto.it/BurvServices/pubblica/stampapdfburv.aspx?date=25%2F03%2F2026&num=36#page=125 ; Allegato C con il riparto ATS, pag. 144, https://bur.regione.veneto.it/BurvServices/pubblica/stampapdfburv.aspx?date=25%2F03%2F2026&num=36#page=144 (consultati 01/12/2026).
 
 ### Blocco di completezza UI — issue #270
 
