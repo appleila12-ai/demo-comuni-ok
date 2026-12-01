@@ -128,3 +128,55 @@ Fonte: Comune di Treviso, scheda di procedimento:
 https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=60c0da3449b1750150b5c725#page=1
 
 **Esito:** è verificata l'esistenza di un accordo comunale con ISRAA fino al 31/12/2028; non sono ancora verificati il catalogo operativo 2026, i criteri aggiornati, eventuali tariffe, il canale di domanda e il recapito specifico del servizio. Non inserire importi o requisiti della vecchia scheda nell'app. La voce può essere proposta come servizio domiciliare da chiedere ai Servizi Sociali, senza presentare come attuali dettagli non aggiornati.
+
+
+## 8. Contributi comunali assistenziali, rimborso ticket e rette residenziali
+
+### 8.1 Assistenza economica a persone e famiglie in difficoltà
+
+La pagina comunale aggiornata e consultabile nell'area «Tipologie di procedimento» elenca i **contributi economici assistenziali continuativi/straordinari** e il **rimborso dei ticket sanitari** tra i procedimenti dei Servizi Sociali:
+https://www.comune.treviso.it/amministrazionetrasparente/_08_attivita_e_procedimenti/_01_tipologie_di_procedimento
+
+La scheda di procedimento comunale, revisionata il 04/05/2023, descrive aiuti economici continuativi mensili, straordinari e per il riscaldamento, inclusi interventi per l'affitto di mini-alloggi ISRAA. La domanda è valutata in base al regolamento comunale approvato con DCC n. 5 del 28/02/2023, alla situazione economica e familiare e alle spese documentate; la scheda indica una durata media del procedimento di 180 giorni, compatibilmente con le risorse disponibili.
+
+Fonte: Comune di Treviso, «Erogazione Assistenza Economica a persone e Famiglie in difficoltà»:
+https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=6453ac97b229480242493f7f#page=1
+
+La lista documentale pubblicata dall'Ufficio Servizi Sociali indica ISEE, redditi e trattamenti percepiti, spese per affitto/mutuo e condominio, spese di riscaldamento e ticket sanitari, certificato di invalidità e certificazione L. 104 tra i documenti che possono essere richiesti. La pagina non riporta una data di aggiornamento: è un elenco documentale di riferimento, non prova da solo i requisiti attuali.
+
+Fonte: Comune di Treviso, «Ufficio Servizi Sociali — elenco dei documenti da allegare»:
+https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=64428a5018bac8008e1fcc62#page=1
+
+La variazione PEG 2025/2027 approvata con DGC n. 230 del 05/08/2025 riporta per il capitolo «Erogazioni economiche – minimo vitale» uno stanziamento di **€ 235.000 per il 2026**. È una dotazione di bilancio complessiva, non un importo individuale né una promessa di erogazione.
+
+Fonte: Comune di Treviso, DGC n. 230 del 05/08/2025, allegato PEG, pagine 88–89:
+https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=68de541f439041008bdadca5#page=88
+
+### 8.2 Rimborso ticket sanitari
+
+Il rimborso dei ticket sanitari compare nel catalogo comunale dei procedimenti e risultano atti di erogazione per l'anno 2025. Non è stato individuato un avviso 2026 con requisiti, soglie, massimali e modalità aggiornate. La misura va quindi descritta come **procedura comunale da chiedere ai Servizi Sociali**, senza importi o scadenze non documentati. È distinta dall'esenzione ticket rilasciata dall'ULSS 2.
+
+Fonte di catalogo:
+https://www.comune.treviso.it/amministrazionetrasparente/_08_attivita_e_procedimenti/_01_tipologie_di_procedimento
+
+Esempio di atto 2025: determinazione 2175/2025 del 02/12/2025, «Rimborso ticket spese sanitarie – anno 2025»:
+https://www2.comune.treviso.it/trasparenza/determine.php?cercaAnno=&cercaNome=&cercaUfficio=&pagina=10
+
+### 8.3 Integrazione delle rette di ricovero per anziani
+
+La determinazione comunale 2174/2025 del 02/12/2025 ha impegnato **€ 810.000** per l'integrazione delle rette di ricovero in strutture residenziali per utenti anziani nell'anno 2026. Il catalogo comunale elenca anche il procedimento «Ricoveri in strutture». La cifra è un impegno complessivo di bilancio, non l'importo riconosciuto a una singola persona; non sono stati trovati in questa verifica i criteri individuali aggiornati.
+
+Fonte: elenco ufficiale delle determinazioni comunali, atto 2174/2025:
+https://www2.comune.treviso.it/trasparenza/determine.php?cercaAnno=&cercaNome=&cercaUfficio=&pagina=10
+
+### Testo applicativo proposto (da usare solo quando il file comunale sarà libero)
+
+**Contributi economici e rimborso ticket sanitari**
+
+«Il Comune può valutare contributi economici continuativi o straordinari per persone e famiglie in difficoltà, anche in relazione a spese essenziali come affitto, riscaldamento e spese sanitarie. Il Comune prevede inoltre una procedura per il rimborso dei ticket sanitari. I Servizi Sociali valutano la situazione e la documentazione del nucleo; importi, requisiti e accesso dipendono dal regolamento e dalla valutazione del caso. Per sapere quali interventi sono disponibili e come presentare domanda, contatta i Servizi Sociali del Comune di Treviso.»
+
+**Integrazione della retta di ricovero**
+
+«Per le persone anziane accolte in strutture residenziali, il Comune prevede un procedimento per valutare l'eventuale integrazione della retta. Requisiti e importo a carico del Comune sono valutati dai Servizi Sociali in base alla situazione della persona e alle regole comunali.»
+
+Non riportare nella scheda cittadino gli stanziamenti complessivi di bilancio (€ 235.000 o € 810.000) come se fossero importi individuali. Non indicare soglie ISEE o scadenze: le fonti consultate non le specificano per il 2026.
