@@ -19,11 +19,11 @@ Il JSON `frontend/src/content/comuni-istat.json` su `main` contiene:
 
 Blob SHA del JSON: `a8f5a455605b6e641cd83c80b730d97a389e232f`. Il Comune non compare in `frontend/src/config/comuni/demo/index.ts` e non ha una voce in `frontend/src/config/comuni/destinatari.ts` su `main`.
 
-Fregona appartiene all'ATS VEN_07 – Conegliano secondo l'elenco regionale dei Comuni e degli Ambiti allegato al Decreto n. 20219 del 20/10/2026, già verificato nel registro condiviso del lotto. La stessa appartenenza al Distretto Pieve di Soligo è riportata nell'Atto aziendale ULSS 2.
+Fregona appartiene all'ATS VEN_07 – Conegliano secondo l'elenco regionale dei Comuni e degli Ambiti allegato al Decreto n. 20219 del 20/10/2026, già verificato nel registro condiviso del lotto. L'Atto aziendale ULSS 2 consultato include Fregona nell'elenco dei Comuni del Distretto Pieve di Soligo; la pagina non espone una data di aggiornamento del documento, quindi la fonte viene usata per la mappatura distrettuale e non per attestare l'attualità degli sportelli.
 
 Fonti:
 - Regione del Veneto, Allegato A al Decreto n. 20219 del 20/10/2026, pp. 32–34: https://burv-be.regione.veneto.it/api/PublicAtti/594404/DownloadAttachmentAtto/ALLEGATO%20A.PDF
-- ULSS 2, Atto aziendale, elenco dei Comuni del Distretto Pieve di Soligo, p. 18: https://www.aulss2.veneto.it/index.cfm?action=mys.apridirectdoc&iddoc=1320#page=18
+- ULSS 2, Atto aziendale, art. 19, tabella dei Comuni afferenti ai distretti: https://www.aulss2.veneto.it/index.cfm?action=mys.apridirectdoc&iddoc=1320
 Consultate il 01/12/2026.
 
 ## 2. Servizi Sociali comunali
@@ -181,7 +181,7 @@ Pagine ufficiali consultate:
 - Esenzione per patologia (aggiornata 28/03/2024): https://www.aulss2.veneto.it/Richiedere-lesenzione-per-patologia
 - Sportelli amministrativi del Distretto Pieve di Soligo: https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo
 
-La pagina degli sportelli è stata restituita con errore 403 all'apertura diretta; il risultato di ricerca istituzionale mostra uno sportello a Farra di Soligo e altri sportelli del Distretto. Non è stato possibile attribuire con certezza a Fregona uno sportello specifico. La procedura online resta documentata, ma il recapito fisico da indicare ai residenti va ancora verificato.
+Le pagine ULSS 2 sulle singole esenzioni sono state recuperate tramite l'indicizzazione del sito istituzionale; l'apertura diretta ha restituito 403 in questa verifica. I contenuti indicizzati descrivono l'accesso online con SPID/CIE e, per le categorie indicate, l'accesso agli sportelli amministrativi distrettuali. La pagina degli sportelli mostra un punto a Farra di Soligo e altri sportelli del Distretto, ma non attribuisce esplicitamente a Fregona uno sportello specifico. Il recapito fisico da indicare ai residenti va quindi ancora verificato.
 
 ## 6. Associazioni
 
