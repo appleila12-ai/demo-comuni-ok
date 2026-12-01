@@ -131,3 +131,26 @@ La modifica di `frontend/scripts/` richiede autorizzazione esplicita, perché il
 Il confronto delle sette Regioni assegnate è completato: 4.068 codici ISTAT contro 4.031 record app, 37 mancanti e 0 extra. I 37 codici sono elencati sopra. Nessun record è stato importato; il blocco concreto è l'assenza delle coordinate e di una procedura autorizzata per aggiungere record al JSON.
 
 Nessuna modifica applicativa, nessuna email, nessun merge o deploy.
+
+
+## Addendum 01/12/2026 — verifica diretta dell'export SITUAS e del file geografico
+
+È stato recuperato dall'archivio Library il file ufficiale esportato da SITUAS:
+
+\`Elenco dei codici e delle denominazioni delle unità territoriali Data Indagine 18-11-2026 Stampa 18112026093513(1).json\`
+
+Controllo programmatico sul file:
+- 7.894 record;
+- 7.894 codici \`PRO_COM_T\` univoci;
+- tutti i 37 codici mancanti elencati nelle sezioni 3 e 4 sono presenti nell'export;
+- i 12 codici piemontesi sono in provincia 005 (Asti); i 25 trentini sono in provincia 022 (Trento).
+
+La pagina ufficiale Istat dei confini amministrativi è aggiornata al 02/03/2026 e dichiara i confini al 01/01/2026 in shapefile WGS84 UTM32N. Il collegamento diretto alla versione non generalizzata è:
+
+https://www.istat.it/storage/cartografia/confini_amministrativi/non_generalizzati/2026/Limiti01012026.zip
+
+Tentativo reale del 01/12/2026:
+- apertura tramite navigazione web del link ZIP: errore HTTP 400, \`Unsupported content-type: application/zip\`;
+- \`container.download\` sullo stesso URL: \`download failed\`, senza dettaglio ulteriore.
+
+Quindi il file geografico è ufficialmente individuato, ma non acquisito. Non è stato possibile derivare i centroidi e non sono state inventate coordinate. Il blocco all'importazione resta concreto: serve ottenere il file ZIP in un ambiente che possa scaricarlo, oppure un archivio ufficiale equivalente di coordinate comunali con codice ISTAT.
