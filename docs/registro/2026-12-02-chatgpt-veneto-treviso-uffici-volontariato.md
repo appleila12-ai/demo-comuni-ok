@@ -63,3 +63,12 @@ Nuova evidenza istituzionale aggiunta alla proposta:
 - «Centri Sollievo – Treviso Sud»: apertura HTTP 403; nessun elenco di sedi Treviso Sud recuperato. Nessuna conclusione di assenza.
 
 Nuovo punto di supporto proposto: URP AULSS 2 Treviso Nord/Sud, distinto dallo Sportello Amministrativo già presente. Il recapito del Servizio Disabilità resta da riverificare.
+
+
+## Aggiornamento integrativo 02/12/2026 — assistenza domiciliare
+
+- Determinazione comunale 2049/2024 del 22/11/2024: accordo Comune–ISRAA per il servizio di assistenza domiciliare dal 01/01/2024 al 31/12/2028. Fonte: https://www2.comune.treviso.it/trasparenza/determina.php?id=695968AFE4517F49C1258BD9003F629C
+- La scheda comunale «Servizi domiciliari alle persone in difficoltà» descrive assistenza, pasti e lavanderia a domicilio, ma non riporta una data di aggiornamento e cita regolamenti 1982–2003. Fonte: https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=60c0da3449b1750150b5c725#page=1
+- Esito prudente: l'accordo con ISRAA è documentato fino al 2028; requisiti, tariffe, domanda e contatto specifico del servizio non sono aggiornati/verificati e non vengono trasferiti nell'app.
+
+Nuova lacuna da chiudere: recuperare una scheda operativa 2026 del servizio domiciliare o una pagina aggiornata con criteri, canale di accesso e recapito. Nessuna richiesta email inviata.
