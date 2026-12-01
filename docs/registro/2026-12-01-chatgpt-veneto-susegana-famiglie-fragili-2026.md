@@ -58,3 +58,17 @@ Consultate il 01/12/2026. Per il quadro completo regionale VEN_07 sono riutilizz
 - Comuni chiusi integralmente in attesa di riscontro: 0.
 - Susegana: app solo anagrafica; ricognizione documentale parziale.
 - Richiesta del 20/11: inviata e ancora senza risposta sui quesiti specifici.
+
+
+## Addendum controlli tecnici — 01/12/2026
+
+- Tentati localmente tutti e tre i comandi:
+  - `node frontend/scripts/controlla-dati.js --confronta origin/main`
+  - `node frontend/scripts/controlla-dati.js --classifica origin/main`
+  - `node frontend/scripts/controlla-dati.js`
+- Tutti falliscono con Node.js v22.16.0: `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'`. Il container parte da `/` e non contiene il checkout del repository. Nessun comando è stato dichiarato superato.
+- `fetch_commit_workflow_runs` sul commit del registro `328410fea20e7ab44eb65173e5b2a6d9f6c39877`: nessun workflow run restituito.
+- Il combined status GitHub espone il contesto `netlify/tutelappcomuni/deploy-preview` come success, ma la lettura del deploy Netlify `6b0eb88f89f1cb2ce01c23e7` mostra stato `error` con messaggio «Canceled build due to no content change». Non è una nuova preview pronta.
+- La preview precedente `6b0dd8612b3c9b342a369183` risulta `ready`, ma i tentativi di apertura via browser della home e di `/conegliano` restituiscono URL non accessibile. La verifica visiva della UI e dell'avviso #270 non è quindi eseguita.
+- PR #423 resta draft e mergeable; confronto ramo/main: 244 commit ahead, 2 behind. Il ramo non è stato ribasato né aggiornato forzatamente.
+
