@@ -113,3 +113,18 @@ Fonti:
 **Non inserire ancora il telefono e l'email del Servizio Disabilità nella scheda**: il recapito è una pista ufficiale ma datata. In assenza di una conferma aggiornata, usare l'URP AULSS 2 per orientamento, senza confondere i due uffici.
 
 La pagina «Centri Sollievo – Treviso Sud» non è stata recuperata: l'apertura ha restituito HTTP 403 e la ricerca mirata non ha restituito un elenco verificabile di sedi del Distretto Sud. Non si dichiara quindi la presenza o l'assenza di un Centro Sollievo a Treviso città.
+
+
+## 7. Assistenza domiciliare in collaborazione con ISRAA
+
+Un atto comunale del 22/11/2024 (determinazione 2049/2024) documenta un accordo tra Comune di Treviso e ISRAA per lo svolgimento in collaborazione del servizio di assistenza domiciliare nel periodo **01/01/2024–31/12/2028**. Questo conferma che il servizio rientra in una collaborazione formalizzata con durata che comprende l'anno 2026.
+
+Fonte: Comune di Treviso, determinazione 2049/2024 del 22/11/2024:
+https://www2.comune.treviso.it/trasparenza/determina.php?id=695968AFE4517F49C1258BD9003F629C
+
+La scheda comunale di procedimento «Servizi domiciliari alle persone in difficoltà» descrive storicamente prestazioni di assistenza a domicilio, pasti e lavanderia per adulti e anziani. La scheda non espone una data di aggiornamento e richiama regolamenti risalenti al 1982–2003; i requisiti documentali e i tempi indicati non sono quindi riutilizzati come condizioni attuali.
+
+Fonte: Comune di Treviso, scheda di procedimento:
+https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=60c0da3449b1750150b5c725#page=1
+
+**Esito:** è verificata l'esistenza di un accordo comunale con ISRAA fino al 31/12/2028; non sono ancora verificati il catalogo operativo 2026, i criteri aggiornati, eventuali tariffe, il canale di domanda e il recapito specifico del servizio. Non inserire importi o requisiti della vecchia scheda nell'app. La voce può essere proposta come servizio domiciliare da chiedere ai Servizi Sociali, senza presentare come attuali dettagli non aggiornati.
