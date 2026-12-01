@@ -118,3 +118,32 @@ Fonti:
 - https://burv-be.regione.veneto.it/api/PublicBollettini/141/16-10-2026/preview/pdf#page=95
 
 **Impatto sulla scheda:** proposta di aggiungere una voce informativa Progetto di Vita per Treviso, con percorso tramite Servizi Sociali e distretto ULSS 2. Nessuna modifica applicativa perché il file è occupato dalla PR #423; nessuna scadenza, importo individuale o domanda diretta da inventare.
+
+
+## Aggiornamento 02/12/2026 — Spazio Famiglia e rete associativa
+
+Nuova verifica su fonti comunali:
+- Notizia comunale pubblicata 29/09/2026 e revisionata 12/10/2026: nuova sede Spazio Famiglia presso Biblioteca comunale di Sant'Antonino, inaugurata il 30/10; recapiti informativi 340 1000864 e spaziofamiglia@comune.treviso.it. Non sono indicati indirizzo civico e orari attuali.
+- Locandina comunale 2024: descrive Spazio Famiglia come punto informativo per famiglie con figli minori/neogenitori, con orientamento su misure economiche, servizi e opportunità, e come spazio di rete per associazioni e servizi. Non si trasferiscono alla scheda gli orari o le condizioni 2024 senza conferma aggiornata.
+- La notizia comunale documenta 25 realtà associative e istituzionali coinvolte nell'evento «Famiglie e associazioni in festa» del 04/10/2026; tra quelle nominate: Progetto Famiglie in Rete, Famiglie 2000, Madamadorè, Fondazione PIME, ABiBRaT, Matite Colorate, ULSS 2, Tavolo Accoglienza e Affido, Ostetricia Treviso, Scout, UCIPEM, UNICEF, Associazione Montessori Treviso, Uniti per la Vita, ACR, Forum delle Associazioni Familiari, Radica ETS e LILT Giocare in Corsia.
+- La stessa notizia documenta l'esibizione del Coro Loco, nato nel 2025 nel Servizio Integrazione Sociale ULSS 2, con 25 voci tra persone seguite dal servizio per la disabilità e appassionati del territorio. Non è prova di un'attività permanente o di un'associazione autonoma.
+- Il verbale comunale del Tavolo per la Famiglia e i Minori del 04/09/2025 conferma la rete di soggetti coinvolti e il ruolo di coordinamento di Spazio Famiglia.
+
+Fonti e data di controllo (02/12/2026):
+1. Comune di Treviso, notizia 2026: https://www.comune.treviso.it/home/dettaglio/news/ottobre-mese-bambino-24-appuntamenti
+2. Comune di Treviso, locandina Spazio Famiglia 2024: https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=68a5a743dbf710008bb0b5bf#page=1
+3. Comune di Treviso, verbale Tavolo Famiglia e Minori 04/09/2025: https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=68d38954b0879e0089a9e382#page=1
+
+Esito operativo:
+- Integrazione documentale proposta: aggiornare il punto «Sportello Famiglia Treviso» già esistente con telefono/WhatsApp e email comunale; non creare un secondo punto duplicato.
+- Associazioni: acquisito un elenco parziale di realtà coinvolte nell'evento 2026, non un albo completo. Non inserire le singole realtà in associazioni.ts senza attività, contatti e territorialità verificati; il file resta comunque fuori da questo intervento.
+- Coro Loco: pista per verifica ULSS 2, non inserire come servizio continuativo senza conferma.
+- Nessuna modifica applicativa, nessuna email inviata, nessuna nuova PR. La PR Veneto #423 continua a occupare la scheda Treviso e il ramo applicativo condiviso.
+
+### Conteggio aggiornato
+
+- Comuni completati: 0.
+- Comuni chiusi integralmente in attesa di riscontro: 0.
+- Treviso: PARZIALE.
+- Dossier Treviso con nuova evidenza: 1.
+- Obiettivo giornaliero: 0/20 Comuni completati, non raggiunto.
