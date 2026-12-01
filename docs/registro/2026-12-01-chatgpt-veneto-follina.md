@@ -80,3 +80,16 @@ Fonti lette il 01/12/2026:
 - https://www.comune.follina.tv.it/notizie/spazio-giovani.html (pubblicata/aggiornata 05/12/2025)
 
 Stato invariato: Follina PARZIALE e solo anagrafica su main; nessuna scheda applicativa modificata, nessuna email inviata, nessuna chiusura in attesa di riscontro.
+
+
+## Addendum verificabile — 01/12/2026, borse di studio e cedole librarie
+
+- **Borse di studio comunali 2025/2026:** avviso pubblicato il 15/09/2026 e aggiornato il 16/09/2026, per residenti a Follina che hanno frequentato l'ultimo anno della scuola secondaria di I grado (voto finale 9–10) o di II grado (95–100 centesimi). Termine inderogabile 30/10/2026 ore 12:00, già scaduto. L'importo non compare nella pagina consultata e non è stato inserito.
+- **Fornitura gratuita libri scuola primaria 2026/2027:** la sezione Istruzione del Comune elenca un avviso dell'08/06/2026. La pagina dedicata https://www.comune.follina.tv.it/notizie/cedole-librarie-2024-2027.html ha restituito HTTP 400 / timeout in due tentativi il 01/12/2026. Requisiti, documenti, procedura e scadenza restano non verificati; non si afferma che la misura sia assente o ancora aperta.
+
+Fonti ufficiali:
+- https://www.comune.follina.tv.it/notizie/Bando-borse-di-studio2.html (pubblicata 15/09/2026, aggiornata 16/09/2026; apertura diretta cache miss, contenuto disponibile nel risultato indicizzato).
+- https://www.comune.follina.tv.it/home/info/argomenti/033.html (sezione Istruzione; consultata 01/12/2026).
+- https://www.comune.follina.tv.it/notizie/cedole-librarie-2024-2027.html (due tentativi 400 / timeout il 01/12/2026).
+
+Stato invariato: Follina PARZIALE e solo anagrafica su main; nessuna scheda applicativa modificata, nessuna email inviata.
