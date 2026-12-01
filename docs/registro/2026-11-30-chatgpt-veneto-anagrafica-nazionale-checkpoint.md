@@ -142,3 +142,46 @@ Il confronto è completato per 4 delle 7 Regioni assegnate. Restano Trentino-Alt
 La differenza nazionale numerica resta 37 (7.894 ISTAT contro 7.857 app); **12 sono ora localizzati in Piemonte**, mentre gli altri 25 non sono ancora attribuiti. La cifra di 4.041 nella tabella assegnazioni del 11/11 è un dato storico e non sostituisce il conteggio corrente SITUAS.
 
 Nessuna modifica applicativa, nessuna email, nessun merge o deploy. Le schede complete restano 0 nel lotto #423.
+
+
+## Addendum — confronto codice-per-codice completato per le sette Regioni assegnate (01/12/2026)
+
+La verifica è stata completata anche per Trentino-Alto Adige, Friuli-Venezia Giulia e Valle d'Aosta, usando l'esportazione SITUAS ISTAT con Data Indagine 18/11/2026 e il JSON applicativo su main (blob `a8f5a455605b6e641cd83c80b730d97a389e232f`). Per il confronto sono stati normalizzati i nomi bilingui della fonte SITUAS: `Trentino-Alto Adige/Südtirol` e `Valle d'Aosta/Vallée d'Aoste`.
+
+| Regione assegnata | Codici ISTAT/SITUAS | Record app su main | Mancanti nell'app | Extra nell'app | `ha_scheda=1` |
+|---|---:|---:|---:|---:|---:|
+| Lombardia | 1.501 | 1.501 | 0 | 0 | 56 |
+| Piemonte | 1.180 | 1.168 | 12 | 0 | 22 |
+| Veneto | 559 | 559 | 0 | 0 | 21 |
+| Trentino-Alto Adige/Südtirol | 282 | 257 | 25 | 0 | 4 |
+| Friuli-Venezia Giulia | 215 | 215 | 0 | 0 | 10 |
+| Puglia | 257 | 257 | 0 | 0 | 29 |
+| Valle d'Aosta/Vallée d'Aoste | 74 | 74 | 0 | 0 | 1 |
+| **Totale sette Regioni** | **4.068** | **4.031** | **37** | **0** | **143** |
+
+I 12 codici mancanti del Piemonte sono tutti in provincia di Asti; i 25 mancanti del Trentino sono tutti in provincia di Trento. Il Friuli-Venezia Giulia e la Valle d'Aosta risultano in parità, senza codici mancanti o extra. Gli elenchi completi dei 37 Comuni sono nella proposta `docs/proposte/2026-12-01-chatgpt-anagrafica-piemonte-trentino.md`.
+
+### Verifica del manifesto coordinate
+
+Il file `docs/proposte/2026-12-01-chatgpt-anagrafica-37-coordinate-derivate.csv` è stato riletto e confrontato con i codici mancanti:
+- 37 righe dati e 37 codici ISTAT univoci;
+- 12 record Piemonte e 25 Trentino-Alto Adige;
+- tutti i 37 codici coincidono con l'elenco dei mancanti; nessun record extra nel manifesto;
+- tutti i record sono proposti con `ha_scheda=0`; le coordinate sostitutive restano segnalate nel CSV.
+
+### Interpretazione e limiti
+
+- Nelle sette Regioni assegnate la presenza anagrafica è verificata codice-per-codice: **4.068 ISTAT, 4.031 app, 37 mancanti, 0 extra**.
+- Il totale pubblicato da ISTAT è 7.894 e il JSON app su main contiene 7.857 record. La verifica codice-per-codice delle altre 13 Regioni è ancora da coordinare con Claude: non si dichiara completato il confronto nazionale né si attribuiscono a quelle Regioni i 37 codici già localizzati.
+- I 143 record `ha_scheda=1` nelle sette Regioni indicano solo la presenza di una scheda, non la sua completezza. Il numero di schede complete/parziali/chiuse in attesa non è ricavabile da questo JSON.
+- Non sono stati aggiunti i 37 record a `comuni-istat.json`: il file non va modificato a mano e `frontend/scripts/` è protetto. L'importazione resta bloccata finché non è disponibile il flusso autorizzato o l'ok esplicito per lo script protetto.
+
+### Conteggio operativo
+
+- Comuni completati in questa esecuzione: **0**.
+- Comuni chiusi integralmente in attesa di riscontro: **0**.
+- Dossier comunali parziali aggiornati in questa esecuzione: **1 (Gaiarine)**.
+- I 37 record del manifesto sono preparazione anagrafica, non Comuni aggiunti all'app e non Comuni completati.
+- Nessuna email, modifica applicativa, importazione, merge o pubblicazione.
+
+Prossimo passo: coordinare con Claude il confronto codice-per-codice delle altre 13 Regioni e individuare un percorso autorizzato per importare i 37 record, senza modificare manualmente il JSON o lo script protetto.
