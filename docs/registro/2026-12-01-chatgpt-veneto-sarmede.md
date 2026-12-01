@@ -52,8 +52,8 @@ Nessuna email inviata o preparata. Non è stato usato lo stato “CHIUSO – IN 
 - Verifica branch: nessuna proposta o registro Sarmede già presente; nessuna voce Sarmede in `demo/index.ts` o `destinatari.ts` sul ramo.
 - Verifica PR aperte: 8 PR aperte lette e relativi file modificati esaminati. Nessun file applicativo modificato da questa ricognizione.
 - Comandi Node `--confronta origin/main`, `--classifica origin/main` e senza opzioni: tentati nel container; tutti falliscono con `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` perché non è montato un checkout del repository.
-- GitHub Actions run **46623949363** (run 745): job `controlli` concluso con `success`; eseguiti `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
-- Netlify Deploy Preview `6b0e9d22a92d94302b93a1a4`: build annullata nella fase di confronto contenuti (`Canceled build due to no content change`) perché il commit è solo documentale; nessun URL di anteprima e nessuna verifica visiva. Nessun cambiamento UI.
+- GitHub Actions run **46624092215** (run 746), sul commit finale `d6f9453da00b2dc22d324f6cc496f818958ce31d`: job `controlli` concluso con `success`; eseguiti `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify Deploy Preview `6b0e9d5710dcdd7aef68bcd4`: build annullata nella fase di confronto contenuti (`Canceled build due to no content change`) perché il commit è solo documentale; nessun URL di anteprima e nessuna verifica visiva. Nessun cambiamento UI.
 - Issue #270: nessuna scheda modificata; prima di una futura scheda occorre verificare l'avviso visibile in UI.
 
 ## Conteggio reale
