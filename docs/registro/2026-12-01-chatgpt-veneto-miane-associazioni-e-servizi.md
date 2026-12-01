@@ -1,43 +1,40 @@
-# Registro — integrazione Miane: associazioni e servizi sociali
+# Miane — integrazione associazioni e servizi sociali
 
 - Data: 01/12/2026
 - Autore: ChatGPT
-- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / [PR #423](https://github.com/appleila12-ai/demo-comuni-ok/pull/423)
-- Comune: Miane, ISTAT 026042, slug `miane`
-- Documento principale: `docs/proposte/2026-12-01-chatgpt-veneto-miane.md`
-- Stato: **PARZIALE**; nessuna scheda demo creata.
-- Classe: A — sola documentazione.
-- Nessuna email inviata; nessuna modifica applicativa.
+- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / #423
+- Classe (da `--classifica origin/main`): A — soli documenti in `docs/`.
 
-## Avanzamento verificabile
+## Cosa è cambiato
 
-1. Letta la directory comunale delle associazioni, con categorie e sedi. Identificate 23 realtà con indirizzo a Miane o nelle frazioni; escluse le realtà la cui sede pubblicata è in altri Comuni. I recapiti personali non sono stati copiati.
-2. Verificata la pagina dell'Ufficio Servizi Sociali aggiornata al 23/06/2026 e precisato l'elenco dei servizi di competenza.
-3. Acquisito il dettaglio ufficiale del servizio pasti a domicilio; la pagina specifica è però aggiornata al 09/10/2023, quindi le condizioni non sono considerate attuali senza riconferma.
-4. Verificata la pubblicazione comunale della Carta Dedicata a Te 2026–2027: valore complessivo 1.000 euro in due ricariche da 500; primo acquisto entro 16/12/2026 per non perdere la quota 2026. Misura nazionale, non bonus comunale.
-5. Individuato il calendario della DGC n. 114/2026 per contributi ordinari a enti e soggetti privati, con termine ordinario 31/10/2026. Misura per enti/associazioni, non per singoli cittadini.
+| Archivio | Voce (id / slug / nome) | Azione | Fonte (URL) | Data controllo | Stato verifica |
+|---|---|---|---|---|---|
+| docs/proposte | Miane / 026042 — directory associazioni | aggiunta integrazione documentale | https://www.comune.miane.tv.it/home/vivere/Associazioni.html | 01/12/2026 | directory pubblicata dal Comune; attività attuale da riconfermare |
+| docs/proposte | Miane / Ufficio Servizi Sociali | aggiunta dettaglio servizi | https://www.comune.miane.tv.it/home/amministrazione/uffici/Ufficio-6.html | 01/12/2026 | pagina aggiornata 23/06/2026 |
+| docs/proposte | Miane / pasti a domicilio | aggiunta dettaglio con avvertenza sulla data | https://www.comune.miane.tv.it/home/vivere/Servizi-Sociali/Servizio-domiciliare--consegna-pasti-a-domicilio.html | 01/12/2026 | pagina specifica aggiornata 09/10/2023; condizioni non considerate attuali |
+| docs/proposte | Miane / Carta Dedicata a Te 2026–2027 | aggiunta evidenza della pubblicazione locale | https://www.comune.miane.tv.it/notizie/CARTA-DEDICATA-A-TE1.html | 01/12/2026 | misura nazionale; pubblicazione comunale verificata |
+| docs/proposte | Miane / contributi ordinari 2026 a enti e associazioni | aggiunta distinzione da bonus individuali | https://www.comune.miane.tv.it/notizie/contributiassociazioni2026.html | 01/12/2026 | termine ordinario 31/10/2026 trascorso; destinatari enti/associazioni |
 
-## Fonti controllate il 01/12/2026
+## Rimozioni
 
-- Directory comunale: https://www.comune.miane.tv.it/home/vivere/Associazioni.html
-- Ufficio Servizi Sociali: https://www.comune.miane.tv.it/home/amministrazione/uffici/Ufficio-6.html
-- Pasti a domicilio: https://www.comune.miane.tv.it/home/vivere/Servizi-Sociali/Servizio-domiciliare--consegna-pasti-a-domicilio.html
-- Carta Dedicata a Te: https://www.comune.miane.tv.it/notizie/CARTA-DEDICATA-A-TE1.html
-- Contributi ordinari 2026: https://www.comune.miane.tv.it/notizie/contributiassociazioni2026.html
-- Bandi e contributi: https://www.comune.miane.tv.it/home/amministrazione/Bandi-e-contributi.html
+nessuna
 
-## Dati mancanti
+## Controlli
 
-- Regolamenti e moduli aggiornati dei servizi domiciliari e dei contributi sociali.
-- Attuazione locale DGR 1266/2026 e DGR 830/2026.
-- Attualità delle associazioni e recapiti pubblici.
-- Sportello ULSS 2 per le esenzioni ticket dei residenti.
-- Avviso visibile UI #270 non verificato.
+- `controlla-dati.js --confronta origin/main`: non eseguibile localmente. Tentativo reale con Node v22.16.0 dalla directory `/`: `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (exit 1), checkout assente.
+- Controllo su GitHub: [run 46627450950](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46627450950) — success. Il job ha eseguito il rapporto `--max 25`, il confronto con `origin/main` e la classificazione.
+- Anteprima Netlify: i deploy documentali più recenti sono stati annullati per “Canceled build due to no content change”. La preview precedente è ready sul commit applicativo `c5fa51d`: https://deploy-preview-423--tutelappcomuni.netlify.app/ . Tentativo di apertura browser non riuscito; nessuna verifica visiva né dell'avviso UI #270.
 
-## Conteggio
+## Cosa manca
 
-- Comuni completati: 0.
-- Comuni chiusi integralmente in attesa di riscontro: 0.
-- Comuni con ricognizione parziale aggiornata: 1 (Miane; integrazione documentale).
-- Schede app modificate: 0.
-- Nessuna email, merge, pubblicazione o deploy manuale.
+1. Miane — regolamenti, tariffe e modulistica attuali per assistenza domiciliare, contributi per non autosufficienza, disagio economico, trasporto e contributo affitto — sito comunale, Albo e Servizi Sociali.
+2. Miane — avviso operativo ATS VEN_07 per DGR 1266/2026 e stato attuativo DGR 830/2026 — Comune capofila/ATS e Regione Veneto.
+3. Miane — attualità delle associazioni e recapiti pubblici — directory comunale e conferma delle singole realtà; nessuna adesione a TutelApp è presunta.
+4. Miane — sportello ULSS 2 competente per esenzioni ticket — ULSS 2 Distretto Pieve di Soligo.
+5. Miane — verifica dell'avviso visibile UI richiesto dall'issue #270 prima di creare una scheda selezionabile.
+
+## Mail da inviare (bozze)
+
+Nessuna bozza predisposta in questo intervento; nessuna richiesta ufficiale inviata e nessuna email inviata.
+
+**Esito:** Miane resta PARZIALE. Comuni completati 0; chiusi integralmente in attesa di riscontro 0; dossier comunali aggiornati con nuove evidenze 1; schede applicative modificate 0.
