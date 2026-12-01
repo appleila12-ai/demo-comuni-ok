@@ -1,0 +1,133 @@
+# Proposta di importazione anagrafica — 37 Comuni mancanti in Piemonte e Trentino-Alto Adige
+
+- Data verifica: 01/12/2026
+- Fonte di confronto: SITUAS ISTAT, esportazione JSON “Elenco dei codici e delle denominazioni delle unità territoriali”, Data Indagine 18/11/2026.
+- App confrontata: `frontend/src/content/comuni-istat.json` su `main`, blob `a8f5a455605b6e641cd83c80b730d97a389e232f`.
+- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / #423 (draft).
+- Stato: **confronto codice-per-codice completato per tutte le sette Regioni assegnate; importazione non eseguita**.
+
+## 1. Fonti e metodo
+
+La pagina ISTAT “Codici delle unità amministrative” riporta 7.894 Comuni dal 21/02/2026 e rinvia al sistema SITUAS. Il confronto è stato effettuato usando l'esportazione SITUAS con Data Indagine 18/11/2026 e il JSON applicativo su `main`.
+
+Fonti:
+- ISTAT, Codici delle unità amministrative:
+  https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/
+- ISTAT, Confini delle unità amministrative a fini statistici, dati aggiornati al 01/01/2026:
+  https://www.istat.it/notizia/confini-delle-unita-amministrative-a-fini-statistici-al-1-gennaio-2018-2/
+Consultate il 01/12/2026.
+
+Il confronto è stato eseguito per codice ISTAT a sei cifre. I risultati SITUAS sono stati deduplicati per codice e confrontati con tutti i record dell'app filtrati per Regione. Il campo `ha_scheda` è stato letto solo come indicatore di presenza di un file scheda, non di completezza.
+
+## 2. Risultato delle sette Regioni assegnate a ChatGPT
+
+| Regione | Codici ISTAT/SITUAS | Record app su main | Mancanti nell'app | Extra nell'app | `ha_scheda=1` |
+|---|---:|---:|---:|---:|---:|
+| Lombardia | 1.501 | 1.501 | 0 | 0 | 56 |
+| Piemonte | 1.180 | 1.168 | 12 | 0 | 22 |
+| Veneto | 559 | 559 | 0 | 0 | 21 |
+| Trentino-Alto Adige | 282 | 257 | 25 | 0 | 4 |
+| Friuli-Venezia Giulia | 215 | 215 | 0 | 0 | 10 |
+| Puglia | 257 | 257 | 0 | 0 | 29 |
+| Valle d'Aosta | 74 | 74 | 0 | 0 | 1 |
+| **Totale assegnato** | **4.068** | **4.031** | **37** | **0** | **143** |
+
+Tutte le sette Regioni assegnate sono state confrontate codice-per-codice. Non risultano codici extra nell'app in queste Regioni. I 37 codici mancanti sono localizzati in Piemonte (12) e Trentino-Alto Adige (25).
+
+## 3. Codici ISTAT mancanti in Piemonte — provincia di Asti
+
+| Codice ISTAT | Comune |
+|---|---|
+| 005010 | Bruno |
+| 005013 | Calamandrana |
+| 005027 | Castelletto Molina |
+| 005029 | Castelnuovo Belbo |
+| 005048 | Cortiglione |
+| 005054 | Fontanile |
+| 005058 | Incisa Scapaccino |
+| 005061 | Maranzana |
+| 005065 | Mombaruzzo |
+| 005080 | Nizza Monferrato |
+| 005088 | Quaranti |
+| 005111 | Vaglio Serra |
+
+Tutti i 12 codici risultano nella provincia di Asti (codice provinciale 005).
+
+## 4. Codici ISTAT mancanti in Trentino-Alto Adige — provincia di Trento
+
+| Codice ISTAT | Comune |
+|---|---|
+| 022017 | Bleggio Superiore |
+| 022018 | Bocenago |
+| 022021 | Bondone |
+| 022029 | Caderzone Terme |
+| 022042 | Carisolo |
+| 022045 | Castel Condino |
+| 022083 | Fiavè |
+| 022093 | Giustino |
+| 022112 | Massimeno |
+| 022138 | Pelugo |
+| 022143 | Pinzolo |
+| 022179 | Spiazzo |
+| 022182 | Stenico |
+| 022183 | Storo |
+| 022184 | Strembo |
+| 022199 | Tione di Trento |
+| 022228 | Comano Terme |
+| 022231 | San Lorenzo Dorsino |
+| 022232 | Valdaone |
+| 022234 | Pieve di Bono-Prezzo |
+| 022238 | Borgo Chiese |
+| 022239 | Borgo Lares |
+| 022244 | Porte di Rendena |
+| 022246 | Sella Giudicarie |
+| 022247 | Tre Ville |
+
+Tutti i 25 codici risultano nella provincia di Trento (codice provinciale 022).
+
+## 5. Impatto nazionale e limiti del risultato
+
+- Totale ISTAT pubblicato: **7.894**.
+- Record presenti nel JSON app su `main`: **7.857**, tutti con codice univoco secondo il controllo registrato il 30/11.
+- Differenza numerica: **37**.
+- Nelle sette Regioni assegnate a ChatGPT, la differenza codice-per-codice è esattamente **37 codici mancanti e 0 extra**.
+- Le altre tredici Regioni, assegnate a Claude, hanno parità numerica complessiva: 3.826 record ISTAT e 3.826 record app. La verifica codice-per-codice di quelle Regioni resta a Claude e non viene dichiarata completata da questa proposta.
+
+I 143 record con `ha_scheda=1` nelle sette Regioni assegnate indicano solo la presenza di una scheda, non la sua completezza. Non è possibile ricavare da questo confronto il numero di schede complete, parziali o chiuse in attesa di risposta.
+
+## 6. Perché i 37 record non sono ancora importati
+
+L'archivio applicativo `frontend/src/content/comuni-istat.json` è un JSON su una sola riga, con struttura:
+
+`[codice ISTAT, nome, sigla provincia, regione, latitudine, longitudine, slug, ha-scheda]`.
+
+L'esportazione SITUAS usata per il confronto contiene codici, denominazioni, provincia, Regione e codice catastale, ma non fornisce le coordinate geografiche necessarie al formato applicativo.
+
+L'INDICE-ARCHIVI vieta di modificare a mano `comuni-istat.json`: il solo `segna-scheda.js --scrivi` allinea il flag `ha_scheda` ai file demo già presenti e non aggiunge nuovi codici. `frontend/scripts/` è un percorso protetto da CHATGPT_WORKFLOW.md e non è stato modificato.
+
+ISTAT rende disponibili i confini comunali 2026 in shapefile WGS84 UTM32N. È stato tentato il recupero del file ZIP ufficiale:
+- la navigazione web ha restituito “Unsupported content-type: application/zip”;
+- `container.download` sul collegamento ufficiale ha restituito “download failed” senza ulteriori dettagli.
+
+Non sono state inventate coordinate, non sono stati creati record incompleti e non è stato modificato il JSON.
+
+## 7. Procedura necessaria per l'importazione
+
+1. Recuperare il file geografico ISTAT 2026 o un file ufficiale di coordinate comunali con i codici ISTAT.
+2. Derivare coordinate in WGS84 geografico, mantenendo il codice ISTAT come chiave primaria; non usare geocoding non istituzionale.
+3. Preparare uno script di importazione separato che:
+   - inserisca esclusivamente i 37 codici mancanti;
+   - deduplichi per codice ISTAT;
+   - conservi tutti i record già presenti e i relativi flag;
+   - generi slug univoci e coerenti con le denominazioni;
+   - verifichi province, Regioni e codici catastali;
+   - produca un report di aggiunte, duplicati, record extra e coordinate mancanti.
+4. Eseguire i controlli anagrafici e la verifica della selezionabilità nella ricerca prima di proporre la pubblicazione.
+
+La modifica di `frontend/scripts/` richiede autorizzazione esplicita, perché il percorso è protetto. In alternativa, la dott.ssa Baudone può fornire un file coordinate ufficiale già pronto e autorizzare la procedura di importazione.
+
+## 8. Esito
+
+Il confronto delle sette Regioni assegnate è completato: 4.068 codici ISTAT contro 4.031 record app, 37 mancanti e 0 extra. I 37 codici sono elencati sopra. Nessun record è stato importato; il blocco concreto è l'assenza delle coordinate e di una procedura autorizzata per aggiungere record al JSON.
+
+Nessuna modifica applicativa, nessuna email, nessun merge o deploy.
