@@ -19,7 +19,7 @@ import { INPS_TERZA_FASE } from "../percorso";
 // Mini alloggi ERP over 65: bando speciale 2026, prot. 0042659/2026 del 05/11/2026, verificato 30/11/2026.
 // https://atertv.it/wp-content/uploads/2026/11/ERP_2026_OVER_65-VITTORIO-VENETO.pdf
 // Pagina comunale informativa: https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html
-// Trasporto scolastico studenti con disabilità: pagina comunale aggiornata 20/10/2026, verificata 20/11/2026.
+// Trasporto scolastico studenti con disabilità: pagina comunale aggiornata 20/10/2026, ricontrollata 01/12/2026; termine 30/11/2026 scaduto.
 // https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html
 // Scheda parziale: altri bonus regionali, comunali/Ambito e destinatario Scrivi al Comune da verificare; avviso UI da controllare.
 // Centro di Sollievo “Le Farfalle”: riapertura confermata dal Comune il 10/04/2026 e il 21/09/2026; verificato 30/11/2026.
@@ -79,13 +79,13 @@ export const vittorioVeneto: ComuneConfig = {
     {
       icon: "bus-outline",
       title: "Trasporto scolastico studenti con disabilità 2026",
-      subtitle: "Il Comune ha pubblicato un bando per contributi economici al trasporto scolastico di studenti con disabilità. Domande entro il 30/11/2026. Consulta l’avviso e il modulo sulla pagina ufficiale per requisiti e modalità di richiesta.",
+      subtitle: "Il Comune ha pubblicato un bando per contributi economici al trasporto scolastico di studenti con disabilità. Il termine per presentare domanda era il 30/11/2026 ed è scaduto: non è più possibile presentare domanda per questa edizione. Consulta l’avviso ufficiale per i dettagli.",
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html" },
     },
     {
       icon: "water-outline",
       title: "Bonus acqua Piave Servizi 2026",
-      subtitle: "Per famiglie residenti con ISEE fino a 16.000 euro e utenza idrica domestica. Domanda entro il 30/11/2026 ai Servizi Sociali, via Carducci 28 (lun, mar, gio, ven 9:00–12:45; gio 15:00–17:45). Tel. 0438 569318. Servono modulo, ISEE, documento e ultima bolletta.",
+      subtitle: "Per famiglie residenti con ISEE fino a 16.000 euro e utenza idrica domestica. Le domande dovevano essere presentate entro il 30/11/2026: il termine è scaduto e non è più possibile presentare domanda per questa edizione. La pagina comunale riporta requisiti, importo e documenti richiesti.",
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/notizie/bonusacqua.html" },
     },
     {
