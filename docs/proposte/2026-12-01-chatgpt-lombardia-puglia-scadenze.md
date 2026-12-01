@@ -38,6 +38,28 @@ Stato: proposta documentale; il file è già occupato dalla PR #427 (Monza FNA),
 - Fonte avviso PDF integrale: https://www.comune.desenzano.brescia.it/ocmultibinary/download/9881/241871/2/2a76f28abacbc9fe97b1aa11a44d78a0.pdf/file/Avviso%2Bpubblico_erogazione%2Bcontributi%2Btrasporto%2Bpersone%2Bcon%2Bdisabilita.pdf
 - Consultate 01/12/2026. Ufficio istruzione: istruzione@comune.desenzano.brescia.it, tel. 030 9994160.
 
+## 4. Puglia — Sostegno Familiare 2027–2028 (nuova finestra aperta)
+
+- Territorio: Regione Puglia.
+- Atto: Atto Dirigenziale n. 01747 del 09/11/2026, in attuazione della D.G.R. n. 1518 del 03/11/2026.
+- Periodo di presentazione: 17/11/2026 ore 12:00 – 17/12/2026 ore 12:00, solo online su PugliaSociale con SPID livello 2, CIE o CNS.
+- Contributo: €700 al mese per 24 mensilità (01/01/2027–31/12/2028), massimo €16.800 per beneficiario.
+- Destinatari: persone residenti in Puglia con disabilità gravissima e non autosufficienza; requisiti economici e documentali come da avviso integrale. Non cumulabile con Patto di Cura e con le incompatibilità indicate nell'avviso.
+- Fonte regionale: https://europuglia.regione.puglia.it/web/welfare-diritti-e-cittadinanza/-/sostegno-familiare-2027-2028-domande-dal-17-novembre-2026
+- Verifica: 01/12/2026. La pagina regionale conferma finestra e importo; per una scheda applicativa completa va confrontato il PDF integrale dell'avviso e i requisiti puntuali.
+
+## 5. Puglia — Patto di Cura 2027–2029 (nuova finestra aperta)
+
+- Territorio: Regione Puglia.
+- Atto: Atto Dirigenziale n. 01749 del 09/11/2026.
+- Periodo di presentazione: 17/11/2026 ore 12:00 – 17/12/2026 ore 12:00, solo online su PugliaSociale.
+- Contributo: fino a €1.290 mensili con assunzione diretta di assistente familiare; fino a €1.340 mensili tramite Agenzia per il lavoro autorizzata. Durata 27 mensilità, 01/01/2027–31/03/2029; contratto di almeno 12 mesi.
+- Destinatari: persone residenti in Puglia con disabilità gravissima e non autosufficienza, nei limiti ISEE indicati nell'avviso. Misura alternativa e non cumulabile con Sostegno Familiare; incompatibile con PRO.V.I. e PRO.V.I. Dopo di Noi.
+- Fonte regionale: https://lapugliativaccina.regione.puglia.it/web/welfare-diritti-e-cittadinanza/-/patto-di-cura-2027-2029-al-via-le-domande-dal-17-novembre?redirect=%2Fweb%2Fwelfare-diritti-e-cittadinanza%2Fdisabilita-e-non-autosufficienza
+- Verifica: 01/12/2026. La pagina regionale conferma finestra, importi e durata; verificare il PDF integrale per requisiti contrattuali e allegati.
+
+**Avvertenza per le due misure pugliesi:** non presentarle come cumulabili: la Regione dichiara che le domande sono alternative tra loro. Non confondere queste nuove finestre con la mancata attivazione della seconda finestra dei precedenti Buoni Servizio.
+
 ## Esito e limiti
 
 - Le tre verifiche sono documentate con fonti istituzionali.
