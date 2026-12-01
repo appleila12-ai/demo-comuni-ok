@@ -51,6 +51,6 @@
 ## Esito tecnico della PR #423 (head 89778c1f8b3ccb4aa235c523d20d3d1092b686c2)
 
 - GitHub Actions run 46542628842: **success**. Job `controlli` completato; log confermano `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main` riusciti.
-- Netlify deploy-preview status: **success** sul commit head. L'URL `https://deploy-preview-423--tutelappcomuni.netlify.app` non è accessibile al browser di verifica; la UI visibile e l'avviso #270 non sono stati verificati a vista.
+- Netlify: il deploy documentale del commit `c016692befb9230e7b2ab3f451dbd530f9c169a4` è stato annullato con `Canceled build due to no content change`; non è una nuova preview pronta. L'ultima preview pronta è il deploy `6b0dd8612b3c9b342a369183`, sul commit applicativo `c5fa51da106d65bf549ae34dfe394eff58d63efe` (30/11/2026, 20:11 UTC); i commit successivi sono documentali. L'URL `https://deploy-preview-423--tutelappcomuni.netlify.app` e lo screenshot non sono accessibili al browser di verifica; la UI visibile e l'avviso #270 non sono stati verificati a vista.
 - Test locali non eseguiti: nel container non è presente il repository e `frontend/scripts/controlla-dati.js` non è disponibile.
 - Nessuna modifica applicativa, email, merge o deploy manuale.
