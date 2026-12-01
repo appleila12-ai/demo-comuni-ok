@@ -14,6 +14,7 @@
 - Agevolazione rifiuti 2026: ISEE 9.796–15.000, utenza domestica residente, domanda tramite CAF entro 15/11; importo non specificato; scaduta.
 - Buono Libri 2026/27: domanda 14/09–09/10, chiusa.
 - Buono Scuola 2025/26: domanda 08/06–30/06, chiusa; sostegno anche per attività didattica di supporto a studenti con disabilità L.104.
+- Voucher prima infanzia annualità 2025: 900–1.500 euro, ISEE ordinario/corrente fino a 22.000 euro; domande 01/04–15/05/2026, chiuse.
 - Soggiorni climatici 2026: termine 19/07, trascorso.
 - Ticket: procedure ULSS 2 C01/C02 e L01–L04 riutilizzate; sede non attribuita.
 - Destinatario ordinario candidato: protocollo@comune.miane.tv.it.
