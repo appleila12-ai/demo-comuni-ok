@@ -48,4 +48,9 @@
 - Elenco aggiornato delle associazioni e servizi offerti.
 - Controllo manuale del foglio «Richieste enti» nella cartella Drive «TutelApp – banca dati enti» prima di qualunque eventuale contatto.
 
-Anteprima Netlify e avviso UI #270: non verificati in questa ricognizione; nessuna pagina applicativa è stata modificata. Test locali non eseguiti: nel container non è presente il repository e `frontend/scripts/controlla-dati.js` non è disponibile.
+## Esito tecnico della PR #423 (head 89778c1f8b3ccb4aa235c523d20d3d1092b686c2)
+
+- GitHub Actions run 46542628842: **success**. Job `controlli` completato; log confermano `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main` riusciti.
+- Netlify deploy-preview status: **success** sul commit head. L'URL `https://deploy-preview-423--tutelappcomuni.netlify.app` non è accessibile al browser di verifica; la UI visibile e l'avviso #270 non sono stati verificati a vista.
+- Test locali non eseguiti: nel container non è presente il repository e `frontend/scripts/controlla-dati.js` non è disponibile.
+- Nessuna modifica applicativa, email, merge o deploy manuale.
