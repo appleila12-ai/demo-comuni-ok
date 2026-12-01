@@ -80,3 +80,45 @@ Stato: documentazione di proposta; nessuna modifica applicativa. Il file è già
 - Nessuna modifica applicativa è stata eseguita: `bonus.ts` è occupato dalla PR #427. PR #429 resta documentale.
 - La produzione Netlify risulta Ready dal deploy del 29/11/2026, commit `a1e6677963bd0602f684fedb5c4b86d921849944`; il browser di verifica non ha caricato `www.tutelapp.it`, `tutelapp.it/bonus` o il deploy Netlify. La route applicativa `/bonus` e la logica di visualizzazione sono presenti nel codice, ma la verifica visiva live non è completata.
 - Non inviare email, non unire PR e non pubblicare senza autorizzazione esplicita.
+
+
+## Integrazione documentale — lettura integrale degli avvisi regionali (01/12/2026)
+
+### Sostegno Familiare 2027–2028
+
+La lettura dell'Avviso integrale (23 pagine) e delle FAQ regionali precisa i punti seguenti, da considerare nella futura patch di `bonus.ts`:
+
+- L'avviso distingue due sezioni: **A** per chi non ha ancora compiuto 70 anni alla data della domanda; **B** per chi ha già compiuto 70 anni.
+- Devono essere in vita e residenti in Puglia sia la persona richiedente sia il caregiver familiare.
+- La persona deve essere titolare dell'indennità di accompagnamento oppure rientrare nella definizione di non autosufficienza dell'Allegato 3 al D.P.C.M. 159/2013; la condizione di disabilità gravissima è ricondotta a una delle nove fattispecie dell'art. 3 del D.M. 26/09/2016. Il fabbisogno assistenziale è valutato dall'UVM e recepito nel PAI.
+- Soglie ISEE: massimo €60.000 per adulti (ISEE sociosanitario con nucleo ristretto oppure ordinario se più favorevole) e €80.000 per minorenni (ISEE minorenni). Le FAQ precisano che l'ISEE ordinario è ammesso e che quello sociosanitario ristretto non è obbligatorio.
+- Il caregiver deve essere individuato ai sensi dell'art. 1, comma 255, L. 205/2017 e sottoscrivere dichiarazione sostitutiva e atto di impegno verso la persona assistita e l'Ambito; va allegata copia del documento d'identità del caregiver.
+- Per la domanda non è richiesta altra documentazione, salvo l'eventuale consenso dell'altro genitore per l'accredito relativo a un minore e l'eventuale diagnosi specialistica per le specifiche condizioni traumatiche indicate nell'avviso, quando non sia ancora definito l'accertamento dell'invalidità.
+- Le persone già valutate dall'UVM in precedenti misure possono utilizzare le valutazioni sanitarie già agli atti. Per i nuovi richiedenti la FAQ precisa che l'UVM interviene dopo l'esito positivo dell'istruttoria e quando la domanda risulta potenzialmente finanziabile in graduatoria.
+- Il beneficio è di €700 mensili per 24 mensilità, dal 01/01/2027 al 31/12/2028, fino a €16.800. L'ammissione dipende da requisiti, graduatoria e risorse disponibili: la domanda non garantisce il contributo.
+- La FAQ chiarisce che Sostegno Familiare è compatibile con Home Care Premium e Assegno di Inclusione. In caso di ricovero continuativo oltre 30 giorni, la regola generale sospende il contributo dal 31° giorno; la sospensione non opera se la struttura ospedaliera o riabilitativa certifica che l'assistenza non è esaustiva e che serve l'affiancamento continuo del caregiver.
+- La domanda si presenta online dal 17/11/2026 ore 12:00 al 17/12/2026 ore 12:00. Può inviarla la persona, il referente familiare presente in ANPR o un delegato con credenziali digitali; l'invio va completato espressamente in piattaforma.
+- Esclusioni: beneficiari di PRO.V.I., PRO.V.I. Dopo di Noi e altri interventi di assistenza indiretta; è inoltre esclusa la contemporanea richiesta del Patto di Cura per la stessa persona. La piattaforma impedisce l'invio della seconda domanda.
+
+### Patto di Cura 2027–2029
+
+La lettura dell'Avviso integrale (35 pagine) aggiunge requisiti operativi non visibili nel solo riepilogo regionale:
+
+- Requisiti: persona in vita e residente in Puglia; indennità di accompagnamento oppure condizione di non autosufficienza dell'Allegato 3 al D.P.C.M. 159/2013; almeno una delle nove condizioni di disabilità gravissima dell'art. 3 del D.M. FNA 2016; ISEE massimo €60.000 per adulti (sociosanitario ristretto o ordinario se più favorevole) e €80.000 per minorenni.
+- Esclusioni: destinatari ammessi a finanziamento su PRO.V.I. o PRO.V.I. Dopo di Noi; richiedenti Sostegno Familiare 2027–2028. Per la stessa persona si può presentare una sola delle due domande.
+- Il contratto di lavoro deve durare almeno 12 mesi e riguardare uno dei profili ammessi dal CCNL domestico: CSuper, D o DSuper. Ore minime: lavoratore non convivente almeno 24 ore settimanali / 104 mensili; convivente almeno 33 ore settimanali / 143 mensili.
+- Modalità: assunzione diretta da parte del beneficiario/familiare oppure servizio tramite Agenzia per il lavoro autorizzata. La sovvenzione massima è €1.290 mensili per assunzione diretta e €1.340 tramite Agenzia, per un periodo fino a 27 mensilità (01/01/2027–31/03/2029). Gli importi sono subordinati all'ammissione, al contratto conforme e alla documentazione delle ore e dei pagamenti.
+- I pagamenti devono essere tracciabili. L'IBAN deve essere intestato o cointestato al beneficiario; per i minori sono previste le regole specifiche sul conto dei genitori e sull'eventuale consenso dell'altro genitore.
+- Se il contratto è già stipulato, alla domanda si allegano il contratto e la comunicazione INPS, oppure il contratto con l'Agenzia e la relativa dichiarazione. Se non è ancora stipulato, la mancata allegazione non esclude la domanda ma non attribuisce il punteggio previsto per il criterio contratto.
+- Domande online dal 17/11/2026 ore 12:00 al 17/12/2026 ore 12:00. L'istanza può essere presentata dal destinatario, dal referente familiare ANPR o da delegato con credenziali digitali e delega formale ove richiesta. L'annullamento di una domanda già inviata è consentito entro le ore 11:00 del 17/12/2026.
+- L'Ambito Territoriale Sociale/Consorzio istruisce e concede il beneficio nei limiti delle risorse assegnate; la presenza dei requisiti non equivale ad ammissione automatica.
+
+### Fonti aggiuntive lette integralmente il 01/12/2026
+
+- Sostegno Familiare — Avviso integrale: https://europuglia.regione.puglia.it/documents/63821/13764759/Allegato%2B1_AVVISO%2BPUBBLICO_.pdf/b98ae1a5-2ef5-e655-2ecc-9848513baea0?t=1794932818121
+- Sostegno Familiare — FAQ: https://europuglia.regione.puglia.it/documents/63821/13764759/faq%2Bsostegno.pdf/4061b8f1-8954-7ca6-7b12-398a9415280b?t=1795080501886
+- Patto di Cura — pagina regionale: https://cral.regione.puglia.it/web/welfare-diritti-e-cittadinanza/-/patto-di-cura-2027-2029-al-via-le-domande-dal-17-novembre
+- Patto di Cura — Avviso integrale: https://cral.regione.puglia.it/documents/63821/13764701/Allegato%2B1_Avviso%2BPatto%2Bdi%2BCura_27_29.pdf/2c75f460-4a4c-beab-eb33-4e9c944274d3?t=1794932538799
+- Atti di approvazione: A.D. 01747 del 09/11/2026 e A.D. 01749 del 09/11/2026, consultati tramite le pagine regionali sopra.
+
+**Impatto sulla proposta:** nessun dato applicativo è stato modificato. La futura patch deve mantenere esplicita la non cumulabilità tra le due misure, riportare le soglie ISEE distinte per adulti/minori e non presentare gli importi mensili del Patto di Cura come garantiti a chiunque presenti domanda. Il file `frontend/src/lib/bonus.ts` resta occupato dalla PR #427 e non viene toccato.
