@@ -18,7 +18,7 @@
 3. Rilevate tre misure comunali 2026 con requisiti pubblicati e termini già trascorsi: bonus SAVNO, contributo centri estivi, contributo spese scolastiche.
 4. Verificati due servizi locali recenti: Spazio Giovani e sportello di ascolto psicologico.
 5. Riusata la mappatura ATS VEN_07 e la quota DGR 1266/2026; confermata l'esclusione dalla sperimentazione separata DGR 1421/2026.
-6. Verificata l'appartenenza al Distretto Pieve di Soligo e lette le procedure ULSS 2 per reddito, invalidità civile, infortunio sul lavoro e patologia.
+6. Verificata l'appartenenza al Distretto Pieve di Soligo nell'Atto aziendale ULSS 2 e consultate le procedure ufficiali per reddito, invalidità civile, infortunio sul lavoro e patologia; le pagine delle esenzioni sono state recuperate dall'indice ufficiale perché l'apertura diretta ha restituito 403.
 7. Individuata l'email generale del Comune come candidata per «Scrivi al tuo Comune».
 8. Avviata la verifica associazioni: albo aggiornato al 2026, ma elenco completo non pubblicato nelle fonti consultate.
 9. Ricerca archivio Library/Gmail non conclusiva; Google Drive non consultabile tramite le azioni disponibili in questa sessione. Nessuna richiesta inviata.
