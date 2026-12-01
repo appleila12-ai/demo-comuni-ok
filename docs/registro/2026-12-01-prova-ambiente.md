@@ -41,5 +41,5 @@ Tutti restituiscono lo stesso errore `MODULE_NOT_FOUND: Cannot find module '/fro
 - Lettura GitHub: riuscita.
 - Scrittura documentale su ramo esistente: riuscita.
 - Test Node locale: bloccato per assenza del checkout.
-- GitHub Actions sul commit finale: da verificare.
-- Anteprima Netlify: da verificare; la modifica è solo documentale.
+- GitHub Actions run **46623949363** (run 745): job `controlli` concluso con `success`; log conferma `--max 25`, `--confronta origin/main` e `--classifica origin/main`. Il comando senza opzioni e `--bloccante` non sono eseguiti nel job; i tentativi locali falliscono per assenza del checkout.
+- Netlify Deploy Preview `6b0e9d22a92d94302b93a1a4`: annullata per `Canceled build due to no content change`; nessun URL di anteprima e nessuna verifica visiva.
