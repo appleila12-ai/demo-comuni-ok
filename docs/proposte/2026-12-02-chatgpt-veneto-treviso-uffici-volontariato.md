@@ -203,3 +203,34 @@ https://trasparenza.israa.it/
 La pagina ISRAA descrive inoltre il **Centro Specialistico Demenze (CSD)**, attivo presso la sede delle Residenze, con attività territoriali e gestione della «Rete Alzheimer» in collaborazione o su incarico dell'ULSS 2. Il recapito specifico del CSD non è riportato nel contenuto reperito; per informazioni generali il portale ISRAA indica centralino **0422 4146** e `info@israa.it`.
 
 **Punto di supporto proposto:** «ISRAA · Centro Diurno Alzheimer e Rete Alzheimer», con descrizione del servizio, accesso tramite ULSS 2/SVAMA e recapito delle assistenti sociali ISRAA. Non indicare disponibilità immediata, rette, orari del Centro Diurno o trasporto garantito.
+
+
+## 10. Fondo per il Progetto di Vita — quota ATS VEN 09
+
+La DGR Veneto n. 1146 del 13/10/2026, pubblicata nel BUR n. 141 del 16/10/2026, destina agli Ambiti Territoriali Sociali il Fondo statale per l'implementazione dei Progetti di Vita (annualità 2025), per un totale regionale di € 2.096.807. L'Allegato B assegna **€ 183.421 all'ATS VEN_09 – Treviso**. È una quota assegnata all'Ente capofila dell'Ambito, non un contributo diretto né un importo individuale.
+
+Fonti:
+- DGR 1146/2026, testo e linee guida operative:
+https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDgr.aspx?id=594215
+- BUR Veneto n. 141 del 16/10/2026, DGR 1146 e Allegato B (quota ATS VEN_09 a pag. 95):
+https://burv-be.regione.veneto.it/api/PublicBollettini/141/16-10-2026/preview/pdf#page=95
+
+La DGR conferma che la sperimentazione della riforma della disabilità comprende le province di Treviso, Venezia, Verona e Vicenza. Per Treviso si applica quindi il percorso del **Progetto di Vita individuale, personalizzato e partecipato** ai sensi del D.Lgs. 62/2024, con UVM «potenziata» e coinvolgimento effettivo della persona e, quando previsto, dei familiari, del facilitatore e del caregiver.
+
+Il Fondo finanzia esclusivamente **prestazioni atipiche**, integrative e aggiuntive rispetto ai servizi ordinari e al budget di progetto; non sostituisce LEPS/LEA né servizi già garantiti. Le linee guida regionali indicano, tra gli ambiti prioritari:
+- inclusione sociale e relazionale;
+- accompagnamento in contesti culturali, sportivi, associativi e del tempo libero;
+- accompagnamento per inserimento e mantenimento lavorativo;
+- trasporto connesso alla partecipazione lavorativa o a percorsi di cura e trattamenti specialistici;
+- interventi accessori alla vita indipendente;
+- mediazione comunicativa e supporto alla comprensione nei percorsi sanitari.
+
+L'attivazione non è automatica: deve emergere dalla valutazione multidimensionale, essere collegata a un obiettivo concreto del Progetto di Vita, risultare necessaria perché le risposte standard e la ricomposizione delle risorse ordinarie non bastano, ed essere motivata nel progetto. La persona deve partecipare alla definizione del percorso.
+
+### Testo applicativo proposto
+
+**Progetto di Vita e sostegni personalizzati**
+
+«Nel territorio di Treviso il Progetto di Vita può prevedere, quando necessari e dopo una valutazione multidimensionale, sostegni personalizzati aggiuntivi per favorire autonomia, partecipazione sociale, attività culturali e sportive, lavoro, trasporto per cure e supporto alla comunicazione. Questi interventi non sono un bonus automatico: vengono valutati e inseriti nel Progetto di Vita quando i servizi e le risorse ordinarie non sono sufficienti. Per avviare il percorso, rivolgiti ai Servizi Sociali del Comune e al distretto ULSS 2.»
+
+Non indicare € 183.421 come importo disponibile per una persona: è la quota complessiva assegnata all'ATS VEN_09. Non indicare importi, scadenze o moduli individuali: la DGR non li stabilisce per il cittadino.
