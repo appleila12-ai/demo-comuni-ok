@@ -120,3 +120,25 @@ Per L01–L03, la richiesta della Tessera Sanitaria Regionale con esenzione può
 **Limite:** anche questa pagina non assegna Miane a una sede specifica. La procedura è verificata a livello ULSS 2/Distretto, non è confermata una sede esclusiva per il Comune.
 
 Fonte istituzionale consultata il 01/12/2026: ULSS 2, “Richiedere l'esenzione per invalidità e infortunio sul lavoro” (ultimo aggiornamento 03/02/2026): https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-e-infortunio-sul-lavoro
+
+
+## Addendum 01/12/2026 — Carta Dedicata a Te 2026–2027 (attuazione locale a Miane)
+
+Il Comune di Miane ha pubblicato il 10/11/2026 l'elenco comunicato da INPS dei beneficiari residenti, identificabili tramite il numero di protocollo DSU/ISEE. Non si riproducono né si allegano qui gli identificativi presenti nell'elenco.
+
+- **Misura:** contributo nazionale per l'acquisto di beni alimentari di prima necessità; sono escluse le bevande alcoliche.
+- **Beneficiari:** nuclei residenti in Italia, con tutti i componenti iscritti all'Anagrafe della popolazione residente e ISEE ordinario valido non superiore a €15.000 alla data del 03/08/2026. Non occorre presentare domanda: i beneficiari sono individuati da INPS.
+- **Esclusioni:** tra gli altri, nuclei che alla data prevista dal decreto percepiscono Assegno di inclusione, Carta acquisti o altre misure di sostegno economico alla povertà; sono esclusi anche i nuclei con almeno un componente che percepisce NASpI, DIS-COLL, mobilità, prestazioni di fondi di solidarietà, CIG o analoghe integrazioni salariali.
+- **Importo e annualità:** €500 per l'annualità 2026 e una seconda quota di €500 prevista per il 2027, con accredito a partire da aprile 2027. Il Comune descrive il valore complessivo delle due annualità in €1.000.
+- **Scadenza urgente 2026:** per non perdere la quota 2026 occorre effettuare almeno un acquisto entro il **16/12/2026**. La prima ricarica è disponibile dal 04/11/2026.
+- **Ritiro:** i nuovi beneficiari ritirano la carta presso un ufficio postale presentando la comunicazione ufficiale del Comune; chi possiede già la carta e risulta confermato riceve l'accredito sulla carta in possesso.
+- **Verifica locale:** il Comune invita a confrontare il numero di protocollo DSU/ISEE con quello pubblicato nell'elenco. Per informazioni: Ufficio Servizi Sociali, tel. 0438 899314.
+
+La misura non è specifica per la disabilità: è un sostegno nazionale rivolto ai nuclei in possesso dei requisiti indicati. La pubblicazione della graduatoria comunale non consente di dedurre che tutti i residenti siano beneficiari.
+
+Fonti istituzionali consultate il 01/12/2026:
+- Comune di Miane, avviso pubblicato e aggiornato il 10/11/2026: https://www.comune.miane.tv.it/notizie/CARTA-DEDICATA-A-TE1.html
+- INPS, “Carta Dedicata a te: modalità operative per il 2026–2027”, pubblicato il 24/09/2026: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.09.carta-dedicata-a-te-modalit-operative-per-il-2026-2027.html
+- INPS, Messaggio n. 2906 del 22/09/2026, PDF: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/09/Circolare_15373/Allegati/17987_Messaggio-numero-2906-del-22-09-2026.pdf
+
+**Effetto sulla classificazione:** Miane resta **PARZIALE**. La nuova evidenza aggiunge una misura nazionale con attuazione comunale, ma non completa tutti i requisiti della scheda e non risolve l'avviso visibile #270. Nessuna modifica applicativa, nessuna email inviata, nessuna richiesta pendente dichiarata.
