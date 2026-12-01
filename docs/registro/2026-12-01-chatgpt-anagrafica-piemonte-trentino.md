@@ -52,3 +52,11 @@ Nessuna email, nessuna modifica a file protetti, nessun merge o deploy.
 - Nota cronologica: lo shapefile al 01/01/2026 contiene 7.896 poligoni; l'export SITUAS al 18/11/2026 contiene 7.894 codici dopo le variazioni 2026 di Lirio e Castegnero/Nanto. I 37 codici importabili sono stati presi dall'export SITUAS corrente, non dall'elenco storico dello shapefile.
 - Il precedente impedimento «coordinate non disponibili» è risolto. Resta il blocco autorizzativo: non modificare a mano `comuni-istat.json` né `frontend/scripts/` senza autorizzazione. Nessun record importato.
 - Controllo main: 7.857 righe, 7.857 codici e slug univoci; 424 con `ha_scheda=1`, 7.433 con `ha_scheda=0`. L'INDICE-ARCHIVI conserva una fotografia del 10/11/2026 pari a 7.867, da riallineare in una futura revisione autorizzata.
+
+## Addendum controlli GitHub e Netlify — 01/12/2026
+
+- GitHub Actions run **46644913973** sul commit `8432689572bd48392b52991e43caa39afa565f43`: **success**. Job `controlli` completato; eseguiti `controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`, tutti con esito success. Il comando senza opzioni non è incluso nel workflow.
+- Tentativi locali di `--confronta origin/main`, `--classifica origin/main` e senza opzioni: tutti falliti con Node.js v22.16.0, `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'`; il container parte da `/` e non contiene il checkout.
+- Netlify deploy preview `6b0ebb334fec55a44716d2db`: stato `error` per «Canceled build due to no content change». Non è una nuova preview pronta.
+- La preview precedente `6b0dd8612b3c9b342a369183` resta `ready`, ma i tentativi di apertura via browser della home e della pagina comunale restituiscono URL non accessibile; nessuna verifica visiva UI #270 dichiarata.
+- PR #423 resta draft e mergeable; confronto ramo/main: 249 commit ahead e 2 behind, 117 file modificati. Nessun rebase, merge o deploy manuale.
