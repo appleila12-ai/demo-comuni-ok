@@ -12,8 +12,8 @@
 
 - Servizi Sociali: sostegno domiciliarità/famiglia/reddito; telefono 0438 977614, sociali@comune.cisondivalmarino.tv.it; ricevimento mercoledì 09:00–12:30 e altri giorni su appuntamento.
 - Bonus rifiuti 2026: 50% parte fissa; ISEE 9.796–15.000; termine 15/11/2026, scaduto.
-- Voucher prima infanzia annualità 2025: 900–1.500 euro; domande 01/04–15/05/2026, chiuse.
-- Buono Libri 2026/2027: termine 09/10/2026 ore 14:00, chiuso.
+- Voucher prima infanzia annualità 2025: 900–1.500 euro per servizi 0–3 anni, ISEE ordinario fino a 22.000 euro; domande 01/04–15/05/2026, chiuse.
+- Buono Libri 2026/2027: ISEE 2025 fino a 15.748,78 euro; massimali 200/150 euro secondo fascia e disponibilità; domanda online 14/09–09/10/2026 ore 14:00, chiusa.
 - Progetto «Da 0 a 1000»: programma settembre–novembre 2026, periodo concluso.
 - Ticket: riutilizzate procedure ULSS 2 C01/C02 e L01–L04; sede locale non attribuita.
 - Destinatario ordinario candidato: info@comune.cisondivalmarino.tv.it.
