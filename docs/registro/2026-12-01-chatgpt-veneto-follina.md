@@ -30,3 +30,23 @@
 ## Cosa manca
 
 - Albo e misure ATS; associazioni locali; ICD/ticket; controllo archivio Drive prima di eventuali richieste.
+
+
+## Addendum verificabile — 01/12/2026, servizi sociali e associazioni
+
+La pagina comunale dei Servizi Sociali (ultimo aggiornamento indicato: 25/08/2026) precisa:
+- SAD per persone non autosufficienti: igiene e cura personale, pulizia, spesa e accompagnamento; possibile integrazione con interventi medici/infermieristici ULSS 2; compartecipazione legata all'ISEE, tariffa non pubblicata.
+- Pasti caldi: di norma lun–ven a pranzo, esclusi festivi; **€6,57 per pasto nel 2026**, a carico dell'utente.
+- Telesoccorso/telecontrollo: centrale 24 ore su 24, verifica settimanale dell'apparecchio, servizio dichiarato gratuito.
+- Barriere architettoniche: pagina indica verbale L.104/1992 e preventivo, domanda prima dell'avvio dei lavori; nessun importo/scadenza 2026 pubblicati.
+- Tessera trasporto pubblico: compartecipazione indicata al 20% o 5% per alcune categorie; procedura completa non riportata.
+- Inserimenti residenziali/diurni: domanda al Distretto tramite i Servizi Sociali comunali.
+- Assegno maternità comunale: **€413,10 per cinque mensilità nel 2026**, domanda entro sei mesi dalla nascita; concessione comunale, liquidazione INPS. Soglia economica non riportata nella pagina.
+
+La pagina comunale delle associazioni elenca, tra gli altri, AUSER Follina, Associazione Bambini Sindrome di Rett, AIL, Via di Natale 2, AIDO, AVIS, Associazione Ricreativa Anziani Sanavalle e realtà sportive (ASD Follinese, Gruppo Sportivo Valsana, APS Tre Ponti, Sprint Vidor La Vallata, Run for Mike ASD, Nova Virtus, La Croda ASD). Elenco registrato come pubblicazione del Comune: non prova attività attuale, servizi specifici o adesione a TutelApp. Non sono stati trasferiti recapiti personali.
+
+Fonti consultate il 01/12/2026:
+- https://www.comune.follina.tv.it/home/amministrazione/uffici/Ufficio-4.html (pagina aggiornata 25/08/2026)
+- https://www.comune.follina.tv.it/home/vivere/associazioni.html
+
+Stato invariato: Follina PARZIALE; solo anagrafica su main, nessuna scheda applicativa. Nessuna email inviata. Restano da verificare misure ATS, procedura locale ticket, attualità/attività delle associazioni, destinatario applicativo e avviso UI #270.
