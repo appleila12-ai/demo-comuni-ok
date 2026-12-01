@@ -245,3 +245,19 @@ La ricerca di ulteriori avvisi comunali e di attuazione ATS VEN_07 non è esaust
 - Richiesta ufficiale inviata in questa esecuzione: **nessuna**.
 - Modifiche applicative: **nessuna**.
 - Prossimo passo: completare i punti mancanti con fonti istituzionali; solo dopo valutare la creazione della scheda e l'aggiornamento dell'indirizzo destinatario, rispettando i file occupati dalla PR #423.
+
+
+## 8. Assistenza domiciliare e servizio sociale associato — affidamento 2026–2029
+
+Una nuova verifica degli atti comunali ha individuato una procedura per l'affidamento in accordo quadro del **servizio di assistenza domiciliare** per Colle Umberto, Cappella Maggiore e Sarmede, con periodo previsto dal **01/10/2026 al 30/09/2029**. La notizia comunale del 13/07/2026 identifica il servizio e i tre Comuni interessati; la pagina comunale dei bandi di gara riporta inoltre il CIG **BD24880DA1** e l'oggetto «servizio di assistenza domiciliare, servizio sociale e progettazione educativa [...] adesione accordo quadro».
+
+Nell'elenco ufficiale delle deliberazioni compare anche la **delibera di Giunta n. 164 del 18/11/2026**, «Aggiornamento tariffe del servizio di assistenza domiciliare dal 01.01.2027». La pagina dell'atto è stata indicizzata, ma il portale ha restituito timeout durante l'apertura: non sono stati acquisiti il testo integrale né gli importi aggiornati.
+
+**Valore della verifica:** è documentato che il Comune ha aderito a un accordo quadro per il servizio di assistenza domiciliare e sociale nel periodo 2026–2029 e che ha deliberato un aggiornamento tariffario dal 01/01/2027. Non sono ancora verificati destinatari, requisiti, modalità di attivazione, compartecipazione economica e recapito operativo. Non inserire importi o condizioni in app sulla base del solo titolo dell'atto.
+
+Fonti istituzionali consultate il 01/12/2026:
+- Comune di Colle Umberto, avviso del 13/07/2026: https://www.comune.colle-umberto.tv.it/novita/procedura-negoziata-senza-bando-ex-art-50-comma-1-lett-e-del-d-lgs-n-36-2023-per-laffidamento-in-accordo-quadro-del-servizio-di-assistenza-domiciliare-dei-comuni-di-colle-umberto-capp/
+- Comune di Colle Umberto, elenco Bandi di gara e contratti (CIG BD24880DA1): https://servizionline.comune.colle-umberto.tv.it/zf/index.php/bandi-gara/bandi-gara/bandi
+- Comune di Colle Umberto, elenco Deliberazioni, Giunta n. 164 del 18/11/2026: https://servizionline.comune.colle-umberto.tv.it/zf/index.php/atti-amministrativi/delibere
+
+Prossimo controllo: acquisire il testo della delibera n. 164 e gli allegati dell'accordo quadro; verificare con il Servizio Sociale le modalità attuali di accesso e le tariffe applicabili dal 01/01/2027. Nessuna richiesta è stata inviata.
