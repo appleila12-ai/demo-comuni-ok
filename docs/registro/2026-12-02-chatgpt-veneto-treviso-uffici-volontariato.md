@@ -53,3 +53,13 @@ Nessuna.
 - Stato Treviso: **PARZIALE**; questa ricognizione non certifica i cinque requisiti della issue #270.
 - Obiettivo giornaliero: **0/20 Comuni completati**; non raggiunto.
 - Email inviate: **0**.
+
+
+## Aggiornamento integrativo 02/12/2026 — ULSS 2
+
+Nuova evidenza istituzionale aggiunta alla proposta:
+- AULSS 2 «Contatti»: URP Treviso Nord e Sud, tel. 0422 322922, lun–ven 08:30–16:00; il servizio orienta su percorsi, accesso e diritti. Pagina indicizzata dal dominio ufficiale, consultata il 02/12/2026; apertura diretta HTTP 403.
+- AULSS 2 «Disabilità – Treviso Sud»: indica Servizio Disabilità Treviso in Via Biscaro 35, tel. 0422 323388, `segdirpolodisa@aulss2.veneto.it`. Pagina aggiornata al 21/11/2023; non inserita come contatto attuale senza nuova conferma. L'elenco sedi ULSS 2 2025–2027 conferma la sede di Via Biscaro 35, non il recapito del servizio.
+- «Centri Sollievo – Treviso Sud»: apertura HTTP 403; nessun elenco di sedi Treviso Sud recuperato. Nessuna conclusione di assenza.
+
+Nuovo punto di supporto proposto: URP AULSS 2 Treviso Nord/Sud, distinto dallo Sportello Amministrativo già presente. Il recapito del Servizio Disabilità resta da riverificare.
