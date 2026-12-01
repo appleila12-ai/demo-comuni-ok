@@ -41,3 +41,14 @@ Nessuna email, nessuna modifica a file protetti, nessun merge o deploy.
 - Istat, confini amministrativi al 01/01/2026: https://www.istat.it/storage/cartografia/confini_amministrativi/non_generalizzati/2026/Limiti01012026.zip
 - Apertura web: HTTP 400 \`Unsupported content-type: application/zip\`; \`container.download\`: \`download failed\`.
 - Il file shapefile non è stato acquisito; nessuna coordinata è stata derivata e nessun record è stato importato.
+
+## Addendum 01/12/2026 — coordinate dei 37 codici mancanti
+
+- File ufficiale ISTAT `Limiti01012026.zip` trovato nella Library, materializzato e letto. Pagina fonte: https://www.istat.it/notizia/confini-delle-unita-amministrative-a-fini-statistici-al-1-gennaio-2018-2/ (aggiornata 02/03/2026).
+- Shapefile comunale `Com01012026_WGS84.shp`, CRS EPSG:32632; convertito in coordinate geografiche EPSG:4326.
+- Tutti i 37 codici mancanti sono presenti nello shapefile e nell'export SITUAS del 18/11/2026. Coordinate derivate per 37/37: 33 centroidi interni e 4 punti interni sostitutivi (Carisolo, Spiazzo, Comano Terme, Tre Ville).
+- Manifesto: `docs/proposte/2026-12-01-chatgpt-anagrafica-37-coordinate-derivate.csv`.
+- Verificati 37 slug univoci e senza collisioni con i 7.857 record già presenti. I record proposti hanno tutti `ha_scheda=0`.
+- Nota cronologica: lo shapefile al 01/01/2026 contiene 7.896 poligoni; l'export SITUAS al 18/11/2026 contiene 7.894 codici dopo le variazioni 2026 di Lirio e Castegnero/Nanto. I 37 codici importabili sono stati presi dall'export SITUAS corrente, non dall'elenco storico dello shapefile.
+- Il precedente impedimento «coordinate non disponibili» è risolto. Resta il blocco autorizzativo: non modificare a mano `comuni-istat.json` né `frontend/scripts/` senza autorizzazione. Nessun record importato.
+- Controllo main: 7.857 righe, 7.857 codici e slug univoci; 424 con `ha_scheda=1`, 7.433 con `ha_scheda=0`. L'INDICE-ARCHIVI conserva una fotografia del 10/11/2026 pari a 7.867, da riallineare in una futura revisione autorizzata.
