@@ -1,0 +1,38 @@
+codice_istat,comune,provincia,regione,lat,lon,slug,ha_scheda,metodo_coordinate,coordinate_centroid_inside
+005010,Bruno,AT,Piemonte,44.7968,8.4472,bruno,0,centroide poligono comunale, true
+005013,Calamandrana,AT,Piemonte,44.7349,8.3362,calamandrana,0,centroide poligono comunale,true
+005027,Castelletto Molina,AT,Piemonte,44.744,8.431,castelletto-molina,0,centroide poligono comunale,true
+005029,Castelnuovo Belbo,AT,Piemonte,44.8052,8.415,castelnuovo-belbo,0,centroide poligono comunale,true
+005048,Cortiglione,AT,Piemonte,44.8303,8.3655,cortiglione,0,centroide poligono comunale,true
+005054,Fontanile,AT,Piemonte,44.7474,8.4119,fontanile,0,centroide poligono comunale,true
+005058,Incisa Scapaccino,AT,Piemonte,44.8146,8.3879,incisa-scapaccino,0,centroide poligono comunale,true
+005061,Maranzana,AT,Piemonte,44.7623,8.482,maranzana,0,centroide poligono comunale,true
+005065,Mombaruzzo,AT,Piemonte,44.7769,8.4494,mombaruzzo,0,centroide poligono comunale,true
+005080,Nizza Monferrato,AT,Piemonte,44.7696,8.355,nizza-monferrato,0,centroide poligono comunale,true
+005088,Quaranti,AT,Piemonte,44.7502,8.4488,quaranti,0,centroide poligono comunale,true
+005111,Vaglio Serra,AT,Piemonte,44.8006,8.3435,vaglio-serra,0,centroide poligono comunale,true
+022017,Bleggio Superiore,TN,Trentino-Alto Adige,46.0094,10.7934,bleggio-superiore,0,centroide poligono comunale,true
+022018,Bocenago,TN,Trentino-Alto Adige,46.1178,10.7722,bocenago,0,centroide poligono comunale,true
+022021,Bondone,TN,Trentino-Alto Adige,45.8041,10.5758,bondone,0,centroide poligono comunale,true
+022029,Caderzone Terme,TN,Trentino-Alto Adige,46.1476,10.7286,caderzone-terme,0,centroide poligono comunale,true
+022042,Carisolo,TN,Trentino-Alto Adige,46.2259,10.7179,carisolo,0,punto interno sostitutivo,false
+022045,Castel Condino,TN,Trentino-Alto Adige,45.9224,10.5859,castel-condino,0,centroide poligono comunale,true
+022083,Fiavè,TN,Trentino-Alto Adige,45.9851,10.8201,fiave,0,centroide poligono comunale,true
+022093,Giustino,TN,Trentino-Alto Adige,46.19,10.715,giustino,0,centroide poligono comunale,true
+022112,Massimeno,TN,Trentino-Alto Adige,46.1421,10.6544,massimeno,0,centroide poligono comunale,true
+022138,Pelugo,TN,Trentino-Alto Adige,46.1034,10.6498,pelugo,0,centroide poligono comunale,true
+022143,Pinzolo,TN,Trentino-Alto Adige,46.2216,10.7955,pinzolo,0,centroide poligono comunale,true
+022179,Spiazzo,TN,Trentino-Alto Adige,46.1223,10.6786,spiazzo,0,punto interno sostitutivo,false
+022182,Stenico,TN,Trentino-Alto Adige,46.0971,10.8403,stenico,0,centroide poligono comunale,true
+022183,Storo,TN,Trentino-Alto Adige,45.8487,10.5594,storo,0,centroide poligono comunale,true
+022184,Strembo,TN,Trentino-Alto Adige,46.1734,10.6473,strembo,0,centroide poligono comunale,true
+022199,Tione di Trento,TN,Trentino-Alto Adige,46.0247,10.7175,tione-di-trento,0,centroide poligono comunale,true
+022228,Comano Terme,TN,Trentino-Alto Adige,46.0088,10.883,comano-terme,0,punto interno sostitutivo,false
+022231,San Lorenzo Dorsino,TN,Trentino-Alto Adige,46.1089,10.9025,san-lorenzo-dorsino,0,centroide poligono comunale,true
+022232,Valdaone,TN,Trentino-Alto Adige,46.0165,10.5448,valdaone,0,centroide poligono comunale,true
+022234,Pieve di Bono-Prezzo,TN,Trentino-Alto Adige,45.9402,10.656,pieve-di-bono-prezzo,0,centroide poligono comunale,true
+022238,Borgo Chiese,TN,Trentino-Alto Adige,45.9,10.5702,borgo-chiese,0,centroide poligono comunale,true
+022239,Borgo Lares,TN,Trentino-Alto Adige,46.0052,10.7358,borgo-lares,0,centroide poligono comunale,true
+022244,Porte di Rendena,TN,Trentino-Alto Adige,46.0745,10.6607,porte-di-rendena,0,centroide poligono comunale,true
+022246,Sella Giudicarie,TN,Trentino-Alto Adige,46.013,10.6367,sella-giudicarie,0,centroide poligono comunale,true
+022247,Tre Ville,TN,Trentino-Alto Adige,46.2103,10.8645,tre-ville,0,punto interno sostitutivo,false
