@@ -80,3 +80,10 @@ Sono stati letti integralmente gli Avvisi regionali e le FAQ delle due misure 20
 - Confronto diretto con `main`: 10 commit avanti, 0 indietro; le sole differenze effettive sono i due documenti della proposta.
 - PR #427 resta aperta e modifica `frontend/src/lib/bonus.ts`; nessuna patch a quel file è stata applicata.
 - Controlli del nuovo commit: GitHub Actions in corso; Netlify Deploy Preview in attesa. Nessuna verifica visiva dichiarata.
+
+
+## Controlli conclusivi — 01/12/2026 15:10
+
+- GitHub Actions run [46664210447](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46664210447): **success**; job `controlli` e confronto con main completati.
+- Netlify Deploy Preview #429, deploy `6b0ed520d48b307862dc3a2a`: **error** per il messaggio esatto `Canceled build due to no content change`. Nessuna preview applicativa nuova e nessuna verifica visiva dichiarata.
+- Il confronto diretto con main corrente mostra 12 commit avanti, 0 indietro e due soli documenti; i metadati PR continuano a riportare base SHA `cf984306f1ba596cf744f149236ae9f8787a7dfa` e 31 file modificati. Disallineamento documentato; nessun merge.
