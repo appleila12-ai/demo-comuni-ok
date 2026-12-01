@@ -48,3 +48,18 @@
 ## Mail da inviare (bozze)
 
 Nessuna bozza predisposta; nessuna richiesta ufficiale inviata e nessuna email inviata.
+
+
+## Aggiornamento verificabile — 01/12/2026, ULSS 2 ticket C01/C02
+
+Nuova verifica istituzionale che chiude una lacuna documentale della proposta Miane:
+
+- ULSS 2 conferma la procedura C01/C02 per invalidità civile al 100%: verbale medico-legale, domanda online con SPID/CIE oppure presso gli sportelli amministrativi distrettuali; il medico prescrittore deve riportare il codice sull'impegnativa al momento della prescrizione.
+- Per il Distretto Pieve di Soligo sono pubblicati tre sportelli amministrativi (Farra di Soligo, Conegliano, Vittorio Veneto), con recapiti, orari e modalità di accesso. La pagina non assegna Miane a una singola sede: non viene inventata un'assegnazione locale.
+- La procedura specifica L01–L04 non è stata estesa né dichiarata verificata con questo addendum.
+
+Fonti (consultate 01/12/2026):
+- https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-civile — aggiornamento ULSS 2 03/02/2026.
+- https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo — aggiornamento ULSS 2 20/03/2026.
+
+Stato Comune: **parziale**; nessuna richiesta ufficiale inviata; non applicabile “CHIUSO – IN ATTESA DI RISCONTRO”; nessuna modifica applicativa o pubblicazione. Restano da verificare la sede effettivamente utilizzabile per Miane, le altre lacune indicate nella proposta e l'avviso visibile #270.
