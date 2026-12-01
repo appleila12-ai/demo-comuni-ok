@@ -53,7 +53,6 @@ Consultata il 01/12/2026.
 
 Le tre pagine ULSS 2 sui ticket sono già state lette nella proposta condivisa `docs/proposte/2026-12-01-chatgpt-veneto-ulss2-pieve-sportelli-centri-sollievo.md`. La procedura aziendale è riutilizzabile per questi residenti; non è stata attribuita una sede amministrativa specifica a ciascun Comune. La DGR 830/2026 approva la misura 2026/2027 ma non documenta ancora importi, requisiti puntuali, apertura e modalità locali; non trasferire i parametri del ciclo 2025. La DGR 1421/2026 esclude l'ATS VEN_07 dalla misura da 500 euro per famiglie numerose. La DGR 1266/2026 assegna all'ATS VEN_07 una quota complessiva, non un importo individuale né un bando comunale.
 
-
 ## Dati mancanti e prossimo passo
 
 1. Ricognizione Albo e misure ATS VEN_07 per eventuali bandi 2026 attivi.
@@ -61,3 +60,19 @@ Le tre pagine ULSS 2 sui ticket sono già state lette nella proposta condivisa `
 3. Ricognizione associazioni locali e modalità ICD/ticket.
 4. Controllo archivio Drive prima di eventuali richieste; nessuna email inviata.
 5. Scheda e avviso visibile #270 non verificati: Comune parziale.
+
+## Addendum 01/12/2026 — LEA 2026 e applicazione nel Veneto
+
+La nuova disciplina nazionale dei LEA è in vigore dal **30/10/2026**: DPCM 7/08/2026 e DM 3/08/2026, pubblicati in Gazzetta Ufficiale n. 227 del 30/09/2026. Comprende aggiornamenti delle prestazioni, nuove esenzioni per patologie croniche (codici 068, 069 e 070), aggiornamenti delle esenzioni per malattie rare e modifiche al nomenclatore degli ausili. La diagnosi non produce automaticamente l'esenzione: la certificazione e la registrazione passano dall'azienda sanitaria.
+
+Il Veneto ha recepito gli aggiornamenti con **DGR n. 1241 del 27/10/2026**, pubblicata nel BUR n. 148 del 29/10/2026. L'Allegato A aggiorna il Nomenclatore tariffario regionale e decorre dal 30/10/2026; la DGR stabilisce che i nuovi codici di esenzione e l'aggiornamento delle prestazioni si applicano in Regione dalla stessa data. La previsione della DGR 1025/2026 che manteneva il precedente nomenclatore fino al 31/12/2026 è superata. Per le tariffe delle prestazioni di assistenza protesica su misura continua invece ad applicarsi la DGR 1026/2026, fino al completamento della successiva istruttoria.
+
+Fonti:
+- Gazzetta Ufficiale n. 227 del 30/09/2026: https://www.gazzettaufficiale.it/eli/gu/2026/09/30/227/SG/html
+- Ministero della Salute, LEA e allegati consolidati: https://www.salute.gov.it/new/it/tema/livelli-essenziali-di-assistenza/il-dpcm-e-gli-allegati/
+- Regione Veneto, DGR 1241 del 27/10/2026, BUR n. 148 del 29/10/2026: https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=595159
+- Attuazione nazionale già registrata su `main`: `docs/registro/2026-11-30-claude-lea-2026.md`, `docs/registro/2026-11-30-collaudo-lea-2026.md`, `frontend/src/lib/lea2026.ts`, commit [2010d87b](https://github.com/appleila12-ai/demo-comuni-ok/commit/2010d87b10cf709f687132a0dadb67cc91d80cbf).
+
+La pagina generale «Esenzione ticket» su `main` contiene già il blocco informativo nazionale LEA 2026; la disciplina e il contenuto nazionale sono quindi riutilizzabili per Miane e per tutti i Comuni del Veneto anche quando la scheda comunale è ancora parziale. Questo non sostituisce la procedura locale ULSS 2: per Miane restano da verificare sportello competente, documenti, modalità di registrazione e contatti specifici. La preview della PR #423 è basata su una versione precedente a `main` e non consente di verificare visivamente il nuovo blocco.
+
+La ricognizione resta **PARZIALE**; non è stata creata una scheda applicativa né dichiarata la completezza dei cinque requisiti della issue #270.
