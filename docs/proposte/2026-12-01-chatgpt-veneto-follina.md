@@ -92,3 +92,21 @@ Il Comune di Follina ha pubblicato il 21/09/2026, nella sezione Assistenza socia
 Fonte ufficiale: Comune di Follina, «Progetto DesTEENazione – Desideri in Azione», pubblicata e aggiornata il 21/09/2026: https://www.comune.follina.tv.it/notizie/Progetto-Desteenazione.html. Consultata il 01/12/2026.
 
 **Effetto sullo stato:** nuova evidenza di un servizio di supporto psicologico pubblicato dal Comune; non è un contributo economico e non colma le lacune su misure ATS, procedura ticket locale, rete associativa e verifica visiva dell'avviso #270. Follina resta parziale e solo anagrafica su main; nessuna scheda applicativa modificata, nessuna email inviata.
+
+
+## Addendum verificabile — 01/12/2026, attività per adulti, anziani e giovani
+
+La pagina comunale dei Servizi Sociali, aggiornata il 25/08/2026, dettaglia anche attività gestite nell'ambito delle politiche per adulti, anziani e giovani:
+
+- **Università degli Adulti e attività motorie:** il Comune dichiara una convenzione con AUSER APS. Sono previste lezioni frontali settimanali su cultura, attualità e salute, uscite didattiche, gruppi di cammino e attività motoria. La pagina indica tre uscite settimanali dei gruppi di cammino (lunedì, mercoledì e venerdì), con partenza alternata da Follina, Miane e Cison di Valmarino e accompagnamento di un istruttore; l'attività motoria si svolge due volte a settimana (martedì e venerdì) nella palestra dell'I.C. di Follina e Tarzo. È richiesto il tesseramento AUSER anche a fini assicurativi e una quota in base alle attività. La pagina non indica importi né il calendario puntuale 2026/2027.
+- **Spazio Giovani a Valmareno:** il Comune descrive un centro nelle ex scuole di Valmareno, rivolto principalmente agli studenti delle scuole secondarie di primo e secondo grado, con educatori professionali, campetto da calcetto e area verde. Per i ragazzi delle medie: lunedì e venerdì 14:00–17:00, con compiti, giochi e laboratori; per gli studenti delle superiori: incontro settimanale, di norma serale, senza orario fisso pubblicato.
+- **Politiche giovanili intercomunali:** l'Area Quartier del Piave e Vallata comprende Follina, Cison di Valmarino, Farra di Soligo, Miane, Moriago della Battaglia, Pieve di Soligo, Refrontolo e Sernaglia della Battaglia. La pagina comunale descrive laboratori e progetti condivisi, ai quali i ragazzi dei Comuni coinvolti possono partecipare gratuitamente.
+
+La notizia comunale del 21/09/2026 «Università degli adulti 2026-2027» conferma la ripartenza del programma over 60 e indica gruppi di cammino, proposte culturali, attività motoria, gite e uscite; non riporta costi, orari o calendario dettagliato.
+
+Fonti ufficiali:
+- Comune di Follina, Servizi Sociali (ultimo aggiornamento 25/08/2026): https://www.comune.follina.tv.it/home/amministrazione/uffici/Ufficio-4.html
+- Comune di Follina, «Università degli adulti 2026-2027», pubblicata/aggiornata 21/09/2026: https://www.comune.follina.tv.it/notizie/universit--anziani1.html
+- Comune di Follina, «Spazio Giovani», pubblicata/aggiornata 05/12/2025: https://www.comune.follina.tv.it/notizie/spazio-giovani.html
+
+**Effetto sullo stato:** sono documentate ulteriori attività sociali e intergenerazionali, ma non i costi, il calendario puntuale e le modalità aggiornate di iscrizione. Follina resta parziale e solo anagrafica su main; non si dichiara completa la rete dei servizi né l'avviso visibile #270.
