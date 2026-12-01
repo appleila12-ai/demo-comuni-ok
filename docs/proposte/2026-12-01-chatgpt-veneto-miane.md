@@ -23,6 +23,8 @@ Consultata il 01/12/2026; pagina aggiornata 23/06/2026.
   Fonte: https://www.comune.miane.tv.it/notizie/REGIONE-DEL-VENETO---BUONI-LIBRI---ANNO-SCOLASTICO-FORMATIVO-2024-2027.html
 - **Buono Scuola 2025/2026:** domanda online 08/06–30/06/2026; contributo per spese di iscrizione/frequenza e attività didattica di sostegno per studenti con disabilità L.104/92. Procedura chiusa.
   Fonte: https://www.comune.miane.tv.it/notizie/CONTRIBUTO-REGIONALE-BUONO-SCUOLA-ANNO-SCOLASTICO-FORMATIVO-2025-2026-DGR409-DEL-19-05-2026.html
+- **Voucher prima infanzia annualità 2025:** contributo regionale 900–1.500 euro per servizi 0–3 anni, ISEE ordinario/corrente non superiore a 22.000 euro; domande online 01/04–15/05/2026. Procedura chiusa; non trasferire importi o requisiti alla nuova annualità 2026/2027.
+  Fonte: https://www.comune.miane.tv.it/notizie/Voucher--per-l-anno-2025--per-la-frequenza-dei-servizi-alla-prima-infanzia.-DGR-1054-2025-.html
 - **Soggiorni climatici intercomunali 2026:** iniziativa per anziani dal 30/08 al 13/09/2026; adesione entro 19/07/2026. Termine trascorso.
   Fonte: https://www.comune.miane.tv.it/notizie/Soggiorni-climatici-2026.html
 - La nuova misura regionale Fattore Famiglia 2026/2027 è approvata ma la DGR 830/2026 non documenta ancora apertura, importi e modalità locali; si riutilizza la proposta regionale condivisa.
