@@ -154,3 +154,22 @@ Tentativo reale del 01/12/2026:
 - \`container.download\` sullo stesso URL: \`download failed\`, senza dettaglio ulteriore.
 
 Quindi il file geografico è ufficialmente individuato, ma non acquisito. Non è stato possibile derivare i centroidi e non sono state inventate coordinate. Il blocco all'importazione resta concreto: serve ottenere il file ZIP in un ambiente che possa scaricarlo, oppure un archivio ufficiale equivalente di coordinate comunali con codice ISTAT.
+
+## Addendum 01/12/2026 — coordinate derivate da confini ISTAT acquisiti
+
+Il blocco delle coordinate è stato superato. Il file ufficiale `Limiti01012026.zip`, già presente nella Library TutelApp, è stato materializzato ed estratto. La pagina ISTAT aggiornata il 02/03/2026 dichiara che i confini sono riferiti al 01/01/2026, in shapefile WGS84 UTM32N:
+https://www.istat.it/notizia/confini-delle-unita-amministrative-a-fini-statistici-al-1-gennaio-2018-2/
+
+Il file contiene `Com01012026/Com01012026_WGS84.shp` (CRS letto: EPSG:32632). La geometria di ciascuno dei 37 Comuni mancanti è stata selezionata tramite codice ISTAT e trasformata in coordinate geografiche EPSG:4326. Sono stati usati il centroide del poligono quando interno al Comune (33 record) e un punto interno rappresentativo quando il centroide cadeva fuori dal poligono (4 record: Carisolo, Spiazzo, Comano Terme, Tre Ville). Le coordinate sono quindi punti geografici derivati dai confini amministrativi, non indirizzi delle sedi municipali.
+
+Verifiche programmatiche:
+- export SITUAS Data Indagine 18/11/2026: 7.894 record e 7.894 codici `PRO_COM_T` univoci;
+- shapefile ISTAT al 01/01/2026: 7.896 poligoni; il conteggio è anteriore alle variazioni 2026 di Lirio e Castegnero/Nanto. Sono stati usati esclusivamente i 37 codici confermati nell'export SITUAS del 18/11, non i record soppressi;
+- tutti i 37 codici mancanti sono presenti sia nell'export SITUAS sia nello shapefile;
+- i 37 slug generati sono univoci tra loro e non collidono con i 7.857 slug già presenti nel JSON su main;
+- tutti i nuovi record sono proposti con `ha_scheda=0`; non si dichiara alcuna scheda comunale esistente o completa.
+
+Manifesto CSV pronto per l'importazione autorizzata:
+`docs/proposte/2026-12-01-chatgpt-anagrafica-37-coordinate-derivate.csv`.
+
+**Questo addendum sostituisce il precedente blocco relativo al mancato recupero delle coordinate.** Le coordinate sono ora disponibili e verificate; resta il blocco procedurale: `comuni-istat.json` è un file a riga singola che l'INDICE-ARCHIVI vieta di modificare a mano, mentre `frontend/scripts/` è protetto. Non ho modificato il JSON né gli script e non ho inserito i 37 record. Per completare l'importazione serve un metodo autorizzato o l'esplicito permesso di intervenire sullo script protetto.
