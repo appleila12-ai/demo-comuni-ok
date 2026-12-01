@@ -77,3 +77,16 @@ Nessuna.
 ## Prossimo passo
 
 Completare i punti mancanti per Mareno e poi procedere al successivo Comune assegnato di VEN_07, riutilizzando le fonti regionali e distrettuali già verificate. Nessun contatto, modifica applicativa o pubblicazione senza le rispettive verifiche e autorizzazioni.
+
+
+## Rettifica conteggio — 01/12/2026
+
+Il conteggio iniziale riportato sopra era incompleto: non includeva Fregona e Monselice, già presenti nell'elenco di controllo dei Comuni senza file demo su `main` registrato nel checkpoint nazionale della issue #267 del 01/12/2026. Correzione:
+- Prima di Mareno: **11** Comuni senza file demo nel portafoglio documentale della PR #423 (10 nel perimetro ATS VEN_07 e Monselice, che appartiene a un altro ambito veneto).
+- Dopo Mareno: **12** Comuni senza file demo nel portafoglio della PR #423, di cui **11 in VEN_07** e 1 (Monselice) fuori da VEN_07.
+- Schede app parziali: 4 (Belluno, Conegliano, Vittorio Veneto, Treviso).
+- Comuni completi: 0.
+- Comuni chiusi integralmente in attesa di riscontro: 0.
+- Completamenti del giorno: 0/20.
+
+Il Comune di Mareno resta solo anagrafica; la ricognizione documentale non è un completamento. La lista di 11 Comuni VEN_07 senza file demo è: Susegana, San Vendemiano, Pieve di Soligo, Godega di Sant'Urbano, Farra di Soligo, Santa Lucia di Piave, Codognè, Gaiarine, Cordignano, Fregona e Mareno di Piave.
