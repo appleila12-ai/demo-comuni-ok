@@ -28,8 +28,23 @@
 - https://www.comune.miane.tv.it/notizie/CONTRIBUTO-REGIONALE-BUONO-SCUOLA-ANNO-SCOLASTICO-FORMATIVO-2025-2026-DGR409-DEL-19-05-2026.html
 - https://www.comune.miane.tv.it/notizie/Soggiorni-climatici-2026.html
 - https://www.comune.miane.tv.it/home/amministrazione/uffici.html
-- Fonti regionali e ULSS 2 condivise nella proposta comunale.
+- Regione Veneto, DGR 1241/2026: https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=595159
+- Gazzetta Ufficiale n. 227/2026: https://www.gazzettaufficiale.it/eli/gu/2026/09/30/227/SG/html
+- Ministero della Salute, LEA e allegati: https://www.salute.gov.it/new/it/tema/livelli-essenziali-di-assistenza/il-dpcm-e-gli-allegati/
+- Attuazione nazionale su main: `docs/registro/2026-11-30-claude-lea-2026.md`, `docs/registro/2026-11-30-collaudo-lea-2026.md`, `frontend/src/lib/lea2026.ts`.
 
 ## Cosa manca
 
-- Albo e avvisi ATS aggiornati; regolamenti e moduli per i contributi elencati; associazioni; ICD/ticket; archivio Drive prima di eventuali richieste.
+- Albo e avvisi ATS aggiornati; regolamenti e moduli per i contributi elencati; associazioni; ICD/ticket.
+- Per i LEA 2026, il diritto nazionale e il recepimento Veneto sono documentati e già presenti nel codice su `main`; resta da verificare la procedura concreta ULSS 2 per Miane (sportello, documenti, modalità e contatti).
+- Verifica visiva dell'avviso UI #270; scheda comunale ancora parziale.
+
+## Controlli
+
+- `controlla-dati.js --confronta origin/main`: non eseguibile localmente. Tentativo reale con Node v22.16.0 dalla directory `/`: `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (exit 1), checkout assente.
+- Controllo su GitHub: [run 46627450950](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46627450950) — success; rapporto `--max 25`, confronto e classificazione eseguiti nel job. Il run è precedente agli ultimi aggiornamenti di registro.
+- Anteprima Netlify: preview precedente ready sul commit `c5fa51d`, ma non verificata a vista; deploy documentali annullati per assenza di contenuto applicativo nuovo.
+
+## Mail da inviare (bozze)
+
+Nessuna bozza predisposta; nessuna richiesta ufficiale inviata e nessuna email inviata.
