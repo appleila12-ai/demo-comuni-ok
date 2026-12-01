@@ -17,9 +17,9 @@ Consultata il 01/12/2026; pagina aggiornata 03/04/2026.
 
 ## 2. Servizi e misure economiche individuati
 
-- **Assegno di cura:** la pagina comunale lo indica come servizio attivo per minori, adulti e anziani con ridotta autonomia assistiti a domicilio. La domanda richiede ISEE e scheda di valutazione del medico di medicina generale e dell'assistente sociale; per demenza con disturbi comportamentali è previsto l'invio all'ULSS 2. La pagina è aggiornata al 28/07/2023 e non riporta soglia, importo o finestra 2026: informazione da riconfermare con la disciplina regionale attuale; non inserire importi o scadenze.
+- **Assegno di cura:** la pagina comunale lo indica come servizio attivo per minori, adulti e anziani con ridotta autonomia assistiti a domicilio. La domanda richiede ISEE e scheda di valutazione del medico di medicina generale e dell'assistente sociale; per demenza con disturbi comportamentali è previsto l'invio all'ULSS 2. Il contributo è descritto come mensile e variabile in base a patologie e carico assistenziale; le graduatorie ULSS 2 sono indicate come mensili. La pagina è aggiornata al 28/07/2023 e non riporta soglia, importo o finestra 2026: informazione da riconfermare con la disciplina regionale attuale; non inserire importi o scadenze.
   Fonte: https://www.comune.moriago.tv.it/servizio/assegno-di-cura/
-- **Trasporto sociale:** servizio comunale per accompagnamento verso cure, riabilitazione, scuole, centri diurni e altri adempimenti valutati dal Servizio Sociale. Domanda presso i Servizi Sociali; la pagina indica attivazione entro 30 giorni e compartecipazione in base all'ISEE. La pagina è aggiornata al 04/06/2024 e non riporta la tariffa: non inventarla.
+- **Trasporto sociale:** servizio comunale rivolto ad anziani, persone con disabilità, adulti e minori in situazione di solitudine o disagio; il Comune indica che è svolto dalle associazioni locali **T.E.A. e AUSER**. La domanda si presenta ai Servizi Sociali; il servizio accompagna a cure, riabilitazione, scuole, centri diurni e altri adempimenti valutati dall'assistente sociale. La pagina indica attivazione entro 30 giorni e compartecipazione in base all'ISEE, ma non pubblica la tariffa. È aggiornata al 04/06/2024: associazioni e modalità richiedono riconferma prima di inserirle in app.
   Fonte: https://www.comune.moriago.tv.it/servizio/servizio-trasporto-sociale/
 - Non sono stati verificati in questa ricognizione ulteriori bandi comunali 2026 aperti. Questo non prova che non esistano altre misure.
 
@@ -30,7 +30,7 @@ Moriago è nel Distretto Pieve di Soligo. Si riutilizzano le procedure ULSS 2 pe
 ## 4. «Scrivi al tuo Comune» e associazioni
 
 - Destinatario ordinario candidato: segreteria@comune.moriago.tv.it, pubblicato nella pagina del Servizio Amministrativo comunale.
-- La ricognizione delle associazioni locali non è completa; non attribuire assenze.
+- Per il trasporto sociale il Comune nomina T.E.A. e AUSER; non sono stati verificati contatti e attività attuali delle due associazioni. La ricognizione della rete associativa locale resta incompleta.
 
 Fonte: https://www.comune.moriago.tv.it/amministrazione/unita_organizzativa/amministrativa/
 Consultata il 01/12/2026.
