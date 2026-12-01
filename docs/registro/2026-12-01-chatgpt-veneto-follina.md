@@ -93,3 +93,14 @@ Fonti ufficiali:
 - https://www.comune.follina.tv.it/notizie/cedole-librarie-2024-2027.html (due tentativi 400 / timeout il 01/12/2026).
 
 Stato invariato: Follina PARZIALE e solo anagrafica su main; nessuna scheda applicativa modificata, nessuna email inviata.
+
+
+## Controlli del lotto Follina — head 13e688e453bc4b0976ea2cf7aac01077b26ab65b
+
+- GitHub Actions [run 46711924466](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46711924466): **success**. Log del job `controlli` verificato: `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main` sono stati eseguiti; i passi di rapporto e confronto risultano completati.
+- Netlify deploy-preview `6b0f0ded6d8022fd77a7425c` sul commit `13e688e453bc4b0976ea2cf7aac01077b26ab65b`: stato finale **error** con messaggio «Canceled build due to no content change». Il commit contiene solo documenti; non è stato avviato un deploy applicativo utile.
+- La preview applicativa pronta precedente `6b0ec5f19a0998b9a8f6cc7d` è stata individuata tramite Netlify; il browser non riesce ad aprire il relativo URL. Nessuna verifica visiva della pagina o dell'avviso accessibile #270 dichiarata.
+- Verifica anagrafica su main: `frontend/src/content/comuni-istat.json`, blob `a8f5a455605b6e641cd83c80b730d97a389e232f`: 7.857 record, 7.857 codici univoci, 0 duplicati; 424 flag 1 e 7.433 flag 0. Follina 026027 ha flag 0 e non compare in `frontend/src/config/comuni/demo/index.ts`.
+- Confronto main...branch dopo il lotto: 273 commit avanti, 0 indietro; 117 file nella PR #423. Nessuna modifica applicativa, a file protetti, anagrafica o UI.
+- Il container locale non contiene il checkout Git; i comandi Node non sono stati eseguiti localmente in questa sessione. Il workflow Actions ha eseguito i controlli sopra.
+- Stato Follina invariato: **PARZIALE**, solo anagrafica su main; 0 Comuni completati, 0 chiusi integralmente in attesa; nessuna email, merge o pubblicazione.
