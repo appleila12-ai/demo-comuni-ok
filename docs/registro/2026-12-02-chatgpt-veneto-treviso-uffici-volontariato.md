@@ -86,3 +86,18 @@ Nuova evidenza rilevante per la sezione bonus/aiuti comunali:
 6. La determinazione 2174/2025 del 02/12/2025 impegna **€ 810.000** per l'integrazione delle rette di ricovero in strutture residenziali per utenti anziani nell'anno 2026. È un importo complessivo, non individuale; i criteri individuali restano da reperire.
 
 **Esito:** non è corretto dichiarare «nessun bonus comunale». Esistono procedimenti comunali documentati di assistenza economica, rimborso ticket e integrazione delle rette. Per l'app si propone una descrizione prudente con contatto ai Servizi Sociali, senza soglie ISEE, importi individuali o scadenze non documentate. La scheda Treviso resta PARZIALE perché il file applicativo è occupato dalla PR #423 e non è stata verificata la UI #270.
+
+
+## Aggiornamento integrativo 02/12/2026 — ISRAA e Alzheimer
+
+- La Carta dei Servizi ISRAA, approvata con delibera CdA n. 24 del 22/04/2024, documenta il Centro Diurno Alzheimer (10 posti), la SAPA (15 posti, fino a 60 giorni) e il percorso di accesso tramite distretto ULSS 2, SVAMA, U.V.M.D. e impegnativa di residenzialità.
+- Recapiti assistenti sociali ISRAA: Borgo Mazzini 48, 0422 414729 / 414728 / 414748; presso Residenze per Anziani Città di Treviso 0422 414401. Orari amministrativi indicati nella Carta: lun–ven 09:00–12:30, giovedì 15:00–17:00.
+- La Carta indica possibile trasporto da/per il Centro Diurno in base a residenza e disponibilità.
+- Il portale ISRAA attualmente indicizzato conferma il Centro Diurno Alzheimer e il Centro Specialistico Demenze/Rete Alzheimer. **Orari Centro Diurno discordanti:** Carta 2024 07:00–19:00, portale 07:30–19:00 / 07:45–19:00. Nessun orario trasferito in app.
+- CSD: attività territoriale e Rete Alzheimer in collaborazione con ULSS 2; non reperito un contatto specifico. Contatto generale ISRAA: 0422 4146, `info@israa.it`.
+
+Fonti:
+- https://trasparenza.israa.it/file/carta_servizi_sedi/2024%20Carta%20dei%20servizi%20RACT.pdf#page=17
+- https://trasparenza.israa.it/
+
+Nuova opportunità di supporto locale da valutare per la scheda Treviso. Non modifica lo stato della scheda, che resta PARZIALE; file applicativo occupato dalla PR #423.
