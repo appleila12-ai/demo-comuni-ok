@@ -61,3 +61,22 @@ La pagina non espone recapiti diretti, sede degli incontri, criteri territoriali
 Fonte: https://www.comune.follina.tv.it/notizie/Progetto-Desteenazione.html — Comune di Follina, pubblicata/aggiornata 21/09/2026; consultata 01/12/2026.
 
 Stato invariato: Follina PARZIALE, solo anagrafica su main; 0 Comuni completati, 0 chiusi integralmente in attesa. Nessuna modifica applicativa, email, merge o pubblicazione.
+
+
+## Addendum verificabile — 01/12/2026, attività per adulti, anziani e giovani
+
+La pagina Servizi Sociali del Comune (aggiornata 25/08/2026) precisa:
+- Convenzione con AUSER APS per Università degli Adulti e attività per adulti/anziani. Lezioni frontali settimanali, uscite didattiche, gruppi di cammino e attività motoria; tesseramento anche assicurativo e quota variabile in base alle attività.
+- Gruppi di cammino: tre uscite settimanali, lunedì/mercoledì/venerdì, con partenza alternata da Follina, Miane e Cison e accompagnamento di un istruttore.
+- Attività motoria: due volte a settimana, martedì e venerdì, presso la palestra dell'I.C. di Follina e Tarzo; non sono indicati importi o calendario dettagliato 2026/2027.
+- Spazio Giovani nella frazione di Valmareno: centro nelle ex scuole, rivolto soprattutto a studenti delle medie e superiori, con educatori professionali, campetto e area verde. Per le medie: lunedì e venerdì 14:00–17:00 con compiti, giochi e laboratori; per le superiori: incontro settimanale di norma serale, senza orario fisso.
+- Politiche giovanili condivise nell'Area Quartier del Piave e Vallata: Follina, Cison di Valmarino, Farra di Soligo, Miane, Moriago della Battaglia, Pieve di Soligo, Refrontolo e Sernaglia della Battaglia; la pagina comunale descrive laboratori/progetti condivisi gratuiti per i ragazzi dei Comuni coinvolti.
+
+La notizia comunale del 21/09/2026 sull'Università degli Adulti 2026/2027 conferma il programma over 60 con gruppi di cammino, proposte culturali, attività motoria, gite e uscite, senza indicare costi o calendario puntuale.
+
+Fonti lette il 01/12/2026:
+- https://www.comune.follina.tv.it/home/amministrazione/uffici/Ufficio-4.html (aggiornata 25/08/2026)
+- https://www.comune.follina.tv.it/notizie/universit--anziani1.html (pubblicata/aggiornata 21/09/2026)
+- https://www.comune.follina.tv.it/notizie/spazio-giovani.html (pubblicata/aggiornata 05/12/2025)
+
+Stato invariato: Follina PARZIALE e solo anagrafica su main; nessuna scheda applicativa modificata, nessuna email inviata, nessuna chiusura in attesa di riscontro.
