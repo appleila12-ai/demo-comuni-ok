@@ -1,0 +1,71 @@
+# Registro — ricognizione documentale Sarmede (TV)
+
+- Data: 01/12/2026
+- Autore: ChatGPT
+- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / [PR #423](https://github.com/appleila12-ai/demo-comuni-ok/pull/423) (draft)
+- Comune: Sarmede (TV), ISTAT 026078, slug `sarmede`
+- Classe prevista: **A — sola documentazione**
+- Stato: **PARZIALE**; presente nell'anagrafica, `ha_scheda=0`, nessun file demo o import in `demo/index.ts`.
+
+## Cosa è cambiato
+
+Aggiunta una ricognizione documentale in:
+- `docs/proposte/2026-12-01-chatgpt-veneto-sarmede.md`
+
+La ricognizione documenta ATS VEN_07 e Distretto ULSS 2 Pieve di Soligo, ufficio sociale e procedimenti elencati, misure nazionali/regionali e Piave Servizi, procedure ticket ULSS 2, associazioni visibili e destinatario ordinario candidato.
+
+Non è stata modificata alcuna scheda comunale o voce applicativa. In particolare non sono stati toccati `destinatari.ts` (già modificato dalla PR #423), `bonus.ts` (modificato dalla PR #427), `demo/index.ts`, `comuni-istat.json` o la UI.
+
+## Fonti principali consultate il 01/12/2026
+
+| Ambito | Fonte | Esito |
+|---|---|---|
+| ATS VEN_07 | https://burv-be.regione.veneto.it/api/PublicAtti/594404/DownloadAttachmentAtto/ALLEGATO%20A.PDF | Sarmede elencato nell'ATS VEN_07 – Conegliano |
+| Riparto famiglie fragili | https://burv-be.regione.veneto.it/api/PublicAtti/595534/DownloadAttachmentAtto/Dgr_1266_26_AllegatoB.pdf | 174.316,93 euro complessivi all'ATS VEN_07; non quota individuale/comunale |
+| Servizi sociali | https://comune.sarmede.tv.it/it/unita_organizzative/ufficio-assistenza-sociale | Contatti, orari e procedimenti elencati; pagine di dettaglio telematiche HTTP 502 |
+| LPU ATS VEN_07 | https://comune.sarmede.tv.it/it/news/avviso-pubblico-lavori-di-pubblica-utilita-e-cittadinanza-attiva | Progetto 2025/26 concluso |
+| Carta Dedicata a Te | https://www.comune.sarmede.tv.it/it/news/carta-dedicata-a-te-2026-207-elenco-beneficiari | Avviso comunale 04/11/2026; allegati nominativi non aperti |
+| Piave Servizi | https://www.comune.sarmede.tv.it/it/news/bonus-acqua-2026 | Termine 30/11/2026 trascorso |
+| Regolamento Piave Servizi | https://www.comune.sarmede.tv/s3/6648/allegati/0_regolamento_liberalitaps_2026-2028-1.pdf | Requisiti ISEE fino a 16.000 euro; importo annuale 5,08–35,56 euro per composizione familiare |
+| Fattore Famiglia 2026/27 | https://burv.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=589548 | DGR 830/2026 approvata; dettagli operativi 2026/27 non acquisiti |
+| Ticket | https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo | Procedure ULSS 2 riutilizzate; nessuno sportello assegnato a Sarmede |
+| Statuto e associazioni | https://comune.sarmede.tv.it/s3/6648/allegati/vl87r5-statuto-1-_-1.pdf | Art. 38 istituisce albo comunale in due sezioni; elenco completo non reperito |
+| Pro Loco | https://www.comune.sarmede.tv.it/it/vivere/745075 | Scheda comunale aggiornata 02/07/2024; contatti da riconfermare |
+| CER Prealpi Trevigiane | https://www.comune.sarmede.tv.it/it/news/comunita-energetica-unione-montana-delle-prealpi-trevigiane | Associazione non riconosciuta costituita 15/01/2025; stato operativo 2026 da riconfermare |
+| Destinatario generale | https://www.comune.sarmede.tv.it/it/unita_organizzative/area-amministrativa-demografici-cultura-pubblica-istruzione-assistenza-sociale | `segreteria@comune.sarmede.tv.it`, pagina aggiornata 01/12/2025 |
+
+## Dati mancanti / impedimenti documentati
+
+1. Il portale telematico comunale collegato ai procedimenti di bonus economici, contributo per familiare non autosufficiente, ICD e barriere architettoniche ha restituito HTTP 502.
+2. I collegamenti della sezione Amministrazione trasparente per criteri e atti di concessione hanno restituito HTTP 400 per reindirizzamento.
+3. La pagina locale del Buono Libri 2026/27 restituisce HTTP 410; il risultato indicizzato non è stato usato per importi o requisiti.
+4. Non è stato reperito l'elenco completo dell'albo comunale delle associazioni, pur essendo previsto dall'art. 38 dello Statuto.
+5. Non è stata individuata una sede ULSS 2 specificamente assegnata ai residenti di Sarmede.
+6. La ricerca Gmail “Sarmede” non ha restituito conversazioni; nessun riferimento trovato nei commenti dell'issue #262, nel documento bozze email Claude del 30/11/2026 o in `docs/informazioni-mancanti.md`. La Library non ha restituito un archivio di richieste/risposte per Sarmede. Non è disponibile un connettore Google Drive dedicato in questa sessione.
+7. Non è stato individuato un avviso SAVNO 2026 specifico per Sarmede; il mancato reperimento non prova l'assenza di agevolazioni.
+
+Nessuna email inviata o preparata. Non è stato usato lo stato “CHIUSO – IN ATTESA DI RISCONTRO”.
+
+## Controlli
+
+- Verifica anagrafica: Sarmede presente con codice ISTAT 026078 e `ha_scheda=0`.
+- Verifica branch: nessuna proposta o registro Sarmede già presente; nessuna voce Sarmede in `demo/index.ts` o `destinatari.ts` sul ramo.
+- Verifica PR aperte: 8 PR aperte lette e relativi file modificati esaminati. Nessun file applicativo modificato da questa ricognizione.
+- Comandi Node `--confronta origin/main`, `--classifica origin/main` e senza opzioni: tentati nel container; tutti falliscono con `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` perché non è montato un checkout del repository.
+- GitHub Actions: da verificare sul commit documentale.
+- Anteprima Netlify: non richiesta da una modifica solo documentale; nessuna verifica visiva e nessun cambiamento UI.
+- Issue #270: nessuna scheda modificata; prima di una futura scheda occorre verificare l'avviso visibile in UI.
+
+## Conteggio reale
+
+- Comuni completati: **0**
+- Comuni chiusi integralmente in attesa di riscontro: **0**
+- Comuni parziali aggiornati in questa esecuzione: **1 — Sarmede**
+- Email inviate: **0**
+- Schede applicative modificate: **0**
+- Merge/pubblicazioni: **0**
+- Obiettivo giornaliero: **0/20 Comuni completati**
+
+## Prossimo passo
+
+Recuperare gli atti e le pagine telematiche comunali non accessibili, ottenere l'albo associazioni e la conferma ULSS 2 sullo sportello competente. Solo dopo si potrà valutare una scheda applicativa, previa verifica di tutti i campi obbligatori e dell'avviso visibile richiesto dall'issue #270.
