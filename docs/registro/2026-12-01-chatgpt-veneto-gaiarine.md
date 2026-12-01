@@ -83,3 +83,10 @@ Nessuna.
 - Netlify: deploy-preview della PR #423 `6b0ec5f19a0998b9a8f6cc7d` risulta `ready`, sullo stesso ramo, ma è stato generato dal commit `8b784b729372ec809933b03c8d6f9a808c52be82`, precedente agli aggiornamenti solo documentali di Gaiarine. L'apertura della preview e dello screenshot ha restituito URL non accessibile; nessuna verifica visiva dell'avviso UI #270 viene dichiarata. Poiché questo aggiornamento modifica solo documentazione, non richiede una nuova verifica funzionale dell'app.
 - PR #423: aperta, draft, mergeable; confronto `main...branch`: 277 commit avanti, 0 indietro. Nessun merge, deploy di produzione o modifica UI.
 - Conteggio invariato: 0 Comuni completi; 0 chiusi integralmente in attesa; 1 dossier parziale aggiornato (Gaiarine); obiettivo giornaliero 0/20 Comuni completi.
+
+
+## Correzione finale esiti Netlify e CI (01/12/2026)
+
+- I deploy-preview Netlify avviati sui commit `26c9ec6c9070b1a63ff249c10ac71307386523a4` (proposta) e `2828cc8bdd5e6c4adb4bba9ad56ec436e6849e5a` (registro) sono entrambi terminati in stato `error` con messaggio esatto: `Failed during stage 'checking build content for changes': Canceled build due to no content change`. È un annullamento per assenza di modifiche al contenuto pubblicabile, non un errore di compilazione.
+- Resta disponibile il deploy-preview precedente `6b0ec5f19a0998b9a8f6cc7d`, stato `ready`, commit `8b784b729372ec809933b03c8d6f9a808c52be82`. L'URL è noto ma non accessibile al browser usato; non è stata effettuata verifica visiva.
+- GitHub Actions run `46721634651` sul commit `2828cc8bdd5e6c4adb4bba9ad56ec436e6849e5a`: `success`. Per il successivo commit del registro `05a798c8222228bace8b14801f262edcf6b38ea0` la ricerca dei workflow run non ha restituito risultati. Non estendere l'esito `success` a commit per cui non è stato osservato un run.
