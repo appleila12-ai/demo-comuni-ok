@@ -1,35 +1,36 @@
-# Registro — CambiaMente, Miane, Follina e Cison di Valmarino
+# Programma CambiaMente — Miane, Follina e Cison di Valmarino
 
 - Data: 01/12/2026
 - Autore: ChatGPT
-- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / [PR #423](https://github.com/appleila12-ai/demo-comuni-ok/pull/423)
-- Classe: A — sola documentazione.
-- Nessuna modifica applicativa, nessuna email inviata.
+- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / #423
+- Classe (da `--classifica origin/main`): A — soli documenti in `docs/`.
 
-## Avanzamento verificabile
+## Cosa è cambiato
 
-- Verificata la pagina del Comune di Miane che identifica Miane come capofila e Follina e Cison di Valmarino come Comuni partner del programma CambiaMente.
-- Documentati gli assi del programma: sport giovanile, famiglie, empatia e prevenzione bullismo, accessibilità urbana/PEBA, DAE, sicurezza comunitaria e alfabetizzazione digitale intergenerazionale «Nonni Digitali».
-- Registrato il finanziamento pubblico di progetto pari a 40.500 euro; non è un contributo individuale.
-- Verificata la pagina comunale di Cison per il laboratorio «Dentro la Storia», con sei date tra ottobre 2026 e gennaio 2027, destinatari 11–13 anni, capienza massima 15 e due incontri ancora in calendario al 01/12/2026. Non è stato dedotto che vi siano ancora posti disponibili.
-- La brochure generale e il calendario completo non sono stati acquisiti; non si dichiara che tutte le iniziative siano prenotabili.
+| Archivio | Voce (id / slug / nome) | Azione | Fonte (URL) | Data controllo | Stato verifica |
+|---|---|---|---|---|---|
+| docs/proposte | Miane, Follina, Cison / programma CambiaMente | aggiunta ricognizione intercomunale | https://www.comune.miane.tv.it/notizie/cambiamente.html | 01/12/2026 | pagina pubblicata 23/09/2026 e aggiornata 02/11/2026; programma generale in fase di pubblicazione |
+| docs/proposte | Cison di Valmarino / laboratorio “Dentro la Storia” | aggiunta attività specifica collegata | https://www.comune.cisondivalmarino.tv.it/notizie/Laboratorio-Teatrale---Dentro-La-Storia.html | 01/12/2026 | avviso pubblicato 06/10/2026; due incontri futuri, posti residui non indicati |
 
-## Fonti controllate il 01/12/2026
+## Rimozioni
 
-- Comune di Miane, CambiaMente: https://www.comune.miane.tv.it/notizie/cambiamente.html
-- Comune di Cison di Valmarino, Dentro la Storia: https://www.comune.cisondivalmarino.tv.it/notizie/Laboratorio-Teatrale---Dentro-La-Storia.html
+nessuna
 
-## Dati mancanti
+## Controlli
 
-- Brochure generale e calendario completo.
-- Stato posti disponibili e iscrizioni del laboratorio teatrale.
-- Ricognizione delle attività specifiche di Follina e Cison.
-- Cinque requisiti di completezza comunale da verificare separatamente per ogni Comune.
+- `controlla-dati.js --confronta origin/main`: non eseguibile localmente. Tentativo reale con Node v22.16.0 dalla directory `/`: `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (exit 1), checkout assente.
+- Controllo su GitHub: [run 46627450950](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46627450950) — success. Il job ha eseguito il rapporto `--max 25`, il confronto con `origin/main` e la classificazione.
+- Anteprima Netlify: i deploy documentali più recenti sono stati annullati per “Canceled build due to no content change”. La preview precedente è ready sul commit applicativo `c5fa51d`: https://deploy-preview-423--tutelappcomuni.netlify.app/ . Tentativo di apertura browser non riuscito; nessuna verifica visiva né dell'avviso UI #270.
 
-## Conteggio
+## Cosa manca
 
-- Comuni completati: 0.
-- Comuni chiusi integralmente in attesa di riscontro: 0.
-- Comuni con evidenza intercomunale nuova: 3 (Miane, Follina, Cison).
-- Schede app modificate: 0.
-- Nessuna email, merge, pubblicazione o deploy manuale.
+1. Miane, Follina e Cison — brochure intercomunale completa e calendario generale — Comune di Miane, capofila del programma.
+2. Cison — disponibilità effettiva dei posti per gli incontri del 18/12/2026 e 15/01/2027 — organizzatori dell'iniziativa; la pagina non indica posti residui.
+3. Follina e Cison — attività locali specifiche, destinatari, costi e modalità d'iscrizione — siti e avvisi ufficiali dei rispettivi Comuni.
+4. Tutti e tre i Comuni — verifiche separate dei cinque requisiti della issue #270 (Servizi Sociali, bonus regionali, bonus comunali, esenzione ticket, destinatario “Scrivi al tuo Comune”); CambiaMente non certifica la completezza.
+
+## Mail da inviare (bozze)
+
+Nessuna bozza predisposta in questo intervento; nessuna richiesta ufficiale inviata e nessuna email inviata.
+
+**Esito:** nuova evidenza intercomunale per 3 Comuni, ma nessuna scheda comunale completa. Comuni completati 0; chiusi integralmente in attesa di riscontro 0; dossier con evidenza intercomunale nuova 3; schede applicative modificate 0.
