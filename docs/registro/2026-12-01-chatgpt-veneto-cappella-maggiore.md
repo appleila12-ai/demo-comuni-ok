@@ -12,7 +12,7 @@
 
 - Servizi Sociali e contatti diretti verificati; documentati trasporto sociale, telesoccorso, ICD e assegno di maternità come servizi elencati dal Comune.
 - Carta Dedicata a Te 2026–2027: selezione INPS già pubblicata; 500 euro per annualità; primo utilizzo 2026 entro 16/12/2026. Nessun dato identificativo dei beneficiari copiato.
-- Buono Libri 2026/2027: termine 09/10/2026, procedura chiusa.
+- Buono Libri 2026/2027: risultato indicizzato riporta termine 09/10/2026, ma apertura diretta della pagina ha restituito HTTP 404 il 01/12/2026; evidenza non confermata e non utilizzabile in app.
 - Ticket: riutilizzate le procedure ULSS 2 C01/C02 e L01–L04; non assegnata una sede locale specifica.
 - Destinatario ordinario candidato: protocollo@comune.cappellamaggiore.tv.it.
 - Centro Sollievo Medi@età ODV individuato nella directory ULSS 2 del 12/08/2024; dati da riconfermare prima dell'app.
