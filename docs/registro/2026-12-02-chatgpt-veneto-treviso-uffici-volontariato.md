@@ -1,0 +1,55 @@
+# Treviso — uffici sociali, ATS VEN 9 e Albo del Volontariato Singolo
+
+- Data: 02/12/2026
+- Autore: ChatGPT
+- Ramo / PR: `dati/2026-12-02-chatgpt-veneto-treviso-servizi` / nessuna PR aperta; lo slot Veneto resta occupato dalla PR #423 (draft)
+- Classe prevista: A — sola documentazione in `docs/proposte/` e `docs/registro/`; classificazione automatica non eseguita
+- Comune: Treviso (TV), slug `treviso`
+- Stato: scheda PARZIALE; nessun completamento conteggiato.
+
+## Cosa è cambiato
+
+| Archivio | Voce (id / slug / nome) | Azione | Fonte (URL) | Data controllo | Stato verifica |
+|---|---|---|---|---|---|
+| proposta | `treviso` / organizzazione servizi sociali e ATS VEN 9 | aggiunta ricognizione delle competenze di Servizio Sociale Professionale, supporto domiciliarità/residenzialità, Ufficio Amministrativo Sociale Territoriale e Servizio Ambito ATS VEN 9 | https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=6148af24c20eae0150dbcf69#page=25 | 02/12/2026 | documento comunale «competenze dei settori ottobre 2026», pp. 25–26 |
+| proposta | `treviso` / Albo del Volontariato Singolo | documentate attività, requisiti, inclusione di persone con disabilità se idonee, copertura assicurativa e recapiti pubblici | https://www2.comune.treviso.it/albovolontari/index.php | 02/12/2026 | pagina ufficiale consultata; non indica una data di ultimo aggiornamento |
+| proposta | `treviso` / centri estivi e camp sportivi 2026 | registrato come precedente storico il requisito di accessibilità, accoglienza di minori con disabilità e sostegno fino a tre settimane per residenti con ISEE ≤ 7.000 euro | https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=69e0c77e20c417008bd2015e#page=1 | 02/12/2026 | avviso prot. 104313 del 16/04/2026; Albo valido solo per estate 2026, termine 04/05/2026 scaduto |
+
+## Risultato e interpretazione
+
+- La struttura comunale aggiornata conferma che il Comune capofila ha un servizio specifico per i progetti e i finanziamenti dell'ATS VEN 9, oltre a uffici che trattano ICD, contributi alle famiglie e assistenza domiciliare.
+- L'Albo del Volontariato Singolo è un servizio comunale di partecipazione, non un elenco di associazioni. La pagina ammette anche persone con disabilità, purché idonee all'incarico, e indica che la copertura assicurativa è a carico del Comune.
+- L'avviso dei centri estivi 2026 è scaduto e non è stato inserito come misura attiva. Va ricontrollata l'eventuale edizione 2027 quando sarà pubblicata.
+- Non è stata individuata in questa verifica una directory comunale aggiornata di associazioni locali con recapiti pubblici verificati.
+
+## Rimozioni
+
+Nessuna.
+
+## Controlli
+
+- Il ramo è stato creato da `main`; la proposta e il presente registro sono gli unici file previsti per questo lotto documentale.
+- Tentato `node frontend/scripts/controlla-dati.js --confronta origin/main`: fallito con exit code 1, Node.js v22.16.0, errore effettivo `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'`. Il container parte da `/` e non contiene il checkout.
+- Non sono stati eseguiti `--classifica origin/main` né il rapporto senza opzioni, perché il file script non è presente nell'ambiente.
+- Nessun workflow GitHub Actions o deploy Netlify è generato da questo ramo perché non è stata aperta una PR. Non si trasferisce a questo ramo l'esito CI/Netlify della PR #423.
+- PR #423 resta aperta e in bozza; i file applicativi Treviso, Conegliano, Vittorio Veneto e `destinatari.ts` sono occupati da quella PR e non sono stati modificati.
+- Nessuna verifica visiva UI #270: questo intervento è solo documentale e non dispone di una nuova preview.
+- Nessuna email inviata, nessuna modifica applicativa, nessun merge, pubblicazione o deploy.
+
+## Cosa manca
+
+1. Treviso — elenco aggiornato di associazioni di volontariato, sportive e ricreative con recapiti pubblici — sito e albo ufficiale del Comune; non sostituire la ricerca con l'Albo del Volontariato Singolo.
+2. Treviso / ATS VEN 9 — avviso operativo 2026 per le misure regionali DGR 1266/2026 e DGR 1421/2026, con canale, requisiti, scadenze e importi individuali — sito del Comune capofila e siti ufficiali dei Comuni dell'Ambito. Le dotazioni d'Ambito non sono importi individuali.
+3. Treviso — eventuale Albo/avviso centri estivi e camp sportivi 2027 — ricontrollare il sito comunale quando sarà pubblicata la nuova annualità; l'avviso 2026 è concluso.
+4. Treviso — risposta ai quattro quesiti della richiesta del 06/11/2026 a `sociale@comune.treviso.it` — thread Gmail `1a1ac85b8444ca44`; al 02/12 contiene solo il messaggio inviato, nessuna risposta. Non duplicare la richiesta.
+5. Treviso — verificare la fonte aggiornata del destinatario URP già presente in `destinatari.ts` quando il file sarà libero; il file è modificato dalla PR #423.
+6. Treviso — verificare a vista l'avviso accessibile richiesto dalla issue #270 nell'anteprima Netlify, prima di dichiarare la scheda completa.
+
+## Conteggio reale
+
+- Comuni completati in questa esecuzione: **0**.
+- Comuni chiusi integralmente in attesa di riscontro: **0**.
+- Dossier comunali con nuova evidenza: **1 (Treviso)**.
+- Stato Treviso: **PARZIALE**; questa ricognizione non certifica i cinque requisiti della issue #270.
+- Obiettivo giornaliero: **0/20 Comuni completati**; non raggiunto.
+- Email inviate: **0**.
