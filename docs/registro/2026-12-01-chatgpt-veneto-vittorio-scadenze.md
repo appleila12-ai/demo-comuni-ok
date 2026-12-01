@@ -44,3 +44,13 @@ Nessuna. Entrambe le voci restano visibili come scadute nel periodo previsto dal
 - Obiettivo giornaliero: **0/20 Comuni completati**.
 
 Nessuna richiesta email duplicata; nessuna email inviata; nessuna pubblicazione autorizzata.
+
+
+## Esito controlli e anteprima — 01/12/2026
+
+- GitHub Actions run [#46558600316](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46558600316), commit `8b14fa010ad8d1b7258affc77e59a64224551fdc`: **completed / success**. Il job `controlli` ha completato il rapporto `node frontend/scripts/controlla-dati.js --max 25`, il confronto `--confronta origin/main` e la classificazione `--classifica origin/main` senza errori.
+- I tre comandi non sono stati eseguiti localmente: il checkout del repository non è montato nell'ambiente locale. Non si dichiara un esito locale.
+- Netlify Deploy Preview sul commit applicativo `2d33b205321adca4fd10c3987b5d60f2132f6958`: check `netlify/tutelappcomuni/deploy-preview` **success**, URL https://deploy-preview-423--tutelappcomuni.netlify.app.
+- Il successivo commit solo documentale `8b14fa0` ha generato un deploy annullato da Netlify («Deploy canceled» / nessuna modifica al contenuto pubblicato); la preview pronta resta quella del commit applicativo precedente.
+- Tentata apertura della pagina `/vittorio-veneto` della preview: il browser di consultazione restituisce «URL non accessibile via questo strumento». La verifica visiva della pagina e dell'avviso accessibile della issue #270 **non è stata eseguita**.
+- PR #423 resta **open / draft**; nessun merge, pubblicazione o deploy manuale.
