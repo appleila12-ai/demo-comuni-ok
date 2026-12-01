@@ -72,3 +72,20 @@ Verificata anche la procedura ULSS 2 per invalidità/infortunio sul lavoro: L01 
 Fonte ULSS 2, consultata 01/12/2026, ultimo aggiornamento 03/02/2026: https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-e-infortunio-sul-lavoro
 
 Stato Miane invariato: **parziale**. Ticket C01/C02 e L01–L04 ora documentati a livello aziendale/distretto; resta non attribuita una sede esclusiva per Miane. Nessuna modifica applicativa, richiesta o pubblicazione.
+
+
+## Aggiornamento verificabile — 01/12/2026, Carta Dedicata a Te 2026–2027
+
+Nuova misura individuata nell'avviso del Comune di Miane pubblicato il 10/11/2026 e verificata con le istruzioni INPS:
+
+- L'avviso comunale pubblica la lista dei beneficiari comunicata da INPS; per la verifica il cittadino confronta il proprio numero di protocollo DSU/ISEE con quello riportato nell'elenco. Gli identificativi non vengono copiati nel repository.
+- L'INPS stabilisce l'individuazione automatica dei nuclei (nessuna domanda), ISEE ordinario valido fino a €15.000 e iscrizione anagrafica di tutti i componenti; il Messaggio 2906/2026 dettaglia le esclusioni.
+- Importo: €500 per l'annualità 2026 e seconda quota di €500 prevista dal 2027, con accredito da aprile 2027. Per la quota 2026 è necessario almeno un acquisto entro il **16/12/2026**.
+- La misura riguarda beni alimentari di prima necessità, non è specifica per la disabilità. La scheda Miane resta parziale.
+
+Fonti consultate il 01/12/2026:
+- Comune di Miane: https://www.comune.miane.tv.it/notizie/CARTA-DEDICATA-A-TE1.html
+- INPS: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.09.carta-dedicata-a-te-modalit-operative-per-il-2026-2027.html
+- INPS, Messaggio 2906/2026: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/09/Circolare_15373/Allegati/17987_Messaggio-numero-2906-del-22-09-2026.pdf
+
+Nessuna modifica a bonus.ts o alla scheda comunale, nessuna email, merge o pubblicazione. Il file bonus.ts resta occupato da PR aperte; l'aggiornamento è soltanto documentale.
