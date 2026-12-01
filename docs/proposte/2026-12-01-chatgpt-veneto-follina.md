@@ -110,3 +110,21 @@ Fonti ufficiali:
 - Comune di Follina, «Spazio Giovani», pubblicata/aggiornata 05/12/2025: https://www.comune.follina.tv.it/notizie/spazio-giovani.html
 
 **Effetto sullo stato:** sono documentate ulteriori attività sociali e intergenerazionali, ma non i costi, il calendario puntuale e le modalità aggiornate di iscrizione. Follina resta parziale e solo anagrafica su main; non si dichiara completa la rete dei servizi né l'avviso visibile #270.
+
+
+## Addendum verificabile — 01/12/2026, borse di studio e cedole librarie
+
+La sezione Istruzione del Comune elenca un bando comunale per borse di studio rivolto a residenti di Follina che hanno frequentato nel 2025/2026 l'ultimo anno della scuola secondaria di I o II grado:
+- scuola secondaria di I grado: valutazione finale 9 o 10;
+- scuola secondaria di II grado: valutazione finale da 95 a 100 centesimi;
+- scadenza inderogabile: **30/10/2026 alle ore 12:00**, quindi già trascorsa alla data di controllo;
+- l'avviso consultabile non riporta l'importo della borsa; non viene aggiunto.
+
+La stessa sezione del sito comunale elenca un avviso dell'08/06/2026 per la «Fornitura gratuita libri di testo per la scuola primaria a.s. 2026/2027». Il collegamento alla pagina dedicata è https://www.comune.follina.tv.it/notizie/cedole-librarie-2024-2027.html; due tentativi di apertura il 01/12/2026 hanno restituito errore 400 / timeout. Non sono quindi verificabili destinatari puntuali, procedura, documenti o scadenza; la misura non viene dichiarata inesistente né aperta.
+
+Fonti ufficiali:
+- Comune di Follina, «Bando borse di studio scuola secondaria a.s. 2025/2026», pubblicato 15/09/2026, aggiornato 16/09/2026: https://www.comune.follina.tv.it/notizie/Bando-borse-di-studio2.html (consultato tramite risultato indicizzato e sezione Istruzione il 01/12/2026; apertura diretta della pagina non riuscita per cache miss).
+- Comune di Follina, sezione Istruzione, elenco avvisi: https://www.comune.follina.tv.it/home/info/argomenti/033.html (consultata 01/12/2026; avviso cedole del 08/06/2026).
+- Pagina dedicata alle cedole: https://www.comune.follina.tv.it/notizie/cedole-librarie-2024-2027.html (due tentativi falliti con HTTP 400 / timeout il 01/12/2026).
+
+**Effetto sullo stato:** aggiunta una misura comunale per merito scolastico con requisiti e scadenza documentati, ma importo non pubblicato nella pagina consultata; registrata inoltre una seconda misura per cui la pagina ufficiale dedicata non è accessibile. Follina resta parziale; nessun dato non verificato viene trasferito nell'app.
