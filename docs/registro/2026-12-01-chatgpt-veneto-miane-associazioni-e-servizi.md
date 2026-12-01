@@ -21,9 +21,9 @@ nessuna
 
 ## Controlli
 
-- `controlla-dati.js --confronta origin/main`: non eseguibile localmente. Tentativo reale con Node v22.16.0 dalla directory `/`: `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (exit 1), checkout assente.
-- Controllo su GitHub: [run 46627450950](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46627450950) — success. Il job ha eseguito il rapporto `--max 25`, il confronto con `origin/main` e la classificazione.
-- Anteprima Netlify: i deploy documentali più recenti sono stati annullati per “Canceled build due to no content change”. La preview precedente è ready sul commit applicativo `c5fa51d`: https://deploy-preview-423--tutelappcomuni.netlify.app/ . Tentativo di apertura browser non riuscito; nessuna verifica visiva né dell'avviso UI #270.
+- Tentativi locali con Node v22.16.0 dalla directory `/`: `node frontend/scripts/controlla-dati.js --confronta origin/main`, `--classifica origin/main` e senza opzioni. Tutti e tre falliscono con `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (exit 1), perché il checkout non è presente nel container.
+- Controllo su GitHub: [run 46629241072](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46629241072) — success. Il job ha eseguito il rapporto completo e il confronto con il ramo di destinazione. **Non** contiene uno step `--classifica`; la classificazione è stata solo tentata localmente ed è fallita per l'assenza del checkout.
+- Anteprima Netlify: deploy documentale [6b0ea3c2c5c654f27badf57a](https://app.netlify.com/sites/769d1855-67d1-4812-935e-f7a53992b0cb/deploys/6b0ea3c2c5c654f27badf57a) annullato con “Canceled build due to no content change”. La preview precedente è ready sul commit applicativo `c5fa51d`, ma il browser non ha aperto l'URL; nessuna verifica visiva né dell'avviso UI #270.
 
 ## Cosa manca
 
