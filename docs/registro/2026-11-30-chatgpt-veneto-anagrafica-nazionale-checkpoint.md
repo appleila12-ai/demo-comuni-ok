@@ -86,3 +86,23 @@ Nessuna modifica a `comuni-istat.json`, nessuna email, nessun merge o deploy.
 3. Non modificare a mano comuni-istat.json: l'INDICE-ARCHIVI lo vieta. Prima di un'importazione serve individuare il flusso/script previsto e mantenere la deduplicazione per codice ISTAT.
 
 Nessuna modifica applicativa, nessuna email, nessun merge o deploy. La verifica anagrafica non incrementa il conteggio dei Comuni completi.
+
+
+## Verifica codice-per-codice ISTAT/SITUAS — Lombardia (01/12/2026)
+
+- Esportazione di riferimento: SITUAS ISTAT, Data Indagine 18/11/2026, stessa estrazione usata per il controllo Veneto; pagina istituzionale: https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/ (consultata il 01/12/2026).
+- Righe con DEN_REG = Lombardia: **1.501 codici ISTAT, 1.501 univoci**.
+- Confronto con frontend/src/content/comuni-istat.json su main (blob a8f5a455605b6e641cd83c80b730d97a389e232f): **1.501 codici app univoci; 0 codici ISTAT mancanti; 0 codici extra**.
+- Flag app Lombardia: **56** ha_scheda=1 e **1.445** ha_scheda=0. Anche qui il flag segnala soltanto la presenza di una scheda, non la sua completezza.
+
+### Stato aggiornato delle Regioni già confrontate
+
+| Regione | ISTAT/SITUAS | App main | Mancanti | Extra | ha_scheda=1 |
+|---|---:|---:|---:|---:|---:|
+| Lombardia | 1.501 | 1.501 | 0 | 0 | 56 |
+| Veneto | 559 | 559 | 0 | 0 | 21 |
+| **Totale verificato** | **2.060** | **2.060** | **0** | **0** | **77** |
+
+La differenza numerica nazionale di 37 e lo scarto di 10 rispetto alle assegnazioni restano da localizzare: non riguardano né Lombardia né Veneto. Prossimo confronto per codice: Piemonte, poi Trentino-Alto Adige, Friuli-Venezia Giulia, Puglia e Valle d'Aosta.
+
+Nessuna modifica all'anagrafica applicativa, nessuna email, nessun merge o deploy. Le 77 schede indicate da ha_scheda=1 non sono automaticamente 77 schede complete.
