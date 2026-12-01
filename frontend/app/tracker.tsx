@@ -46,60 +46,44 @@ type Stage = {
   icon: IoniconsIconName;
   title: string;
   desc: string;
-  nextStep: string; // consiglio mostrato quando la tappa è "in corso"
-  attesa?: string; // tempo stimato di attesa per la fase (mostrato se in corso)
-  attesaGiorni?: number; // giorni stimati dalla tappa precedente
-  attesaReassure?: string; // messaggio rassicurante se ci si avvicina alla scadenza
-  azione?: { title: string; message: string }; // azione utile mentre la tappa è in corso
+  nextStep: string;
+  azione?: { title: string; message: string };
 };
 
 const STAGES: Stage[] = [
   {
     id: "richiesta",
     icon: "paper-plane-outline",
-    title: "Richiesta inviata",
+    title: "Invio della richiesta",
     desc: "Da qui inizia il percorso: segna tu quando hai inviato la richiesta.",
     nextStep:
-      "Conserva la ricevuta di invio: ti servirà come riferimento nei prossimi passaggi.",
-    azione: {
-      title: "Un piccolo passo per te",
-      message:
-        "Quando hai inviato la richiesta (online sul portale INPS, servizio SISDA, oppure all'Ambito Territoriale Sociale – ATS), segna qui la data: potrai tenere il conto dei tempi.",
-    },
+      "Se devi ancora presentare la richiesta, apri «Il mio Progetto di Vita». Dopo l’invio, conserva la ricevuta e annota la data.",
   },
   {
     id: "presa_carico",
     icon: "heart-circle-outline",
-    title: "Presa in carico dei Servizi Sociali",
+    title: "Primo contatto con i servizi",
     desc: "Dopo la richiesta, i Servizi Sociali possono contattarti per una prima conoscenza. Segna qui quando succede.",
     nextStep:
-      "Un operatore potrebbe contattarti per una prima conoscenza: tieni il telefono a portata di mano.",
-    attesa: "La presa in carico avviene di solito entro 15–30 giorni",
-    attesaGiorni: 30,
-    attesaReassure:
-      "Se non ricevi notizie entro {data}, puoi contattare il servizio ai recapiti in alto. Le date sono indicative: i tempi reali dipendono dal servizio.",
+      "Segna qui il contatto quando avviene. Per conoscere lo stato della tua richiesta, rivolgiti al servizio che la segue.",
   },
   {
     id: "uvm",
     icon: "people-circle-outline",
-    title: "Convocazione UVM",
+    title: "Convocazione dell’équipe di valutazione",
     desc: "Di solito un'équipe di esperti incontra la persona per capire insieme i suoi bisogni. Segna qui quando ricevi la convocazione.",
     nextStep:
-      "Prepara documento d'identità e verbale: potrebbero contattarti per fissare l'incontro. Puoi farti accompagnare da una persona di fiducia.",
-    attesa: "La Convocazione UVM arriva di solito entro 30–45 giorni",
-    attesaGiorni: 45,
-    attesaReassure:
-      "Se non ricevi notizie entro {data}, puoi contattare il servizio ai recapiti in alto. Le date sono indicative: la data dell'incontro la comunica il servizio.",
+      "Se ricevi la convocazione, annota data e luogo. Puoi preparare le cose che vuoi raccontare e farti accompagnare da una persona di fiducia.",
     azione: {
       title: "Un piccolo passo per te",
       message:
-        "Tieni pronta una fotocopia del verbale ASL e del documento d'identità: potrebbero servirti all'incontro UVM. Se manca qualcosa, chiedi al servizio che ti contatta.",
+        "Controlla nella convocazione cosa portare. Se hai dubbi, chiedi al servizio che ti ha contattato.",
     },
   },
   {
     id: "progetto",
     icon: "sparkles-outline",
-    title: "Progetto di Vita attivo",
+    title: "Avvio del Progetto di Vita",
     desc: "Il Progetto di Vita viene definito insieme ai servizi competenti. Segna qui quando è stato avviato.",
     nextStep:
       "Quando qualcosa cambia, puoi chiedere ai servizi di rivedere il Progetto di Vita.",
@@ -124,92 +108,39 @@ const EMPTY: Record<StageId, Entry> = {
   progetto: { date: "", note: "", done: false },
 };
 
-// Notifiche/avvisi generati dallo stato reale della pratica.
+// Promemoria basati sulle annotazioni personali.
 type Notif = {
   id: string;
   icon: IoniconsIconName;
-  tone: "ok" | "info" | "action";
+  tone: "ok" | "action";
   title: string;
   message: string;
   when: string;
 };
 
-function parseItDate(s: string): Date | null {
-  const m = s.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
-  if (!m) return null;
-  const d = new Date(Number(m[3]), Number(m[2]) - 1, Number(m[1]));
-  return isNaN(d.getTime()) ? null : d;
-}
-
-function formatItDate(d: Date): string {
-  return `${String(d.getDate()).padStart(2, "0")}/${String(d.getMonth() + 1).padStart(2, "0")}/${d.getFullYear()}`;
-}
-
-// Data entro cui aspettarsi la tappa in corso, calcolata dalla tappa precedente.
-function scadenzaAttesa(stageIdx: number, entries: Record<StageId, Entry>): string | null {
-  const stage = STAGES[stageIdx];
-  const prev = STAGES[stageIdx - 1];
-  if (!stage.attesaGiorni || !prev) return null;
-  const base = parseItDate(entries[prev.id].date);
-  if (!base) return null;
-  const d = new Date(base);
-  d.setDate(d.getDate() + stage.attesaGiorni);
-  return formatItDate(d);
-}
-
-function buildNotifications(
-  entries: Record<StageId, Entry>,
-  currentIdx: number,
-): Notif[] {
+function buildNotifications(entries: Record<StageId, Entry>, currentIdx: number): Notif[] {
   const out: Notif[] = [];
-  STAGES.forEach((s, idx) => {
-    if (idx < currentIdx && entries[s.id].done) {
-      out.push({
-        id: `done-${s.id}`,
-        icon: "checkmark-circle",
-        tone: "ok",
-        title: `${s.title}: completata`,
-        message: entries[s.id].date
-          ? `Tappa registrata il ${entries[s.id].date}.${idx + 1 < STAGES.length ? ` Ora sei in attesa di: ${STAGES[idx + 1].title}.` : ""}`
-          : `Tappa completata.${idx + 1 < STAGES.length ? ` Ora sei in attesa di: ${STAGES[idx + 1].title}.` : ""}`,
-        when: entries[s.id].date || "completata",
-      });
-    }
-  });
-  const cur = STAGES[currentIdx];
-  if (cur) {
-    if (cur.attesa) {
-      const entro = scadenzaAttesa(currentIdx, entries);
-      out.push({
-        id: `wait-${cur.id}`,
-        icon: "hourglass-outline",
-        tone: "info",
-        title: `${cur.title} in arrivo`,
-        message: entro
-          ? `${cur.attesa}: indicativamente entro il ${entro}. Segna la data quando la ricevi.`
-          : `${cur.attesa}. Segna la data della tappa precedente per stimare i tempi.`,
-        when: "in attesa",
-      });
-    }
-    if (cur.azione) {
-      out.push({
-        id: `action-${cur.id}`,
-        icon: "reader-outline",
-        tone: "action",
-        title: cur.azione.title,
-        message: cur.azione.message,
-        when: "quando puoi",
-      });
-    }
-  }
-  if (out.length === 0) {
+  for (const stage of STAGES) {
+    const { date, done } = entries[stage.id];
+    if (!done) continue;
     out.push({
-      id: "all-done",
+      id: `done-${stage.id}`,
       icon: "checkmark-circle",
       tone: "ok",
-      title: "Percorso completato",
-      message: "Il tuo Progetto di Vita è attivo. Puoi rivederlo e aggiornarlo quando vuoi.",
-      when: "oggi",
+      title: stage.title,
+      message: date ? `Tappa registrata con data ${date}.` : "Hai segnato questa tappa come fatta.",
+      when: date || "segnata",
+    });
+  }
+  const stage = STAGES[currentIdx];
+  if (stage?.azione) {
+    out.push({
+      id: `action-${stage.id}`,
+      icon: "reader-outline",
+      tone: "action",
+      title: stage.azione.title,
+      message: stage.azione.message,
+      when: "quando puoi",
     });
   }
   return out;
@@ -303,17 +234,18 @@ export default function Tracker() {
     if (ready) storage.setItem(STORE_KEY, JSON.stringify(entries));
   }, [entries, ready]);
 
-  // Tappa in corso = prima tappa non completata (se tutte completate: percorso concluso)
+  // Suggerisci la prima tappa che la persona deve ancora segnare.
   const currentIndex = useMemo(() => {
     const idx = STAGES.findIndex((s) => !entries[s.id].done);
     return idx === -1 ? STAGES.length : idx;
   }, [entries]);
 
-  // Statistiche anonime: a che tappa è arrivata la pratica
+  // Registra l'uso del promemoria solo dopo una spunta, a partire dai dati locali.
+  const tappeSegnate = STAGES.filter((stage) => entries[stage.id].done).length;
   useEffect(() => {
-    if (!ready) return;
-    registra("tappa", currentIndex >= STAGES.length ? "completato" : STAGES[currentIndex].id);
-  }, [ready, currentIndex]);
+    if (!ready || tappeSegnate === 0) return;
+    registra("tappa", currentIndex === STAGES.length ? "completato" : STAGES[currentIndex].id);
+  }, [ready, currentIndex, tappeSegnate]);
 
   const notifications = useMemo(
     () => buildNotifications(entries, currentIndex),
@@ -333,17 +265,8 @@ export default function Tracker() {
   const setField = (id: StageId, field: "date" | "note", value: string) =>
     setEntries((prev) => ({ ...prev, [id]: { ...prev[id], [field]: value } }));
 
-  // Completare una tappa completa anche le precedenti; riaprirla riapre le successive.
   const setDone = (id: StageId, done: boolean) =>
-    setEntries((prev) => {
-      const idx = STAGES.findIndex((s) => s.id === id);
-      const next = { ...prev };
-      STAGES.forEach((s, i) => {
-        if (done && i <= idx) next[s.id] = { ...next[s.id], done: true };
-        if (!done && i >= idx) next[s.id] = { ...next[s.id], done: false };
-      });
-      return next;
-    });
+    setEntries((prev) => ({ ...prev, [id]: { ...prev[id], done } }));
 
   const call = () =>
     Linking.openURL(`tel:${comune.telefono.replace(/\s/g, "")}`).catch(() => {});
@@ -355,10 +278,9 @@ export default function Tracker() {
       )}`
     ).catch(() => {});
 
-  const heading =
-    currentIndex >= STAGES.length
-      ? "Percorso completato"
-      : `Tappa ${currentIndex + 1} di ${STAGES.length} · in corso`;
+  const heading = tappeSegnate === 0
+    ? "Nessuna tappa segnata"
+    : `Tappe segnate da te: ${tappeSegnate} di ${STAGES.length}`;
 
   return (
     <SafeAreaView
@@ -389,7 +311,7 @@ export default function Tracker() {
           testID="tracker-bell-btn"
         >
           <Ionicons name="notifications-outline" size={20} color={warm.warmDark} />
-          {!notifsRead && (
+          {ready && notifications.length > 0 && !notifsRead && (
             <View style={styles.bellBadge} testID="tracker-bell-badge">
               <Text style={styles.bellBadgeText}>{notifications.length}</Text>
             </View>
@@ -422,7 +344,7 @@ export default function Tracker() {
             <ComuneLogo size={comune.logo ? 56 : 36} />
             <View style={styles.flex}>
               <Text style={[styles.comuneEnte, { color: warm.warmDark }]}>
-                PER INFORMAZIONI SULLA PRATICA
+                PER IL PROGETTO DI VITA
               </Text>
               <Text style={styles.comuneNome} testID="tracker-comune-nome">
                 {comune.nome}
@@ -493,38 +415,26 @@ export default function Tracker() {
 
         {/* Intro */}
         <QualePratica
-          tappeSegnate={STAGES.filter((st) => entries[st.id].done).length}
+          tappeSegnate={tappeSegnate}
           tappeTotali={STAGES.length}
         />
 
         <Text style={styles.introLabel}>{heading}</Text>
-        <Text style={styles.introTitle}>
-          Ecco a che punto è il tuo percorso
-        </Text>
+        <Text style={styles.introTitle}>Il tuo promemoria per il Progetto di Vita</Text>
         <Text style={styles.introBody}>
-          Questo è un promemoria personale: segna tu le tappe completate e
-          aggiungi date e note. Restano salvate solo su questo dispositivo: non
-          vengono inviate al Comune né ad altri, non c&apos;è un account e
-          TutelApp non ti manda notifiche. Per sapere a che punto è davvero la
-          tua pratica, rivolgiti al servizio indicato qui sopra.
+          Qui puoi segnare le tappe, le date e le note che vuoi ricordare.
+          Le annotazioni restano su questo dispositivo. Per conoscere lo stato
+          ufficiale della richiesta, rivolgiti al servizio che la segue.
         </Text>
 
         {/* Timeline */}
         <View style={styles.timeline}>
           {STAGES.map((stage, idx) => {
-            const status =
-              idx < currentIndex
-                ? "done"
-                : idx === currentIndex
-                  ? "current"
-                  : "future";
+            const entry = entries[stage.id];
+            const status = entry.done ? "done" : idx === currentIndex ? "current" : "future";
             const isLast = idx === STAGES.length - 1;
             const isOpen = openId === stage.id;
-            const entry = entries[stage.id];
-            const entro = status === "current" ? scadenzaAttesa(idx, entries) : null;
-
-            const lineColor =
-              idx < currentIndex ? colors.success : "#EAD9C3";
+            const lineColor = entry.done ? colors.success : "#EAD9C3";
             const tone = FUTURE_TONES[idx % FUTURE_TONES.length];
 
             return (
@@ -574,12 +484,12 @@ export default function Tracker() {
                     </Text>
                     {status === "done" && (
                       <View style={styles.doneBadge}>
-                        <Text style={styles.doneBadgeText}>Completata</Text>
+                        <Text style={styles.doneBadgeText}>Segnata</Text>
                       </View>
                     )}
                     {status === "current" && (
                       <View style={[styles.currentBadge, { backgroundColor: warm.warm }]}>
-                        <Text style={styles.currentBadgeText}>In corso</Text>
+                        <Text style={styles.currentBadgeText}>Da segnare</Text>
                       </View>
                     )}
                   </View>
@@ -604,26 +514,6 @@ export default function Tracker() {
                   {entry.note ? (
                     <Text style={styles.noteShown}>“{entry.note}”</Text>
                   ) : null}
-
-                  {/* Tempo di attesa stimato + rassicurazione — solo tappa in corso */}
-                  {status === "current" && stage.attesa && (
-                    <View style={styles.waitCard} testID="tracker-wait-card">
-                      <View style={styles.waitHead}>
-                        <Ionicons name="hourglass-outline" size={18} color={colors.brandPrimary} />
-                        <Text style={styles.waitText}>{stage.attesa}</Text>
-                      </View>
-                      {stage.attesaReassure && (
-                        <Text style={styles.waitReassure}>
-                          {entro
-                            ? stage.attesaReassure.replace("{data}", `il ${entro}`)
-                            : stage.attesaReassure.replace(
-                                "{data}",
-                                `${stage.attesaGiorni} giorni`,
-                              )}
-                        </Text>
-                      )}
-                    </View>
-                  )}
 
                   {/* Prossimo passo consigliato — solo sulla tappa in corso */}
                   {status === "current" && (
@@ -658,11 +548,11 @@ export default function Tracker() {
                   <Pressable accessibilityRole="button"
                     onPress={() => {
                       // Aprendo l'editor, se manca la data propone quella di oggi (modificabile).
-                      if (!isOpen && !entry.date) setField(stage.id, "date", formatItDate(new Date()));
                       setOpenId(isOpen ? null : stage.id);
                     }}
                     style={styles.editToggle}
                     hitSlop={8}
+                    disabled={!ready}
                     testID={`tracker-edit-toggle-${stage.id}`}
                   >
                     <Ionicons
@@ -707,29 +597,27 @@ export default function Tracker() {
                         testID={`tracker-note-input-${stage.id}`}
                       />
                       <View style={styles.editorActions}>
-                        {status !== "future" && (
-                          <Pressable
-                            onPress={() => {
-                              setDone(stage.id, !entry.done);
-                              setOpenId(null);
-                            }}
-                            style={({ pressed }) => [
-                              styles.doneBtn,
-                              pressed && { opacity: 0.9 },
-                            ]}
-                            accessibilityRole="button"
-                            testID={`tracker-done-${stage.id}`}
-                          >
-                            <Ionicons
-                              name={entry.done ? "refresh-outline" : "checkmark-circle-outline"}
-                              size={18}
-                              color={colors.onSurface}
-                            />
-                            <Text style={styles.doneBtnText}>
-                              {entry.done ? "Riapri tappa" : "Tappa completata"}
-                            </Text>
-                          </Pressable>
-                        )}
+                        <Pressable
+                          onPress={() => {
+                            setDone(stage.id, !entry.done);
+                            setOpenId(null);
+                          }}
+                          style={({ pressed }) => [
+                            styles.doneBtn,
+                            pressed && { opacity: 0.9 },
+                          ]}
+                          accessibilityRole="button"
+                          testID={`tracker-done-${stage.id}`}
+                        >
+                          <Ionicons
+                            name={entry.done ? "refresh-outline" : "checkmark-circle-outline"}
+                            size={18}
+                            color={colors.onSurface}
+                          />
+                          <Text style={styles.doneBtnText}>
+                            {entry.done ? "Annulla spunta" : "Segna come fatta"}
+                          </Text>
+                        </Pressable>
                         <Pressable accessibilityRole="button"
                           onPress={() => setOpenId(null)}
                           style={({ pressed }) => [
@@ -827,19 +715,12 @@ export default function Tracker() {
               Promemoria costruiti sulle tappe e sulle date che hai segnato tu.
             </Text>
 
+            {notifications.length === 0 && (
+              <Text style={styles.sheetSub}>Qui compariranno i promemoria quando inizi a segnare le tappe.</Text>
+            )}
             {notifications.map((n) => {
-              const toneColor =
-                n.tone === "ok"
-                  ? colors.success
-                  : n.tone === "action"
-                    ? warm.warm
-                    : colors.brandPrimary;
-              const toneBg =
-                n.tone === "ok"
-                  ? colors.successSoft
-                  : n.tone === "action"
-                    ? warm.warmSoft
-                    : colors.brandSecondary;
+              const toneColor = n.tone === "ok" ? colors.success : warm.warm;
+              const toneBg = n.tone === "ok" ? colors.successSoft : warm.warmSoft;
               return (
                 <View key={n.id} style={styles.notifRow} testID={`tracker-notif-${n.id}`}>
                   <View style={[styles.notifIcon, { backgroundColor: toneBg }]}>
@@ -857,8 +738,7 @@ export default function Tracker() {
             })}
 
             <Text style={styles.sheetFoot}>
-              Promemoria mostrati nell&apos;app. Nessuna notifica viene inviata al
-              telefono in questa versione.
+              Questi promemoria si leggono qui, nella tua pratica.
             </Text>
           </Pressable>
         </Pressable>
@@ -1139,30 +1019,6 @@ const styles = StyleSheet.create({
     lineHeight: 19,
     color: colors.onSurfaceSecondary,
     marginTop: 2,
-  },
-  waitCard: {
-    backgroundColor: colors.brandSecondary,
-    borderRadius: radius.md,
-    padding: spacing.md,
-    marginTop: spacing.md,
-  },
-  waitHead: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: spacing.sm,
-  },
-  waitText: {
-    flex: 1,
-    fontSize: 13.5,
-    fontWeight: "800",
-    color: colors.onBrandSecondary,
-    lineHeight: 19,
-  },
-  waitReassure: {
-    fontSize: 12.5,
-    lineHeight: 18,
-    color: colors.onSurface,
-    marginTop: 6,
   },
   actionCard: {
     flexDirection: "row",
