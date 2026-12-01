@@ -32,3 +32,12 @@ nessuna
 Nessun record applicativo è stato aggiunto. I 37 codici mancanti non sono conteggiati come Comuni completati.
 
 Nessuna email, nessuna modifica a file protetti, nessun merge o deploy.
+
+
+## Addendum 01/12/2026 — SITUAS e coordinate
+
+- File SITUAS ufficiale già presente in Library: \`Elenco dei codici e delle denominazioni delle unità territoriali Data Indagine 18-11-2026 Stampa 18112026093513(1).json\`.
+- Verifica programmatica: 7.894 righe, 7.894 codici \`PRO_COM_T\` univoci; tutti i 37 codici mancanti del registro sono presenti nell'export.
+- Istat, confini amministrativi al 01/01/2026: https://www.istat.it/storage/cartografia/confini_amministrativi/non_generalizzati/2026/Limiti01012026.zip
+- Apertura web: HTTP 400 \`Unsupported content-type: application/zip\`; \`container.download\`: \`download failed\`.
+- Il file shapefile non è stato acquisito; nessuna coordinata è stata derivata e nessun record è stato importato.
