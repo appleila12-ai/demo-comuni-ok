@@ -74,3 +74,14 @@ Fonti lette il 01/12/2026:
 **Nuovo prossimo passo:** recuperare gli allegati degli atti comunali del 02/03/2026 e 24/06/2026 e confermare con la pagina/ufficio se il modulo SAD pubblicato è ancora in uso. Fino ad allora restano non verificati i parametri economici correnti e le modalità aggiornate del trasporto sociale.
 
 Stato invariato: Fregona PARZIALE; 0 Comuni completati, 0 chiusi integralmente in attesa, nessuna scheda applicativa modificata, nessuna email inviata.
+
+
+## Addendum verificabile — 01/12/2026, attività e associazioni sportive
+
+La pagina ufficiale del Comune «RIDATTI UNA MOSSA» (pubblicata 11/06/2026, aggiornata 23/06/2026) documenta la partecipazione di Fregona al progetto ULSS 2 e cita sei attività/realtà: calcio camminato ASD Cappella Maggiore/Fregona, gruppo di cammino Consulta dello Sport, karate ASD Ren Bu Kan Dojo, orienteering ASD Orienteering Tarzo, pallavolo ASD Cappella Maggiore/Fregona/Sarmede e yoga con Sandra Collodel.
+
+La partecipazione alle attività è indicata come gratuita previa tessera assicurativa da 10 euro. Il Comune rimanda al calendario ULSS 2, ma la pagina ULSS ha restituito HTTP 403 e il calendario non è stato acquisito. Non vengono quindi pubblicati orari o disponibilità attuali; l'avviso prova il coinvolgimento nell'iniziativa 2026, non la continuità del programma a dicembre né la completezza dell'elenco associativo.
+
+Fonte: https://www.comune.fregona.tv.it/notizie/RIDATTI-UNA-MOSSA.html — letta il 01/12/2026.
+
+**Nuovo prossimo passo:** recuperare il calendario ULSS 2 o una pagina aggiornata delle associazioni locali; non dichiarare completa la rete associativa sulla base di questo singolo avviso.
