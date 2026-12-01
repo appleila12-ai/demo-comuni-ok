@@ -71,7 +71,7 @@ const TAPPE: Tappa[] = [
   {
     id: "diagnosi",
     titolo: "Dopo la diagnosi",
-    testo: "Esenzione dal ticket, malattia al lavoro, sportello sociale: le prime cose da sapere.",
+    testo: "Esenzione dal ticket, malattia e permessi Legge 104, sportello sociale: le prime cose da sapere.",
     icon: "leaf-outline",
     color: topics.percorso,
     principale: { label: "Primi passi", route: "/primi-passi" },

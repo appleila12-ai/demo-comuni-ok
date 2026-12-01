@@ -20,6 +20,8 @@ const apri = (url: string) => Linking.openURL(url).catch(() => {});
 export function AiutiPerBisogno({ aperto }: { aperto?: string | null }) {
   const router = useRouter();
   const [su, setSu] = useState<string | null>(aperto ?? null);
+  const casaAperta = su === "cure-domicilio" ? "casa" : su;
+  const sezioneAperta = su === "trasporto-sociale" ? "trasporto" : casaAperta;
   const tel = comune.telefono ? comune.telefono.replace(/\s+/g, "") : "";
   const chiamaComune: AzioneScheda[] = tel
     ? [{ label: `Chiama ${comune.ente}`, icon: "call-outline", onPress: () => apri(`tel:${tel}`), testID: "bisogno-chiama" }]
@@ -32,24 +34,28 @@ export function AiutiPerBisogno({ aperto }: { aperto?: string | null }) {
     {
       id: "casa",
       titolo: "Aiuto a casa",
-      sub: "Vita quotidiana e cure a domicilio",
+      sub: su === "cure-domicilio" ? "Cure a domicilio" : "Vita quotidiana e cure a domicilio",
       icon: "home-outline",
       corpo: (
         <View>
-          <Text style={s.sotto}>Aiuto nella vita quotidiana (SAD)</Text>
-          <SchedaAzione
-            testID="bisogno-casa-sad"
-            adesso="Chiedi un colloquio ai Servizi Sociali: ti aiutano nell'igiene e nella cura della persona e della casa."
-            azioni={chiamaComune}
-            rivolgerti={[`Servizi Sociali: ${contattoComune}`]}
-            preparare={["L'ISEE: il contributo per il servizio dipende dall'ISEE"]}
-            preparareAzioni={[{ label: "Le mie scadenze (ISEE)", icon: "alarm-outline", onPress: () => router.push("/scadenze" as any) }]}
-          />
+          {su !== "cure-domicilio" && (
+            <View>
+              <Text style={s.sotto}>Aiuto nella vita quotidiana (SAD)</Text>
+              <SchedaAzione
+                testID="bisogno-casa-sad"
+                adesso="Chiedi un colloquio ai Servizi Sociali: ti aiutano nell'igiene e nella cura della persona e della casa."
+                azioni={chiamaComune}
+                rivolgerti={[`Servizi Sociali: ${contattoComune}`]}
+                preparare={["L'ISEE: il contributo per il servizio dipende dall'ISEE"]}
+                preparareAzioni={[{ label: "Le mie scadenze (ISEE)", icon: "alarm-outline", onPress: () => router.push("/scadenze" as any) }]}
+              />
+            </View>
+          )}
           <Text style={s.sotto}>Cure a domicilio (ADI)</Text>
           <SchedaAzione
             testID="bisogno-casa-adi"
-            adesso="Chiedi al medico curante di attivare le cure a casa: infermieri, medicazioni, prelievi. È gratuita."
-            rivolgerti={["Il tuo medico curante: è lui ad attivare l'assistenza domiciliare integrata (ASL)"]}
+            adesso="Parla con il medico di famiglia o con il pediatra per capire se è opportuno richiedere cure a casa."
+            rivolgerti={["Per informazioni sul percorso, chiedi al tuo distretto sanitario."]}
           />
         </View>
       ),
@@ -57,16 +63,26 @@ export function AiutiPerBisogno({ aperto }: { aperto?: string | null }) {
     {
       id: "trasporto",
       titolo: "Trasporti",
-      sub: "Per visite ed esami",
+      sub: "Visite, terapie e spostamenti di tutti i giorni",
       icon: "car-outline",
       corpo: (
-        <SchedaAzione
-          testID="bisogno-trasporto"
-          adesso="Chiedi il trasporto protetto con la Pubblica Assistenza per visite ed esami."
-          azioni={chiamaComune}
-          rivolgerti={[comune.trasporto, "La richiesta passa dal medico curante o dalla convenzione con l'ASL"].filter(Boolean)}
-          preparare={["Impossibilità di deambulazione o patologie complesse: sono i requisiti indicati nella scheda qui sotto"]}
-        />
+        <View>
+          {su !== "trasporto-sociale" && <>
+            <Text style={s.sotto}>Trasporto per visite e terapie</Text>
+            <SchedaAzione
+              testID="bisogno-trasporto"
+              adesso="Chiedi al medico di famiglia o al distretto sanitario quale trasporto è adatto alla visita o alla terapia."
+              rivolgerti={["Medico di famiglia o distretto sanitario"]}
+            />
+          </>}
+          <Text style={s.sotto}>Spostamenti di tutti i giorni</Text>
+          <SchedaAzione
+            testID="bisogno-trasporto-sociale"
+            adesso="Chiedi ai Servizi sociali quali opzioni di trasporto sono disponibili e come fare richiesta."
+            azioni={chiamaComune}
+            rivolgerti={[contattoComune]}
+          />
+        </View>
       ),
     },
     {
@@ -107,7 +123,7 @@ export function AiutiPerBisogno({ aperto }: { aperto?: string | null }) {
     <View testID="territorio-bisogni">
       <Text style={s.titolo} accessibilityRole="header">Di cosa hai bisogno?</Text>
       {bisogni.map((b) => {
-        const open = su === b.id;
+        const open = sezioneAperta === b.id;
         return (
           <View key={b.id} style={s.box} testID={`bisogno-${b.id}`}>
             <Pressable

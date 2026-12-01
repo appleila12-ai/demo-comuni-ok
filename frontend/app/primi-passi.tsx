@@ -28,7 +28,7 @@ function buildPrimiPassi() {
     icon: "medkit-outline" as const,
     title: "Esenzione ticket per patologia",
     body:
-      "Con una malattia cronica o rara riconosciuta puoi non pagare il ticket per visite ed esami legati alla tua patologia. Il codice esenzione (es. 048 per patologie oncologiche) è indicato nell'elenco del Ministero della Salute. Chi ne ha diritto: chi ha una diagnosi certificata da uno specialista del Servizio Sanitario. Si richiede alla ASL con il certificato dello specialista.",
+      "Esenzione per patologia: con una malattia cronica o rara riconosciuta puoi non pagare il ticket per visite ed esami legati a quella patologia. Il codice esenzione (es. 048 per patologie oncologiche) è indicato nell'elenco del Ministero della Salute. Si richiede alla ASL con il certificato dello specialista di una struttura pubblica.\n\nEsenzione per invalidità: si chiede con la copia del verbale rilasciato dalla commissione medica.",
     link: comune.esenzioneTicket,
     // Per i Comuni della provincia della Spezia (ASL 5) c'è la scheda con cosa portare
     ...(comune.provincia === "SP" || comune.slug === "genova" || comune.slug === "nuoro" || comune.slug in ESENZIONE_ASL ? { route: "/esenzione-ticket" as const } : {}),
@@ -65,12 +65,12 @@ function buildPrimiPassi() {
   {
     id: "malattia",
     icon: "calendar-outline" as const,
-    title: "Congedo per malattia",
+    title: "Malattia e permessi Legge 104",
     body:
-      "Malattia ordinaria: basta il certificato del tuo medico inviato all'INPS; sei coperto secondo il tuo contratto, con un limite di giorni (periodo di comporto). Permessi Legge 104: sono 3 giorni al mese retribuiti in più, ma spettano solo dopo il riconoscimento della disabilità grave (art. 3 comma 3). Finché non hai il verbale, usa la malattia ordinaria.",
+      "Assenza per malattia: si usa quando non riesci a lavorare per la tua salute. Il medico curante trasmette il certificato di malattia. Verifica le regole del tuo contratto, anche per la durata della tutela del posto di lavoro.\n\nPermessi Legge 104: sono assenze retribuite che puoi chiedere se hai i requisiti. L'INPS spiega come richiederle per te o per assistere un familiare. In alcuni casi l'INPS ammette una certificazione provvisoria: guarda la scheda ufficiale INPS sui permessi.",
     link: {
-      label: "INPS · Indennità di malattia",
-      url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit--di-malattia-e-visite-mediche-di-controllo.html",
+      label: "INPS · Permessi legge 104/1992",
+      url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50098.indennit-per-permessi-fruiti-dai-lavoratori-per-assistere-familiari-disabili-in-situazione-di-gravit-o-fruiti-dai-lavoratori-disabili.html",
     },
     color: topics.lavoro,
   },
@@ -78,7 +78,7 @@ function buildPrimiPassi() {
     id: "sportello",
     icon: "business-outline" as const,
     title: `Sportello sociale ${comune.delEnte}`,
-    body: `${[comune.ente, comune.indirizzo].filter(Boolean).join(" · ")}.${comune.orari ? ` Orari: ${comune.orari}.` : ""} Un primo ascolto gratuito per capire di cosa hai bisogno e quali servizi puoi attivare subito, anche senza verbale.${comune.telefono ? "" : comune.soloElenco ? " I recapiti di questo Comune non sono ancora in TutelApp." : " I recapiti li trovi sul sito del Comune."}`,
+    body: `${[comune.ente, comune.indirizzo].filter(Boolean).join(" · ")}.${comune.orari ? ` Orari: ${comune.orari}.` : ""} ${comune.sportelloTesto ?? "Un primo ascolto gratuito per capire di cosa hai bisogno e quali servizi puoi attivare subito, anche senza verbale."}${comune.telefono ? "" : comune.soloElenco ? " I recapiti di questo Comune non sono ancora in TutelApp." : " I recapiti li trovi sul sito del Comune."}`,
     link: comune.telefono
       ? { label: `Chiama ${comune.ente} · ${comune.telefono}`, url: `tel:${comune.telefono.replace(/\s+/g, "")}` }
       : { label: comune.soloElenco ? "Sito del Comune" : "Sito dei servizi sociali", url: comune.sitoWeb },
