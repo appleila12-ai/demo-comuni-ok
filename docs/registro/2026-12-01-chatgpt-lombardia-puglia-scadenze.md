@@ -72,3 +72,11 @@ Sono stati letti integralmente gli Avvisi regionali e le FAQ delle due misure 20
 - Pagina e Avviso Patto di Cura: https://cral.regione.puglia.it/web/welfare-diritti-e-cittadinanza/-/patto-di-cura-2027-2029-al-via-le-domande-dal-17-novembre ; https://cral.regione.puglia.it/documents/63821/13764701/Allegato%2B1_Avviso%2BPatto%2Bdi%2BCura_27_29.pdf/2c75f460-4a4c-beab-eb33-4e9c944274d3?t=1794932538799
 
 **Stato:** verifica documentale regionale aggiornata; nessuna modifica applicativa, nessuna email, nessun merge/pubblicazione. Il file `bonus.ts` resta non modificabile finché la PR #427 è aperta.
+
+
+## Stato tecnico aggiornato — 01/12/2026
+
+- Ramo riallineato a `main` con merge commit `285ae9aced5ca0f191af9c8bef4394df48616bf9`.
+- Confronto diretto con `main`: 10 commit avanti, 0 indietro; le sole differenze effettive sono i due documenti della proposta.
+- PR #427 resta aperta e modifica `frontend/src/lib/bonus.ts`; nessuna patch a quel file è stata applicata.
+- Controlli del nuovo commit: GitHub Actions in corso; Netlify Deploy Preview in attesa. Nessuna verifica visiva dichiarata.
