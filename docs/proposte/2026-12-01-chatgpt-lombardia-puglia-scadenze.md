@@ -35,16 +35,20 @@ Stato: documentazione di proposta; nessuna modifica applicativa. Il file è già
 - Fonte avviso PDF integrale: https://www.comune.desenzano.brescia.it/ocmultibinary/download/9881/241871/2/2a76f28abacbc9fe97b1aa11a44d78a0.pdf/file/Avviso%2Bpubblico_erogazione%2Bcontributi%2Btrasporto%2Bpersone%2Bcon%2Bdisabilita.pdf
 - Consultati il 01/12/2026. Ufficio istruzione: istruzione@comune.desenzano.brescia.it, tel. 030 9994160.
 
-## 3. Puglia — Buoni Servizio 2026/2027: seconda finestra non ancora verificata
+## 3. Puglia — Buoni Servizio 2026/2027: seconda finestra prevista dall'avviso, attivazione da verificare per Ambito
 
 - ID esistente: `puglia-buoni-servizio-2026-2027`.
-- La scheda attuale presenta una seconda finestra dal 30/10/2026 al 30/11/2026 e usa come fonte la pagina del Comune di Taranto.
-- La pagina ufficiale attualmente collegata descrive invece la prima finestra: domande dal 15/05/2026 ore 12:00 al 15/06/2026 ore 12:00. Non documenta la seconda finestra 30/10–30/11.
-- La PR #429 citava una D.D. n.933 del 28/10/2026 come atto di non attivazione della seconda finestra. In questa verifica non è stato possibile recuperare e leggere il PDF integrale dell'atto né riprodurre in modo indipendente il risultato specifico nell'Albo regionale.
-- **Non applicare ancora** la modifica a `stato: "chiuso"` sulla base della sola citazione della D.D.933. Prima acquisire e archiviare l'atto integrale e verificare eventuali provvedimenti successivi. Fino ad allora la scadenza 30/11/2026 e la non attivazione della seconda finestra restano da verificare; non usarle in un post.
-- Fonte ufficiale attualmente collegata alla scheda: https://comune.taranto.it/it/news/buoni-servizio-2026-2027-per-anziani-e-persone-con-disabilita-aperto-il-nuovo-avviso-regionale?type=3
-- Archivio ufficiale Albo Pretorio Regione Puglia da cui recuperare l'atto: https://albonline.regione.puglia.it/web/guest/archivio
-- Pagina del Comune di Taranto consultata il 01/12/2026: pubblicata il 18/05/2026, ultimo aggiornamento 18/05/2026.
+- La scheda attuale presenta la seconda finestra dal 30/10/2026 al 30/11/2026, ore 12:00.
+- L'avviso regionale integrale allegato alla pagina ufficiale del Comune di Taranto, art. 8, comma 1, prevede effettivamente due finestre ordinarie: la seconda va dalle ore 12:00 del 30/10/2026 alle ore 12:00 del 30/11/2026.
+- L'art. 8, comma 3, precisa però che le domande sono candidabili solo per servizi in Ambiti nei quali la piattaforma verifica fondi residui non inferiori a €15.000 oppure nuove risorse aggiuntive di pari importo minimo. La finestra generale non garantisce quindi l'attivazione in ogni Ambito.
+- L'art. 8, comma 2, prevede una proroga automatica di tre giorni soltanto in caso di disfunzione della piattaforma telematica accertata, con comunicazione urgente del RUP e notifica agli Ambiti e ai gestori. Non è stata trovata una comunicazione ufficiale di questo tipo.
+- La pagina riepilogativa del Comune di Taranto descrive la prima finestra (15/05/2026 ore 12:00–15/06/2026 ore 12:00), mentre il PDF integrale contiene entrambe le finestre.
+- La PR #429 citava una D.D. n.933 del 28/10/2026 come atto di non attivazione della seconda finestra. In questa verifica non è stato possibile recuperare e leggere il PDF integrale della D.D.933 né riprodurre in modo indipendente il risultato specifico nell'Albo regionale.
+- **Non applicare una chiusura regionale generalizzata** sulla base della sola citazione della D.D.933. Prima acquisire l'atto integrale, verificarne l'ambito territoriale e controllare eventuali provvedimenti successivi. Nel frattempo la scheda va considerata non confermata per il singolo Ambito se non è documentata la disponibilità delle risorse; non presentare la finestra come sicuramente attiva per ogni Comune pugliese.
+- Fonte pagina istituzionale: https://comune.taranto.it/it/news/buoni-servizio-2026-2027-per-anziani-e-persone-con-disabilita-aperto-il-nuovo-avviso-regionale?type=3
+- Fonte avviso integrale PDF: https://taranto-api.municipiumapp.it/s3/7152/allegati/avvisi-2026/allegato-2-avviso-pubblico-26_27.pdf
+- Archivio ufficiale Albo Pretorio Regione Puglia: https://albonline.regione.puglia.it/web/guest/archivio
+- Consultati il 01/12/2026.
 
 ## 4. Puglia — Sostegno Familiare 2027–2028: finestra aperta, fuori dai prossimi sette giorni
 
