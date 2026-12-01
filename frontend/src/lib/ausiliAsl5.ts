@@ -27,7 +27,7 @@ export function mailProtesicaAsl5(nomeComune: string): { mail: string; zona: str
 }
 
 export const COME_SI_PRESENTA_AUSILI_ASL5 =
-  "La prescrizione, scritta sul modulo apposito (allegato 5 al DPCM 12 gennaio 2017), va inviata per mail al servizio protesica dell'ASL 5, all'indirizzo dedicato alla tua zona.";
+  "La prescrizione va scritta sul modello prescrittivo che l'ASL 5 pubblica sulla sua pagina (\"Fac simile modello prescrittivo, allegato A\") e inviata per mail al servizio protesica dell'ASL 5, all'indirizzo dedicato alla tua zona. Il modello è dell'ASL; l'elenco dei dispositivi che si possono prescrivere è invece il nomenclatore nazionale (allegato 5 al DPCM 12 gennaio 2017).";
 
 export const SENZA_MAIL_AUSILI_ASL5 =
   "Se non riesci a inviare la mail, puoi andare di persona in uno di questi sportelli dei Distretti socio sanitari, senza bisogno di appuntamento. Gli orari sono quelli comunicati dall'ASL a novembre 2026 e possono cambiare: prima di andare chiedi conferma all'Ufficio Relazioni con il Pubblico dell'ASL 5:";
@@ -46,7 +46,7 @@ export const SPORTELLI_AUSILI_ASL5: { luogo: string; quando: string }[] = [
 ];
 
 export const DOCUMENTI_AUSILI_ASL5 = [
-  "Prescrizione medica sul modulo apposito (allegato 5 al DPCM 12 gennaio 2017), del medico specialista di una struttura pubblica. Per alcuni ausili basta la ricetta rossa del medico di famiglia, completa in tutti i campi, con il codice identificativo ISO e quanto serve per quell'ausilio, compresi i campi che vanno firmati per presa visione e impegno dal paziente o dal caregiver",
+  "Prescrizione medica sul modello prescrittivo dell'ASL 5 (allegato A), del medico specialista di una struttura pubblica. Per alcuni ausili basta la ricetta rossa del medico di famiglia, completa in tutti i campi, con il codice identificativo ISO e quanto serve per quell'ausilio, compresi i campi che vanno firmati per presa visione e impegno dal paziente o dal caregiver",
   "Dati del paziente o del caregiver: indirizzo di consegna, telefono ed email",
   "Copia della tessera sanitaria",
   "Copia del riconoscimento di invalidità per la patologia collegata all'ausilio, oppure la domanda di invalidità in corso per una patologia grave",

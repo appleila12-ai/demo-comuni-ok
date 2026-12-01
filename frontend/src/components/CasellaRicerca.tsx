@@ -1,14 +1,15 @@
 // Casella "Scrivi cosa ti serve": la risposta compare subito, con il bottone
 // per la pagina giusta. Quello che si scrive non esce dal telefono.
 
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import Ionicons from "@react-native-vector-icons/ionicons";
 import { useRouter } from "expo-router";
 
 import { colors, fonts, radius, spacing } from "@/src/theme";
 import { comune } from "@/src/config/comune";
-import { ESEMPI, STRUMENTI, cerca } from "@/src/lib/ricerca";
+import { ESEMPI, STRUMENTI, cerca, chiarimento } from "@/src/lib/ricerca";
+import { cercaLea } from "@/src/lib/ricercaLea2026";
 import { BottoneSalva } from "@/src/components/BottoneSalva";
 import { dimenticaRicerca, leggiRicerca, salvaRicerca } from "@/src/lib/riprendi";
 import { useNomeUtente } from "@/src/lib/nomeUtente";
@@ -20,7 +21,28 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
   const router = useRouter();
   const nome = useNomeUtente();
   const [testo, setTesto] = useState("");
-  const risultati = useMemo(() => (testo.trim().length >= 3 ? cerca(testo) : []), [testo]);
+  const input = useRef<TextInput>(null);
+  const [precedenteLea, setPrecedenteLea] = useState<string>();
+  const rispostaLea = useMemo(
+    () => testo.trim().length >= 3 ? cercaLea(testo, precedenteLea) : undefined,
+    [testo, precedenteLea],
+  );
+  const risultati = useMemo(() => {
+    if (testo.trim().length < 3) return [];
+    const risultatiRicerca = cerca(testo);
+    if (!rispostaLea) return risultatiRicerca;
+    const routeLea = rispostaLea.route.split("?")[0];
+    return [rispostaLea, ...risultatiRicerca.filter(({ route }) => route !== routeLea)].slice(0, 5);
+  }, [testo, rispostaLea]);
+  const codiceLea = rispostaLea?.codiceLea;
+  const preparaDomandaSuccessiva = () => {
+    if (!codiceLea) return;
+    setPrecedenteLea(codiceLea);
+    setTesto("");
+    input.current?.focus();
+  };
+  // Richiesta breve e ambigua: una sola domanda con poche opzioni, al posto dell'elenco
+  const domanda = useMemo(() => (testo.trim().length >= 3 ? chiarimento(testo) : null), [testo]);
   // L'ultima ricerca resta solo su questo telefono, per poterla riprendere
   const [ultima, setUltima] = useState<string | null>(null);
 
@@ -42,17 +64,25 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
       <View style={styles.inputRiga}>
         <Ionicons name="search" size={20} color={colors.onSurfaceSecondary} />
         <TextInput
+          ref={input}
           value={testo}
           onChangeText={setTesto}
           placeholder="Scrivi cosa ti serve…"
           placeholderTextColor="#8C8374"
           style={styles.input}
           returnKeyType="search"
+          onSubmitEditing={() => {
+            // Invio: se il bisogno è chiaro si apre subito la pagina giusta
+            if (!domanda && risultati.length > 0) vai(risultati[0].route);
+          }}
           accessibilityLabel="Scrivi cosa ti serve"
           testID={`${testID}-input`}
         />
         {testo ? (
-          <Pressable accessibilityRole="button" onPress={() => setTesto("")} hitSlop={10} accessibilityLabel="Cancella">
+          <Pressable accessibilityRole="button" onPress={() => {
+            setTesto("");
+            setPrecedenteLea(undefined);
+          }} hitSlop={10} accessibilityLabel="Cancella">
             <Ionicons name="close-circle" size={20} color={colors.onSurfaceSecondary} />
           </Pressable>
         ) : null}
@@ -86,10 +116,19 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
         </View>
       )}
 
+      {precedenteLea && testo.trim().length < 3 ? (
+        <View style={styles.riprendi} accessibilityLiveRegion="polite">
+          <Text style={styles.riprendiText}>Altra domanda sull’esenzione {precedenteLea}</Text>
+          <Pressable accessibilityRole="button" onPress={() => setPrecedenteLea(undefined)}>
+            <Text style={styles.chipText}>Nuova ricerca</Text>
+          </Pressable>
+        </View>
+      ) : null}
+
       {/* Esempi da toccare */}
       {testo.trim().length < 3 && (
         <View style={styles.esempi}>
-          <Text style={styles.esempiLabel}>Per esempio:</Text>
+          <Text style={styles.esempiLabel}>Bastano poche parole</Text>
           <View style={styles.chips}>
             {ESEMPI_VALIDI.map((e) => (
               <Pressable
@@ -105,10 +144,44 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
         </View>
       )}
 
-      {/* Risposta */}
-      {testo.trim().length >= 3 && risultati.length > 0 && (
-        <View style={styles.risultati} testID={`${testID}-risultati`}>
+      {/* Richiesta ambigua: una sola domanda, poche opzioni */}
+      {domanda && (
+        <View style={styles.risultati} testID={`${testID}-domanda`}>
           <View style={[styles.risposta, { backgroundColor: t.warmSoft }]}>
+            <Text style={styles.rispostaTitolo} accessibilityRole="header">{domanda.domanda}</Text>
+            <View style={styles.opzioni}>
+              {domanda.opzioni.map((o) => (
+                <Pressable
+                  key={o.label}
+                  onPress={() => vai(o.route)}
+                  style={({ pressed }) => [styles.opzione, pressed && { opacity: 0.85 }]}
+                  accessibilityRole="button"
+                  testID={`${testID}-opzione`}
+                >
+                  <Text style={styles.opzioneText}>{o.label}</Text>
+                  <Ionicons name="arrow-forward" size={16} color={colors.brandPrimaryDark} />
+                </Pressable>
+              ))}
+            </View>
+            <Pressable
+              onPress={() => vai("/territorio?bisogno=parlare")}
+              style={styles.nonSo}
+              accessibilityRole="link"
+              testID={`${testID}-non-so`}
+            >
+              <Text style={styles.nonSoText}>Non so scegliere: parla con {comune.ente}</Text>
+            </Pressable>
+            <Pressable onPress={() => vai("/hub")} style={styles.nonSo} accessibilityRole="link" testID={`${testID}-mappa`}>
+              <Text style={styles.nonSoText}>Vedi la mappa del percorso</Text>
+            </Pressable>
+          </View>
+        </View>
+      )}
+
+      {/* Risposta */}
+      {testo.trim().length >= 3 && !domanda && risultati.length > 0 && (
+        <View style={styles.risultati} testID={`${testID}-risultati`}>
+          <View style={[styles.risposta, { backgroundColor: t.warmSoft }]} accessibilityLiveRegion={rispostaLea ? "polite" : undefined}>
             <Text style={styles.rispostaTitolo}>{risultati[0].titolo}</Text>
             <Text style={styles.rispostaTesto}>{risultati[0].testo}</Text>
             <View style={styles.rigaBottoni}>
@@ -120,6 +193,15 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
                 <Text style={styles.btnText}>{risultati[0].bottone}</Text>
                 <Ionicons name="arrow-forward" size={16} color="#FFFFFF" />
               </Pressable>
+              {codiceLea ? (
+                <Pressable
+                  accessibilityRole="button"
+                  onPress={preparaDomandaSuccessiva}
+                  style={[styles.chip, styles.domandaSuccessiva]}
+                >
+                  <Text style={styles.chipText}>Fai un’altra domanda su questa esenzione</Text>
+                </Pressable>
+              ) : null}
               <BottoneSalva
                 conTesto
                 elemento={{ id: `risposta:${risultati[0].id}`, titolo: risultati[0].titolo, sotto: risultati[0].testo, route: risultati[0].route }}
@@ -145,7 +227,7 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
       )}
 
       {/* Nessuna risposta */}
-      {testo.trim().length >= 3 && risultati.length === 0 && (
+      {testo.trim().length >= 3 && !domanda && risultati.length === 0 && (
         <View style={styles.risultati}>
           <Text style={styles.rispostaTesto}>
             Non ho trovato una risposta. Prova con altre parole, oppure chiedi ai{" "}
@@ -158,6 +240,9 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
           >
             <Text style={styles.btnText}>Contatti del Comune</Text>
             <Ionicons name="arrow-forward" size={16} color="#FFFFFF" />
+          </Pressable>
+          <Pressable onPress={() => vai("/hub")} style={styles.nonSo} accessibilityRole="link" testID={`${testID}-mappa-vuoto`}>
+            <Text style={styles.nonSoText}>Vedi la mappa del percorso</Text>
           </Pressable>
           {/* Se la ricerca non trova nulla, tutti gli strumenti restano a un tocco */}
           <View style={styles.esempi}>
@@ -184,6 +269,23 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
 }
 
 const styles = StyleSheet.create({
+  opzioni: { gap: spacing.sm, marginTop: spacing.sm },
+  opzione: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: spacing.sm,
+    backgroundColor: colors.surface,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: radius.md,
+    paddingVertical: spacing.md,
+    paddingHorizontal: spacing.md,
+    minHeight: 48,
+  },
+  opzioneText: { flex: 1, fontSize: 15, fontWeight: "700", color: colors.onSurface },
+  nonSo: { paddingVertical: spacing.sm, marginTop: 2 },
+  nonSoText: { fontSize: 13, color: colors.brandPrimaryDark, textDecorationLine: "underline" },
   box: {
     backgroundColor: colors.surface,
     borderWidth: 2,
@@ -225,6 +327,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 7,
   },
+  domandaSuccessiva: { maxWidth: "100%", flexShrink: 1 },
   chipText: { fontSize: 13, color: colors.onSurface, fontWeight: "600" },
   risultati: { marginTop: spacing.md, gap: spacing.sm },
   risposta: { borderRadius: radius.md, padding: spacing.md },

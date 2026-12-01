@@ -31,9 +31,11 @@ import {
   type CasoEsenzione,
 } from "@/src/lib/esenzioneAsl5";
 import { Avviso, Bottone, Intro, Pagina, Scelte, paginaStili } from "@/src/components/Pagina";
+import { SchedaAzione } from "@/src/components/SchedaAzione";
 import { EsenzioneGenova } from "@/src/components/EsenzioneGenova";
 import { EsenzioneNuoro } from "@/src/components/EsenzioneNuoro";
 import { EsenzioneAsl } from "@/src/components/EsenzioneAsl";
+import { NovitaLea2026 } from "@/src/components/NovitaLea2026";
 import { ESENZIONE_ASL } from "@/src/lib/esenzioneAslRisposte";
 
 const apri = (url: string) => Linking.openURL(url).catch(() => {});
@@ -98,6 +100,7 @@ export default function EsenzioneTicket() {
             allo sportello dell&apos;azienda sanitaria prima di andare.
           </Avviso>
         ) : null}
+        <NovitaLea2026 />
         <Bottone
           label={comune.esenzioneTicket.label}
           icon="open-outline"
@@ -119,6 +122,32 @@ export default function EsenzioneTicket() {
         l&apos;invalidità viene registrata sul libretto sanitario. Scegli il tuo caso e vedi cosa
         portare.
       </Intro>
+
+      <NovitaLea2026 />
+      <SchedaAzione
+        testID="esenzione-azione"
+        adesso="Presenta la richiesta allo sportello del tuo distretto, o per mail. Prima scegli il caso qui sotto: vedi l'elenco giusto dei documenti."
+        azioni={[
+          {
+            label: "Chiama il centralino ASL 5 · 0187 5331",
+            icon: "call-outline",
+            onPress: () => apri(`tel:${ASL5_CENTRALINO.action.value}`),
+            testID: "esenzione-azione-tel",
+          },
+          {
+            label: "Pagina ASL 5 sull'esenzione ticket",
+            icon: "open-outline",
+            variante: "vuoto",
+            onPress: () => apri(ASL5_ESENZIONE.action.value),
+            testID: "esenzione-azione-asl5",
+          },
+        ]}
+        rivolgerti={[
+          `Distretto ${distrettoAsl5(comune.nomeBreve)} dell'ASL 5: sportello o mail del distretto (indicati più sotto)`,
+          "Centralino ASL 5 · 0187 5331",
+        ]}
+        preparare={DOCUMENTI_COMUNI}
+      />
 
       <View style={paginaStili.card}>
         <Scelte<CasoEsenzione>
@@ -150,6 +179,9 @@ export default function EsenzioneTicket() {
         <Avviso>Scegli il caso qui sopra: ti mostro l&apos;elenco giusto.</Avviso>
       )}
 
+      <Text style={paginaStili.titoloSezione} accessibilityRole="header">
+        Requisiti, eccezioni e fonti
+      </Text>
       <Text style={paginaStili.titoloSezione} accessibilityRole="header">
         Quali documenti dimostrano la patologia
       </Text>

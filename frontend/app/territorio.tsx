@@ -15,7 +15,7 @@ import {
 } from "react-native";
 import { SafeAreaView, useSafeAreaInsets } from "react-native-safe-area-context";
 import Ionicons from "@react-native-vector-icons/ionicons";
-import { useRouter } from "expo-router";
+import { useLocalSearchParams, useRouter } from "expo-router";
 import * as Print from "expo-print";
 import * as Sharing from "expo-sharing";
 import * as FileSystem from "expo-file-system/legacy";
@@ -36,6 +36,7 @@ import { comune } from "@/src/config/comune";
 import { useSezione } from "@/src/lib/statistiche";
 import { HeaderComune } from "@/src/components/HeaderComune";
 import { AvantiTappa } from "@/src/components/AvantiTappa";
+import { AiutiPerBisogno } from "@/src/components/AiutiPerBisogno";
 
 const ALTRI_CONTATTI = [
   { icon: "call-outline", title: "INPS — 803 164", subtitle: "Gratuito da telefono fisso · Lun–Ven 8–20, Sab 8–14", type: "tel", value: "803164" },
@@ -76,6 +77,7 @@ export default function Territorio() {
   // La regione è sempre quella del Comune (non si sceglie a mano)
   const regione = comune.regione;
   const [downloading, setDownloading] = useState(false);
+  const { bisogno } = useLocalSearchParams<{ bisogno?: string }>();
 
 
   const portal = REGIONAL_PORTALS[regione];
@@ -159,7 +161,9 @@ export default function Territorio() {
           </Text>
         </ImageBackground>
 
-        {/* Il Comune: primo riferimento per tutti gli aiuti */}
+        {typeof bisogno === "string" && <AiutiPerBisogno key={bisogno} aperto={bisogno} />}
+
+        {/* Contatti comunali per l'orientamento ai servizi sociali */}
         <View
           style={[styles.comuneCard, { borderColor: t.warm, backgroundColor: t.warmSoft }]}
           testID="territorio-comune"
@@ -168,15 +172,14 @@ export default function Territorio() {
             <ComuneLogo size={comune.logo ? 56 : 40} />
             <View style={styles.flex}>
               <Text style={[styles.comuneEyebrow, { color: t.warmDark }]}>
-                IL PRIMO PASSO È {comune.soggetto.toUpperCase()}
+                ORIENTAMENTO AI SERVIZI SOCIALI
               </Text>
               <Text style={styles.comuneNome}>{comune.nome}</Text>
               <Text style={styles.comuneEnte}>{comune.ente}</Text>
             </View>
           </View>
           <Text style={styles.comuneText}>
-            Assistenza a casa, trasporto, contributi e ausili passano quasi sempre dai{" "}
-            {comune.ente}: chiedi un colloquio, ti aiutano a capire a cosa hai diritto.
+            Per orientarti tra i servizi sociali del territorio, puoi chiedere un colloquio a {comune.ente}.
           </Text>
           {!!comune.indirizzo && (
             <Text style={styles.comuneInfo}>
@@ -224,6 +227,9 @@ export default function Territorio() {
             )}
           </View>
         </View>
+
+        {/* I bisogni, con il primo contatto (si apre da solo quello scelto in Home) */}
+        {typeof bisogno !== "string" && <AiutiPerBisogno />}
 
         {/* Unioni: il municipio di residenza */}
         <PaeseCard testID="territorio-paese" />

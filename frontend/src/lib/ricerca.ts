@@ -24,15 +24,11 @@ export type Risposta = {
   chiavi: string[];
 };
 
-/** Esempi mostrati sotto la casella (si toccano per provarli) */
-export const ESEMPI = [
-  "Permessi 104 per mia mamma",
-  "Farmacia aperta stanotte",
-  "Come chiedo l'invalidità",
-  "Aiuto in casa per un anziano",
-  "Bonus bollette",
-  "Prenotare una visita",
-];
+/**
+ * Esempi mostrati sotto la casella («Bastano poche parole»). Si toccano e danno lo stesso risultato che scrivendoli.
+ * La casella mostra solo quelli che portano davvero a qualcosa: se un contenuto cambia, l'esempio vecchio sparisce da solo.
+ */
+export const ESEMPI = ["ticket", "trasporto", "verbale", "aiuto a casa"];
 
 /**
  * Gli strumenti della Home. Se la ricerca non trova nulla vengono mostrati tutti,
@@ -57,13 +53,57 @@ export const STRUMENTI: { titolo: string; route: string }[] = [
   { titolo: "Importi aggiornati", route: "/importi" },
 ];
 
+/**
+ * Quando la richiesta è ambigua si fa UNA sola domanda, con poche opzioni che portano a una pagina vera.
+ * Le opzioni puntano solo a schede già presenti nell'app. `bisogno` apre il pannello giusto in /territorio.
+ */
+export type Chiarimento = {
+  id: string;
+  domanda: string;
+  opzioni: { label: string; route: string }[];
+};
+
+type RegolaChiarimento = Chiarimento & { frasi: string[] };
+
+const CHIARIMENTI: RegolaChiarimento[] = [
+  {
+    id: "trasporto",
+    frasi: ["trasporto", "trasporti", "trasportare", "trasporto disabili", "pulmino", "spostamenti", "accompagnamento in auto"],
+    domanda: "Ti serve per visite e terapie o per gli spostamenti di tutti i giorni?",
+    opzioni: [
+      { label: "Visite e terapie", route: "/territorio?bisogno=trasporto" },
+      { label: "Spostamenti di tutti i giorni", route: "/territorio?bisogno=trasporto-sociale" },
+    ],
+  },
+  {
+    id: "104",
+    frasi: ["104", "legge 104", "l 104", "la 104"],
+    domanda: "Cosa vuoi sapere sulla 104?",
+    opzioni: [
+      { label: "Come si chiede", route: "/percorso" },
+      { label: "Permessi al lavoro", route: "/lettere?id=permessi-104" },
+      { label: "Come leggere il verbale", route: "/verbale" },
+    ],
+  },
+  {
+    id: "aiuto-casa",
+    frasi: ["aiuto a casa", "aiuto casa", "aiuto in casa", "assistenza a casa", "assistenza casa", "assistenza domiciliare", "aiuto domiciliare"],
+    domanda: "Che tipo di aiuto a casa cerchi?",
+    opzioni: [
+      { label: "Aiuto nella vita quotidiana", route: "/territorio?bisogno=casa" },
+      { label: "Cure a domicilio", route: "/territorio?bisogno=cure-domicilio" },
+      { label: "Non so quale mi serve", route: "/territorio?bisogno=parlare" },
+    ],
+  },
+];
+
 const RISPOSTE: Risposta[] = [
   // --- Riconoscimento ---
   { id: "oncologico", titolo: "Malattia oncologica", testo: "Invalidità con iter più rapido, prestazioni, permessi e congedi sul lavoro ed esenzione ticket per chi ha un tumore o una malattia oncologica, con la fonte INPS.", route: "/oncologico", bottone: "Malattia oncologica", chiavi: ["tumore", "cancro", "oncologico", "oncologica", "oncologia", "malattia oncologica", "malato oncologico", "paziente oncologico", "neoplasia", "leucemia", "linfoma", "chemioterapia", "radioterapia", "ho un tumore", "mia madre ha un tumore", "mio padre ha un tumore", "mio marito ha un tumore", "mia moglie ha un tumore", "aiuto per chi ha un tumore", "terapie oncologiche", "certificato oncologico", "certificato oncologico introduttivo", "legge 80 2006", "invalidita oncologica", "invalidita per tumore"] },
   { id: "invalidita", titolo: "Chiedere l'invalidità civile e la 104", testo: "Si parte dal medico di famiglia, che invia online all'INPS il certificato introduttivo. Poi arriva la convocazione a visita.", route: "/percorso", bottone: "Il percorso passo passo", chiavi: ["invalidita", "invalidità", "domanda invalidita", "riconoscimento", "richiedere la 104", "richiesta 104", "ottenere la 104", "come si ottiene la 104", "domanda 104", "richiedere", "ottenere", "certificato medico", "certificato introduttivo", "legge 104", "104", "handicap", "percentuale", "visita inps", "commissione", "fibromialgia", "diabete", "insufficienza renale", "tetraplegia", "paraplegia", "amputazione", "pluridisabilita", "accertamento sanitario"] },
-  { id: "diagnosi", titolo: "Ho appena ricevuto una diagnosi", testo: "Le prime cose da sapere: esenzione dal ticket, malattia al lavoro e sportello sociale del Comune.", route: "/primi-passi", bottone: "Primi passi", chiavi: ["diagnosi", "appena scoperto", "malattia", "tumore", "cancro", "primi passi", "cosa fare", "da dove comincio", "sclerosi", "alzheimer", "demenza", "parkinson", "sla", "epilessia", "sindrome di down", "paralisi cerebrale", "distrofia", "cecita improvvisa", "diagnosi di autismo", "diagnosi autismo", "oncologico", "neoplasia", "leucemia", "linfoma", "adhd", "dislessia", "disprassia", "discalculia", "disgrafia", "dsa", "disturbi dell'apprendimento", "disturbi specifici dell'apprendimento", "fibromialgia", "diabete", "insufficienza renale", "tetraplegia", "paraplegia", "amputazione", "amputato", "fragilita", "pluridisabilita", "neuropsichiatria infantile", "patologia", "cardiopatia", "cardiopatico", "sma", "atrofia muscolare spinale", "spina bifida", "idrocefalo", "microcefalia", "encefalopatia", "neuropatia periferica", "miastenia gravis", "atassia", "atassia di friedreich", "corea di huntington", "huntington", "lupus", "artrite reumatoide", "spondilite anchilosante", "morbo di crohn", "crohn", "colite ulcerosa", "celiachia", "endometriosi", "emofilia", "talassemia", "fibrosi cistica", "bronchiectasie", "bpco", "ipertensione polmonare", "retinite pigmentosa", "maculopatia", "glaucoma", "sindrome di rett", "sindrome di tourette", "malattia reumatica", "malattia respiratoria", "non so da dove cominciare", "non so cosa fare", "non parla", "non cammina", "ritardo nello sviluppo", "ritardo del linguaggio", "ritardo psicomotorio", "non parla ancora"] },
+  { id: "diagnosi", titolo: "Ho appena ricevuto una diagnosi", testo: "Le prime cose da sapere: esenzione dal ticket, malattia e permessi Legge 104 e sportello sociale del Comune.", route: "/primi-passi", bottone: "Primi passi", chiavi: ["diagnosi", "appena scoperto", "malattia", "tumore", "cancro", "primi passi", "cosa fare", "da dove comincio", "sclerosi", "alzheimer", "demenza", "parkinson", "sla", "epilessia", "sindrome di down", "paralisi cerebrale", "distrofia", "cecita improvvisa", "diagnosi di autismo", "diagnosi autismo", "oncologico", "neoplasia", "leucemia", "linfoma", "adhd", "dislessia", "disprassia", "discalculia", "disgrafia", "dsa", "disturbi dell'apprendimento", "disturbi specifici dell'apprendimento", "fibromialgia", "diabete", "insufficienza renale", "tetraplegia", "paraplegia", "amputazione", "amputato", "fragilita", "pluridisabilita", "neuropsichiatria infantile", "patologia", "cardiopatia", "cardiopatico", "sma", "atrofia muscolare spinale", "spina bifida", "idrocefalo", "microcefalia", "encefalopatia", "neuropatia periferica", "miastenia gravis", "atassia", "atassia di friedreich", "corea di huntington", "huntington", "lupus", "artrite reumatoide", "spondilite anchilosante", "morbo di crohn", "crohn", "colite ulcerosa", "celiachia", "endometriosi", "emofilia", "talassemia", "fibrosi cistica", "bronchiectasie", "bpco", "ipertensione polmonare", "retinite pigmentosa", "maculopatia", "glaucoma", "sindrome di rett", "sindrome di tourette", "malattia reumatica", "malattia respiratoria", "non so da dove cominciare", "non so cosa fare", "non parla", "non cammina", "ritardo nello sviluppo", "ritardo del linguaggio", "ritardo psicomotorio", "non parla ancora"] },
   { id: "pratica", titolo: "Seguire la pratica", testo: "Segna le tappe della domanda, dalla visita al verbale, e ricevi un promemoria per le scadenze.", route: "/tracker", bottone: "La mia pratica", chiavi: ["pratica", "a che punto", "stato domanda", "non mi hanno chiamato", "convocazione", "visita", "attesa", "quanto tempo", "sollecito", "tappe", "sbagliato la domanda", "ho sbagliato la domanda", "correggere la domanda"] },
-  { id: "verbale", titolo: "Ho ricevuto il verbale", testo: "Controlla cosa ti è stato riconosciuto: da lì dipendono aiuti e permessi. Se non sei d'accordo hai 6 mesi per il ricorso.", route: "/verbale", bottone: "Copia i dati del verbale", chiavi: ["verbale", "esito", "arrivato il verbale", "riconosciuto", "cosa mi spetta"] },
+  { id: "verbale", titolo: "Ho ricevuto il verbale", testo: "Controlla cosa ti è stato riconosciuto: da lì dipendono aiuti e permessi. Se non sei d'accordo hai 6 mesi per il ricorso.", route: "/verbale", bottone: "Apri Il mio verbale", chiavi: ["verbale", "esito", "arrivato il verbale", "riconosciuto", "cosa mi spetta"] },
   { id: "ricorso", titolo: "Non sono d'accordo con il verbale", testo: "Il ricorso (ATP) va fatto in tribunale entro 6 mesi dalla comunicazione del verbale. Rivolgiti per tempo a un patronato o a un avvocato.", route: "/scadenze", bottone: "Calcola la scadenza", chiavi: ["ricorso", "contestare", "non sono d'accordo", "sbagliato", "percentuale bassa", "atp", "avvocato", "ricorso inps", "domanda respinta", "respinta", "respinto", "mi hanno respinto la domanda", "rigettata", "non mi hanno riconosciuto la gravita"] },
   { id: "revisione", titolo: "Revisione del verbale", testo: "Fino alla nuova visita i benefici già riconosciuti continuano. Segna la data per prepararti in tempo.", route: "/scadenze", bottone: "Le mie scadenze", chiavi: ["revisione", "rivedibile", "scade il verbale", "nuova visita"] },
   { id: "riforma", titolo: "Cosa cambia con la riforma", testo: "Con la riforma (D.Lgs. 62/2024) c'è un'unica valutazione INPS e si può chiedere il Progetto di Vita.", route: "/riforma", bottone: "Cosa cambia", chiavi: ["riforma", "62/2024", "valutazione di base", "nuove regole", "2027", "cambia", "sostegno intensivo", "sostegno elevato", "sostegno molto elevato"] },
@@ -85,12 +125,12 @@ const RISPOSTE: Risposta[] = [
 
   // --- Progetto di Vita e servizi ---
   { id: "progetto", titolo: "Progetto di Vita", testo: "Il piano costruito con i servizi a partire da ciò che conta per te. Preparalo con calma prima dell'incontro con l'équipe (UVM).", route: "/progetto", bottone: "Il mio Progetto di Vita", chiavi: ["progetto di vita", "progetto", "uvm", "equipe", "desideri", "piano personalizzato", "vita indipendente", "autodeterminazione", "autonomia personale", "autonomia", "vivere da solo", "vivere da sola", "vivere da soli", "andare a vivere da solo", "assistente personale", "assistenza personale", "scegliere dove vivere", "appartamenti protetti", "gruppo appartamento", "comunita residenziale", "comunita alloggio"] },
-  { id: "casa", titolo: "Aiuto in casa", testo: "L'assistenza domiciliare del Comune aiuta nella cura della persona e della casa. Si chiede ai Servizi Sociali.", route: "/territorio", bottone: "Aiuti e contatti", chiavi: ["aiuto in casa", "assistenza domiciliare", "sad", "badante", "anziano", "anziana", "non autosufficiente", "igiene", "lavarsi", "pasti", "rsa", "casa di riposo", "residenza sanitaria", "centro diurno", "centro diurno disabili", "assistenza a casa", "oss", "operatore sociosanitario", "fragilita", "non autosufficienza", "educatore professionale", "non e autosufficiente", "mia madre non e autosufficiente", "mio padre non e autosufficiente", "ha bisogno di assistenza", "bisogno di assistenza", "vive solo", "vivo solo", "genitori anziani", "genitore anziano", "comunita alloggio", "casa famiglia"] },
+  { id: "casa", titolo: "Aiuto in casa", testo: "L'assistenza domiciliare del Comune aiuta nella cura della persona e della casa. Si chiede ai Servizi Sociali.", route: "/territorio?bisogno=casa", bottone: "Aiuti e contatti", chiavi: ["aiuto in casa", "assistenza domiciliare", "sad", "badante", "anziano", "anziana", "non autosufficiente", "igiene", "lavarsi", "pasti", "rsa", "casa di riposo", "residenza sanitaria", "centro diurno", "centro diurno disabili", "assistenza a casa", "oss", "operatore sociosanitario", "fragilita", "non autosufficienza", "educatore professionale", "non e autosufficiente", "mia madre non e autosufficiente", "mio padre non e autosufficiente", "ha bisogno di assistenza", "bisogno di assistenza", "vive solo", "vivo solo", "genitori anziani", "genitore anziano", "comunita alloggio", "casa famiglia"] },
   { id: "ausili", titolo: "Ausili e protesi", testo: "Carrozzina, deambulatore, protesi e ortesi: chi ha diritto a riceverli dal Servizio sanitario e come funziona.", route: "/ausili", bottone: "Ausili e protesi", chiavi: ["ausili", "ausilio", "carrozzina", "deambulatore", "protesi", "ortesi", "nomenclatore", "assistenza protesica", "plantari", "apparecchio acustico", "letto ortopedico", "trasporto per visite", "trasporto per terapie", "trasporto dialisi", "apparecchio acustico", "apparecchi acustici", "sordo", "sorda", "sordita", "non sento", "udito", "protesi acustica", "ipoacusia", "amputazione", "tetraplegia", "paraplegia", "montascale", "montascale per disabili", "tecnologie assistive", "comunicazione aumentativa", "caa", "pannoloni", "pannolini", "ausili per incontinenza", "assorbenti", "sollevatore", "letto sanitario", "interprete lis", "lis", "lingua dei segni", "computer adattato", "postazione adattata", "ausilio informatico", "comunicatore", "comunicatore vocale", "soldi per carrozzina", "contributo carrozzina", "contributo pannoloni", "contributo per ausili", "non cammina", "chi non cammina", "non sente", "chi non sente", "aiuto per chi non sente", "ottenere un comunicatore", "come ottenere un comunicatore"] },
   { id: "maggiore-eta", titolo: "Compiere 18 anni", testo: "Cosa succede alle prestazioni INPS quando si compiono 18 anni: indennità di frequenza, accompagnamento, modulo AP70, nuova visita e chi presenta la domanda.", route: "/maggiore-eta", bottone: "Compiere 18 anni", chiavi: ["18 anni", "compiuto 18 anni", "compie 18 anni", "compiere 18 anni", "mio figlio ha compiuto 18 anni", "mio figlio compie 18 anni", "diciotto anni", "maggiore eta", "maggiorenne", "diventare maggiorenne", "diciottesimo anno", "cosa cambia con la maggiore eta", "passaggio alla maggiore eta", "indennita di frequenza", "modulo ap70", "ap70", "fino a 18 anni", "da minorenne a maggiorenne"] },
   { id: "amministratore", titolo: "Amministratore di sostegno", testo: "Chi può chiederlo al giudice tutelare, come si fa e cosa stabilisce il giudice.", route: "/amministratore-sostegno", bottone: "Amministratore di sostegno", chiavi: ["amministratore di sostegno", "amministrazione di sostegno", "giudice tutelare", "non riesce a firmare", "tutela", "incapacita", "gestire i soldi", "delega pratiche", "quando non ci saro", "chi tutela mio figlio"] },
-  { id: "trasporto", titolo: "Trasporto per visite e terapie", testo: "Molti Comuni organizzano con il volontariato il trasporto per visite, esami e terapie.", route: "/territorio", bottone: "Aiuti e contatti", chiavi: ["trasporto", "accompagnare", "ambulanza", "portare alla visita", "pulmino", "passaggio", "dialisi", "chemioterapia", "radioterapia", "terapie ripetute", "trasporto sanitario", "terapie oncologiche", "assistenza in aeroporto", "assistenza in stazione", "assistenza aeroportuale", "sala blu", "terapie troppo lontane", "le terapie sono troppo lontane"] },
-  { id: "comune", titolo: "Parlare con i Servizi Sociali", testo: "L'assistente sociale del Comune ascolta la situazione e ti orienta. Puoi chiedere un colloquio anche con una lettera pronta.", route: "/territorio", bottone: "Contatti del Comune", chiavi: ["servizi sociali", "assistente sociale", "comune", "colloquio", "sportello", "non so a chi rivolgermi", "aiuto", "contatti", "telefono comune", "distretto sociosanitario", "distretto", "fragilita", "rete di supporto", "salute mentale", "supporto psicologico", "sollievo familiare", "educatore professionale", "sportelli di prossimita", "accompagnamento ai servizi", "ufficio di piano", "partecipazione sociale", "dove devo andare", "a chi devo telefonare", "chi mi puo aiutare", "nessuno mi aiuta", "chi mi aiuta a compilare i moduli", "compilare i moduli", "patronato", "prendermi cura", "aiuto per mio fratello"] },
+  { id: "trasporto", titolo: "Trasporto per visite e terapie", testo: "Molti Comuni organizzano con il volontariato il trasporto per visite, esami e terapie.", route: "/territorio?bisogno=trasporto", bottone: "Aiuti e contatti", chiavi: ["trasporto", "accompagnare", "ambulanza", "portare alla visita", "pulmino", "passaggio", "dialisi", "chemioterapia", "radioterapia", "terapie ripetute", "trasporto sanitario", "terapie oncologiche", "assistenza in aeroporto", "assistenza in stazione", "assistenza aeroportuale", "sala blu", "terapie troppo lontane", "le terapie sono troppo lontane"] },
+  { id: "comune", titolo: "Parlare con i Servizi Sociali", testo: "L'assistente sociale del Comune ascolta la situazione e ti orienta. Puoi chiedere un colloquio anche con una lettera pronta.", route: "/territorio?bisogno=parlare", bottone: "Contatti del Comune", chiavi: ["servizi sociali", "assistente sociale", "comune", "colloquio", "sportello", "non so a chi rivolgermi", "aiuto", "contatti", "telefono comune", "distretto sociosanitario", "distretto", "fragilita", "rete di supporto", "salute mentale", "supporto psicologico", "sollievo familiare", "educatore professionale", "sportelli di prossimita", "accompagnamento ai servizi", "ufficio di piano", "partecipazione sociale", "dove devo andare", "a chi devo telefonare", "chi mi puo aiutare", "nessuno mi aiuta", "chi mi aiuta a compilare i moduli", "compilare i moduli", "patronato", "prendermi cura", "aiuto per mio fratello"] },
   { id: "inps", titolo: "Contattare l'INPS", testo: "Contact center 803 164 da telefono fisso (gratuito) o 06 164 164 da cellulare. Sul sito INPS vedi lo stato della domanda.", route: "/territorio", bottone: "Aiuti e contatti", chiavi: ["inps", "numero inps", "contact center", "803164", "sito inps", "ape sociale", "opzione donna", "pensione anticipata", "andare in pensione prima", "pensione prima", "quota 100"] },
   { id: "lettere", titolo: "Scrivere una richiesta", testo: "Lettere pronte da completare: colloquio, assistenza domiciliare, Progetto di Vita, permessi 104, delega.", route: "/lettere", bottone: "Lettere pronte", chiavi: ["lettera", "scrivere", "richiesta", "modulo", "domanda scritta", "email al comune", "compilare i moduli", "aiuto con i moduli"] },
   { id: "delega", titolo: "Delegare un familiare", testo: "Una delega permette a una persona di fiducia di fare pratiche al posto tuo. Alcuni uffici hanno un loro modulo.", route: "/lettere?id=delega", bottone: "Prepara la delega", chiavi: ["delega", "delegare", "al posto mio", "mio figlio al posto mio"] },
@@ -308,4 +348,23 @@ export function cerca(testo: string): Risposta[] {
     if (out.length >= 5) break;
   }
   return out;
+}
+
+/**
+ * Una richiesta breve e ambigua («trasporto», «104», «aiuto a casa») ha bisogno di UNA domanda prima di aprire una pagina.
+ * Vale solo per frasi corte fatte di parole note (con i refusi più comuni): una frase lunga e precisa va direttamente alla risposta.
+ */
+export function chiarimento(testo: string): Chiarimento | null {
+  const q = parole(testo);
+  if (q.length === 0) return null;
+  for (const r of CHIARIMENTI) {
+    for (const f of r.frasi) {
+      const pf = parole(f);
+      if (pf.length === 0 || q.length > pf.length) continue;
+      if (q.every((w) => pf.some((c) => simili(w, c))) && pf.every((c) => q.some((w) => simili(w, c)))) {
+        return { id: r.id, domanda: r.domanda, opzioni: r.opzioni };
+      }
+    }
+  }
+  return null;
 }

@@ -55,6 +55,8 @@ export type ComuneConfig = {
   responsabile: string;
   indirizzo: string;
   telefono: string;
+  /** Testo facoltativo del primo ascolto, mostrato nei Primi passi al posto del testo generico */
+  sportelloTesto?: string;
   email: string;
   pec?: string;
   orari: string;

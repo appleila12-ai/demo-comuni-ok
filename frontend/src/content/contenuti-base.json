@@ -192,11 +192,11 @@
   "riforma": {
     "regimeNazionale": "2027-01-01",
     "fonteUrl": "https://www.inps.it/it/it/inps-comunica/dossier/riforma-della-disabilita.html",
-    "intro": "La Riforma della Disabilità (D.Lgs. 62/2024) vale in tutta Italia dal 1° gennaio 2027. Fino al 31 dicembre 2026 vale solo nelle province della sperimentazione: ecco come funziona.",
+    "intro": "La Riforma della Disabilità (D.Lgs. 62/2024) è già attiva nelle province della sperimentazione INPS: ad esempio per la provincia della Spezia (con Sarzana) dal 1° marzo 2026. L'avvio in tutta Italia è previsto dal 1° gennaio 2027: prima di agire controlla sul sito INPS se ci sono modifiche.",
     "cosaCambia": [
       {
         "titolo": "Basta doppia domanda",
-        "testo": "Dove la riforma è attiva, il certificato medico introduttivo avvia da solo la pratica: non serve una domanda separata all'INPS. Dove non lo è ancora, serve anche la domanda entro 90 giorni."
+        "testo": "Dove la riforma è attiva, il certificato medico introduttivo, compilato da un medico abilitato, avvia da solo la pratica: non serve una domanda separata all'INPS. Dove non lo è ancora, serve anche la domanda entro 90 giorni."
       },
       {
         "titolo": "INPS unico valutatore",

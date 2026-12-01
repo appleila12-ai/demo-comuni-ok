@@ -9,6 +9,8 @@ import { spacing } from "@/src/theme";
 import { comune } from "@/src/config/comune";
 import { useSezione } from "@/src/lib/statistiche";
 import { Avviso, Bottone, Intro, Pagina, paginaStili } from "@/src/components/Pagina";
+import { NovitaLea2026 } from "@/src/components/NovitaLea2026";
+import { SchedaAzione } from "@/src/components/SchedaAzione";
 import { fattoCapoAsl5 } from "@/src/lib/esenzioneAsl5";
 import {
   COME_SI_PRESENTA_AUSILI_ASL5,
@@ -150,6 +152,50 @@ export default function Ausili() {
         da solo, chiedi al medico specialista se rientra tra quelli forniti dal Servizio sanitario.
       </Intro>
 
+      <NovitaLea2026 solo="ausili" />
+
+      {asl5() ? (
+        <SchedaAzione
+          testID="ausili-azione"
+          adesso="Fatti fare la prescrizione dallo specialista e inviala per mail al servizio protesica dell'ASL 5."
+          azioni={[
+            {
+              label: `Scrivi a ${mailProtesicaAsl5(comune.nomeBreve).mail}`,
+              icon: "mail-outline",
+              onPress: () => apri(`mailto:${mailProtesicaAsl5(comune.nomeBreve).mail}`),
+              testID: "ausili-azione-mail",
+            },
+          ]}
+          rivolgerti={[
+            `Servizio protesica dell'ASL 5 (${mailProtesicaAsl5(comune.nomeBreve).zona}): ${mailProtesicaAsl5(comune.nomeBreve).mail}`,
+            "Se non riesci a inviare la mail: sportello del Distretto, gli orari sono più sotto",
+          ]}
+          preparare={DOCUMENTI_AUSILI_ASL5}
+        />
+      ) : (
+        <SchedaAzione
+          testID="ausili-azione"
+          adesso="Chiedi allo specialista la prescrizione, poi chiedi ai Servizi Sociali a quale ufficio presentarla."
+          azioni={
+            comune.telefono
+              ? [
+                  {
+                    label: `Chiama ${comune.ente} · ${comune.telefono}`,
+                    icon: "call-outline",
+                    onPress: () => apri(`tel:${comune.telefono.replace(/\s+/g, "")}`),
+                    testID: "ausili-azione-tel",
+                  },
+                ]
+              : []
+          }
+          rivolgerti={[`Ufficio protesi e ausili del tuo Distretto (ASL)`, `Servizi Sociali ${comune.delEnte}`]}
+          preparare={["La prescrizione del medico specialista, dentro un piano riabilitativo-assistenziale che spiega a cosa serve l'ausilio"]}
+        />
+      )}
+
+      <Text style={paginaStili.titoloSezione} accessibilityRole="header">
+        Requisiti, eccezioni e fonti
+      </Text>
       <Text style={paginaStili.titoloSezione} accessibilityRole="header">
         Chi ha diritto
       </Text>
