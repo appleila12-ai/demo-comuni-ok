@@ -60,3 +60,10 @@ Nessuna email, nessuna modifica a file protetti, nessun merge o deploy.
 - Netlify deploy preview `6b0ebb334fec55a44716d2db`: stato `error` per «Canceled build due to no content change». Non è una nuova preview pronta.
 - La preview precedente `6b0dd8612b3c9b342a369183` resta `ready`, ma i tentativi di apertura via browser della home e della pagina comunale restituiscono URL non accessibile; nessuna verifica visiva UI #270 dichiarata.
 - PR #423 resta draft e mergeable; confronto ramo/main: 249 commit ahead e 2 behind, 117 file modificati. Nessun rebase, merge o deploy manuale.
+
+## Addendum ultimo commit PR #423 — 01/12/2026
+
+- Head PR aggiornato a `65248a8c11d4678bc45abf8aca3ea3c623b068d9`; ramo 251 commit ahead e 2 behind da main; PR draft e mergeable, 117 file.
+- Sul commit `65248a8` non è ancora restituito un workflow run. L'ultimo controllo GitHub Actions disponibile resta il run 46644913973, concluso success con `--max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify deploy preview `6b0ebbb13febad69bb2e9e3d`: stato error, build annullata per «Canceled build due to no content change». Nessuna nuova preview; UI #270 non verificata.
+- Nessun file applicativo modificato; nessun rebase, merge o deploy.
