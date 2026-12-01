@@ -21,8 +21,8 @@ Consultate il 01/12/2026.
 
 - **Carta Dedicata a Te 2026–2027:** il Comune pubblica l'elenco dei beneficiari selezionati dall'INPS. La misura prevede 500 euro per annualità; per la quota 2026 il primo acquisto deve avvenire entro il 16/12/2026. Non è una nuova domanda comunale: il beneficiario si individua tramite protocollo INPS dell'ISEE 2026. Non copiare né ripubblicare identificativi dell'elenco.
   Fonte: https://comune.cappellamaggiore.tv.it/novita/carta-dedicata-a-te-2026/
-- **Buono Libri 2026/2027:** la pagina comunale indica termine 09/10/2026; la procedura regionale è conclusa. Non presentarlo come aperto.
-  Fonte: https://comune.cappellamaggiore.tv.it/novita/buono-libri-2026-2027/
+- **Buono Libri 2026/2027 — evidenza non confermata:** il risultato indicizzato del sito comunale riporta pubblicazione 06/10/2026 e termine 09/10/2026, ma l'apertura diretta della pagina restituisce HTTP 404 il 01/12/2026. Non usare questa pagina come fonte operativa né trasferire requisiti/importi; recuperare l'avviso da Comune o Regione prima di ogni inserimento.
+  Fonte indicizzata: https://comune.cappellamaggiore.tv.it/novita/buono-libri-2026-2027/ (apertura 404 il 01/12/2026).
 - Non è stato verificato in questa ricognizione un ulteriore bando comunale 2026 aperto per disabilità o non autosufficienza. Questo non prova che non esistano altre misure: restano da controllare Albo e ATS.
 
 ## 3. Ticket ULSS 2
