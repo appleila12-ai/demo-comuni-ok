@@ -106,3 +106,39 @@ Nessuna modifica applicativa, nessuna email, nessun merge o deploy. La verifica 
 La differenza numerica nazionale di 37 e lo scarto di 10 rispetto alle assegnazioni restano da localizzare: non riguardano né Lombardia né Veneto. Prossimo confronto per codice: Piemonte, poi Trentino-Alto Adige, Friuli-Venezia Giulia, Puglia e Valle d'Aosta.
 
 Nessuna modifica all'anagrafica applicativa, nessuna email, nessun merge o deploy. Le 77 schede indicate da ha_scheda=1 non sono automaticamente 77 schede complete.
+
+
+## Verifica codice-per-codice ISTAT/SITUAS — Piemonte e Puglia (01/12/2026)
+
+- Fonte: esportazione SITUAS ISTAT, Data Indagine 18/11/2026; pagina ufficiale https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/ (consultata il 01/12/2026).
+- **Piemonte:** 1.180 codici ISTAT univoci contro 1.168 record app su main; **12 codici mancanti**, nessun codice extra. I 12 record dell'esportazione appartengono tutti alla provincia di Asti (codice provinciale 005):
+  - 005010 — Bruno
+  - 005013 — Calamandrana
+  - 005027 — Castelletto Molina
+  - 005029 — Castelnuovo Belbo
+  - 005048 — Cortiglione
+  - 005054 — Fontanile
+  - 005058 — Incisa Scapaccino
+  - 005061 — Maranzana
+  - 005065 — Mombaruzzo
+  - 005080 — Nizza Monferrato
+  - 005088 — Quaranti
+  - 005111 — Vaglio Serra
+- **Puglia:** 257 codici ISTAT univoci contro 257 record app; **0 mancanti e 0 extra**.
+- Flag di presenza scheda nell'app: Piemonte 22; Puglia 29. Non sono conteggi di schede complete.
+
+### Stato delle Regioni assegnate già confrontate
+
+| Regione | ISTAT/SITUAS | App main | Mancanti | Extra | ha_scheda=1 |
+|---|---:|---:|---:|---:|---:|
+| Lombardia | 1.501 | 1.501 | 0 | 0 | 56 |
+| Piemonte | 1.180 | 1.168 | 12 | 0 | 22 |
+| Veneto | 559 | 559 | 0 | 0 | 21 |
+| Puglia | 257 | 257 | 0 | 0 | 29 |
+| **Totale parziale** | **3.497** | **3.485** | **12** | **0** | **128** |
+
+Il confronto è completato per 4 delle 7 Regioni assegnate. Restano Trentino-Alto Adige, Friuli-Venezia Giulia e Valle d'Aosta. I 12 codici piemontesi sono assenti dall'anagrafica app: non creare duplicati né modificare a mano il JSON; predisporre l'importazione solo dopo il completamento del confronto delle sette Regioni e l'individuazione del flusso consentito dall'INDICE-ARCHIVI.
+
+La differenza nazionale numerica resta 37 (7.894 ISTAT contro 7.857 app); **12 sono ora localizzati in Piemonte**, mentre gli altri 25 non sono ancora attribuiti. La cifra di 4.041 nella tabella assegnazioni del 11/11 è un dato storico e non sostituisce il conteggio corrente SITUAS.
+
+Nessuna modifica applicativa, nessuna email, nessun merge o deploy. Le schede complete restano 0 nel lotto #423.
