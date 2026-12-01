@@ -74,3 +74,12 @@ Nessuna.
 - Comune chiuso integralmente in attesa di riscontro: 0.
 - Dossier comunale parziale aggiornato in questa esecuzione: 1 (Gaiarine).
 - Stato Gaiarine: solo anagrafica su main (ha_scheda=0), non scheda app e non completo.
+
+
+## Verifica tecnica dopo l'aggiornamento (01/12/2026)
+
+- GitHub Actions run 46721634651: job `controlli` concluso con `success`. Il log mostra l'esecuzione di `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Esecuzione locale dei tre comandi richiesti: tutti e tre terminano con exit code 1 e `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'`; il container è in `/` e non contiene il checkout del repository. Non si dichiara superato il test locale senza opzioni.
+- Netlify: deploy-preview della PR #423 `6b0ec5f19a0998b9a8f6cc7d` risulta `ready`, sullo stesso ramo, ma è stato generato dal commit `8b784b729372ec809933b03c8d6f9a808c52be82`, precedente agli aggiornamenti solo documentali di Gaiarine. L'apertura della preview e dello screenshot ha restituito URL non accessibile; nessuna verifica visiva dell'avviso UI #270 viene dichiarata. Poiché questo aggiornamento modifica solo documentazione, non richiede una nuova verifica funzionale dell'app.
+- PR #423: aperta, draft, mergeable; confronto `main...branch`: 277 commit avanti, 0 indietro. Nessun merge, deploy di produzione o modifica UI.
+- Conteggio invariato: 0 Comuni completi; 0 chiusi integralmente in attesa; 1 dossier parziale aggiornato (Gaiarine); obiettivo giornaliero 0/20 Comuni completi.
