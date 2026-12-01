@@ -1333,7 +1333,7 @@ export const BONUS: Bonus[] = [
       "Solo online con SPID, sul portale Elixforms del Comune di Desenzano del Garda. La domanda conta solo se viene inviata e protocollata: dopo l'invio non si può modificare. Aiuto alla compilazione: Settore Servizi all'istruzione, tel. 030 9994160, istruzione@comune.desenzano.brescia.it.",
     fonte: {
       label: "Comune di Desenzano del Garda · Avviso pubblico contributi trasporto scolastico studenti con disabilità, anno 2026 (inviato dal Settore Servizi all'istruzione il 01/12/2026)",
-      url: "https://www.comune.desenzano.brescia.it/",
+      url: "https://www.comune.desenzano.brescia.it/Novita/Avvisi/Fondo-speciale-per-l-equita-del-livello-dei-servizi-anno-2026.-Erogazione-contributi-economici-alle-famiglie-per-il-trasporto-scolastico-di-alunni-con-disabilita",
     },
     verificatoIl: "01/12/2026",
     nota: "L'avviso non indica una soglia ISEE. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda.",
