@@ -72,3 +72,10 @@ Consultate il 01/12/2026. Per il quadro completo regionale VEN_07 sono riutilizz
 - La preview precedente `6b0dd8612b3c9b342a369183` risulta `ready`, ma i tentativi di apertura via browser della home e di `/conegliano` restituiscono URL non accessibile. La verifica visiva della UI e dell'avviso #270 non è quindi eseguita.
 - PR #423 resta draft e mergeable; confronto ramo/main: 244 commit ahead, 2 behind. Il ramo non è stato ribasato né aggiornato forzatamente.
 
+
+## Addendum controlli successivi — 01/12/2026
+
+- GitHub Actions run 46644913973 sul commit PR `8432689572bd48392b52991e43caa39afa565f43`: **success**. Job `controlli` ha eseguito `--max 25`, `--confronta origin/main` e `--classifica origin/main`; il comando senza opzioni non è nel workflow.
+- I tre tentativi locali restano non eseguibili per assenza del checkout: Node.js v22.16.0 restituisce `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'`.
+- Netlify deploy preview `6b0ebb334fec55a44716d2db`: build annullata per «Canceled build due to no content change». La preview precedente è ready ma non accessibile dal browser usato; nessuna verifica visiva #270 dichiarata.
+- PR #423: draft, mergeable, 249 commit ahead e 2 behind rispetto a main; nessun rebase o merge.
