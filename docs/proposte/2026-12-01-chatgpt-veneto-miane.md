@@ -104,3 +104,19 @@ Fonti istituzionali consultate il 01/12/2026:
 - ULSS 2, “Sportelli Amministrativi di Distretto - Pieve di Soligo” (ultimo aggiornamento 20/03/2026): https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo
 
 La scheda resta **PARZIALE**: nessuna modifica applicativa, nessuna richiesta ufficiale inviata e nessuna completezza dei cinque requisiti #270 dichiarata.
+
+
+### Integrazione 01/12/2026 — Esenzione per infortunio sul lavoro (L01–L04)
+
+La seconda procedura ULSS 2 è stata verificata. L'Azienda distingue:
+
+- **L01:** grandi invalidi del lavoro, invalidità dall'80% al 100%.
+- **L02:** invalidi del lavoro con riduzione della capacità lavorativa superiore a 2/3, dal 67% al 79%.
+- **L03:** invalidi del lavoro con riduzione della capacità lavorativa inferiore a 2/3, dall'1% al 66%.
+- **L04:** esenzione temporanea limitata al periodo dell'infortunio o della malattia professionale; il certificato INAIL va presentato al medico di famiglia o allo specialista, che riporta la dicitura “INAIL” nello spazio dei codici di esenzione.
+
+Per L01–L03, la richiesta della Tessera Sanitaria Regionale con esenzione può essere presentata online con SPID/CIE oppure di persona agli sportelli amministrativi distrettuali; per l'accesso di persona la ULSS 2 richiede il certificato della commissione INAIL e un documento di riconoscimento. La pagina rimanda agli stessi recapiti degli sportelli amministrativi distrettuali Pieve di Soligo già riportati sopra.
+
+**Limite:** anche questa pagina non assegna Miane a una sede specifica. La procedura è verificata a livello ULSS 2/Distretto, non è confermata una sede esclusiva per il Comune.
+
+Fonte istituzionale consultata il 01/12/2026: ULSS 2, “Richiedere l'esenzione per invalidità e infortunio sul lavoro” (ultimo aggiornamento 03/02/2026): https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-e-infortunio-sul-lavoro
