@@ -234,3 +234,49 @@ L'attivazione non è automatica: deve emergere dalla valutazione multidimensiona
 «Nel territorio di Treviso il Progetto di Vita può prevedere, quando necessari e dopo una valutazione multidimensionale, sostegni personalizzati aggiuntivi per favorire autonomia, partecipazione sociale, attività culturali e sportive, lavoro, trasporto per cure e supporto alla comunicazione. Questi interventi non sono un bonus automatico: vengono valutati e inseriti nel Progetto di Vita quando i servizi e le risorse ordinarie non sono sufficienti. Per avviare il percorso, rivolgiti ai Servizi Sociali del Comune e al distretto ULSS 2.»
 
 Non indicare € 183.421 come importo disponibile per una persona: è la quota complessiva assegnata all'ATS VEN_09. Non indicare importi, scadenze o moduli individuali: la DGR non li stabilisce per il cittadino.
+
+
+## 11. Spazio Famiglia e rete associativa comunale — aggiornamento 02/12/2026
+
+### Spazio Famiglia Treviso: recapito comunale e nuova sede
+
+La notizia istituzionale «Ottobre Mese del Bambino, 24 appuntamenti per mettere al centro infanzia e famiglie», pubblicata il 29/09/2026 e revisionata il 12/10/2026, documenta che il Comune ha inaugurato il 30/10/2026 la nuova sede di **Spazio Famiglia** presso la Biblioteca comunale di Sant'Antonino. La stessa notizia indica, per informazioni, il numero **340 1000864** e l'indirizzo **spaziofamiglia@comune.treviso.it**.
+
+Fonte: Comune di Treviso, notizia «Ottobre Mese del Bambino, 24 appuntamenti per mettere al centro infanzia e famiglie»:
+https://www.comune.treviso.it/home/dettaglio/news/ottobre-mese-bambino-24-appuntamenti
+
+Consultata il 02/12/2026. La pagina non pubblica l'indirizzo civico della nuova sede né orari aggiornati: non aggiungerli.
+
+La locandina comunale di Spazio Famiglia descrive il servizio come punto informativo per famiglie con figli minori e neogenitori, con orientamento su misure economiche, servizi e opportunità del territorio; indica inoltre una funzione di raccordo per associazioni, agenzie educative e servizi. La locandina è precedente (2024), quindi descrive la finalità del servizio ma non conferma gli orari o le condizioni operative attuali.
+
+Fonte: Comune di Treviso, locandina «Spazio Famiglia Treviso»:
+https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=68a5a743dbf710008bb0b5bf#page=1
+
+**Integrazione proposta al punto già presente «Sportello Famiglia Treviso»** (non creare un duplicato):
+- mantenere il collegamento al portale territoriale già presente;
+- aggiungere telefono/WhatsApp 340 1000864 e spaziofamiglia@comune.treviso.it;
+- indicare «nuova sede presso la Biblioteca comunale di Sant'Antonino», senza indirizzo civico e senza orari;
+- non riproporre come attuali la gratuità, la riserva ai residenti o gli orari della locandina 2024 finché non confermati da una fonte comunale più recente.
+
+Testo prudente suggerito:
+«Spazio Famiglia Treviso offre orientamento alle famiglie sui servizi e sulle opportunità del territorio. La nuova sede comunale è presso la Biblioteca di Sant'Antonino. Informazioni: 340 1000864 (anche WhatsApp) · spaziofamiglia@comune.treviso.it.»
+
+### Rete associativa e istituzionale: evidenza comunale 2026
+
+La stessa notizia del 29/09/2026 documenta l'iniziativa comunale «Famiglie e associazioni in festa» del 04/10/2026: il Comune dichiara la partecipazione di 25 realtà associative e istituzionali, con attività gratuite per bambini e famiglie. Tra quelle nominate nella pagina figurano Progetto Famiglie in Rete, Famiglie 2000, Madamadorè, Fondazione PIME, ABiBRaT, Matite Colorate, ULSS 2, Tavolo Accoglienza e Affido, Ostetricia Treviso, Scout, UCIPEM, UNICEF, Associazione Montessori Treviso, Uniti per la Vita, ACR, Forum delle Associazioni Familiari, Radica ETS e LILT Giocare in Corsia, oltre agli asili nido comunali.
+
+La notizia documenta inoltre l'esibizione del **Coro Loco**, nato nel 2025 all'interno del Servizio Integrazione Sociale dell'ULSS 2: 25 voci, tra persone seguite dal servizio per la disabilità e appassionati di canto del territorio. È una prova di un'iniziativa culturale inclusiva svolta nell'evento 2026, non una conferma di un'associazione autonoma, di un servizio continuativo o di un calendario attuale.
+
+Fonte: Comune di Treviso, notizia sopra indicata, consultata il 02/12/2026:
+https://www.comune.treviso.it/home/dettaglio/news/ottobre-mese-bambino-24-appuntamenti
+
+Ulteriore riscontro istituzionale: verbale del Tavolo per la Famiglia e i Minori del 04/09/2025, che riporta la partecipazione di Spazio Famiglia, ABiBRaT, Sogno Numero2 Anteas ETS, Ascoltare per Costruire, Matite Colorate, UNICEF, Famiglie 2000, FISM, Fondazione PIME, Forum Famiglie, Uniti per la Vita, UCIPEM e altri soggetti:
+https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=68d38954b0879e0089a9e382#page=1
+
+**Limite per la scheda:** queste fonti provano la partecipazione alla rete e all'evento in date determinate, ma non costituiscono un albo completo e aggiornato delle associazioni, non riportano recapiti diretti per ciascuna realtà e non confermano che tutte le attività siano ancora disponibili. Non inserire automaticamente le realtà nell'archivio associazioni. Usarle come elenco di piste da verificare su fonti pubbliche idonee, distinguendo associazioni, enti pubblici, servizi e singoli eventi.
+
+### Prossimi controlli
+
+1. Chiedere, senza inviare email in questa esecuzione, al Servizio Sport o a Spazio Famiglia se esiste un elenco comunale aggiornato delle associazioni con attività e recapiti pubblici.
+2. Verificare con ULSS 2 se il Coro Loco prosegue dopo l'evento del 04/10/2026 e se esiste un riferimento pubblico del Servizio Integrazione Sociale per le attività inclusive.
+3. Verificare gli orari e l'indirizzo civico della nuova sede di Spazio Famiglia prima di inserirli nella scheda.
