@@ -101,3 +101,20 @@ Fonti:
 - https://trasparenza.israa.it/
 
 Nuova opportunità di supporto locale da valutare per la scheda Treviso. Non modifica lo stato della scheda, che resta PARZIALE; file applicativo occupato dalla PR #423.
+
+
+## Aggiornamento integrativo 02/12/2026 — Fondo Progetto di Vita ATS VEN_09
+
+Nuovo risultato regionale direttamente pertinente a Treviso e alla scheda Progetto di Vita:
+
+- DGR Veneto n. 1146 del 13/10/2026, pubblicata nel BUR n. 141 del 16/10/2026: Fondo statale per i Progetti di Vita, annualità 2025, totale Veneto **€ 2.096.807**.
+- Allegato B: quota assegnata all'ATS VEN_09 – Treviso **€ 183.421**. È un trasferimento all'Ente capofila ATS, non un contributo diretto al cittadino e non un importo individuale.
+- La DGR include la provincia di Treviso tra i territori della sperimentazione del D.Lgs. 62/2024; si applica il Progetto di Vita individuale, personalizzato e partecipato con UVM «potenziata».
+- Le linee guida limitano il Fondo alle prestazioni atipiche, integrative e aggiuntive rispetto ai servizi ordinari e al budget di progetto; esempi: inclusione sociale, accompagnamento culturale/sportivo/associativo, inserimento lavorativo, trasporto per lavoro o cure, vita indipendente, mediazione comunicativa.
+- Attivazione solo dopo valutazione multidimensionale, collegamento a obiettivi concreti, verifica dell'insufficienza delle risorse ordinarie e partecipazione della persona. Non è un bonus automatico e non esiste un importo individuale ricavabile dalla quota ATS.
+
+Fonti:
+- https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDgr.aspx?id=594215
+- https://burv-be.regione.veneto.it/api/PublicBollettini/141/16-10-2026/preview/pdf#page=95
+
+**Impatto sulla scheda:** proposta di aggiungere una voce informativa Progetto di Vita per Treviso, con percorso tramite Servizi Sociali e distretto ULSS 2. Nessuna modifica applicativa perché il file è occupato dalla PR #423; nessuna scadenza, importo individuale o domanda diretta da inventare.
