@@ -146,7 +146,7 @@ La DGR n. 1266 del 30/10/2026 assegna all'ATS VEN_07 – Conegliano una quota co
 - 36.832,44 euro per famiglie monoparentali e genitori separati o divorziati;
 - 82.134,24 euro per famiglie con parti trigemellari o almeno quattro figli.
 
-Sono importi assegnati all'Ambito, non contributi individuali né somme automaticamente spettanti ai residenti. Le modalità di attuazione devono essere definite dall'ATS. Alla data della verifica non è stato acquisito un avviso operativo VEN_07 con modulistica, termini e canali di domanda.
+Sono importi assegnati all'Ambito, non contributi individuali né somme automaticamente spettanti ai residenti. La ripartizione per fattispecie riportata nell'Allegato B è solo l'articolazione della quota: la Regione precisa che le risorse costituiscono un'unica linea di finanziamento e non sono vincolate alle singole tipologie di beneficiari. L'ATS deve definire le modalità di attuazione. Alla data della verifica non è stato acquisito un avviso operativo VEN_07 con modulistica, termini e canali di domanda.
 
 Fonti:
 - DGR 1266/2026: https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDgr.aspx?id=595534
