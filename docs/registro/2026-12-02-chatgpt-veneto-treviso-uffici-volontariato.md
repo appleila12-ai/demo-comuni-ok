@@ -72,3 +72,17 @@ Nuovo punto di supporto proposto: URP AULSS 2 Treviso Nord/Sud, distinto dallo S
 - Esito prudente: l'accordo con ISRAA è documentato fino al 2028; requisiti, tariffe, domanda e contatto specifico del servizio non sono aggiornati/verificati e non vengono trasferiti nell'app.
 
 Nuova lacuna da chiudere: recuperare una scheda operativa 2026 del servizio domiciliare o una pagina aggiornata con criteri, canale di accesso e recapito. Nessuna richiesta email inviata.
+
+
+## Aggiornamento integrativo 02/12/2026 — misure comunali
+
+Nuova evidenza rilevante per la sezione bonus/aiuti comunali:
+
+1. Il catalogo ufficiale «Tipologie di procedimento», consultato il 02/12/2026 (pagina indicizzata e aggiornata circa sei giorni prima), elenca contributi economici assistenziali continuativi/straordinari e rimborso ticket sanitari tra i procedimenti dei Servizi Sociali.
+2. La scheda comunale «Erogazione Assistenza Economica a persone e Famiglie in difficoltà», revisionata 04/05/2023, descrive contributi mensili, straordinari e per riscaldamento, inclusi interventi per mini-alloggi ISRAA; valutazione secondo DCC n. 5 del 28/02/2023 e documentazione socio-economica; durata media indicata 180 giorni e disponibilità di risorse. Non contiene importi individuali o soglie ISEE.
+3. La lista documentale dell'Ufficio Servizi Sociali include ISEE, redditi, spese abitative, riscaldamento, ticket sanitari, certificato di invalidità e L. 104; non riporta una data di aggiornamento.
+4. La DGC n. 230 del 05/08/2025, variazione PEG 2025/2027, riporta uno stanziamento complessivo di **€ 235.000 per il 2026** sul capitolo «Erogazioni economiche – minimo vitale». Non è un importo individuale.
+5. La determinazione 2175/2025 del 02/12/2025 documenta rimborsi ticket sanitari per l'anno 2025; nessun avviso 2026 con requisiti e massimali è stato trovato.
+6. La determinazione 2174/2025 del 02/12/2025 impegna **€ 810.000** per l'integrazione delle rette di ricovero in strutture residenziali per utenti anziani nell'anno 2026. È un importo complessivo, non individuale; i criteri individuali restano da reperire.
+
+**Esito:** non è corretto dichiarare «nessun bonus comunale». Esistono procedimenti comunali documentati di assistenza economica, rimborso ticket e integrazione delle rette. Per l'app si propone una descrizione prudente con contatto ai Servizi Sociali, senza soglie ISEE, importi individuali o scadenze non documentate. La scheda Treviso resta PARZIALE perché il file applicativo è occupato dalla PR #423 e non è stata verificata la UI #270.
