@@ -1309,13 +1309,34 @@ export const BONUS: Bonus[] = [
     quando:
       "Le nuove domande si accolgono fino a esaurimento delle risorse e comunque non oltre il 31/12/2027. Hanno la precedenza i progetti già in corso al 30/06/2026. Il documento consultato non indica una data di apertura né di scadenza.",
     comeSiChiede:
-      "La domanda si presenta al Comune di residenza. Dettagli e moduli sono nell'Avviso d'Ambito pubblicato dall'Ufficio di Piano (tel. 039 2372074, ufficiodipiano@ambitodimonza.it).",
+      "La domanda si presenta al Comune di residenza. Avviso e moduli (domanda e autodichiarazione caregiver) sono sulla pagina dell'Ambito. Informazioni: Servizio Sociale del Comune di residenza oppure Ufficio di Piano, tel. 039 2372074 / 039 2372020, ufficiodipiano@ambitodimonza.it.",
     fonte: {
-      label: "Ambito di Monza · Piano Operativo FNA 2026-2027 (pubblicato dal Comune di Brugherio)",
-      url: "https://brugherio-api.municipiumapp.it/s3/947/allegati/doc-pubbl/sociali/determina-1597.pdf",
+      label: "Ambito di Monza · Accesso al Fondo Non Autosufficienza ex Misura B2 (Avviso pubblicato il 01/09/2026)",
+      url: "https://www.ambitodimonza.it/servizi/notizie/notizie_fase02.aspx?ID=10766",
     },
-    verificatoIl: "25/11/2026",
+    verificatoIl: "30/11/2026",
     nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. Mancano in app le soglie ISEE e gli importi: li trovi nell'Avviso d'Ambito. Le date di apertura e chiusura dell'Avviso non sono ancora confermate dall'Ufficio di Piano: chiedile all'ufficio (tel. 039 2372074) prima di preparare la domanda.",
+  },
+  {
+    id: "desenzano-trasporto-scolastico-disabilita-2026",
+    regione: "Lombardia",
+    comuni: ["desenzano-del-garda"],
+    titolo: "Contributo per il trasporto scolastico di alunni con disabilità a Desenzano del Garda 2026",
+    perChi:
+      "Alunni residenti a Desenzano del Garda che frequentano la scuola dell'infanzia, primaria o secondaria di primo grado (anche in un altro Comune), con certificazione di disabilità ai sensi dell'art. 3, comma 1 o 3, della legge 104/1992, accompagnati a scuola con un mezzo privato della famiglia. La domanda la presenta chi esercita la responsabilità genitoriale, l'affidatario o il tutore.",
+    cosa:
+      "Contributo economico alle famiglie per organizzare il trasporto a scuola. La quota di 58.904,51 euro del Fondo speciale per l'equità del livello dei servizi viene divisa tra i richiedenti ammessi: l'importo effettivo si sa solo dopo l'istruttoria. Riduzione del 50% se l'alunno usa il trasporto comunale solo per l'andata o solo per il ritorno. Pagamento con bonifico. Il Comune conclude l'istruttoria entro 60 giorni.",
+    stato: "aperto",
+    quando:
+      "Domande dalle ore 10:00 del 20/11/2026 alle ore 23:00 dell'08/12/2026 (data confermata dall'ufficio il 01/12/2026).",
+    comeSiChiede:
+      "Solo online con SPID, sul portale Elixforms del Comune di Desenzano del Garda. La domanda conta solo se viene inviata e protocollata: dopo l'invio non si può modificare. Aiuto alla compilazione: Settore Servizi all'istruzione, tel. 030 9994160, istruzione@comune.desenzano.brescia.it.",
+    fonte: {
+      label: "Comune di Desenzano del Garda · Avviso pubblico contributi trasporto scolastico studenti con disabilità, anno 2026 (inviato dal Settore Servizi all'istruzione il 01/12/2026)",
+      url: "https://www.comune.desenzano.brescia.it/Novita/Avvisi/Fondo-speciale-per-l-equita-del-livello-dei-servizi-anno-2026.-Erogazione-contributi-economici-alle-famiglie-per-il-trasporto-scolastico-di-alunni-con-disabilita",
+    },
+    verificatoIl: "01/12/2026",
+    nota: "L'avviso non indica una soglia ISEE. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda.",
   },
   {
     id: "bollate-trasporto-scolastico-disabilita-2026-2027",
