@@ -10,6 +10,8 @@
 - Letti workflow, AGENTS, indice archivi, assegnazioni, autorizzazioni, issue #262, #267 e #270.
 - Controllate le PR aperte e i file modificati. Evitati `destinatari.ts` (PR #423), `bonus.ts` (PR aperte, inclusa #438) e i file UI occupati.
 - Verificata la scheda `vicenza.ts` su main: esiste, è importata dal registro demo ed è marcata `daVerificare: true`, `dimostrativo: true`.
+- Verificato il record anagrafico nazionale `024116` su `main`: Vicenza, provincia VI, Veneto, slug `vicenza`, `ha_scheda=1`. Il flag non equivale a completezza.
+- Conteggio ricalcolato sul JSON `main`: 7.857 record/codici/slug univoci; 424 flag `ha_scheda=1`, 7.433 flag `0`. Ultimo confronto SITUAS 18/11/2026 già verificato e registrato su #267 il 1/12: 7.894 codici ufficiali contro 7.857 app; 37 mancanti (12 Piemonte, 25 Trentino-Alto Adige), 0 extra. Il totale SITUAS non è stato ricalcolato oggi perché il file export non è stato trovato nella Library.
 - Verificato che `destinatari.ts` su main contiene già il destinatario Servizi Sociali. Il commento in `vicenza.ts` che lo indica come mancante è obsoleto.
 - Nuove evidenze istituzionali registrate nella proposta: tre CSST, ATS VEN_06 (35 Comuni), Progetto di Vita, ICD, centri diurni, trasporto sociale, sostegno economico comunale, integrazione rette, barriere architettoniche, ingresso piscine, procedura ULSS 8 e associazioni partecipanti a VicenzAbility.
 - Nuove evidenze regionali: DGR 1266/2026 (riparto ATS VEN_06 €260.668,37), DGR 1421/2026 (38 quote ATS VEN_06, €19.000 complessivi) e DGR 830/2026 (Fattore Famiglia 0–3 anni, ciclo 2026/2027; massimale regionale €4.638.622,07, modalità e importi individuali demandati al Direttore). Per tutte manca l'avviso operativo locale; non sono state presentate come domande aperte.
@@ -27,9 +29,9 @@
 | Completati | 0 |
 | Chiusi in attesa di riscontro | 0 |
 | Parziali | 1 (Vicenza) |
-| Solo anagrafica verificata in questa esecuzione | 0 |
+| Solo anagrafica verificata in questa esecuzione | 1 (Vicenza) |
 
-**Obiettivo giornaliero:** 0/20 Comuni completati. La verifica documentale di Vicenza non è un completamento.
+**Obiettivo giornaliero:** 0/20 Comuni completati. La verifica anagrafica e documentale di Vicenza non è un completamento.
 
 ## Controlli e impedimenti
 
