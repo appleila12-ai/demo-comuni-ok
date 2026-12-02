@@ -301,3 +301,31 @@ Fonti:
 Consultate il 02/12/2026. La pagina «Segnalazioni» non si è aperta nel browser di verifica (timeout), ma il risultato indicizzato del dominio comunale espone il blocco Contatti; il portale pagamenti ha restituito lo stesso recapito nel risultato indicizzato. Non ho modificato la voce esistente né il relativo campo fonte, perché destinatari.ts è occupato dalla PR #423.
 
 **Esito:** il recapito ordinario per «Scrivi al tuo Comune» è confermato da pagine istituzionali del Comune. In una futura modifica chirurgica, quando il file sarà libero, aggiornare solo la descrizione della fonte per indicare la pagina comunale consultata il 02/12/2026. Non sostituire l'URP con il Protocollo o la PEC: sono canali distinti.
+
+
+## 7. Trasporto scolastico provinciale per alunni con necessità di sostegno intensivo — avviso ULSS 2 2026
+
+La pagina ufficiale AULSS 2 «Altre procedure comparative», con ultimo aggiornamento 08/06/2026, pubblica un avviso per individuare enti, organizzazioni o associazioni di volontariato/promozione sociale incaricati del trasporto scolastico di alunni con necessità di sostegno intensivo residenti nei Comuni della provincia di Treviso e iscritti a scuole secondarie di secondo grado.
+
+- Pubblicazione: 08/06/2026.
+- Scadenza della manifestazione di interesse: 29/06/2026, ore 12:00.
+- La comunicazione istituzionale del Comune di Vedelago specifica l'orizzonte degli anni scolastici 2026/2027 e 2027/2028 e descrive i destinatari come alunni con grave disabilità residenti nei Comuni della provincia di Treviso.
+- Le fonti consultate documentano l'avviso di selezione, ma non l'esito della procedura, il soggetto individuato, il numero di posti, le modalità individuali di richiesta o l'eventuale disponibilità attuale del trasporto.
+
+Fonti istituzionali consultate il 02/12/2026:
+1. AULSS 2, «Altre procedure comparative» (pagina con avviso e allegati): https://www.aulss2.veneto.it/Altre-procedure-comparative
+2. Comune di Vedelago, avviso pubblicato il 24/06/2026 e aggiornato il 24/06/2026: https://www.comune.vedelago.tv.it/novita/avviso-pubblico-per-lindividualizzazione-di-enti-per-il-trasporto-scolastico-di-alunni-con-necessita-di-sostegno-intensivo/
+
+**Esito prudente:** l'avviso è scaduto e riguarda una procedura per individuare il soggetto gestore, non un bonus economico al cittadino. Non inserirlo tra i bonus comunali di Treviso né presentare il trasporto come servizio attualmente prenotabile. Per un eventuale punto informativo provinciale servono l'esito della selezione e un canale operativo confermato.
+
+## 8. Directory ULSS 2 delle associazioni convenzionate — limite di aggiornamento
+
+La pagina istituzionale «Volontariato - Terzo Settore» dichiara che ULSS 2 promuove collaborazioni con associazioni di volontariato e di tutela dei diritti; contiene una sezione «Associazioni di Volontariato in convenzione». La pagina riporta ultimo aggiornamento 30/05/2025. Le schede individuali restituite dalla ricerca (ad esempio AVO, Croce Bianca italiana volontari del soccorso e Croce Verde la Marca) riportano invece ultimo aggiornamento 17/04/2024.
+
+Fonti consultate il 02/12/2026:
+- ULSS 2, directory «Volontariato - Terzo Settore»: https://www.aulss2.veneto.it/volontariato-terzo-settore
+- AVO: https://www.aulss2.veneto.it/avo-associazione-volontari-ospedalieri
+- Croce Bianca italiana volontari del soccorso: https://www.aulss2.veneto.it/Croce-Bianca-italiana-volontari-del-soccorso
+- Croce Verde la Marca: https://www.aulss2.veneto.it/Croce-Verde-la-Marca
+
+**Esito prudente:** la directory è una pista istituzionale utile, ma le schede disponibili non sono abbastanza recenti per attestare l'attività e i recapiti al 2026. Non importare automaticamente le associazioni nella scheda Treviso; verificare singolarmente esistenza, sede operativa, attività e contatto aggiornato. La lacuna sull'elenco locale aggiornato delle associazioni resta aperta.
