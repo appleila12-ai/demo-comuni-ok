@@ -264,3 +264,14 @@ Questa tipologia va aggiunta, insieme a ICDb e ICDm, all'oggetto regionale già 
 ## Correzione fonte ULSS 6 — 02/12/2026
 
 Il collegamento diretto al documento distrettuale ULSS 6 con iddoc 6748 ha restituito un timeout all'apertura. Di conseguenza il numero verde 800 201 301 e gli orari riportati nel paragrafo Esenzione ticket **non sono considerati verificati in questa esecuzione e non devono essere copiati nell'app**. La fonte utilizzabile è la pagina ufficiale indicizzata dello Sportello Amministrativo Distrettuale online (iddoc 5659), che elenca le tipologie di esenzione gestibili e l'accesso con SPID; l'apertura diretta della pagina ha anch'essa restituito timeout, quindi il testo va limitato a quanto riportato nel risultato ufficiale indicizzato. Link: https://www.aulss6.veneto.it/index.cfm?action=mys.apridoc&iddoc=5659
+
+
+## Aggiornamento rete associativa — 02/12/2026
+
+Ulteriori controlli puntuali sul Portale Padova Per hanno confermato:
+- **Sport "In"... Veneto ASD:** pagina aggiornata 27/04/2026; attività sportive per persone con disabilità intellettiva e relazionale; telefono 329 2052504, email info@sportinveneto.it. URL esatto: https://padovaper.comune.padova.it/strutture/associazionismo-e-privato-sociale/sport-veneto-associazione-sportiva-dilettantistica
+- **MIL – Muoversi in Libertà ODV:** pagina aggiornata 12/03/2025; iniziative di sensibilizzazione, inclusione lavorativa, formazione e sostegno psicologico a distanza; telefono 353 4057899, email info@muoversinliberta.it. URL esatto: https://padovaper.comune.padova.it/strutture/associazionismo-e-privato-sociale/muoversi-liberta-mil-associazione-di-volontariato
+- **UICI Padova:** pagina comunale aggiornata 12/03/2025; telefono 049 8757211, email uicpd@uici.it, sede Via San Gregorio Barbarigo 74. URL esatto: https://padovaper.comune.padova.it/strutture/associazionismo-e-privato-sociale/unione-italiana-dei-ciechi-e-degli-ipovedenti-sezione-di-padova
+- **Down DADI:** l'email info@associazionedadi.it è confermata anche dalla pagina contatti ufficiale dell'associazione: https://www.associazionedadi.it/contact/
+
+Le nuove voci restano candidate da integrare dopo verifica dei duplicati e controllo dei recapiti; non indicano adesione a TutelApp.
