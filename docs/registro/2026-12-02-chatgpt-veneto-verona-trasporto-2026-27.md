@@ -54,3 +54,13 @@ Nessuna.
 - Email inviate: **0**.
 - Modifiche applicative: **0**.
 - Pubblicazioni, merge o deploy manuali: **0**.
+
+
+## Aggiornamento controlli — 02/12/2026, head `fa3f1a8dc072d5fc84adad6703ff5cb2c180db98`
+
+- GitHub Actions run [#46883629680](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46883629680), job `controlli`: **success**. Il log conferma l'esecuzione di `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`. La classificazione automatica della modifica documentale è quindi passata; il comando senza opzioni non è eseguito dal workflow.
+- Tentati localmente tutti e tre i comandi richiesti. Tutti falliscono con exit code 1 e Node v22.16.0: `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'`. Il container parte da `/` e non contiene il checkout.
+- Netlify Deploy Preview `6b1011f5eb82929cacba3970` sul commit `fa3f1a8`: **building** all'ultima interrogazione. Alias previsto: https://deploy-preview-423--tutelappcomuni.netlify.app. L'apertura della preview restituisce «URL non accessibile via questo strumento»; nessuna verifica visiva certificata.
+- Quattro deploy precedenti dello stesso ramo, tra le 12:16 e le 12:40 UTC, risultano **error** con messaggio «Build script returned non-zero exit code: 2». Il deploy più recente resta in costruzione; il dettaglio del log di build non è esposto dall'azione Netlify disponibile, quindi la causa non è attribuita a questo dossier.
+- Nessuna modifica applicativa; nessuna verifica UI #270 di Verona perché la scheda non è stata modificata. Nessuna email, merge, pubblicazione o deploy manuale.
+- PR #423 resta **open / draft**; confronto con main: 303 commit avanti, 0 indietro. I due file aggiunti in questo intervento sono presenti nella diff della PR.
