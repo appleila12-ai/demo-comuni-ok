@@ -178,7 +178,7 @@ La ricerca Gmail non ha restituito risposte nei thread. La ricerca nella Library
 - **Nessun bonus dichiarato inesistente.** Per le famiglie fragili è verificata la chiusura dell'annualità 2025; per il 2026 sono documentate assegnazioni ATS ma manca la procedura locale.
 - **Nessuna nuova email inviata in questa esecuzione.** Sono state verificate le richieste già inviate il 16, 17 e 24 novembre al Comune, il 28 ottobre a ULSS 8 e il 28 ottobre a UILDM. Nessuna risposta nei thread letti. Nessuna pubblicazione, nessun merge o deploy.
 - **Avviso UI #270:** non verificato visivamente su anteprima; la scheda resta parziale.
-- **Anteprima Netlify:** non disponibile per questo ramo, che non ha una PR.
+- **Anteprima Netlify del ramo Vicenza:** non disponibile perché il ramo non ha una PR. La PR Veneto #423 resta aperta/draft, 295 commit avanti e 3 indietro rispetto a main; il deploy preview più recente (ID `6b0fd88b9c07fe2cbcddd51e`, 02/12/2026 08:36 UTC) è in errore: `Failed during stage 'building site': Build script returned non-zero exit code: 2`. Il browser non apre l'URL preview e non è disponibile una preview pronta da verificare.
 - **Test:** non eseguiti sul repository. Nel runtime locale manca il checkout: `node frontend/scripts/controlla-dati.js ...` fallisce con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`.
 
 ## 9. Prossimi passi
