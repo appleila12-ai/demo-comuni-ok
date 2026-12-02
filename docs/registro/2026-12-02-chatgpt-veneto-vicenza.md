@@ -22,6 +22,23 @@
 - Verificati su Gmail i thread già inviati: Comune di Vicenza (16/11, 17/11, 24/11), URP ULSS 8 (28/10) e UILDM Vicenza (28/10). Tutti i messaggi sono SENT; nessuna risposta. Le singole richieste sono in attesa di riscontro documentato; Vicenza non è chiusa integralmente in attesa.
 - Ricerca Library del documento di passaggio ISTAT/ambiti e dell'archivio classificato: nessun file specifico restituito. Nessuna azione Google Drive esposta in questa esecuzione; non si presume che l'archivio non esista e non si inviano richieste duplicate.
 
+## Ultimi 10 commit di main letti (HEAD incluso)
+
+| Riferimento | Messaggio | File interessati |
+|---|---|---|
+| `98a3ae4` (#433) | Desenzano: contributo trasporto scolastico disabilità 2026 | `docs/registro/claude-2026-12-01-desenzano-trasporto.md`, `frontend/src/lib/bonus.ts` |
+| `203230c` (#427) | Monza: fonte ufficiale FNA 2026/27 | `docs/registro/claude-2026-11-30-monza-fonte-fna.md`, `frontend/src/lib/bonus.ts` |
+| `a5fa97f` (#428) | Lirio in Ambito Voghera | `docs/registro/claude-2026-11-30-lirio-ambito.md` |
+| `f8f15cf` (#432) | Semplificazione percorsi e promemoria personale | 19 file UI/config/contenuti e registri, tra cui `frontend/app/esenzione-ticket.tsx`, `frontend/app/ausili.tsx`, `frontend/src/components/CasellaRicerca.tsx` |
+| `2010d87` (#430) | Nuovi LEA 2026 | 13 file, tra cui `frontend/app/esenzione-ticket.tsx`, `frontend/src/components/EsenzioneAsl.tsx`, `frontend/src/lib/lea2026.ts` |
+| `cf98430` (#426) | Bozze mail per dati mancanti — Regioni ChatGPT | due documenti in `docs/proposte` e `docs/registro` |
+| `3a6b573` (#425) | Bozze mail per dati mancanti — Regioni Claude | due documenti in `docs/proposte` e `docs/registro` |
+| `a1e6677` (#417) | Veneto: Conegliano, Susegana e Vittorio Veneto | otto documenti in `docs/proposte` e `docs/registro` |
+| `cd8bec8` (#416) | Monza FNA: date non confermate | `docs/registro/claude-2026-11-27-monza-date-non-confermate.md`, `frontend/src/lib/bonus.ts` |
+| `0fffeef` (#409) | Imperia: referente Servizi Sociali | `docs/registro/claude-2026-11-25-imperia-referente.md`, `frontend/src/config/comuni/demo/imperia.ts` |
+
+I commit sono stati risolti con `main`, `main~1` ... `main~9` e letti tramite GitHub. Le modifiche a `bonus.ts` e alle pagine/componenti LEA sono state lasciate intatte; il lotto Vicenza ha aggiunto solo i propri due documenti.
+
 ## Conteggi reali di questa esecuzione
 
 | Stato | Comuni |
