@@ -246,3 +246,40 @@ Nuovo dato documentale provinciale acquisito; nessun Comune completato. Treviso 
 - Nuovi Comuni completati in questa esecuzione: **0**.
 - Nessuna modifica applicativa, nessuna email inviata, nessuna PR nuova, nessun merge o deploy.
 - Prossimo passo: attendere la pubblicazione degli avvisi 2027 per centri estivi e «RiDatti una Mossa»; verificare requisiti espliciti di inclusione, accessibilità e supporto individuale prima di proporre qualsiasi voce.
+
+
+## Aggiornamento integrativo 02/12/2026 — esenzione ticket AULSS 2 e Regione Veneto
+
+### Nuovo risultato
+
+La ricognizione di Treviso ora comprende anche le modalità regionali e aziendali per l'esenzione dal ticket, distinguendole dai contributi comunali di rimborso ticket già documentati:
+
+1. Regione Veneto, pagina «Ticket ed Esenzioni», aggiornata 20/05/2026: per invalidità civile al 100% il precedente 3C1 è convertito dal 01/10/2025 in C01 (senza accompagnamento) o C02 (con accompagnamento), senza modifica dei benefici. Per patologie e malattie rare rimanda al catalogo delle prestazioni correlate al codice.
+2. AULSS 2, pagina «Richiedere l'esenzione per reddito», aggiornata 31/03/2026: codici E01/E02/E03/E04, 7RQ per odontostomatologia e 6R0 per vulnerabilità sociale odontoiatrica; modalità tramite Sistema Tessera Sanitaria, autocertificazione e, secondo il codice, sportello amministrativo distrettuale. La pagina indica esenzioni.reddito@aulss2.veneto.it per l'invio del modulo con documento identificativo e ricorda validità/rinnovo del certificato e necessità del codice in impegnativa.
+3. Avviso AULSS 2 n. 61/2026: dal 01/04/2026 i codici 7R2, 7R4 e 7R5 sono sostituiti da E01, E03 ed E04; i requisiti restano invariati. Il codice 7RQ è indicato con validità fino a marzo 2027.
+
+### Fonti ufficiali consultate il 02/12/2026
+
+- Regione Veneto, Ticket ed Esenzioni: https://salute.regione.veneto.it/organizzazione-sssr/attivit%C3%A0--del-servizio-socio-sanitario-veneto/assistenza-distrettuale/visite-ed-esami-ambulatoriali/ticket-ed-esenzioni
+- Regione Veneto, FAQ codice 3C1/C01/C02: https://salute.regione.veneto.it/lista-faq/perche-non-trovo-piu-lesenzione-con-codice-3c1
+- Regione Veneto, catalogo prestazioni correlate: https://salute.regione.veneto.it/guest/servizi/prestazioni-esenzione
+- AULSS 2, Richiedere l'esenzione per reddito: https://www.aulss2.veneto.it/Richiedere-lesenzione-per-reddito
+- AULSS 2, nuovi certificati 2026: https://www.aulss2.veneto.it/I-nuovi-certificati-di-esenzione-per-reddito-scaricabili-da-domani
+
+Le due pagine AULSS 2 hanno restituito HTTP 403 all'apertura diretta; i contenuti sono stati letti dai risultati indicizzati ufficiali. Le pagine regionali sono state aperte e lette direttamente. Nessuna fonte secondaria utilizzata.
+
+### Impatto sulla scheda e controlli
+
+- Il requisito «esenzione ticket» è ora documentato a livello regionale/AULSS 2 per Treviso; non è una misura comunale e non sostituisce la verifica dei singoli casi.
+- La distinzione fra esenzione sanitaria e rimborso comunale dei ticket è esplicita: non sommare o confondere le due procedure.
+- Nessuna modifica a esenzione*.ts, componenti o UI; nessuna modifica ai file protetti.
+- Treviso resta **PARZIALE**: restano da verificare la procedura operativa aggiornata dell'assistenza domiciliare, un elenco comunale/territoriale attuale di associazioni e il recapito del Servizio Disabilità; l'avviso visibile UI #270 non è verificabile finché la preview della PR #423 resta in errore.
+- Gmail: il thread 1a1ac85b8444ca44 contiene ancora solo la richiesta inviata il 06/11/2026 a sociale@comune.treviso.it, senza risposta; nessun nuovo messaggio inviato.
+
+### Stato GitHub e conteggio
+
+- Branch documentale: dati/2026-12-02-chatgpt-veneto-treviso-servizi.
+- Nessuna PR aperta per questo branch; non viene aperta una seconda PR Veneto mentre #423 è draft.
+- Nessuna modifica applicativa, nessuna email, nessun merge o deploy.
+- Comuni completati: **0**; chiusi integralmente in attesa di riscontro: **0**; dossier parziali aggiornati: **1 (Treviso)**.
+- Obiettivo giornaliero: **0/20 Comuni completati**, non raggiunto.
