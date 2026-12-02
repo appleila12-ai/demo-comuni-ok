@@ -259,3 +259,8 @@ La lettura puntuale dell'allegato A della DGR 836/2026 (pagg. 19–20) conferma 
 - **ICDb Plus:** assegno mensile di 400 euro, subordinato a ISEE sociosanitario inferiore a 50.000 euro; può essere erogato anche come voucher/buono e si coordina con centri diurni e assistenza domiciliare.
 
 Questa tipologia va aggiunta, insieme a ICDb e ICDm, all'oggetto regionale già esistente \`veneto-impegnative-cura-domiciliare\`, dopo la chiusura delle PR #427 e #433. Non creare un bonus separato per Padova: la misura è regionale e va riutilizzata per tutti i Comuni veneti.
+
+
+## Correzione fonte ULSS 6 — 02/12/2026
+
+Il collegamento diretto al documento distrettuale ULSS 6 con iddoc 6748 ha restituito un timeout all'apertura. Di conseguenza il numero verde 800 201 301 e gli orari riportati nel paragrafo Esenzione ticket **non sono considerati verificati in questa esecuzione e non devono essere copiati nell'app**. La fonte utilizzabile è la pagina ufficiale indicizzata dello Sportello Amministrativo Distrettuale online (iddoc 5659), che elenca le tipologie di esenzione gestibili e l'accesso con SPID; l'apertura diretta della pagina ha anch'essa restituito timeout, quindi il testo va limitato a quanto riportato nel risultato ufficiale indicizzato. Link: https://www.aulss6.veneto.it/index.cfm?action=mys.apridoc&iddoc=5659
