@@ -168,7 +168,7 @@ Per il trasporto verso strutture ambulatoriali, l'Albo comunale pubblica un elen
 ## 8. Prossimi passi
 
 1. Recuperare testo e allegati della Delibera C.C. 51/2026 sul contributo economico comunale; confrontarli con la pagina di servizio non aggiornata.
-2. Verificare con ATS VEN_06 e Comune l'avviso operativo 2026 per DGR 1266 e DGR 1421, senza inviare richieste email finché non autorizzate.
+2. Verificare con ATS VEN_06 e Comune gli avvisi operativi 2026 per DGR 1266, DGR 1421 e DGR 830 (Fattore Famiglia 2026/2027), senza inviare richieste email finché non autorizzate.
 3. Verificare la procedura ULSS 8 per le singole categorie di invalidità civile, non solo per invalidità da lavoro.
 4. Completare il controllo dei contatti e dei servizi delle associazioni candidate.
 5. Preparare una modifica chirurgica a `vicenza.ts` solo quando è possibile non riscrivere il file intero; aggiornare il commento obsoleto su “Scrivi al Comune”.
