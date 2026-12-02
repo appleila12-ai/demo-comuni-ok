@@ -12,7 +12,8 @@
 - Verificata la scheda `vicenza.ts` su main: esiste, è importata dal registro demo ed è marcata `daVerificare: true`, `dimostrativo: true`.
 - Verificato che `destinatari.ts` su main contiene già il destinatario Servizi Sociali. Il commento in `vicenza.ts` che lo indica come mancante è obsoleto.
 - Nuove evidenze istituzionali registrate nella proposta: tre CSST, ATS VEN_06 (35 Comuni), Progetto di Vita, ICD, centri diurni, trasporto sociale, sostegno economico comunale, integrazione rette, barriere architettoniche, ingresso piscine, procedura ULSS 8 e associazioni partecipanti a VicenzAbility.
-- Nuove evidenze regionali: DGR 1266/2026 (riparto ATS VEN_06 €260.668,37) e DGR 1421/2026 (38 quote ATS VEN_06, €19.000 complessivi). Nessuna delle due è stata trasformata in bando cittadino aperto senza avviso locale.
+- Nuove evidenze regionali: DGR 1266/2026 (riparto ATS VEN_06 €260.668,37), DGR 1421/2026 (38 quote ATS VEN_06, €19.000 complessivi) e DGR 830/2026 (Fattore Famiglia 0–3 anni, ciclo 2026/2027; massimale regionale €4.638.622,07, modalità e importi individuali demandati al Direttore). Per tutte manca l'avviso operativo locale; non sono state presentate come domande aperte.
+- Il precedente voucher Fattore Famiglia 2025/2026 risulta chiuso nell'Albo comunale, con termine 15/05/2026; non sono stati trasferiti i suoi requisiti e importi al nuovo ciclo.
 - Verificato che la pagina comunale “Famiglie fragili” riguarda l'annualità 2025 ed è chiusa.
 - Verificato il contributo comunale a integrazione del reddito: servizio attivo, domanda presso CSST, ISEE e graduatoria; determina 3199/2026 conferma una modifica regolamentare del 26/05/2026 che deve ancora essere recuperata.
 - Creati due documenti nuovi su questo ramo: proposta e registro. Nessun dato applicativo modificato.
