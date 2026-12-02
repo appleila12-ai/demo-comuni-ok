@@ -86,3 +86,15 @@ Mogliano Veneto resta **solo anagrafica su main** e il dossier è **parziale**. 
 | Destinatario Comune | Portale istituzionale: `protocollo@comunemoglianoveneto.it`, centralino 041 5930111, PEC comunale. | https://pagopa.comune.moglianoveneto.tv.it/it — consultata 02/12/2026 | Email generica ufficiale candidata per «Scrivi al tuo Comune»; non inserita perché `destinatari.ts` è occupato dalla PR #423. |
 
 **Precisazione:** l'indirizzo usato nella mail del 29/11 appartiene al dominio precedente `comune.mogliano-veneto.tv.it`; il recapito generale attuale pubblicato dal Comune è sul dominio `comunemoglianoveneto.it`. Non è stata inviata una nuova email. La precedente indicazione «pagina AULSS 2 senza data visibile» è corretta: la pagina indica 21/11/2023, quindi il recapito è istituzionale ma datato e va riconfermato.
+
+
+## Addendum 02/12/2026 — rete associativa
+
+| Fonte | Risultato | Limite | Esito |
+|---|---|---|---|
+| Comune di Mogliano Veneto, «Sport per tutti 2024/25» | Elenco ufficiale di 20 associazioni sportive aderenti al progetto, con discipline e recapiti nel documento. | Annualità 2024/25; non è un elenco completo, non prova attività/adesione 2026/27 né accessibilità o inclusione. | Solo candidati storici; nessuna associazione inserita in app. https://www.comunemoglianoveneto.it/myportal/C_F269/api/content/download?id=670cdc25d6e0d8008bc9e0c0 |
+| Comune di Mogliano Veneto, «Sport per tutti 2023/24» | Secondo elenco storico usato come confronto. | Annualità 2023/24; non conferma dati correnti. | Nessuna integrazione in app. https://www.comunemoglianoveneto.it/myportal/C_F269/api/content/download?id=65155a84c4013f0092a6e862 |
+| Comune di Mogliano Veneto, piattaforma comunicazioni alle associazioni | Pagina aggiornata 06/05/2025: le associazioni possono iscriversi per ricevere comunicazioni comunali. | Non è un elenco pubblico delle associazioni. | Non basta per completare la rete associativa. https://pagopa.comune.moglianoveneto.tv.it/it/page/411816 |
+| Guida alle associazioni di volontariato sociale | Collegamento dalla pagina ATS; apertura tentata 02/12/2026. | Errore «Cache miss»; ricerca sito comunale senza elenco 2025/26 o 2026/27. | Ostacolo registrato; volontariato ancora da verificare. |
+
+**Stato rete associativa:** PARZIALE. Non sono stati aggiunti recapiti associativi in app; non sono state considerate confermate le adesioni o l'accessibilità.
