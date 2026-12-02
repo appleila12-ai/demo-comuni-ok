@@ -17,6 +17,8 @@
 - Verificato che la pagina comunale “Famiglie fragili” riguarda l'annualità 2025 ed è chiusa.
 - Verificato il contributo comunale a integrazione del reddito: servizio attivo, domanda presso CSST, ISEE e graduatoria; determina 3199/2026 conferma una modifica regolamentare del 26/05/2026 che deve ancora essere recuperata.
 - Creati due documenti nuovi su questo ramo: proposta e registro. Nessun dato applicativo modificato.
+- Verificati su Gmail i thread già inviati: Comune di Vicenza (16/11, 17/11, 24/11), URP ULSS 8 (28/10) e UILDM Vicenza (28/10). Tutti i messaggi sono SENT; nessuna risposta. Le singole richieste sono in attesa di riscontro documentato; Vicenza non è chiusa integralmente in attesa.
+- Ricerca Library del documento di passaggio ISTAT/ambiti e dell'archivio classificato: nessun file specifico restituito. Nessuna azione Google Drive esposta in questa esecuzione; non si presume che l'archivio non esista e non si inviano richieste duplicate.
 
 ## Conteggi reali di questa esecuzione
 
@@ -38,6 +40,12 @@
 - Nessuna anteprima Netlify per questo ramo; nessuna verifica visuale dell'avviso UI #270.
 - Nessuna email inviata; nessuna richiesta ufficiale presentata; quindi nessun Comune è “chiuso in attesa di riscontro”.
 - Nessuna pubblicazione, merge o deploy.
+
+## Richieste in attesa
+
+- Comune di Vicenza: informazioni su contributi comunali, misure ATS VEN_06 e recapiti; richieste già inviate, non duplicare.
+- ULSS 8 Berica: sede e procedura visita invalidità civile/Legge 104; richiesta già inviata, non duplicare.
+- UILDM Vicenza: conferma per inserimento associazione; richiesta già inviata, non duplicare.
 
 ## Prossimo passo
 
