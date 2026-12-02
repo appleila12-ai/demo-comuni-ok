@@ -33,6 +33,8 @@
 
 **Obiettivo giornaliero:** 0/20 Comuni completati. La verifica anagrafica e documentale di Vicenza non è un completamento.
 
+- Confronto del ramo Vicenza con main dopo gli aggiornamenti: 12 ahead / 0 behind; i soli file modificati sono i due documenti di proposta e registro.
+
 ## Controlli e impedimenti
 
 - `node frontend/scripts/controlla-dati.js --confronta origin/main`: non eseguibile; runtime in `/`, errore `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`.
@@ -41,7 +43,7 @@
 - Nessun CI associato a questo ramo, perché non è stata aperta una PR.
 - PR Veneto #423: ancora open/draft; confronto aggiornato `main...dati/2026-11-29-chatgpt-veneto-misure-vittorio` = 295 ahead / 3 behind. Deploy Netlify preview `6b0fd88b9c07fe2cbcddd51e` (02/12/2026 08:36 UTC) in errore con messaggio esatto `Failed during stage 'building site': Build script returned non-zero exit code: 2`. Il browser non apre l'URL preview; nessuna verifica visiva #270.
 - Nessuna anteprima Netlify per questo ramo; nessuna verifica visuale dell'avviso UI #270.
-- Nessuna email inviata; nessuna richiesta ufficiale presentata; quindi nessun Comune è “chiuso in attesa di riscontro”.
+- Nessuna **nuova** email inviata in questa esecuzione. Le richieste pregresse al Comune, a ULSS 8 e a UILDM sono documentate come SENT e restano in attesa di risposta; nessun Comune è chiuso integralmente in attesa.
 - Nessuna pubblicazione, merge o deploy.
 
 ## Richieste in attesa
