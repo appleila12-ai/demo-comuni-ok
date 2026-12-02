@@ -14,7 +14,7 @@
 
 ### Fonti ufficiali e consultazione
 - Collecchio: https://www.comune.collecchio.pr.it/novita/notizie/voucher-sportivi-2026/ — pagina del 02/11/2026; ricontrollata il 02/12/2026. Bando: https://www.comune.collecchio.pr.it/amministrazione/documenti-e-dati/bandi/altri-bandi/4872a5eb-9d08-4487-4d06-08df38c18782/
-- Ambito Magentino: https://pdzmagentino.comune.magenta.mi.it/novita/notizia/misura-sostegno-e-misura-servizi-ex-misura-b2-avviso-pubblico-2026-2027/ — avviso del 03/11/2026, pagina aggiornata il 13/11/2026; ricontrollata il 02/12/2026. PDF: https://pdzmagentino.comune.magenta.mi.it/wp-content/uploads/2026/11/Avviso-Misura-B2-anno-2026_2027-2.pdf
+- Ambito Magentino: https://pdzmagentino.comune.magenta.mi.it/novita/notizia/misura-sostegno-e-misura-servizi-ex-misura-b2-avviso-pubblico-2026-2027/ — pagina pubblicata il 04/11/2026, aggiornata il 13/11/2026; ricontrollata il 02/12/2026. PDF: https://pdzmagentino.comune.magenta.mi.it/wp-content/uploads/2026/11/Avviso-Misura-B2-anno-2026_2027-2.pdf
 - Desenzano: https://www.comune.desenzano.brescia.it/Novita/Avvisi/Fondo-speciale-per-l-equita-del-livello-dei-servizi-anno-2026.-Erogazione-contributi-economici-alle-famiglie-per-il-trasporto-scolastico-di-alunni-con-disabilita — pagina istituzionale; ricontrollata il 02/12/2026. PDF: https://www.comune.desenzano.brescia.it/ocmultibinary/download/9881/241871/2/2a76f28abacbc9fe97b1aa11a44d78a0.pdf/file/Avviso%2Bpubblico_erogazione%2Bcontributi%2Btrasporto%2Bpersone%2Bcon%2Bdisabilita.pdf
 
 **Discrepanza Desenzano:** alcuni metadati della pagina riportano 10/12; avviso PDF e modulo Elixforms indicano 08/12/2026 ore 23:00. È stata mantenuta la data dell'avviso integrale e del modulo, già confermata dall'ufficio il 01/12 e ricontrollata il 02/12.
