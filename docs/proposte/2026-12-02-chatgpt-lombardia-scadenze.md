@@ -118,3 +118,21 @@ In `bonus.ts`, `conScadenza()` applica la regola di 7 giorni per lo stato “in 
 - Finché non si applicano le patch, non si verifica il rendering per i Comuni interessati e non si conferma il link diretto, i bonus restano **esclusi dal post Facebook**.
 
 Nessun merge, deploy o pubblicazione social è autorizzato da questa proposta.
+
+
+## Integrazione di verifica Albo Pretorio — 02/12/2026
+
+La registrazione ufficiale è **17703/2026**: Determinazione Dirigenziale **00933 del 28/10/2026**, struttura proponente **146 – Sezione Inclusione Sociale Attiva**, pubblicata dal 28/10 al 12/11/2026. L'oggetto riportato dall'Albo contiene testualmente «NON attivazione della 2^ finestra infra-annuale di domanda» e si riferisce all'avviso regionale della quarta annualità 2026/2027.
+
+Sono stati controllati anche gli atti successivi reperibili nell'Albo:
+- D.D. **01005 dell'11/11/2026**, registro **19040/2026**: approvazione del 4° gruppo di Progetti Attuativi;
+- D.D. **01004 dell'11/11/2026**, registro **19038/2026**: liquidazione della prima anticipazione dell'80% all'Ambito territoriale di Martano.
+
+Questi due atti documentano l'attuazione dei progetti e il trasferimento di risorse agli Ambiti; non riattivano la finestra per nuove domande delle famiglie. Il comunicato regionale del 23/10/2026 sui 4.747.000 euro aggiuntivi riguarda le domande ammissibili rimaste escluse nella prima fase, non una seconda finestra.
+
+**Conclusione confermata:** mantenere la proposta del paragrafo 3: seconda finestra non attivata, non semplicemente scaduta; non creare una nuova possibilità di domanda e non confondere i progetti già ammessi nella prima fase con una riapertura.
+
+Fonti aggiuntive, consultate il 02/12/2026:
+- Albo Pretorio, registrazione 17703/2026 e D.D. 00933/2026: https://albonline.regione.puglia.it/web/guest/archivio?_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_cur=8&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_delta=60&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_idAoo=0&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_idStatoAtto=-1&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_idTipoAtto=0&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_mvcRenderCommandName=%2FcercaAtto&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_orderByCol=oggetto&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_orderByType=asc&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_resetCur=false&p_p_id=it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal
+- Albo Pretorio, registrazioni 19038/2026 e 19040/2026: https://albonline.regione.puglia.it/web/guest/archivio?_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_cur=6&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_delta=60&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_idAoo=0&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_idStatoAtto=-1&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_idTipoAtto=0&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_mvcRenderCommandName=%2FcercaAtto&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_orderByCol=registro-anno&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_orderByType=desc&_it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet_resetCur=false&p_p_id=it_linksmt_albopretorio_albopretorio_portlet_AlboPretorioPortlet&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal
+- Comunicato Regione Puglia del 23/10/2026: https://europuglia.regione.puglia.it/web/press-regione/-/buoni-servizio-dalla-regione-altri-4-7-milioni-per-assistenza-a-persone-anziane-disabili-e-non-autosufficienti?redirect=%2Fweb%2Fguest
