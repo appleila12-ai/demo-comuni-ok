@@ -108,6 +108,14 @@ Il provvedimento del 30 ottobre 2026 assegna risorse per gli interventi regional
 
 Il provvedimento del 26 novembre 2026 prevede un contributo di 500 euro per nucleo per famiglie con parto trigemellare o almeno quattro figli, con ISEE non superiore a 40.000 euro, per le spese ammissibili indicate nell'atto. L'allegato assegna all'ATS VEN_06 38 quote, pari a 19.000 euro. Anche questa è una quota assegnata all'Ambito: manca ancora la verifica dell'avviso locale, della finestra di domanda e del soggetto che raccoglie le istanze. Non inserirla come domanda aperta senza questi elementi.
 
+### Fattore Famiglia — voucher prima infanzia 2026/2027
+
+La DGR Veneto n. 830 del 28 luglio 2026, pubblicata nel BUR n. 109 dell'11 agosto 2026, dispone la prosecuzione del Fattore Famiglia per i servizi educativi 0–3 anni nell'anno educativo 1 settembre 2026–31 agosto 2027. La Regione demanda al Direttore la definizione delle modalità operative, l'elaborazione delle graduatorie per ATS e la determinazione dell'importo spettante. Il provvedimento indica un massimale complessivo regionale di 4.638.622,07 euro, comprensivo dei costi tecnici e delle risorse da trasferire agli ATS: non è un importo individuale né la quota di Vicenza.
+
+Il precedente voucher comunale per l'anno educativo 2025/2026 (DGR 1054/2025) risulta invece chiuso: l'Albo comunale indica termine 15 maggio 2026 e frequenza dal 1 settembre 2025 al 31 agosto 2026. I requisiti, le soglie e gli importi del ciclo precedente non vanno trasferiti al ciclo 2026/2027.
+
+Alla data del 2 dicembre 2026 non è stata individuata una pagina o un avviso comunale/ATS VEN_06 che apra le domande per il nuovo ciclo 2026/2027. Stato: misura regionale programmata, procedura locale non ancora verificata; non presentarla come bando aperto.
+
 ### Altri procedimenti comunali rilevati nell'Albo
 
 La pagina “Contributi e sussidi” mostra atti recenti relativi a:
@@ -188,4 +196,6 @@ Per il trasporto verso strutture ambulatoriali, l'Albo comunale pubblica un elen
 - Azienda ULSS 8 Berica, [Esenzione per invalidi del lavoro e recapiti sportello](https://www.aulss8.veneto.it/prestazioni/esenzione-per-invalidi-del-lavoro-distretto-est-e-distretto-ovest/).
 - Regione del Veneto, [DGR 1266/2026](https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDgr.aspx?id=595534).
 - Regione del Veneto, [DGR 1421/2026](https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDgr.aspx?id=597705).
+- Regione del Veneto, [DGR 830/2026 — Fattore Famiglia 2026/2027](https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=589548).
+- Comune di Vicenza, [Voucher Fattore Famiglia 2025 — procedura conclusa](https://servizi2.comune.vicenza.it/albo3/contributi.php/409110).
 - Regione del Veneto, [DGR 836/2026 — allegato A](https://burv-be.regione.veneto.it/api/PublicAtti/588678/DownloadAttachmentAtto/Dgr_836_26_AllegatoA.pdf).
