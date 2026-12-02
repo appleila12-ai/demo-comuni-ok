@@ -91,3 +91,14 @@ Apertura diretta dei documenti AULSS6 iddoc 6748 e 5659: timeout. Il numero verd
 ## Aggiornamento rete associativa — 02/12/2026
 
 Aggiunta tra le candidate **MIL – Muoversi in Libertà ODV** (telefono 353 4057899, email info@muoversinliberta.it; pagina comunale aggiornata 12/03/2025). Confermati inoltre Sport "In"... Veneto (pagina comunale aggiornata 27/04/2026), UICI Padova (telefono 049 8757211, email uicpd@uici.it) e l'email Down DADI tramite il sito ufficiale dell'associazione. Nessuna voce inserita in app e nessuna adesione a TutelApp presunta.
+
+
+## Correzione annualità e assetto ATS — 02/12/2026
+
+La DGR 836/2026 distingue chiaramente:
+- annualità 2025 e 2026: 21 Ambiti, inclusi VEN_16 Padova e VEN_20 Verona;
+- annualità 2027: 24 ATS, con VEN_16 Padova ripartito in VEN_23/24/25 e VEN_20 Verona ripartito in VEN_26/27.
+
+La DGR 1146/2026 ripartisce invece il Fondo Progetti di Vita per l'annualità 2025; l'Allegato B assegna 108.615 euro a VEN_23 Padova. Non usare tale riparto per sostituire il codice operativo VEN_16 in una scheda riferita al 2026.
+
+La DGR 836 distingue inoltre le tipologie ICD e i tempi di gestione: ICDb, ICDb Plus, ICDm e ICDmgs rientrano nelle funzioni ATS del 2026; ICDf è indicata in prospettiva dal 2027. ICDa e ICDsla hanno importi specifici nella DGR; per ICDp il percorso operativo va verificato prima di presentarla come domanda aperta. Tutte le erogazioni dipendono da valutazione e PAI/Progetto di Vita, non sono automatiche.
