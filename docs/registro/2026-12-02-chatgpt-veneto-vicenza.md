@@ -41,4 +41,4 @@
 
 ## Prossimo passo
 
-Recuperare la Delibera C.C. 51/2026 e la procedura locale ATS VEN_06 per le DGR 1266/2026 e 1421/2026; quindi preparare una modifica chirurgica a `vicenza.ts` quando disponibile uno strumento che non richieda la riscrittura integrale del file. La scheda resta PARZIALE fino alla verifica dei requisiti mancanti, dei recapiti associativi, delle esenzioni ULSS per invalidità civile e dell'avviso UI visibile.
+Recuperare la Delibera C.C. 51/2026 e la procedura locale ATS VEN_06 per le DGR 1266/2026, 1421/2026 e 830/2026; quindi preparare una modifica chirurgica a `vicenza.ts` quando disponibile uno strumento che non richieda la riscrittura integrale del file. La scheda resta PARZIALE fino alla verifica dei requisiti mancanti, dei recapiti associativi, delle esenzioni ULSS per invalidità civile e dell'avviso UI visibile.
