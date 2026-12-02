@@ -33,6 +33,6 @@
 
 ## Controlli
 
-- Non sono stati eseguiti i controlli Node: il checkout del repository non è disponibile nell'ambiente locale di questa esecuzione. Va letto l'esito CI dopo il commit documentale.
+- I tre comandi Node richiesti sono stati tentati dalla radice dell'ambiente, ma il checkout non è montato. Tutti e tre terminano con exit code 1 e lo stesso errore effettivo: `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (Node v22.16.0). Non è stato installato o modificato nulla per aggirare il limite. Il controllo CI sul commit documentale è stato letto separatamente.
 - Nessuna anteprima Netlify richiesta come verifica visiva: la modifica è solo documentale e non tocca la UI.
 - Nessun merge, pubblicazione o deploy manuale.
