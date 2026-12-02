@@ -70,3 +70,14 @@ Nessuna email inviata, nessun merge o deploy manuale.
 - Verifica aggiuntiva con modifica dati su Comune già parziale: **1 — Vittorio Veneto**.
 - Stato complessivo del lotto #423 invariato: **4 schede parziali** (Belluno, Conegliano, Vittorio Veneto, Treviso), **7 solo anagrafica**, **0 complete**, **0 chiuse integralmente in attesa**.
 - Obiettivo giornaliero: **0/20 Comuni completati**. La modifica di una scheda già parziale non viene conteggiata come Comune completato.
+
+## Addendum — stato aggiornato dopo la verifica nazionale e UI #270 (02/12/2026)
+
+- Head corrente prima di questo addendum: `9e94b2c53c9bfa0ab6de388a1209f1e27aa61f38`; PR #423 draft, 300 commit avanti e 0 indietro rispetto a main.
+- GitHub Actions run #46880193793: job `controlli` **success**; log con `controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`.
+- Netlify preview più recente #6b100c009a9c59d8d243e881: **error**, `Failed during stage 'building site': Build script returned non-zero exit code: 2`. Non sono disponibili i log di build; la causa resta non determinata.
+- Audit statico UI: `completezza-comuni.json` contiene ancora Belluno, Conegliano, Vittorio Veneto e Treviso, mentre il checkpoint li classifica parziali. `comuni.tsx` può mostrare loro il semaforo verde. Riscontro segnalato su issue #270 nel commento https://github.com/appleila12-ai/demo-comuni-ok/issues/270#issuecomment-7345236743; nessuna modifica UI autorizzata o applicata.
+- Correzione anagrafica: i 37 Comuni senza record individuale nel JSON sono tutti ricercabili tramite le due Unioni (12 Vigne e Vini + 25 Giudicarie); non sono da importare come duplicati. Dettaglio negli addendum della proposta e del checkpoint nazionale.
+- Conteggi lotto #423 invariati: 0 completi, 0 chiusi integralmente in attesa, 4 parziali, 7 solo anagrafica; aggiornamento dati su 1 scheda già parziale (Vittorio Veneto). Obiettivo: 0/20 completati.
+
+Nessuna email, nessuna modifica UI, nessun merge della PR su main e nessun deploy manuale.
