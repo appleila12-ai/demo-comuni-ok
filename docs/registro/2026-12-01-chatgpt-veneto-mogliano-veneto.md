@@ -57,3 +57,21 @@ Nessuna.
 ## Stato issue #270
 
 Mogliano Veneto resta **solo anagrafica su main** e il dossier è **parziale**. Non è completo e non è chiuso in attesa di riscontro. Una sezione vuota non viene interpretata come assenza di diritti o servizi.
+
+
+## Addendum 02/12/2026 — nuovi riscontri e corrispondenza
+
+| Ambito | Nuovo riscontro | Fonte / data | Esito per l'app |
+|---|---|---|---|
+| Servizi sociali | Portale ATS Treviso: Servizio Sociale di Base, contributi economici su progetto individuale; contatti 041/5930699 e `assistenza.sociale@comunemoglianoveneto.it`; ufficio amministrativo 041 5930600/609/615 e `politiche.sociali@comunemoglianoveneto.it`. Data aggiornamento non esposta. | https://www.sportellofamiglia.tv.it/servizio/servizi-sociali-comune-di-mogliano-veneto/ — 02/12/2026 | Contatto da verificare per attualità; non aggiornato in app. |
+| Servizi sociali | Avviso comunale Prot. 20806/2024 del 07/06/2024: Via Terraglio 3, 041-5930600, `politiche.sociali@comunemoglianoveneto.it`, PEC e orari lunedì-giovedì 10:00-12:30. | https://www.comunemoglianoveneto.it/myportal/C_F269/api/content/download?id=6662da293239e6008d217fb3#page=1 — 07/06/2024; riletto 02/12/2026 | Fonte primaria ma non aggiornata al 2026; non risolve il conflitto con il portale ATS. |
+| Disabilità | Directory AULSS 2: Servizio Disabilità Mogliano, Via Scesa 42, 041 5988621, `segdirpolodisa@aulss2.veneto.it`. | https://www.aulss2.veneto.it/Disabilit-Treviso-Sud — 02/12/2026 | Pagina senza data di aggiornamento visibile; pista istituzionale, non inserire ancora. |
+| Ticket | Sportello amministrativo AULSS 2 Mogliano, Via XXIV Maggio 33, 041 5988211, `sportellotvsud@aulss2.veneto.it`; pagina aggiornata 27/05/2026. Apertura diretta 403. | https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Treviso-Sud — 27/05/2026; verificata 02/12/2026 | Riferimento territoriale; nessuna modifica applicativa. |
+| Assistenza domiciliare | ISRAA/EnEA dichiara SAD anche a Mogliano per la popolazione anziana; rinvio ai Servizi Sociali del Comune. | https://www.eneatreviso.it/ae03223/zf/index.php/servizi-aggiuntivi/index/index/idtesto/34 — 02/12/2026 | Conferma solo il perimetro del servizio; non pubblicare requisiti, tariffe o disponibilità non presenti. |
+| Regolamento SAD/trasporto | PDF comunale con riga di approvazione incompleta (numero e data della delibera assenti). | https://www.comunemoglianoveneto.it/myportal/C_F269/api/content/download?id=6597c4998badff0089edf93a — 02/12/2026 | Non prova vigenza; escluso come fonte per criteri e tariffe. |
+| Corrispondenza | 29/11 messaggio di presentazione al recapito di settore con dominio precedente: notifiche SMTP 550 di ritardo, tentativi previsti fino al 02/12/2026 12:55 CET. 01/12 messaggio al front office per inoltro: inviato, nessuna risposta in Gmail. | Gmail TutelApp, verificato 02/12/2026 | Sono contatti di presentazione, non richieste puntuali di dati: non applicare `CHIUSO – IN ATTESA DI RISCONTRO`. Nessun nuovo invio. |
+| Archivio Drive | Nessun connettore Google Drive disponibile in questa sessione; la ricerca Library non ha restituito l'archivio classificato. | Verifica strumenti 02/12/2026 | Archivio non verificato; non inviare richieste ulteriori prima del controllo Drive. |
+
+**Stato:** Mogliano Veneto parziale; 0 Comuni completati in questa esecuzione. Nessuna modifica applicativa, nessun nuovo invio, nessuna pubblicazione. Il Comune non è chiuso in attesa di risposta perché non risulta una richiesta puntuale di dati effettivamente inviata.
+
+**Prossimo passo:** accesso all'archivio Drive classificato; conferma dei recapiti 2026; verifica della funzione e attualità del Servizio Disabilità AULSS 2; acquisizione dell'atto approvativo vigente per SAD/trasporto; elenco istituzionale aggiornato delle associazioni locali.
