@@ -220,3 +220,29 @@ Nessuna email inviata, nessuna modifica applicativa, nessuna nuova PR, nessun me
 
 ### Impatto sullo stato
 Nuovo dato documentale provinciale acquisito; nessun Comune completato. Treviso resta PARZIALE. Restano da verificare l'esito della procedura ULSS 2, i contatti attuali degli enti e una directory comunale/territoriale aggiornata delle associazioni. Nessuna modifica applicativa, nessuna email inviata, nessuna pubblicazione o merge.
+
+
+## Aggiornamento integrativo 02/12/2026 — rete motoria ULSS 2 e Albo centri estivi
+
+### Nuove fonti istituzionali consultate
+1. AULSS 2, pagina «RiDatti una Mossa», edizione 2026, ultimo aggiornamento indicato 19/06/2026: https://www.aulss2.veneto.it/ridatti-una-mossa
+2. AULSS 2, notizia del 29/05/2026 sulla 13ª edizione: https://www.aulss2.veneto.it/Al-via-la-13-edizione-di-Ridatti-una-mossa-raddoppiati-i-Comuni-e-le-associazioni-partecipanti
+3. Comune di Treviso, «Albo comunale centri estivi e camp sportivi 2026»: https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=6a0ab02ea6faec008b9b1e9c
+
+### Esito documentale
+- «RiDatti una Mossa» 2026 ha coinvolto 34 Comuni, fra cui Treviso, Vittorio Veneto, San Vendemiano e Codognè; la notizia AULSS 2 stima circa 150 associazioni, 80 discipline e oltre 600 ore. Le attività erano previste fino all'11/09/2026; per partecipare era richiesta tessera assicurativa una tantum di € 10. Nessun elenco completo delle associazioni o prova di un programma specifico per la disabilità è stato reperito.
+- L'Albo comunale 2026 documenta gestori di centri estivi e camp sportivi; La Bussola ed EnEA descrivono attività come inclusive, mentre la Cooperativa Sociale Solidarietà collega alcune attività ai centri diurni. Le edizioni indicate sono concluse e le descrizioni non dimostrano supporto individuale o accessibilità per minori con disabilità.
+- I dati sono stati registrati esclusivamente come piste per la verifica dell'edizione 2027. Nessuna associazione è stata aggiunta all'app; nessun servizio scaduto è stato presentato come attivo.
+
+### Verifiche e limiti
+- La ricerca mirata non ha individuato un esito pubblico dell'avviso AULSS 2 per il trasporto scolastico provinciale scaduto il 29/06/2026, né il soggetto gestore: resta un dato non reperito, non una prova che il servizio non sia stato attivato.
+- Ricontrollato il thread Gmail «Verifica dei dati del Comune di Treviso su TutelApp»: contiene soltanto la richiesta inviata il 06/11/2026 a sociale@comune.treviso.it; nessuna risposta presente nel thread al 02/12/2026. Non è stato inviato alcun nuovo messaggio. L'eventuale stato «CHIUSO – IN ATTESA DI RISCONTRO» resta limitato ai quesiti effettivamente inviati e non rende completa la scheda.
+- Le pagine AULSS 2 hanno restituito HTTP 403 all'apertura diretta; il contenuto è stato letto dai risultati indicizzati ufficiali. Il PDF comunale è stato aperto e consultato.
+
+### Stato e conteggio
+- Treviso: **PARZIALE**.
+- Comuni completati: **0**.
+- Comuni chiusi integralmente in attesa di riscontro: **0**.
+- Nuovi Comuni completati in questa esecuzione: **0**.
+- Nessuna modifica applicativa, nessuna email inviata, nessuna PR nuova, nessun merge o deploy.
+- Prossimo passo: attendere la pubblicazione degli avvisi 2027 per centri estivi e «RiDatti una Mossa»; verificare requisiti espliciti di inclusione, accessibilità e supporto individuale prima di proporre qualsiasi voce.
