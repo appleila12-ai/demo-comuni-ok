@@ -299,3 +299,22 @@ Distinzione da mantenere:
 Il nuovo recapito generale non è un contatto specifico del Servizio Disabilità e non risolve la mancanza di un recapito diretto aggiornato di quel servizio. Nessuna email inviata; nessuna modifica applicativa, perché treviso.ts resta occupato dalla PR #423.
 
 Treviso resta **PARZIALE**. Conteggio invariato: completati 0, chiusi integralmente in attesa 0, dossier parziali aggiornati 1. Obiettivo giornaliero 0/20.
+
+
+## Aggiornamento integrativo 02/12/2026 — SAD ISRAA e copertura territoriale
+
+Nuova verifica ufficiale, aperta direttamente: la pagina ISRAA «SAD (Servizio Assistenza Domiciliare)» dichiara la gestione del SAD per 12 Comuni: Treviso, Silea, Casier, San Biagio di Callalta, Quinto, Morgano, Spresiano, Ponzano Veneto, Carbonera, Breda, Maserada e Mogliano. Per informazioni la stessa pagina rinvia all'Ufficio Servizi Sociali del Comune di residenza.
+
+Fonte: https://www.eneatreviso.it/ae03223/zf/index.php/servizi-aggiuntivi/index/index/idtesto/34 (consultata e aperta direttamente il 02/12/2026).
+
+Contatti generali ISRAA indicati nella pagina: 0422 4146, info@israa.it, PEC enea@pec.eneatreviso.it, Borgo Mazzini 48, Treviso. Non presentarli come sportello per la domanda: la pagina indirizza il cittadino ai Servizi Sociali del proprio Comune.
+
+La pagina descrive il SAD come servizio rivolto alla popolazione anziana; non pubblica requisiti, tariffe, ISEE, prestazioni dettagliate, disponibilità o modulistica e non conferma automaticamente l'accesso di ogni adulto con disabilità. La scheda comunale resta quindi parziale per questi aspetti.
+
+Ulteriore conferma di attività nel 2026: la pagina ISRAA «Ricerca personale» elenca un avviso per un addetto ai servizi territoriali destinato alla consegna pasti a domicilio, contratto di 12 mesi part-time, scadenza 20/11/2026. È prova dell'organizzazione del servizio nel 2026, non una misura o una procedura per i cittadini:
+https://trasparenza.israa.it/file/amm_trasp/concorsi/attivi/conc_attivi.php
+
+**Riuso per i Comuni assegnati:** conservare la fonte SAD per gli altri undici Comuni elencati, verificando separatamente il contatto comunale e senza duplicare la ricerca sul gestore.
+
+- Nessuna email inviata; nessuna modifica applicativa; nessun contatto diretto di ISRAA indicato come canale di domanda.
+- Treviso resta PARZIALE. Comuni completati 0; chiusi integralmente in attesa 0; dossier parziali aggiornati 1; obiettivo 0/20.
