@@ -283,3 +283,19 @@ Le due pagine AULSS 2 hanno restituito HTTP 403 all'apertura diretta; i contenut
 - Nessuna modifica applicativa, nessuna email, nessun merge o deploy.
 - Comuni completati: **0**; chiusi integralmente in attesa di riscontro: **0**; dossier parziali aggiornati: **1 (Treviso)**.
 - Obiettivo giornaliero: **0/20 Comuni completati**, non raggiunto.
+
+
+## Aggiornamento integrativo 02/12/2026 — recapito generale del Settore Servizi Sociali
+
+Nuova evidenza ufficiale: l'elenco comunale dei CAF convenzionati per il biennio 2025/2026 riporta in calce il contatto generale del Settore Servizi Sociali, Scolastici e Politiche per lo Sport: **0422 658555** e **sociale@comune.treviso.it**.
+
+Fonte: https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=69b15818e9bb41008d7f71e7#page=1 (Comune di Treviso, elenco CAF convenzionati 2025/2026, consultato il 02/12/2026; aperto direttamente e letto).
+
+Distinzione da mantenere:
+- 0422 658555 = recapito generale del Settore, pubblicato nell'elenco 2025/2026;
+- 0422 658610 = numero diretto del Segretariato Sociale, nella scheda comunale aggiornata al 31/05/2025, con sede Viale Vittorio Veneto 27 e orario lun–ven 09:00–11:00;
+- sociale@comune.treviso.it = email istituzionale generale, già utilizzata nella richiesta del 06/11/2026; la verifica Gmail del 02/12 non mostra risposte.
+
+Il nuovo recapito generale non è un contatto specifico del Servizio Disabilità e non risolve la mancanza di un recapito diretto aggiornato di quel servizio. Nessuna email inviata; nessuna modifica applicativa, perché treviso.ts resta occupato dalla PR #423.
+
+Treviso resta **PARZIALE**. Conteggio invariato: completati 0, chiusi integralmente in attesa 0, dossier parziali aggiornati 1. Obiettivo giornaliero 0/20.
