@@ -50,7 +50,7 @@ I commit sono stati risolti con `main`, `main~1` ... `main~9` e letti tramite Gi
 
 **Obiettivo giornaliero:** 0/20 Comuni completati. La verifica anagrafica e documentale di Vicenza non è un completamento.
 
-- Confronto del ramo Vicenza con main dopo gli aggiornamenti: 12 ahead / 0 behind; i soli file modificati sono i due documenti di proposta e registro.
+- Il ramo Vicenza è stato creato da `main`; le uniche modifiche nel confronto con `main` sono i due documenti di proposta e registro.
 
 ## Controlli e impedimenti
 
