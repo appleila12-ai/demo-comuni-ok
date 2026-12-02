@@ -397,3 +397,19 @@ Le due pagine AULSS 2 hanno restituito HTTP 403 all'apertura diretta del browser
 «Le esenzioni dal ticket dipendono dalla condizione riconosciuta e dalle prestazioni previste per quel codice. Per invalidità civile al 100%, in Veneto i codici sono C01 o C02. Per patologie e malattie rare consulta l'elenco regionale delle prestazioni esenti. Per le esenzioni per reddito, AULSS 2 indica codici E01–E04 e le relative modalità di richiesta. Porta sempre l'attestato al medico: il codice deve essere riportato nell'impegnativa. Per informazioni sulle esenzioni per reddito: esenzioni.reddito@aulss2.veneto.it.»
 
 Non presentare 7RQ come esenzione totale: la fonte specifica che resta dovuto il ticket per la branca 35. Non confondere l'esenzione sanitaria con il rimborso comunale dei ticket. Il testo è una proposta documentale: nessuna modifica applicativa è stata eseguita perché le pagine di codice e il flusso di esenzione restano fuori da questo ramo.
+
+
+## 14. Recapito generale del Settore Servizi Sociali — conferma documentale 2025/2026
+
+L'elenco comunale dei CAF convenzionati per il biennio 2025/2026, pubblicato per le prestazioni sociali agevolate, riporta in calce il recapito generale del Settore Servizi Sociali, Scolastici e Politiche per lo Sport:
+- telefono **0422 658555**;
+- email **sociale@comune.treviso.it**.
+
+Fonte: Comune di Treviso, «Elenco CAF convenzionati biennio 2025/2026 per la richiesta di prestazioni sociali agevolate», consultato il 02/12/2026:
+https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=69b15818e9bb41008d7f71e7#page=1
+
+Il recapito generale di Settore va distinto dal numero diretto del Segretariato Sociale (**0422 658610**), riportato nella scheda comunale del Servizio Sociale Professionale aggiornata al 31/05/2025, con sportello in Viale Vittorio Veneto 27 e orario lun–ven 09:00–11:00. I due numeri non sono alternativi senza distinzione: 658555 è il contatto generale del Settore; 658610 è il riferimento diretto pubblicato per il primo accesso al Segretariato.
+
+Il documento 2025/2026 conferma anche l'email istituzionale sociale@comune.treviso.it, già utilizzata nella richiesta del 06/11/2026 e nel thread Gmail verificato il 02/12/2026. Non è una risposta del Comune e non conferma altri recapiti o requisiti.
+
+**Proposta applicativa:** mantenere l'email sociale@comune.treviso.it per «Scrivi al tuo Comune»; se si mostra un telefono, etichettare chiaramente **0422 658555 – Settore Servizi Sociali** e, separatamente, **0422 658610 – Segretariato Sociale (lun–ven 09:00–11:00; sede Viale Vittorio Veneto 27, dato da ricontrollare)**. Non indicare il numero diretto come recapito del Servizio Disabilità.
