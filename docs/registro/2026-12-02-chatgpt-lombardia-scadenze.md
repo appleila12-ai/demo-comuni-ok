@@ -37,10 +37,9 @@
 - Avviso originario Buoni Servizio, art. 8: https://enimed.regione.puglia.it/documents/63821/10130686/Allegato%2B2%2B-%2BAvviso%2BPubblico%2B26_27.pdf/edcf2724-b1d4-f748-8314-64bf6c8a1fe2?t=1778154491504#page=13
 
 ## Altre scadenze fuori dalla finestra di sette giorni
-- Puglia Dopo di Noi, Linea B: 16/12/2026 ore 12:00.
-- Puglia Sostegno Familiare 2027–2028: 17/12/2026 ore 12:00.
-- Puglia Patto di Cura 2027–2029: 17/12/2026 ore 12:00.
-- Marino caregiver (altra misura): 10/12/2026; da ricontrollare nel prossimo Scadenzario.
+- Puglia Dopo di Noi, Linea B: 16/12/2026 ore 12:00 (data presente nel codice; ultimo controllo registrato 19/11/2026, non ricontrollata oggi).
+- Puglia Sostegno Familiare 2027–2028 e Patto di Cura 2027–2029: 17/12/2026 ore 12:00 (date presenti nel codice; ultimo controllo registrato 17/11/2026, non ricontrollate oggi).
+- Marino caregiver: il codice riporta 10/12/2026, ma la fonte istituzionale non è stata ricontrollata oggi; non trattare questa data come confermata e non inserirla nel post.
 
 ## Verifica app pubblicata e percorsi
 - Deploy Netlify di produzione: **Ready**, commit `98a3ae497be720f0b18b43c02ea6b8b21c262a2e`, pubblicato il 02/12/2026. Questo conferma il deploy, non la verifica visiva dei contenuti.
