@@ -251,3 +251,11 @@ La scheda resta **PARZIALE**. Non dichiarare assenza di servizi o diritti in bas
 
 Tutte le fonti sopra sono istituzionali (Comune di Padova/Portale Padova Per, Regione Veneto/BUR, ULSS 6, ISTAT). Controllo effettuato il 02/12/2026; quando indicato, è riportata anche la data di ultimo aggiornamento della pagina o dell'atto.
 
+
+
+## Aggiornamento documentale — 02/12/2026, dettaglio ICDb Plus
+
+La lettura puntuale dell'allegato A della DGR 836/2026 (pagg. 19–20) conferma anche:
+- **ICDb Plus:** assegno mensile di 400 euro, subordinato a ISEE sociosanitario inferiore a 50.000 euro; può essere erogato anche come voucher/buono e si coordina con centri diurni e assistenza domiciliare.
+
+Questa tipologia va aggiunta, insieme a ICDb e ICDm, all'oggetto regionale già esistente \`veneto-impegnative-cura-domiciliare\`, dopo la chiusura delle PR #427 e #433. Non creare un bonus separato per Padova: la misura è regionale e va riutilizzata per tutti i Comuni veneti.
