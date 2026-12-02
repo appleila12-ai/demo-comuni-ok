@@ -36,3 +36,12 @@
 - I tre comandi Node richiesti sono stati tentati dalla radice dell'ambiente, ma il checkout non è montato. Tutti e tre terminano con exit code 1 e lo stesso errore effettivo: `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (Node v22.16.0). Non è stato installato o modificato nulla per aggirare il limite. Il controllo CI sul commit documentale è stato letto separatamente.
 - Nessuna anteprima Netlify richiesta come verifica visiva: la modifica è solo documentale e non tocca la UI.
 - Nessun merge, pubblicazione o deploy manuale.
+
+
+## Esito CI e Netlify — 02/12/2026
+
+- GitHub Actions sul commit `975c37d347f597efd31d0035a183d6251e7b096f`: run **46821982925**, job `controlli`, esito **success**. Dal log risultano eseguiti `controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main`; il workflow non esegue il comando senza opzioni.
+- GitHub Actions sul successivo commit `55c1d1ab7867430c10b4c490fc6bbf5c001aa764`: run **46822174484**, esito **success**.
+- Netlify deploy-preview per il commit `55c1d1a`: deploy `6b0fb598d39e589ca781c4c1`, stato **error**, messaggio restituito: `Failed during stage 'building site': Build script returned non-zero exit code: 2`. Nessun URL di anteprima pronto; il pannello dei log non è accessibile tramite il browser usato, quindi la causa specifica non è accertata.
+- Confronto main...ramo al commit `55c1d1a`: 289 commit avanti, 0 indietro; 120 file modificati nella PR #423.
+- Nessuna verifica visiva dell'avviso #270: non è disponibile una preview pronta e questo lotto è solo documentale.
