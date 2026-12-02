@@ -37,6 +37,7 @@
 - `node frontend/scripts/controlla-dati.js --classifica origin/main`: stesso errore.
 - `node frontend/scripts/controlla-dati.js`: stesso errore.
 - Nessun CI associato a questo ramo, perché non è stata aperta una PR.
+- PR Veneto #423: ancora open/draft; confronto aggiornato `main...dati/2026-11-29-chatgpt-veneto-misure-vittorio` = 295 ahead / 3 behind. Deploy Netlify preview `6b0fd88b9c07fe2cbcddd51e` (02/12/2026 08:36 UTC) in errore con messaggio esatto `Failed during stage 'building site': Build script returned non-zero exit code: 2`. Il browser non apre l'URL preview; nessuna verifica visiva #270.
 - Nessuna anteprima Netlify per questo ramo; nessuna verifica visuale dell'avviso UI #270.
 - Nessuna email inviata; nessuna richiesta ufficiale presentata; quindi nessun Comune è “chiuso in attesa di riscontro”.
 - Nessuna pubblicazione, merge o deploy.
