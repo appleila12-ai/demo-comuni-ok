@@ -75,3 +75,14 @@ Mogliano Veneto resta **solo anagrafica su main** e il dossier è **parziale**. 
 **Stato:** Mogliano Veneto parziale; 0 Comuni completati in questa esecuzione. Nessuna modifica applicativa, nessun nuovo invio, nessuna pubblicazione. Il Comune non è chiuso in attesa di risposta perché non risulta una richiesta puntuale di dati effettivamente inviata.
 
 **Prossimo passo:** accesso all'archivio Drive classificato; conferma dei recapiti 2026; verifica della funzione e attualità del Servizio Disabilità AULSS 2; acquisizione dell'atto approvativo vigente per SAD/trasporto; elenco istituzionale aggiornato delle associazioni locali.
+
+
+## Correzione 02/12/2026 — AULSS 2 e «Scrivi al tuo Comune»
+
+| Ambito | Precisazione | Fonte / data | Esito |
+|---|---|---|---|
+| Disabilità AULSS 2 | La pagina «Disabilità – Treviso Sud» mostra ultimo aggiornamento 21/11/2023 (non è senza data). Servizio Disabilità Mogliano: Via Scesa 42, 041 5988621, `segdirpolodisa@aulss2.veneto.it`; distinta la segreteria distrettuale 041 5998129, Via Torni 51. | https://www.aulss2.veneto.it/Disabilit-Treviso-Sud — consultata 02/12/2026 | Fonte ufficiale ma datata 2023; contatto non inserito senza riconferma. |
+| Ticket AULSS 2 | Sportello Amministrativo Mogliano: Via XXIV Maggio 33, 041 5988211, `sportellotvsud@aulss2.veneto.it`; pagina aggiornata 27/05/2026. Tra le attività: registrazione esenzioni patologia/reddito. | https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Treviso-Sud — consultata 02/12/2026 | Riferimento aggiornato; non dedurre altre categorie di esenzione. Apertura diretta 403, contenuto ufficiale leggibile dal risultato indicizzato. |
+| Destinatario Comune | Portale istituzionale: `protocollo@comunemoglianoveneto.it`, centralino 041 5930111, PEC comunale. | https://pagopa.comune.moglianoveneto.tv.it/it — consultata 02/12/2026 | Email generica ufficiale candidata per «Scrivi al tuo Comune»; non inserita perché `destinatari.ts` è occupato dalla PR #423. |
+
+**Precisazione:** l'indirizzo usato nella mail del 29/11 appartiene al dominio precedente `comune.mogliano-veneto.tv.it`; il recapito generale attuale pubblicato dal Comune è sul dominio `comunemoglianoveneto.it`. Non è stata inviata una nuova email. La precedente indicazione «pagina AULSS 2 senza data visibile» è corretta: la pagina indica 21/11/2023, quindi il recapito è istituzionale ma datato e va riconfermato.
