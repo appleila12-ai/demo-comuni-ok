@@ -275,3 +275,27 @@ Ulteriori controlli puntuali sul Portale Padova Per hanno confermato:
 - **Down DADI:** l'email info@associazionedadi.it è confermata anche dalla pagina contatti ufficiale dell'associazione: https://www.associazionedadi.it/contact/
 
 Le nuove voci restano candidate da integrare dopo verifica dei duplicati e controllo dei recapiti; non indicano adesione a TutelApp.
+
+
+## Correzione annualità e assetto ATS — 02/12/2026
+
+La lettura puntuale delle pagine 24–26 della DGR 836 del 28/07/2026 corregge la formulazione precedente:
+- per le progettualità di Vita Indipendente le annualità **2025 e 2026** fanno riferimento a 21 Ambiti, tra cui **VEN_16 Padova** e **VEN_20 Verona**;
+- il nuovo assetto a 24 ATS, con ex VEN_16 Padova suddiviso in **VEN_23 Padova, VEN_24 Patriarcati-Saccisica e VEN_25 Terme Colli**, e ex VEN_20 Verona suddiviso in **VEN_26 Verona e VEN_27 Est Veronese**, decorre dall'annualità **2027**;
+- quindi per una scheda comunale riferita al 2026 non sostituire ancora VEN_16 con VEN_23. La nuova mappatura va applicata dal 2027 quando saranno disponibili i riferimenti operativi aggiornati.
+
+La DGR 1146 del 13/10/2026, invece, ripartisce il **Fondo per l'implementazione dei Progetti di Vita per l'annualità 2025**. Il suo Allegato B usa già i nuovi codici territoriali e assegna 108.615 euro a VEN_23 Padova. Questo importo è una dotazione dell'ATS per prestazioni atipiche riferite all'annualità 2025; non è un bonus individuale né la prova che VEN_23 sia già il codice operativo ordinario del 2026.
+
+### Ulteriore precisazione sulle ICD
+
+La DGR 836 descrive le seguenti tipologie e importi, ma distingue le funzioni gestite dagli ATS nel 2026 da quelle previste dal 2027:
+- ICDb: 120 euro/mese, ISEE sociosanitario sotto 16.700 euro.
+- ICDm: 400 euro/mese, ISEE sociosanitario sotto 16.700 euro.
+- ICDb Plus: 400 euro/mese, ISEE sociosanitario sotto 50.000 euro.
+- ICDmgs: 400 euro/mese, ISEE sociosanitario sotto 50.000 euro.
+- ICDa: 800 euro/mese, ISEE sociosanitario sotto 60.000 euro per maggiorenni e 65.000 euro per minorenni.
+- ICDsla: 400–2.000 euro/mese, ISEE sociosanitario sotto 60.000 euro.
+- ICDf: 400–1.000 euro/mese, senza soglia ISEE; la DGR precisa che l'attribuzione della funzione agli ATS è prevista dal 2027.
+- ICDp: 400–706 euro/mese, senza soglia ISEE; la DGR descrive la tipologia, ma il percorso operativo 2026 va verificato con ULSS/ATS prima di presentarla come domanda aperta.
+
+Tutte le tipologie dipendono da valutazione multidimensionale e inserimento nel PAI/Progetto personalizzato o Progetto di Vita; gli importi non costituiscono un'erogazione automatica. Prima di aggiornare l'oggetto regionale esistente in \`bonus.ts\`, distinguere la gestione 2026 da quella 2027 e non trasformare le tipologie non ancora operative in avvisi aperti.
