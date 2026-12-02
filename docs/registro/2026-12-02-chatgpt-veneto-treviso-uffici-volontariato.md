@@ -168,3 +168,35 @@ Fonti, consultate il 02/12/2026:
 La pagina Segnalazioni ha restituito timeout all'apertura diretta, ma il risultato indicizzato del dominio comunale mostra il blocco Contatti; il portale pagamenti mostra lo stesso recapito. La voce applicativa non è stata modificata perché destinatari.ts è occupato dalla PR #423.
 
 Esito: il destinatario ordinario URP è confermato. In un futuro aggiornamento chirurgico, quando il file sarà libero, si potrà sostituire la fonte descrittiva «indicato da Ilaria (URP)» con la pagina istituzionale verificata. Non confondere URP, Protocollo e PEC.
+
+
+## Esito controlli aggiornato — 02/12/2026, ore 00:55
+
+### Verifica locale dei tre comandi
+
+Eseguiti dalla directory di lavoro effettiva / con Node.js v22.16.0:
+1. node frontend/scripts/controlla-dati.js --confronta origin/main
+2. node frontend/scripts/controlla-dati.js --classifica origin/main
+3. node frontend/scripts/controlla-dati.js
+
+Tutti e tre terminano con exit code 1 e lo stesso errore:
+MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'.
+
+Il container non contiene il checkout del repository e il percorso /frontend/scripts/controlla-dati.js non esiste. Non è stato possibile eseguire il rapporto locale, la classificazione o il confronto. Non è stato tentato alcun workaround che modifichi file protetti.
+
+### Stato dei rami e controlli remoti
+
+- Confronto GitHub del ramo documentale con main: **16 commit avanti / 0 indietro**, due soli file aggiunti: proposta e registro Treviso. Nessuna modifica applicativa.
+- Nessuna GitHub Actions o anteprima Netlify è generata per il ramo documentale perché non è stata aperta una PR.
+- PR Veneto #423 resta open/draft; il run GitHub Actions #46755265229 sul suo head 2fa9b52a6a5b04395904d03d68501b94c03a702b risulta **success** per il job controlli.
+- Netlify Deploy Preview più recente di #423: deploy 6b0f43afbdb1b80479758d67, **error**, messaggio «Failed during stage 'building site': Build script returned non-zero exit code: 2». Il connettore Netlify restituisce il messaggio ma non il log dettagliato della build. Nessuna anteprima pronta e nessuna verifica visiva dell'avviso accessibile #270.
+- Nessun deploy manuale avviato; nessun tentativo di aggirare il controllo.
+
+### Conteggio reale
+
+- Comuni completati: **0**.
+- Comuni chiusi integralmente in attesa di riscontro: **0**.
+- Treviso: **PARZIALE**; dossier documentale aggiornato, ma non scheda completa.
+- Obiettivo giornaliero: **0/20**, non raggiunto.
+
+Nessuna email inviata, nessuna modifica applicativa, nessuna nuova PR, nessun merge o pubblicazione.
