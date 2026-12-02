@@ -200,3 +200,23 @@ Il container non contiene il checkout del repository e il percorso /frontend/scr
 - Obiettivo giornaliero: **0/20**, non raggiunto.
 
 Nessuna email inviata, nessuna modifica applicativa, nessuna nuova PR, nessun merge o pubblicazione.
+
+
+## Aggiornamento integrativo 02/12/2026 — trasporto scolastico provinciale e directory ULSS 2
+
+### Nuova evidenza
+- AULSS 2 ha pubblicato l'08/06/2026 un avviso per individuare enti/organizzazioni/associazioni per il trasporto scolastico di alunni con necessità di sostegno intensivo residenti nei Comuni della provincia di Treviso e iscritti alla scuola secondaria di secondo grado. Scadenza della manifestazione di interesse: 29/06/2026 ore 12:00.
+- Il Comune di Vedelago, nella comunicazione del 24/06/2026, specifica l'orizzonte degli anni scolastici 2026/2027 e 2027/2028 e descrive i destinatari come alunni con grave disabilità residenti nei Comuni della provincia.
+- Non è stato reperito l'esito della selezione, né il soggetto gestore, né un canale di richiesta individuale. L'avviso è scaduto e non è un bonus individuale o comunale. Non si inserisce come servizio attualmente disponibile nella scheda Treviso.
+- La directory ULSS 2 «Volontariato - Terzo Settore» (ultimo aggiornamento 30/05/2025) contiene associazioni in convenzione; le schede individuali AVO, Croce Bianca italiana e Croce Verde la Marca indicano ultimo aggiornamento 17/04/2024. Sono piste da ricontrollare, non conferme di attività/recapiti attuali.
+
+### Fonti istituzionali consultate il 02/12/2026
+1. AULSS 2, https://www.aulss2.veneto.it/Altre-procedure-comparative
+2. Comune di Vedelago, https://www.comune.vedelago.tv.it/novita/avviso-pubblico-per-lindividualizzazione-di-enti-per-il-trasporto-scolastico-di-alunni-con-necessita-di-sostegno-intensivo/
+3. AULSS 2, https://www.aulss2.veneto.it/volontariato-terzo-settore
+4. AULSS 2, https://www.aulss2.veneto.it/avo-associazione-volontari-ospedalieri
+5. AULSS 2, https://www.aulss2.veneto.it/Croce-Bianca-italiana-volontari-del-soccorso
+6. AULSS 2, https://www.aulss2.veneto.it/Croce-Verde-la-Marca
+
+### Impatto sullo stato
+Nuovo dato documentale provinciale acquisito; nessun Comune completato. Treviso resta PARZIALE. Restano da verificare l'esito della procedura ULSS 2, i contatti attuali degli enti e una directory comunale/territoriale aggiornata delle associazioni. Nessuna modifica applicativa, nessuna email inviata, nessuna pubblicazione o merge.
