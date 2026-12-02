@@ -357,3 +357,43 @@ https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=6a0ab02ea6
 ### Conseguenza per la scheda Treviso
 
 Nessuna nuova misura attiva o servizio individuale per persone con disabilità è stata dimostrata da queste due fonti. La scheda resta **PARZIALE**; non cambiano i cinque requisiti della issue #270. Nessuna modifica applicativa è autorizzata o eseguita.
+
+
+## 13. Esenzione ticket per i residenti di Treviso — Regione Veneto e AULSS 2
+
+L'esenzione dal ticket è distinta dai contributi comunali per il rimborso delle spese sanitarie già documentati nella sezione 8: la prima riguarda le prestazioni del Servizio sanitario e segue condizioni regionali/nazionali; il rimborso comunale è un procedimento assistenziale separato.
+
+### Invalidità, patologie e malattie rare
+
+La pagina regionale «Ticket ed Esenzioni», aggiornata al 20/05/2026, conferma che il rilascio degli attestati compete all'Azienda ULSS di assistenza e rinvia al catalogo delle prestazioni correlate per verificare quali prestazioni siano esenti in relazione a una patologia o malattia rara.
+
+Per l'invalidità civile al 100%, dal 01/10/2025 il precedente codice 3C1 è convertito automaticamente: i nuovi attestati riportano **C01** per chi non ha indennità di accompagnamento e **C02** per chi ne è titolare. La Regione precisa che il cambio di codice non modifica i benefici. Questo riferimento non va esteso automaticamente a ogni percentuale o forma di invalidità.
+
+Fonti regionali:
+- Regione del Veneto, «Ticket ed Esenzioni», ultimo aggiornamento 20/05/2026: https://salute.regione.veneto.it/organizzazione-sssr/attivit%C3%A0--del-servizio-socio-sanitario-veneto/assistenza-distrettuale/visite-ed-esami-ambulatoriali/ticket-ed-esenzioni
+- Regione del Veneto, FAQ «Perché non trovo più l'esenzione con codice 3C1?»: https://salute.regione.veneto.it/lista-faq/perche-non-trovo-piu-lesenzione-con-codice-3c1
+- Regione del Veneto, «Prestazioni correlate all'esenzione» (ricerca per codice o descrizione): https://salute.regione.veneto.it/guest/servizi/prestazioni-esenzione
+
+### Esenzioni per reddito gestite da AULSS 2
+
+La pagina AULSS 2 «Richiedere l'esenzione per reddito», aggiornata al 31/03/2026, distingue i codici:
+- **E01** (ex 7R2): minori di 6 anni e persone con più di 65 anni, con reddito familiare lordo dell'anno precedente non superiore a € 36.151,98;
+- **E02** (ex 7R3): persone in stato di disoccupazione e familiari fiscalmente a carico, con reddito entro € 8.263,32, aumentato a € 11.362,05 in presenza del coniuge e di € 516,46 per ogni figlio a carico;
+- **E03** (ex 7R4): persone con più di 65 anni titolari di assegno sociale e familiari fiscalmente a carico;
+- **E04** (ex 7R5): titolari di pensione al minimo con più di 60 anni, con i limiti reddituali indicati dalla pagina;
+- **7RQ**: accesso alle prestazioni odontostomatologiche della branca 35, con reddito familiare inferiore a € 29.000 e pagamento del ticket;
+- **6R0**: prestazioni odontoiatriche per vulnerabilità sociale, per residenti in Veneto fra 7 e 64 anni, con il limite reddituale indicato dalla pagina e richiesta allo sportello amministrativo distrettuale.
+
+Per E01, E02, E03, E04 e 7RQ la pagina descrive l'autocertificazione tramite Sistema Tessera Sanitaria; indica inoltre l'invio del modulo e di una copia del documento identificativo a **esenzioni.reddito@aulss2.veneto.it**. Per E01/E03/E04 è indicato l'accesso con SPID; per E02/7RQ con SPID, CIE o TS/CNS. La pagina ricorda che il certificato è valido un anno o fino alla data indicata, va rinnovato alla scadenza e deve essere presentato al medico prescrittore affinché il codice sia riportato nell'impegnativa; se il codice manca, il ticket è dovuto.
+
+Fonti AULSS 2:
+- «Richiedere l'esenzione per reddito», ultimo aggiornamento 31/03/2026: https://www.aulss2.veneto.it/Richiedere-lesenzione-per-reddito
+- Avviso n. 61/2026 «I nuovi certificati di esenzione per reddito scaricabili da domani», che comunica dal 01/04/2026 il passaggio da 7R2/7R4/7R5 a E01/E03/E04 e la validità dei certificati odontoiatrici 7RQ fino a marzo 2027: https://www.aulss2.veneto.it/I-nuovi-certificati-di-esenzione-per-reddito-scaricabili-da-domani
+
+Le due pagine AULSS 2 hanno restituito HTTP 403 all'apertura diretta del browser di verifica; il contenuto è stato letto dai risultati indicizzati del dominio istituzionale. Le pagine regionali sopra sono state aperte e lette direttamente. La verifica AULSS 2 va ripetuta se l'accesso diretto torna disponibile.
+
+### Testo prudente proposto per l'app
+
+«Le esenzioni dal ticket dipendono dalla condizione riconosciuta e dalle prestazioni previste per quel codice. Per invalidità civile al 100%, in Veneto i codici sono C01 o C02. Per patologie e malattie rare consulta l'elenco regionale delle prestazioni esenti. Per le esenzioni per reddito, AULSS 2 indica codici E01–E04 e le relative modalità di richiesta. Porta sempre l'attestato al medico: il codice deve essere riportato nell'impegnativa. Per informazioni sulle esenzioni per reddito: esenzioni.reddito@aulss2.veneto.it.»
+
+Non presentare 7RQ come esenzione totale: la fonte specifica che resta dovuto il ticket per la branca 35. Non confondere l'esenzione sanitaria con il rimborso comunale dei ticket. Il testo è una proposta documentale: nessuna modifica applicativa è stata eseguita perché le pagine di codice e il flusso di esenzione restano fuori da questo ramo.
