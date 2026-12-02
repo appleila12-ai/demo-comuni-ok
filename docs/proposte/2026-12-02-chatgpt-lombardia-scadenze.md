@@ -16,7 +16,7 @@
 - Pagina dell'Ambito Magentino: https://pdzmagentino.comune.magenta.mi.it/novita/notizia/misura-sostegno-e-misura-servizi-ex-misura-b2-avviso-pubblico-2026-2027/
 - Avviso PDF integrale: https://pdzmagentino.comune.magenta.mi.it/wp-content/uploads/2026/11/Avviso-Misura-B2-anno-2026_2027-2.pdf
 
-L'avviso è datato **03/11/2026**; la pagina riporta ultimo aggiornamento **13/11/2026**. Il PDF conferma domande dalle ore **08:00 del 06/11/2026 alle ore 12:00 del 04/12/2026**.
+La pagina istituzionale è stata pubblicata il **04/11/2026** e riporta ultimo aggiornamento **13/11/2026**. Il PDF conferma domande dalle ore **08:00 del 06/11/2026 alle ore 12:00 del 04/12/2026**.
 
 ### Destinatari, requisiti e eccezioni
 - Persone di qualsiasi età residenti in uno dei 13 Comuni dell'Ambito e che vivono al domicilio.
