@@ -9,14 +9,17 @@ import { colors, spacing } from "@/src/theme";
 import { comune } from "@/src/config/comune";
 import { Avviso, Bottone, Intro, Scelte, paginaStili } from "@/src/components/Pagina";
 import {
+  ALTRE_MODIFICHE_RARE,
   AUSILI_LEA_2026,
   CASI_LEA_2026,
+  CODICI_RARI_CONSERVATI,
   COME_SI_OTTIENE_RARA,
   COSA_CAMBIA_GIA,
   DATA_VERIFICA_LEA_2026,
   FONTI_LEA_2026,
   INTRO_LEA_2026,
   MALATTIE_RARE_2026,
+  MODIFICHE_ESENZIONI_CRONICHE,
   NON_AUTOMATICA,
   NOTA_GRUPPO_RARO,
   PRESTAZIONI_RARE,
@@ -85,6 +88,12 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
           ))}
           <Avviso>{NOTA_ESENZIONE_PRESTAZIONI}</Avviso>
           <Avviso>{NON_AUTOMATICA}</Avviso>
+          <Bottone
+            label={FONTI_LEA_2026.confrontoDpcm.label}
+            variante="vuoto"
+            icon="open-outline"
+            onPress={() => apri(FONTI_LEA_2026.confrontoDpcm.url)}
+          />
         </View>
       ) : null}
 
@@ -92,7 +101,7 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
         <View testID="lea-2026-rara">
           <View style={paginaStili.card}>
             <Text style={paginaStili.testo}>
-              Le malattie rare esenti sono nell'elenco ministeriale aggiornato (Allegato 7). Tra le voci dell'elenco:
+              L’Allegato R introduce questi codici per malattie e gruppi di malattie rare.
             </Text>
             {MALATTIE_RARE_2026.map((m) => (
               <View key={m.codice} style={st.riga}>
@@ -106,6 +115,18 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
           </View>
           <View style={paginaStili.card}>
             <Text style={paginaStili.titoloSezione} accessibilityRole="header">
+              Diagnosi che conservano il proprio codice
+            </Text>
+            <Punti voci={CODICI_RARI_CONSERVATI.map((m) => `${m.nome} · ${m.codice} (gruppo ${m.gruppo})`)} />
+          </View>
+          <View style={paginaStili.card}>
+            <Text style={paginaStili.titoloSezione} accessibilityRole="header">
+              Denominazioni, esempi e sinonimi aggiornati
+            </Text>
+            <Punti voci={ALTRE_MODIFICHE_RARE.map((m) => `${m.nome} · ${m.codice} (${m.nota})`)} />
+          </View>
+          <View style={paginaStili.card}>
+            <Text style={paginaStili.titoloSezione} accessibilityRole="header">
               Come si ottiene
             </Text>
             <Punti voci={COME_SI_OTTIENE_RARA} />
@@ -114,6 +135,12 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
             {PRESTAZIONI_RARE}
           </Avviso>
           <Avviso>{NOTA_GRUPPO_RARO}</Avviso>
+          <Bottone
+            label={FONTI_LEA_2026.confrontoRare.label}
+            variante="vuoto"
+            icon="open-outline"
+            onPress={() => apri(FONTI_LEA_2026.confrontoRare.url)}
+          />
           <Bottone
             label="Portale delle Malattie Rare (Ministero e ISS)"
             variante="vuoto"
@@ -127,6 +154,7 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
       {caso === "gia" ? (
         <View style={paginaStili.card} testID="lea-2026-gia">
           <Punti voci={COSA_CAMBIA_GIA} />
+          <Punti voci={MODIFICHE_ESENZIONI_CRONICHE} />
           <Bottone
             label={FONTI_LEA_2026.umbria2.label}
             variante="vuoto"
@@ -142,6 +170,12 @@ export function NovitaLea2026({ solo }: { solo?: CasoLea2026 }) {
             <Punti voci={AUSILI_LEA_2026} />
           </View>
           <Avviso>{PROSSIMO_PASSO_AUSILI}</Avviso>
+          <Bottone
+            label={FONTI_LEA_2026.confrontoDpcm.label}
+            variante="vuoto"
+            icon="open-outline"
+            onPress={() => apri(FONTI_LEA_2026.confrontoDpcm.url)}
+          />
         </View>
       ) : null}
 
