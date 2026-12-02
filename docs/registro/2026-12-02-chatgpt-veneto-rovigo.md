@@ -60,3 +60,15 @@ nessuna. La misura TARIP non era presente in `bonus.ts`; non è stata rimossa al
 - Obiettivo giornaliero: **0/20 Comuni completati**, non raggiunto.
 
 Nessuna nuova email, nessuna modifica applicativa, nessuna nuova PR, nessun merge o deploy.
+
+
+## Correzione checkpoint tecnico — 02/12/2026, ore 12:00
+
+Riletti i riferimenti aggiornati dopo gli ultimi commit su main (head `c0d818e2f36a7b7fd1fdf17273bd671276dc86fd`):
+
+- PR #423, draft Veneto: confronto aggiornato **295 commit avanti / 4 indietro**; GitHub Actions sul head `2685a8ee1526e29b75c4eef2ee708b7e61fdb1ff` **success**, run [46842854031](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46842854031). Netlify deploy-preview `6b0fd88b9c07fe2cbcddd51e` **error**: `Failed during stage 'building site': Build script returned non-zero exit code: 2`. Non aggiungere commit al ramo finché non viene riallineato.
+- PR #436, draft Lombardia/Puglia: confronto aggiornato **8 commit avanti / 1 indietro**; GitHub Actions sul head `6a871b50e6d0b352b5867b643176b0a4b73c4e35` **success**, run [46834882646](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46834882646). Netlify deploy-preview `6b0fcbedfbf0c328175a931d` **error** con messaggio `Canceled build due to no content change` (commit solo documentale).
+- Deploy di produzione `6b0fe904690c80ae2ffbb160`: **ready**; non è una preview del branch Rovigo.
+- Il branch Rovigo resta **3 commit avanti / 0 indietro** dopo questa nota, solo documenti; non ha PR, CI o anteprima Netlify.
+
+La correzione aggiorna i conteggi tecnici precedentemente registrati; non cambia lo stato del Comune, che resta PARZIALE, né il conteggio giornaliero: 0 Comuni completati, 0 chiusi integralmente in attesa, 1 parziale aggiornato, obiettivo 0/20.
