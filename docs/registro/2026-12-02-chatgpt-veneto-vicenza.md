@@ -1,0 +1,43 @@
+# Registro — Vicenza, verifica documentale 02/12/2026
+
+**Ramo:** `dati/2026-12-02-chatgpt-veneto-vicenza`  
+**Base:** `main`  
+**Stato:** PARZIALE  
+**PR:** non aperta; non aggiunta una nuova PR in presenza di nove PR aperte nel repository.
+
+## Avanzamento verificabile
+
+- Letti workflow, AGENTS, indice archivi, assegnazioni, autorizzazioni, issue #262, #267 e #270.
+- Controllate le PR aperte e i file modificati. Evitati `destinatari.ts` (PR #423), `bonus.ts` (PR aperte, inclusa #438) e i file UI occupati.
+- Verificata la scheda `vicenza.ts` su main: esiste, è importata dal registro demo ed è marcata `daVerificare: true`, `dimostrativo: true`.
+- Verificato che `destinatari.ts` su main contiene già il destinatario Servizi Sociali. Il commento in `vicenza.ts` che lo indica come mancante è obsoleto.
+- Nuove evidenze istituzionali registrate nella proposta: tre CSST, ATS VEN_06 (35 Comuni), Progetto di Vita, ICD, centri diurni, trasporto sociale, sostegno economico comunale, integrazione rette, barriere architettoniche, ingresso piscine, procedura ULSS 8 e associazioni partecipanti a VicenzAbility.
+- Nuove evidenze regionali: DGR 1266/2026 (riparto ATS VEN_06 €260.668,37) e DGR 1421/2026 (38 quote ATS VEN_06, €19.000 complessivi). Nessuna delle due è stata trasformata in bando cittadino aperto senza avviso locale.
+- Verificato che la pagina comunale “Famiglie fragili” riguarda l'annualità 2025 ed è chiusa.
+- Verificato il contributo comunale a integrazione del reddito: servizio attivo, domanda presso CSST, ISEE e graduatoria; determina 3199/2026 conferma una modifica regolamentare del 26/05/2026 che deve ancora essere recuperata.
+- Creati due documenti nuovi su questo ramo: proposta e registro. Nessun dato applicativo modificato.
+
+## Conteggi reali di questa esecuzione
+
+| Stato | Comuni |
+|---|---:|
+| Completati | 0 |
+| Chiusi in attesa di riscontro | 0 |
+| Parziali | 1 (Vicenza) |
+| Solo anagrafica verificata in questa esecuzione | 0 |
+
+**Obiettivo giornaliero:** 0/20 Comuni completati. La verifica documentale di Vicenza non è un completamento.
+
+## Controlli e impedimenti
+
+- `node frontend/scripts/controlla-dati.js --confronta origin/main`: non eseguibile; runtime in `/`, errore `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`.
+- `node frontend/scripts/controlla-dati.js --classifica origin/main`: stesso errore.
+- `node frontend/scripts/controlla-dati.js`: stesso errore.
+- Nessun CI associato a questo ramo, perché non è stata aperta una PR.
+- Nessuna anteprima Netlify per questo ramo; nessuna verifica visuale dell'avviso UI #270.
+- Nessuna email inviata; nessuna richiesta ufficiale presentata; quindi nessun Comune è “chiuso in attesa di riscontro”.
+- Nessuna pubblicazione, merge o deploy.
+
+## Prossimo passo
+
+Recuperare la Delibera C.C. 51/2026 e la procedura locale ATS VEN_06 per le DGR 1266/2026 e 1421/2026; quindi preparare una modifica chirurgica a `vicenza.ts` quando disponibile uno strumento che non richieda la riscrittura integrale del file. La scheda resta PARZIALE fino alla verifica dei requisiti mancanti, dei recapiti associativi, delle esenzioni ULSS per invalidità civile e dell'avviso UI visibile.
