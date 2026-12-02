@@ -329,3 +329,31 @@ Fonti consultate il 02/12/2026:
 - Croce Verde la Marca: https://www.aulss2.veneto.it/Croce-Verde-la-Marca
 
 **Esito prudente:** la directory è una pista istituzionale utile, ma le schede disponibili non sono abbastanza recenti per attestare l'attività e i recapiti al 2026. Non importare automaticamente le associazioni nella scheda Treviso; verificare singolarmente esistenza, sede operativa, attività e contatto aggiornato. La lacuna sull'elenco locale aggiornato delle associazioni resta aperta.
+
+
+## 11. Rete motoria e ricreativa ULSS 2 — edizione 2026 conclusa
+
+La pagina ufficiale AULSS 2 «RiDatti una Mossa», edizione 2026, descrive un'iniziativa estiva di attività motorie ludico-ricreative a basso impatto cardiovascolare nei parchi e negli spazi pubblici. La pagina indica lezioni gratuite a libero accesso da metà giugno a metà settembre, rivolte ad adulti, ragazzi e bambini; per partecipare è però richiesta una tessera assicurativa una tantum di **€ 10**. L'edizione 2026 comprende 34 Comuni, fra cui Treviso, Vittorio Veneto, San Vendemiano e Codognè. La notizia AULSS 2 del 29/05/2026 stima oltre 600 ore, circa 150 associazioni e 80 discipline.
+
+Fonti ufficiali consultate il 02/12/2026:
+- AULSS 2, «RiDatti una Mossa», ultimo aggiornamento indicato 19/06/2026: https://www.aulss2.veneto.it/ridatti-una-mossa
+- AULSS 2, notizia «Al via la 13ª edizione di Ridatti una mossa», 29/05/2026: https://www.aulss2.veneto.it/Al-via-la-13-edizione-di-Ridatti-una-mossa-raddoppiati-i-Comuni-e-le-associazioni-partecipanti
+
+**Limiti:** l'edizione 2026 è conclusa (attività previste fino all'11/09/2026); non è un servizio attualmente disponibile a dicembre 2026. Le pagine non attestano un programma specifico per la disabilità, né assistenza individuale o accessibilità garantita per ogni attività. Il numero di 150 associazioni non è accompagnato, nella pagina consultata, da un elenco completo con recapiti. Non importare quindi il progetto come servizio attivo né le associazioni come aderenti/confermate. È una pista istituzionale per controllare il calendario e le modalità di inclusione dell'edizione 2027.
+
+## 12. Albo comunale centri estivi e camp sportivi — piste per la verifica 2027
+
+Il PDF ufficiale «Albo comunale centri estivi e camp sportivi 2026» raccoglie gestori, sedi, fasce d'età, periodi, attività, contatti e tariffe delle iniziative estive patrocinata dal Comune. La tabella documenta, fra gli altri:
+
+- **Cooperativa La Bussola**, progetto «In viaggio tra le storie» (6–31/07/2026, fascia 3–5 anni), descritto come spazio educativo strutturato e inclusivo;
+- **EnEA – Ente Educazione Assistenza**, progetto «E...state con noi 2026» (1–31/07/2026, fascia 0–6 anni), con attività per socializzazione e inclusione;
+- **Cooperativa Sociale Solidarietà**, attività estiva 29/06–14/08/2026, con laboratori progettati anche dai centri diurni.
+
+Fonte: Comune di Treviso, «Albo comunale centri estivi e camp sportivi 2026», consultato il 02/12/2026:
+https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=6a0ab02ea6faec008b9b1e9c
+
+**Limiti:** i periodi indicati sono terminati; il documento non dimostra che le stesse attività siano riproposte nel 2027. Le parole «inclusivo» e «inclusione» non bastano a dimostrare l'accoglienza di minori con disabilità, la disponibilità di educatori, il sostegno individuale o l'accessibilità delle sedi. Questi gestori sono soltanto piste da ricontrollare quando sarà pubblicato l'Albo 2027; non inserirli come servizi per la disabilità né riutilizzare contatti, tariffe o orari senza nuova verifica.
+
+### Conseguenza per la scheda Treviso
+
+Nessuna nuova misura attiva o servizio individuale per persone con disabilità è stata dimostrata da queste due fonti. La scheda resta **PARZIALE**; non cambiano i cinque requisiti della issue #270. Nessuna modifica applicativa è autorizzata o eseguita.
