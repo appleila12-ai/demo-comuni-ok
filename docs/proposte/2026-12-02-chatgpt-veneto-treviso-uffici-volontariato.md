@@ -413,3 +413,42 @@ Il recapito generale di Settore va distinto dal numero diretto del Segretariato 
 Il documento 2025/2026 conferma anche l'email istituzionale sociale@comune.treviso.it, già utilizzata nella richiesta del 06/11/2026 e nel thread Gmail verificato il 02/12/2026. Non è una risposta del Comune e non conferma altri recapiti o requisiti.
 
 **Proposta applicativa:** mantenere l'email sociale@comune.treviso.it per «Scrivi al tuo Comune»; se si mostra un telefono, etichettare chiaramente **0422 658555 – Settore Servizi Sociali** e, separatamente, **0422 658610 – Segretariato Sociale (lun–ven 09:00–11:00; sede Viale Vittorio Veneto 27, dato da ricontrollare)**. Non indicare il numero diretto come recapito del Servizio Disabilità.
+
+
+## 15. SAD ISRAA — copertura territoriale e canale di accesso
+
+La pagina ufficiale ISRAA «SAD (Servizio Assistenza Domiciliare)», aperta e letta direttamente il 02/12/2026, dichiara che ISRAA gestisce il SAD dei seguenti Comuni:
+- Treviso;
+- Silea;
+- Casier;
+- San Biagio di Callalta;
+- Quinto;
+- Morgano;
+- Spresiano;
+- Ponzano Veneto;
+- Carbonera;
+- Breda;
+- Maserada;
+- Mogliano.
+
+La pagina descrive l'attività come presa in carico a domicilio e nella comunità della popolazione anziana. Per maggiori informazioni indica espressamente di contattare l'**Ufficio Servizi Sociali del Comune di residenza**. Pertanto il canale di accesso da indicare al cittadino è il Comune, non l'email generale di ISRAA.
+
+Contatti generali dell'ente riportati nella stessa pagina:
+- ISRAA / EnEA, Borgo Mazzini 48, 31100 Treviso;
+- centralino **0422 4146**;
+- **info@israa.it**;
+- PEC **enea@pec.eneatreviso.it**.
+
+Fonte: ISRAA, «SAD (Servizio Assistenza Domiciliare)»:
+https://www.eneatreviso.it/ae03223/zf/index.php/servizi-aggiuntivi/index/index/idtesto/34
+
+La pagina non espone una data di ultimo aggiornamento. È stata aperta direttamente il 02/12/2026; il sito riporta copyright 2026. Non specifica requisiti, ISEE, tariffe, prestazioni incluse, disponibilità, modulistica o tempi di attivazione. Non afferma che il servizio sia rivolto a tutte le persone con disabilità: il testo si riferisce alla popolazione anziana. Non estendere quindi la copertura a ogni adulto con disabilità senza conferma del Comune.
+
+Un'ulteriore evidenza di operatività nel 2026 è l'avviso ISRAA per l'assunzione a tempo determinato di 12 mesi e part-time di un addetto ai servizi territoriali da destinare alla consegna pasti a domicilio, con scadenza candidature 20/11/2026. È un avviso di reclutamento, non una domanda di accesso al servizio né un beneficio per i cittadini.
+
+Fonte: ISRAA, «Ricerca personale», sezione avvisi attivi, consultata il 02/12/2026:
+https://trasparenza.israa.it/file/amm_trasp/concorsi/attivi/conc_attivi.php
+
+La pagina di reclutamento è stata aperta direttamente: l'avviso per la consegna pasti è elencato alle righe iniziali con scadenza 20/11/2026. Non vengono ricavati requisiti o tariffe per l'utenza.
+
+**Impatto sul dossier e riuso territoriale:** l'esistenza del SAD ISRAA e il canale di accesso tramite Servizi Sociali sono ora documentati per Treviso. La stessa fonte può essere riutilizzata per gli altri undici Comuni elencati, evitando ricerche duplicate; per ciascun Comune restano da verificare i recapiti comunali e l'eventuale dettaglio locale di accesso. La misura non rende completa la scheda Treviso e non va confusa con contributi individuali o con l'ICD regionale.
