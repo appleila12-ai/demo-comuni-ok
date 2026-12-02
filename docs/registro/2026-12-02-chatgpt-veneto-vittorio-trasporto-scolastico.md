@@ -41,10 +41,11 @@ Nessuna.
 ## Controlli
 
 - Patch applicativa chirurgica: un solo nuovo oggetto in `puntiSupporto` e quattro righe di commento fonte; nessuna riscrittura integrale del file.
-- `node frontend/scripts/controlla-dati.js --confronta origin/main`: da verificare tramite GitHub Actions; checkout locale non disponibile in questa sessione.
-- `node frontend/scripts/controlla-dati.js --classifica origin/main`: da verificare tramite GitHub Actions.
-- `node frontend/scripts/controlla-dati.js`: da verificare tramite GitHub Actions.
-- Anteprima Netlify e verifica visiva: da controllare dopo il nuovo commit. La verifica dell'avviso accessibile #270 resta separata e non è stata dichiarata eseguita.
+- GitHub Actions run #46878623112: job `controlli` **success** sul commit `2acd2264b60a5d07eb62c240d488f79a8bd00b1d`.
+- I log confermano `node frontend/scripts/controlla-dati.js --max 25`, `--confronta origin/main` e `--classifica origin/main` completati.
+- I tre tentativi locali (con `--confronta origin/main`, con `--classifica origin/main` e senza opzioni) falliscono con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`, Node v22.16.0: il checkout non è presente nel container.
+- Netlify Deploy Preview #423: i deploy dei commit `faf3847`, `4cf3626` e `2acd226` risultano **error** con messaggio esatto `Failed during stage 'building site': Build script returned non-zero exit code: 2`. Il connettore non espone i log di build; non attribuisco una causa senza log.
+- URL preview: https://deploy-preview-423--tutelappcomuni.netlify.app. L'apertura della pagina `/vittorio-veneto` restituisce «URL non accessibile via questo strumento»; anteprima non verificata a vista e avviso UI #270 non verificato.
 
 ## Cosa manca
 
@@ -53,3 +54,19 @@ Nessuna.
 3. Non classificare la scheda come completa finché tutti i cinque requisiti della issue #270 non sono documentati.
 
 Nessuna email inviata, nessun merge o deploy manuale.
+
+## Allineamento del ramo e stato finale — 02/12/2026
+
+- Il ramo è stato riallineato a `main` con merge commit `faf384799722c396a4b97e644078b911f55e5edd`. Prima del merge sono stati confrontati i percorsi modificati da `main` e dal ramo rispetto al merge-base `f8f15cf7f0f136b48bfd49d1f829632690a47b68`: **nessun percorso sovrapposto**. Sono stati incorporati quattro registri già su main e l'aggiornamento di `frontend/src/lib/bonus.ts`; nessuna modifica è stata sovrascritta.
+- Head del ramo dopo gli aggiornamenti: `2acd2264b60a5d07eb62c240d488f79a8bd00b1d`; confronto con main: **298 commit avanti, 0 indietro**. PR #423 resta **draft**.
+- La modifica applicativa è nel commit `4cf36267533033adb96fbd69a8d39485bd8ab6bf`; questo registro è nel commit `2acd2264b60a5d07eb62c240d488f79a8bd00b1d`.
+- Nessun merge della PR su main, nessuna pubblicazione o deploy manuale, nessuna email inviata.
+
+### Conteggio
+
+- Comuni completati: **0**.
+- Comuni interamente chiusi in attesa di riscontro: **0**.
+- Nuovi Comuni parziali: **0**.
+- Verifica aggiuntiva con modifica dati su Comune già parziale: **1 — Vittorio Veneto**.
+- Stato complessivo del lotto #423 invariato: **4 schede parziali** (Belluno, Conegliano, Vittorio Veneto, Treviso), **7 solo anagrafica**, **0 complete**, **0 chiuse integralmente in attesa**.
+- Obiettivo giornaliero: **0/20 Comuni completati**. La modifica di una scheda già parziale non viene conteggiata come Comune completato.
