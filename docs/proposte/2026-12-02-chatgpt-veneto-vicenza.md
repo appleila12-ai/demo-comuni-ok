@@ -3,11 +3,15 @@
 **Verifica:** 2 dicembre 2026  
 **Regione assegnata:** Veneto  
 **Stato:** PARZIALE — non dichiarare completa la scheda  
-**Codice/slug applicativo:** `vicenza` (codice ISTAT da ricontrollare nel report SITUAS corrente prima di ogni importazione nazionale)
+**Codice ISTAT / slug:** `024116` / `vicenza`, verificati nel JSON nazionale corrente su `main`; `ha_scheda=1` indica presenza della scheda, non completezza.
 
 ## 1. Stato del repository
 
 - Esiste `frontend/src/config/comuni/demo/vicenza.ts` ed è importato da `frontend/src/config/comuni/demo/index.ts`.
+- `frontend/src/content/comuni-istat.json` su `main` contiene `024116, Vicenza, VI, Veneto, 45.6349, 11.4064, vicenza, 1`: il flag `ha_scheda=1` è un indicatore di presenza, non un certificato di completezza.
+- Conteggio verificato direttamente sul JSON `main`: 7.857 record, 7.857 codici univoci e 7.857 slug univoci; 424 con `ha_scheda=1`, 7.433 con `ha_scheda=0`.
+- Ultimo confronto ufficiale registrato su issue #267 (export SITUAS 18/11/2026): 7.894 Comuni e codici univoci contro 7.857 nel JSON app; 37 mancanti nelle sette Regioni assegnate, 0 extra: Piemonte 12, Trentino-Alto Adige 25; le altre cinque Regioni assegnate sono in parità. Questo confronto è il checkpoint del 1 dicembre, non un nuovo export SITUAS scaricato oggi.
+- `docs/INDICE-ARCHIVI.md` su `main` riporta ancora la fotografia del 10/11/2026 con 7.867 Comuni: dato da riallineare in una revisione documentale autorizzata.
 - La configurazione è marcata `daVerificare: true` e `dimostrativo: true`.
 - Il commento nel file segnala ancora come mancanti altri CSST, la procedura ULSS locale, il destinatario di “Scrivi al Comune” e le associazioni.
 - Il destinatario, però, è già presente in `frontend/src/config/comuni/destinatari.ts` su `main`: `segreteriadirezioneservizisociali@comune.vicenza.it`. Il commento del file comunale è quindi almeno in parte superato.
