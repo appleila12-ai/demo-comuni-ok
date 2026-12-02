@@ -179,3 +179,35 @@ Da completare prima di creare la scheda:
 Prima di qualsiasi richiesta agli uffici va consultato l'archivio Drive/Gmail classificato, per evitare duplicazioni. **Nessuna email è stata inviata e nessuna richiesta è stata dichiarata pendente**: non usare “CHIUSO – IN ATTESA DI RISCONTRO”.
 
 Quando sarà possibile creare la scheda, l'avviso visibile e accessibile previsto dalla issue #270 dovrà comparire per il Comune parziale. Nessuna modifica UI è proposta in questo intervento.
+
+
+## Aggiornamento integrativo 02/12/2026 — contatti, ULSS 2 e servizi domiciliari
+
+### Servizi sociali: contatti in conflitto, nessun aggiornamento applicativo
+
+- La scheda del portale istituzionale dello Sportello Famiglia dell'ATS Treviso (37 Comuni) indica il Servizio Sociale di Base del Comune, gli interventi economici su progetto individuale e il primo contatto telefonico 041/5930699, con `assistenza.sociale@comunemoglianoveneto.it`; per l'ufficio amministrativo indica 041 5930600/609/615 e `politiche.sociali@comunemoglianoveneto.it`. La pagina non espone una data di ultimo aggiornamento: https://www.sportellofamiglia.tv.it/servizio/servizi-sociali-comune-di-mogliano-veneto/ (consultata 02/12/2026).
+- Un avviso ufficiale del Comune, Prot. 20806/2024 del 07/06/2024, conferma Ufficio Servizi Sociali in Via Terraglio 3, telefono 041-5930600, `politiche.sociali@comunemoglianoveneto.it`, PEC comunale e orario lunedì-giovedì 10:00-12:30: https://www.comunemoglianoveneto.it/myportal/C_F269/api/content/download?id=6662da293239e6008d217fb3#page=1 (consultato 02/12/2026).
+- La fonte comunale è però del 2024 e la pagina ATS non indica la data di aggiornamento. Il recapito per il primo contatto e la sua attualità nel 2026 restano da confermare; non sostituire i recapiti nell'app in questa fase.
+
+### Servizi sanitari e domiciliari
+
+- La directory ufficiale AULSS 2 elenca un Servizio Disabilità a Mogliano Veneto, Via Scesa 42, telefono 041 5988621, email `segdirpolodisa@aulss2.veneto.it`: https://www.aulss2.veneto.it/Disabilit-Treviso-Sud (consultata 02/12/2026). La pagina non mostra una data di aggiornamento visibile; registrare il contatto come pista istituzionale, non inserirlo in app finché non è verificata la funzione dello sportello e l'attualità del recapito.
+- La pagina AULSS 2 degli sportelli amministrativi del Distretto Treviso Sud indica per Mogliano Veneto la sede di Via XXIV Maggio 33, telefono 041 5988211 e `sportellotvsud@aulss2.veneto.it`, con orari di accesso; ultimo aggiornamento indicato 27/05/2026. L'apertura diretta della pagina ha restituito 403 in questa verifica; il contenuto è visibile nell'indice ufficiale: https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Treviso-Sud (consultato 02/12/2026).
+- La pagina ufficiale ISRAA/EnEA dichiara che il SAD è gestito anche per Mogliano, nell'ambito di un servizio rivolto alla popolazione anziana, e rinvia per informazioni all'Ufficio Servizi Sociali del Comune di residenza: https://www.eneatreviso.it/ae03223/zf/index.php/servizi-aggiuntivi/index/index/idtesto/34 (consultato 02/12/2026). Non sono pubblicati in questa pagina requisiti, tariffe, ISEE, disponibilità o modulistica: non dedurli.
+- Il PDF comunale intitolato al regolamento per assistenza domiciliare e trasporto sociale contiene una riga di approvazione incompleta (numero e data della delibera non compilati): https://www.comunemoglianoveneto.it/myportal/C_F269/api/content/download?id=6597c4998badff0089edf93a (consultato 02/12/2026). Non prova l'approvazione né la vigenza del regolamento; non usare il testo per requisiti, tariffe o criteri.
+
+### Bonus e associazioni
+
+- Nessun nuovo bando comunale 2026 o requisito aggiornato è stato confermato in questa sessione. Restano valide le cautele già annotate: non trasformare la mancata individuazione in una dichiarazione di inesistenza e non pubblicare sezioni vuote come assenza di aiuti.
+- Non è emerso un elenco comunale aggiornato 2026 delle associazioni sportive, ricreative e di volontariato con contatti verificati; il punto resta aperto.
+
+### Corrispondenza già inviata: solo presentazione, non richiesta dati
+
+- In Gmail risultano due messaggi di presentazione: 29/11/2026 al recapito di settore con dominio `comune.mogliano-veneto.tv.it`; il server ha restituito due notifiche di ritardo SMTP 550 e il tentativo di consegna è ancora previsto fino al 02/12/2026 alle 12:55 CET. Non è arrivata una notifica finale di mancata consegna al momento del controllo.
+- Il 01/12/2026 è stato inviato un messaggio al front office chiedendo di inoltrare la presentazione all'Ufficio Servizi Sociali. In Gmail non risultano risposte.
+- I due messaggi chiedono un colloquio o l'inoltro della presentazione: non contengono una richiesta puntuale di dati o conferma di servizi. **Non** classificare quindi il Comune come `CHIUSO – IN ATTESA DI RISCONTRO` ai sensi dell'issue #262. Nessun nuovo messaggio è stato inviato in questa sessione.
+- La verifica dell'archivio classificato su Google Drive non è stata eseguita: in questa sessione non è esposto un connettore Google Drive; la ricerca nella Library di ChatGPT non ha restituito l'archivio e non è sostitutiva di Drive. Prima di un'eventuale richiesta informativa, controllare l'archivio Drive con accesso appropriato.
+
+### Stato aggiornato
+
+Mogliano Veneto resta **parzialmente verificato**. Nessuna scheda applicativa è stata creata o completata; nessun bonus è stato dichiarato inesistente; nessun recapito dubbio è stato inserito nell'app. Prossimo passo: verificare con accesso all'archivio Drive se esistono richieste/risposte precedenti; poi ottenere conferma aggiornata dei contatti sociali, del servizio Disabilità AULSS 2, dei criteri SAD/trasporto e dell'elenco associazioni.
