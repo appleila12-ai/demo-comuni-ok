@@ -2,13 +2,14 @@
 // per la pagina giusta. Quello che si scrive non esce dal telefono.
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
+import { Linking, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import Ionicons from "@react-native-vector-icons/ionicons";
 import { useRouter } from "expo-router";
 
 import { colors, fonts, radius, spacing } from "@/src/theme";
 import { comune } from "@/src/config/comune";
-import { ESEMPI, STRUMENTI, cerca, chiarimento } from "@/src/lib/ricerca";
+import { ESEMPI, STRUMENTI, cerca, chiarimento, norm } from "@/src/lib/ricerca";
+import { ricercaCaregiver } from "@/src/lib/ricercaCaregiver";
 import { cercaLea } from "@/src/lib/ricercaLea2026";
 import { BottoneSalva } from "@/src/components/BottoneSalva";
 import { dimenticaRicerca, leggiRicerca, salvaRicerca } from "@/src/lib/riprendi";
@@ -23,17 +24,22 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
   const [testo, setTesto] = useState("");
   const input = useRef<TextInput>(null);
   const [precedenteLea, setPrecedenteLea] = useState<string>();
+  const caregiver = useMemo(() => ricercaCaregiver(norm(testo)), [testo]);
+  const rispostaCaregiver = caregiver && "risposta" in caregiver ? caregiver.risposta : undefined;
+  const domandaCaregiver = caregiver && "domanda" in caregiver ? caregiver.domanda : undefined;
+  const mostraEmergenza = caregiver && "mostraEmergenza" in caregiver && caregiver.mostraEmergenza;
   const rispostaLea = useMemo(
-    () => testo.trim().length >= 3 ? cercaLea(testo, precedenteLea) : undefined,
-    [testo, precedenteLea],
+    () => testo.trim().length >= 3 && !caregiver ? cercaLea(testo, precedenteLea) : undefined,
+    [testo, precedenteLea, caregiver],
   );
   const risultati = useMemo(() => {
-    if (testo.trim().length < 3) return [];
+    if (rispostaCaregiver) return [rispostaCaregiver];
+    if (testo.trim().length < 3 || domandaCaregiver) return [];
     const risultatiRicerca = cerca(testo);
     if (!rispostaLea) return risultatiRicerca;
     const routeLea = rispostaLea.route.split("?")[0];
     return [rispostaLea, ...risultatiRicerca.filter(({ route }) => route !== routeLea)].slice(0, 5);
-  }, [testo, rispostaLea]);
+  }, [testo, rispostaLea, rispostaCaregiver, domandaCaregiver]);
   const codiceLea = rispostaLea?.codiceLea;
   const preparaDomandaSuccessiva = () => {
     if (!codiceLea) return;
@@ -42,7 +48,7 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
     input.current?.focus();
   };
   // Richiesta breve e ambigua: una sola domanda con poche opzioni, al posto dell'elenco
-  const domanda = useMemo(() => (testo.trim().length >= 3 ? chiarimento(testo) : null), [testo]);
+  const domanda = domandaCaregiver ?? (!rispostaCaregiver ? chiarimento(testo) : null);
   // L'ultima ricerca resta solo su questo telefono, per poterla riprendere
   const [ultima, setUltima] = useState<string | null>(null);
 
@@ -181,10 +187,19 @@ export function CasellaRicerca({ testID = "casella-ricerca" }: { testID?: string
       {/* Risposta */}
       {testo.trim().length >= 3 && !domanda && risultati.length > 0 && (
         <View style={styles.risultati} testID={`${testID}-risultati`}>
-          <View style={[styles.risposta, { backgroundColor: t.warmSoft }]} accessibilityLiveRegion={rispostaLea ? "polite" : undefined}>
+          <View style={[styles.risposta, { backgroundColor: t.warmSoft }]} accessibilityLiveRegion={rispostaLea || rispostaCaregiver ? "polite" : undefined}>
             <Text style={styles.rispostaTitolo}>{risultati[0].titolo}</Text>
             <Text style={styles.rispostaTesto}>{risultati[0].testo}</Text>
             <View style={styles.rigaBottoni}>
+              {mostraEmergenza ? (
+                <Pressable
+                  onPress={() => Linking.openURL("tel:112").catch(() => {})}
+                  style={[styles.btn, { marginTop: 0 }]}
+                  accessibilityRole="button"
+                >
+                  <Text style={styles.btnText}>Chiama il 112 in emergenza</Text>
+                </Pressable>
+              ) : null}
               <Pressable
                 onPress={() => vai(risultati[0].route)}
                 style={({ pressed }) => [styles.btn, { marginTop: 0 }, pressed && { opacity: 0.85 }]}
