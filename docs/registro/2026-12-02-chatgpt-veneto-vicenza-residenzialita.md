@@ -29,9 +29,9 @@ Nessuna.
 
 ## Controlli
 
-- `node frontend/scripts/controlla-dati.js --confronta origin/main`: non eseguito; il runtime non contiene il checkout.
-- `node frontend/scripts/controlla-dati.js --classifica origin/main`: non eseguito; il runtime non contiene il checkout.
-- `node frontend/scripts/controlla-dati.js`: non eseguito; il runtime non contiene il checkout.
+- `node frontend/scripts/controlla-dati.js --confronta origin/main`: tentato nel runtime locale (pwd: `/`): exit code 1, `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (Node v22.16.0). Il checkout non è montato.
+- `node frontend/scripts/controlla-dati.js --classifica origin/main`: tentato nel runtime locale (pwd: `/`): exit code 1, `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (Node v22.16.0). Il checkout non è montato.
+- `node frontend/scripts/controlla-dati.js`: tentato nel runtime locale (pwd: `/`): exit code 1, `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'` (Node v22.16.0). Il checkout non è montato.
 - La CI non è disponibile perché non è stata aperta una PR per questo ramo.
 - Anteprima Netlify: non disponibile senza PR; nessuna verifica visuale dichiarata.
 - Avviso UI issue #270: non verificato a vista.
