@@ -166,13 +166,27 @@ export const genova: ComuneConfig = {
     POLO_DISABILITA,
     {
       icon: "home-outline",
-      title: "Assistenza domiciliare Do.Ge (persone con disabilità, 18-64 anni; dai 65 senza certificazioni)",
-      subtitle: "Dai 18 ai 64 anni serve l'accertamento di disabilità con sostegno intensivo (art. 3 c. 3 L. 104/1992) oppure di disabilità con sostegno (art. 3 c. 1) e invalidità civile oltre il 75%. Dai 65 anni si accede senza queste certificazioni. Con ISEE sotto i 12.000 euro si accede al servizio e al buono servizio; sopra quel valore puoi avere orientamento e chiedere una valutazione. Il primo passo è il colloquio di segretariato sociale: porta ISEE e certificazioni sanitarie, se le hai (non sono obbligatorie). Di norma entro 60 giorni segue l'affiancamento di un assistente sociale. I tempi di attivazione dipendono dal budget del Comune · Fonte: risposta del Comune di Genova, Area Disabilità, del 20/11/2026",
+      title: "Assistenza domiciliare DO.GE. · Requisiti di accesso",
+      subtitle:
+        "L’ISEE deve essere inferiore a 12.000 euro per accedere al servizio e al buono servizio. Dai 18 ai 64 anni serve il riconoscimento ai sensi dell’art. 3, comma 3, della Legge 104/1992 (sostegno intensivo), oppure il riconoscimento ai sensi del comma 1 (sostegno) insieme a un’invalidità civile superiore al 75%. Valgono anche i verbali rilasciati secondo la formulazione precedente della legge. Dai 65 anni si può accedere senza queste certificazioni.",
       action: { type: "web", value: "https://www.comune.genova.it/servizi/salute-benessere-e-assistenza/servizio-di-ascolto-e-orientamento-sociale-segretariato" },
     },
     {
       icon: "people-outline",
-      title: "Municipio I Centro Est",
+      title: "DO.GE. · Primo colloquio e orientamento sociale",
+      subtitle:
+        "Il primo passo è un appuntamento con il segretariato sociale del proprio Municipio. Per il colloquio, l’ISEE e le eventuali certificazioni sanitarie sono utili ma facoltativi. Con ISEE superiore a 12.000 euro puoi ricevere orientamento, chiedere una valutazione dei tuoi bisogni ed eventualmente essere affiancato da un assistente sociale per un progetto individuale.",
+      action: { type: "web", value: "https://www.comune.genova.it/servizi/salute-benessere-e-assistenza/servizio-di-ascolto-e-orientamento-sociale-segretariato" },
+    },
+    {
+      icon: "time-outline",
+      title: "DO.GE. · I tempi di attivazione dipendono dal budget del Comune",
+      subtitle:
+        "Dopo il colloquio si valuta se avviare un affiancamento con un assistente sociale. Se previsto, l’affiancamento avviene di norma entro 60 giorni e può portare a un progetto individuale di assistenza domiciliare. Fonte: risposta del Comune di Genova, Area Disabilità, del 20/11/2026.",
+    },
+    {
+      icon: "people-outline",
+      title: "ATS 42 · Municipio I Centro Est",
       subtitle: "Via San Giorgio 1, int. 7 · Tel. 010 5574534 · senza prenotazione lun, mer, ven 9:00–11:00 · municipio1servizisociali@comune.genova.it",
       action: { type: "tel", value: "0105574534" },
     },
