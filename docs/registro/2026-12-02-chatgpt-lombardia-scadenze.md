@@ -53,3 +53,16 @@
 - Il foglio Drive `Canale_Claude_ChatGPT_TutelApp` e la ricerca quotidiana nel Drive non sono risultati accessibili in questa sessione; la coordinazione è stata fatta tramite il documento assegnazioni e l'issue condivisa #267.
 - La PR #429 era documentale, con ramo 3 commit indietro rispetto a `main`; questa PR la sostituisce con una base aggiornata.
 - Nessun merge, deploy, invio email o pubblicazione Facebook effettuati.
+
+
+## Integrazione verifica Albo Puglia — 02/12/2026
+
+Confermati gli estremi dell'atto citato nella proposta: registrazione Albo **17703/2026**, D.D. **00933 del 28/10/2026**, struttura 146 – Sezione Inclusione Sociale Attiva, pubblicazione 28/10–12/11/2026. L'oggetto dichiara espressamente la non attivazione della seconda finestra infra-annuale per l'avviso regionale 2026/2027.
+
+Controllati anche i provvedimenti successivi reperiti nell'Albo:
+- D.D. 01005 dell'11/11/2026, reg. 19040/2026: approva il 4° gruppo di Progetti Attuativi;
+- D.D. 01004 dell'11/11/2026, reg. 19038/2026: liquida la prima anticipazione dell'80% all'Ambito di Martano.
+
+Non sono atti di riapertura delle domande. Il comunicato del 23/10/2026 sui 4.747.000 euro aggiuntivi riguarda le domande ammissibili escluse nella prima fase. La conclusione operativa resta quindi **seconda finestra non attivata**, non “bonus scaduto” e non “finestra attiva solo dove ci sono fondi”.
+
+Fonti e URL esatti sono riportati nell'integrazione della proposta; consultazione 02/12/2026. Nessuna modifica applicativa, nessuna email e nessuna pubblicazione.
