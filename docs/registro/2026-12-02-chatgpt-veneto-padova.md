@@ -86,3 +86,8 @@ Lettura puntuale DGR 836/2026, allegato A, pagg. 19–20: oltre a ICDb e ICDm, �
 ## Correzione fonte ULSS 6 — 02/12/2026
 
 Apertura diretta dei documenti AULSS6 iddoc 6748 e 5659: timeout. Il numero verde 800 201 301 e gli orari non sono considerati verificati e non vanno inseriti nell'app. La pagina indicizzata dello Sportello Amministrativo Distrettuale conferma le tipologie di esenzione gestibili online e l'accesso con SPID; l'accesso diretto resta un impedimento tecnico documentato.
+
+
+## Aggiornamento rete associativa — 02/12/2026
+
+Aggiunta tra le candidate **MIL – Muoversi in Libertà ODV** (telefono 353 4057899, email info@muoversinliberta.it; pagina comunale aggiornata 12/03/2025). Confermati inoltre Sport "In"... Veneto (pagina comunale aggiornata 27/04/2026), UICI Padova (telefono 049 8757211, email uicpd@uici.it) e l'email Down DADI tramite il sito ufficiale dell'associazione. Nessuna voce inserita in app e nessuna adesione a TutelApp presunta.
