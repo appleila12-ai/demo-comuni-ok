@@ -66,3 +66,14 @@ Controllati anche i provvedimenti successivi reperiti nell'Albo:
 Non sono atti di riapertura delle domande. Il comunicato del 23/10/2026 sui 4.747.000 euro aggiuntivi riguarda le domande ammissibili escluse nella prima fase. La conclusione operativa resta quindi **seconda finestra non attivata**, non “bonus scaduto” e non “finestra attiva solo dove ci sono fondi”.
 
 Fonti e URL esatti sono riportati nell'integrazione della proposta; consultazione 02/12/2026. Nessuna modifica applicativa, nessuna email e nessuna pubblicazione.
+
+
+## Controlli del commit aggiornato — 02/12/2026
+
+- Commit più recente: `cbfa1f46cf0e9a75606e01b414cdf46e416c64aa`.
+- Confronto `main...dati/2026-12-02-chatgpt-lombardia-scadenze`: **7 commit avanti, 0 indietro**; differenze effettive limitate ai due documenti della proposta e del registro.
+- PR #436: **aperta e draft**, mergeable; 2 file modificati, entrambi documentali.
+- GitHub Actions run [46834761273](https://github.com/appleila12-ai/demo-comuni-ok/actions/runs/46834761273): completata; job `controlli` **success**.
+- Netlify Deploy Preview #436: annullata con messaggio `Canceled build due to no content change`; intervento solo documentale, nessuna nuova preview applicativa e nessuna verifica visiva dichiarata.
+- I tre comandi locali `node frontend/scripts/controlla-dati.js --confronta origin/main`, `--classifica origin/main` e senza opzioni sono stati tentati. Tutti terminano con exit code 1: `MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'`. Il container è in `/` e il repository non è montato; non è stato possibile eseguire gli script locali.
+- Nessuna modifica a `bonus.ts`, nessun Comune completato, nessuna email, nessun merge o deploy di produzione.
