@@ -64,3 +64,10 @@ Nessuna.
 - Quattro deploy precedenti dello stesso ramo, tra le 12:16 e le 12:40 UTC, risultano **error** con messaggio «Build script returned non-zero exit code: 2». Il deploy più recente resta in costruzione; il dettaglio del log di build non è esposto dall'azione Netlify disponibile, quindi la causa non è attribuita a questo dossier.
 - Nessuna modifica applicativa; nessuna verifica UI #270 di Verona perché la scheda non è stata modificata. Nessuna email, merge, pubblicazione o deploy manuale.
 - PR #423 resta **open / draft**; confronto con main: 303 commit avanti, 0 indietro. I due file aggiunti in questo intervento sono presenti nella diff della PR.
+
+
+## Verifica anagrafica e stato scheda — 02/12/2026
+
+- `frontend/src/config/comuni/demo/verona.ts` è presente su `main` e risulta importato e registrato in `frontend/src/config/comuni/demo/index.ts` (import alla riga 375, voce nell'elenco alla riga 798): Verona è quindi già selezionabile come Comune dimostrativo.
+- La scheda esistente mantiene `daVerificare: true` e `dimostrativo: true`. La presente ricerca non la rende completa e non cambia i conteggi dei Comuni completati.
+- Nessuna modifica al file `verona.ts`: il dossier resta documentale. L'avviso visibile previsto dalla issue #270 non è stato verificato a vista perché la Deploy Preview non è accessibile via browser e il deploy corrente non è pronto.
