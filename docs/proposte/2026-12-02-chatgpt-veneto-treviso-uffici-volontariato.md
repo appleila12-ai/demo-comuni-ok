@@ -280,3 +280,24 @@ https://www.comune.treviso.it/myportal/C_L407/api/content/download?id=68d38954b0
 1. Chiedere, senza inviare email in questa esecuzione, al Servizio Sport o a Spazio Famiglia se esiste un elenco comunale aggiornato delle associazioni con attività e recapiti pubblici.
 2. Verificare con ULSS 2 se il Coro Loco prosegue dopo l'evento del 04/10/2026 e se esiste un riferimento pubblico del Servizio Integrazione Sociale per le attività inclusive.
 3. Verificare gli orari e l'indirizzo civico della nuova sede di Spazio Famiglia prima di inserirli nella scheda.
+
+
+## 12. Destinatario «Scrivi al tuo Comune» — verifica del recapito URP
+
+La mappatura attuale su main in frontend/src/config/comuni/destinatari.ts contiene già:
+- slug treviso;
+- email ordinaria urp@comune.treviso.it;
+- fonte registrata: «indicato da Ilaria (URP)».
+
+Ho verificato il recapito anche su pagine istituzionali pubbliche del Comune:
+- pagina «Segnalazioni» del portale comunale, il cui riquadro Contatti riporta l'URP urp@comune.treviso.it e il Protocollo protocollo@comune.treviso.it;
+- portale comunale dei pagamenti, pagina «Richiedi Assistenza», che riporta lo stesso contatto URP, oltre a Protocollo e PEC.
+
+Fonti:
+- Comune di Treviso, portale «Segnalazioni»: https://trevisoapp.comune.treviso.it/segnalazioni_page/
+- Comune di Treviso, portale pagamenti, «Richiedi Assistenza»: https://pagamentipa.comune.treviso.it/it/help
+- Comune di Treviso, portale pagamenti, «Istanza»: https://pagamentipa.comune.treviso.it/it/page/istanza
+
+Consultate il 02/12/2026. La pagina «Segnalazioni» non si è aperta nel browser di verifica (timeout), ma il risultato indicizzato del dominio comunale espone il blocco Contatti; il portale pagamenti ha restituito lo stesso recapito nel risultato indicizzato. Non ho modificato la voce esistente né il relativo campo fonte, perché destinatari.ts è occupato dalla PR #423.
+
+**Esito:** il recapito ordinario per «Scrivi al tuo Comune» è confermato da pagine istituzionali del Comune. In una futura modifica chirurgica, quando il file sarà libero, aggiornare solo la descrizione della fonte per indicare la pagina comunale consultata il 02/12/2026. Non sostituire l'URP con il Protocollo o la PEC: sono canali distinti.
