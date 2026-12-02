@@ -147,3 +147,24 @@ Esito operativo:
 - Treviso: PARZIALE.
 - Dossier Treviso con nuova evidenza: 1.
 - Obiettivo giornaliero: 0/20 Comuni completati, non raggiunto.
+
+
+## Aggiornamento 02/12/2026 — destinatario «Scrivi al tuo Comune»
+
+Verificata la voce già presente su main in frontend/src/config/comuni/destinatari.ts:
+- slug treviso;
+- email ordinaria urp@comune.treviso.it;
+- fonte attualmente registrata: «indicato da Ilaria (URP)».
+
+Il recapito URP è confermato anche da pagine istituzionali del Comune:
+- portale comunale Segnalazioni: il riquadro Contatti riporta URP urp@comune.treviso.it, Protocollo protocollo@comune.treviso.it e PEC postacertificata@cert.comune.treviso.it;
+- portale pagamenti, «Richiedi Assistenza» e «Istanza»: riportano lo stesso indirizzo URP e distinguono Protocollo e PEC.
+
+Fonti, consultate il 02/12/2026:
+1. https://trevisoapp.comune.treviso.it/segnalazioni_page/
+2. https://pagamentipa.comune.treviso.it/it/help
+3. https://pagamentipa.comune.treviso.it/it/page/istanza
+
+La pagina Segnalazioni ha restituito timeout all'apertura diretta, ma il risultato indicizzato del dominio comunale mostra il blocco Contatti; il portale pagamenti mostra lo stesso recapito. La voce applicativa non è stata modificata perché destinatari.ts è occupato dalla PR #423.
+
+Esito: il destinatario ordinario URP è confermato. In un futuro aggiornamento chirurgico, quando il file sarà libero, si potrà sostituire la fonte descrittiva «indicato da Ilaria (URP)» con la pagina istituzionale verificata. Non confondere URP, Protocollo e PEC.
