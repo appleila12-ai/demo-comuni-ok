@@ -1,0 +1,56 @@
+# Verona — agevolazioni ATV studenti 2026/2027
+
+- Data: 02/12/2026
+- Autore: ChatGPT
+- Ramo / PR: `dati/2026-11-29-chatgpt-veneto-misure-vittorio` / #423 (draft)
+- Classe: A — sola documentazione in `docs/proposte/`; nessuna modifica applicativa.
+
+## Cosa è cambiato
+
+| Archivio | Voce (id / slug / nome) | Azione | Fonte (URL) | Data controllo | Stato verifica |
+|---|---|---|---|---|---|
+| proposta documentale | Verona — agevolazioni ATV 2026/2027 | nuovo dossier mirato; nessuna card o voce bonus inserita nell'app | https://www.comune.verona.it/Novita/Avvisi/Agevolazioni-per-il-trasporto-pubblico-urbano-ATV-per-studenti-appartenenti-a-famiglie-numerose-e-su-base-Isee | 02/12/2026 | requisiti, moduli, canale e ufficio verificati; importo dello sconto e scadenza domanda non indicati |
+| proposta documentale | percorso famiglie con almeno quattro figli | verificata la definizione di figlio fiscalmente a carico nel modulo 2026/2027 | https://www.comune.verona.it/ocmultibinary/download/23399/556557/2/55b27271efddedd2143ffdfb25009f1b.pdf/file/Modulo%2BAtv%2Bnuclei%2Bcon%2Balmeno%2B4%2Bfigli%2Ba%2Bcarico.pdf | 02/12/2026 | modulo ufficiale acquisito e letto |
+| proposta documentale | percorso ISEE | verificata soglia ISEE e anno scolastico nel modulo | https://www.comune.verona.it/ocmultibinary/download/12662/279904/10/93c040f7a6a5c3bf5244629127616ebc.pdf/file/Modulo%2Bagevolazione%2BAtv%2Bsu%2Bbase%2BIsee.pdf | 02/12/2026 | modulo ufficiale acquisito e letto |
+| ufficio comunale | Ufficio Trasporto Scolastico | verificati recapiti e competenza per nulla osta ATV | https://www.comune.verona.it/Amministrazione/Uffici/Ufficio-Trasporto-Scolastico | 02/12/2026 | pagina istituzionale consultata |
+
+## Risultato verificato
+
+Il Comune di Verona prevede per l'anno scolastico 2026/2027 due percorsi per un abbonamento ATV urbano a costo agevolato:
+- studenti di primaria o secondaria di primo grado in scuole del Comune, con ISEE familiare non superiore a 10.632,94 euro;
+- studenti di primaria, secondaria di primo o secondo grado in scuole del Comune, appartenenti a nuclei con almeno quattro figli fiscalmente a carico. Il modulo considera a carico i figli fino a 24 anni con reddito complessivo 2025 non superiore a 4.000 euro.
+
+La domanda si invia all'Ufficio Trasporto Scolastico con il modulo specifico e documento d'identità. Il nulla osta è inviato entro quattro giorni lavorativi dalla ricezione. La pagina non indica la scadenza della domanda né l'importo o la percentuale dello sconto: tali campi restano non indicati.
+
+La misura è una agevolazione tariffaria comunale, non un contributo in denaro e non coincide con la sperimentazione da 500 euro della DGR 1421/2026 per l'ATS VEN_26. La fonte comunale non chiarisce la cumulabilità con quest'ultima misura.
+
+Proposta completa:
+`docs/proposte/2026-12-02-chatgpt-veneto-verona-trasporto-2026-27.md`.
+
+## Rimozioni
+
+Nessuna.
+
+## Controlli
+
+- `node frontend/scripts/controlla-dati.js --confronta origin/main`: da verificare su GitHub Actions; checkout locale non disponibile in questa sessione.
+- `node frontend/scripts/controlla-dati.js --classifica origin/main`: classe A prevista perché sono aggiunti solo documenti; classificazione automatica da confermare in Actions.
+- `node frontend/scripts/controlla-dati.js`: da verificare su GitHub Actions.
+- Verifica UI #270: nessuna scheda o UI modificata; questa proposta non rende completa la scheda di Verona.
+- Anteprima Netlify: non attesa per una modifica esclusivamente documentale; da controllare l'esito del deploy del commit.
+
+## Cosa manca
+
+1. Confermare con una futura verifica ufficiale se la pagina 2026/2027 resta attiva e se viene pubblicata una data finale per le domande.
+2. Acquisire l'importo effettivo dell'agevolazione ATV: non è indicato nell'avviso né nei moduli consultati.
+3. Verificare eventuali condizioni aggiuntive e la cumulabilità con altre misure solo se pubblicate dal Comune o da ATV.
+4. Completare separatamente tutti i campi obbligatori della scheda comunale Verona; questo dossier non vale come scheda completa.
+
+## Conteggio reale
+
+- Comuni completati grazie a questo intervento: **0**.
+- Comuni chiusi in attesa di riscontro: **0**.
+- Dossier documentale mirato aggiunto: **1** (Verona, agevolazione ATV 2026/2027).
+- Email inviate: **0**.
+- Modifiche applicative: **0**.
+- Pubblicazioni, merge o deploy manuali: **0**.
