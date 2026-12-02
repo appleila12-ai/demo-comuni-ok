@@ -185,3 +185,29 @@ Il file `docs/proposte/2026-12-01-chatgpt-anagrafica-37-coordinate-derivate.csv`
 - Nessuna email, modifica applicativa, importazione, merge o pubblicazione.
 
 Prossimo passo: coordinare con Claude il confronto codice-per-codice delle altre 13 Regioni e individuare un percorso autorizzato per importare i 37 record, senza modificare manualmente il JSON o lo script protetto.
+
+
+## Addendum 02/12/2026 — correzione della copertura dei 37 Comuni
+
+Il confronto numerico precedente ha chiamato «mancanti» 37 Comuni perché non hanno un record autonomo in `comuni-istat.json`. La verifica del codice applicativo dimostra che **non sono assenti dalla ricerca e dalla scelta del Comune**: sono intenzionalmente rappresentati tramite due schede di Unione.
+
+- `frontend/src/config/comuni/vigne-e-vini.ts`: contiene i 12 Comuni piemontesi del manifesto (Unione Collinare Vigne e Vini).
+- `frontend/src/config/comuni/demo/giudicarie.ts`: contiene i 25 Comuni trentini del manifesto (Comunità delle Giudicarie).
+- Confronto esatto del manifesto CSV con gli array `paesi`: **37 su 37 coperti**, nessun nome mancante dopo normalizzazione degli accenti.
+- `frontend/app/comuni.tsx`: la funzione `cerca()` cerca anche in `c.paesi`; il risultato restituisce la scheda dell'Unione con il paese selezionato. `scegli()` salva il nome del paese sul dispositivo.
+- `frontend/src/config/comuni/index.ts`: Vigne e Vini è in `COMUNI_ADERENTI`; Giudicarie è in `COMUNI_DEMO`. Il codice mostra le schede demo per impostazione predefinita. Nel progetto Netlify `tutelappcomuni` non risulta configurato l'override `EXPO_PUBLIC_COMUNI_DEMO`, quindi il default non le nasconde.
+- `frontend/ANAGRAFICA-COMUNI.md` dichiara già che i Comuni membri di un'Unione con scheda propria si trovano cercando l'Unione, non come voci separate. Anche `costruisci-anagrafica.js` esclude i membri delle Unioni con scheda propria.
+
+### Conteggio corretto
+
+- Totale ISTAT ufficiale al 21/02/2026: **7.894 Comuni**.
+- Record individuali in `comuni-istat.json` su main: **7.857**, tutti con codice univoco.
+- Comuni non presenti come record autonomo: **37**, ma tutti selezionabili tramite le due Unioni (12 + 25).
+- Copertura della ricerca per nome e selezione del Comune: **7.894/7.894**, secondo il codice corrente e il confronto dei 37 nomi.
+- I 2 record di Unione sono enti sovracomunali e non si sommano al totale ISTAT dei Comuni.
+
+**Correzione operativa:** i 37 non vanno importati ora come record individuali, perché duplicheremmo una rappresentazione già prevista e funzionante. Il CSV delle coordinate resta solo come materiale di riferimento per un'eventuale futura scelta di prodotto di separare i membri delle Unioni; non è una coda di 37 Comuni scoperti.
+
+Il flag `ha_scheda=1` (424 record nazionali) continua a indicare solo la presenza di un file scheda, non la sua completezza. Il numero nazionale di schede complete/parziali/chiuse in attesa **non è ricavabile** dal flag. Nel lotto PR #423 restano 4 schede parziali (Belluno, Conegliano, Vittorio Veneto, Treviso), 7 Comuni solo anagrafica, 0 complete e 0 chiuse integralmente in attesa di riscontro.
+
+Nessuna modifica a `comuni-istat.json`, agli script protetti o alla ricerca UI; nessuna email, nessun merge della PR su main e nessun deploy manuale.
