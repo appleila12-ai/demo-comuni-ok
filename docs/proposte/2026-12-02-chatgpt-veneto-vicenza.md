@@ -153,19 +153,35 @@ Il Comune, nel comunicato del 24 novembre 2026 relativo a “VicenzAbility 2026�
 
 Per il trasporto verso strutture ambulatoriali, l'Albo comunale pubblica un elenco di enti ammessi per il periodo 1 aprile 2026–31 marzo 2027: Gruppo Volontari per Vicenza, Associazione Ozanam e Senior Veneto. La pagina del servizio precisa che l'accesso del cittadino richiede autorizzazione dei Servizi Sociali e dipende dalla disponibilità degli enti. Mancano ancora contatti diretti e verifica dei servizi effettivamente offerti da ciascuna associazione.
 
-## 7. Stato e decisioni
+## 7. Richieste ufficiali già inviate — verifica Gmail del 2 dicembre 2026
+
+Prima di classificare i dati mancanti sono stati letti i thread Gmail già esistenti. Non è stata inviata alcuna nuova email.
+
+| Destinatario | Data/e | Oggetto | Esito del thread |
+|---|---|---|---|
+| Comune di Vicenza, Servizi Sociali | 16/11, 17/11 e 24/11/2026 | Verifica servizi e contributi; controllo dei dati; contributi per persone con disabilità e caregiver | Solo messaggi con etichetta SENT; nessuna risposta ricevuta |
+| URP ULSS 8 Berica | 28/10/2026 | Informazioni su visita per invalidità civile e Legge 104 | Un messaggio SENT; nessuna risposta ricevuta |
+| UILDM Vicenza | 28/10/2026 | Presentazione e possibile inserimento tra le associazioni | Un messaggio SENT; nessuna risposta ricevuta |
+
+Per il Comune, la richiesta del 16 novembre chiedeva espressamente quali contributi fossero richiedibili, quali misure regionali fossero gestite da ATS VEN_06 e quali recapiti usare. Il messaggio del 24 novembre chiedeva inoltre conferma dei contributi per persone con disabilità e caregiver. Le informazioni oggetto di queste richieste possono essere classificate **CHIUSO – IN ATTESA DI RISCONTRO** a livello di singola richiesta, perché esiste prova di invio; la scheda complessiva di Vicenza resta però **PARZIALE**, non “chiusa in attesa”.
+
+La richiesta a ULSS 8 riguarda la sede e la procedura della visita per invalidità civile e Legge 104, non le esenzioni ticket: non estendere il suo oggetto. La richiesta a UILDM riguarda la verifica dell'associazione. Non duplicare nessuno dei tre contatti in assenza di risposta.
+
+La ricerca Gmail non ha restituito risposte nei thread. La ricerca nella Library per il documento di passaggio ISTAT/ambiti e per l'archivio classificato non ha individuato il file specifico; in questa esecuzione non è esposta un'azione Google Drive. Non si presume che l'archivio Drive non esista e non si ricostruiscono risposte mancanti.
+
+## 8. Stato e decisioni
 
 - **Stato scheda:** PARZIALE.
 - **Comuni completati in questa esecuzione:** 0.
-- **Comuni chiusi in attesa di riscontro:** 0. Non è stata inviata alcuna richiesta e non esiste prova di invio.
+- **Comuni chiusi integralmente in attesa di riscontro:** 0. Vicenza resta parziale; le richieste specifiche già inviate al Comune, a ULSS 8 e a UILDM sono in attesa di risposta documentata.
 - **Comune con dossier aggiornato:** Vicenza, 1 parziale.
 - **Nessun bonus dichiarato inesistente.** Per le famiglie fragili è verificata la chiusura dell'annualità 2025; per il 2026 sono documentate assegnazioni ATS ma manca la procedura locale.
-- **Nessuna email inviata, nessuna pubblicazione, nessun merge o deploy.**
+- **Nessuna nuova email inviata in questa esecuzione.** Sono state verificate le richieste già inviate il 16, 17 e 24 novembre al Comune, il 28 ottobre a ULSS 8 e il 28 ottobre a UILDM. Nessuna risposta nei thread letti. Nessuna pubblicazione, nessun merge o deploy.
 - **Avviso UI #270:** non verificato visivamente su anteprima; la scheda resta parziale.
 - **Anteprima Netlify:** non disponibile per questo ramo, che non ha una PR.
 - **Test:** non eseguiti sul repository. Nel runtime locale manca il checkout: `node frontend/scripts/controlla-dati.js ...` fallisce con `MODULE_NOT_FOUND: /frontend/scripts/controlla-dati.js`.
 
-## 8. Prossimi passi
+## 9. Prossimi passi
 
 1. Recuperare testo e allegati della Delibera C.C. 51/2026 sul contributo economico comunale; confrontarli con la pagina di servizio non aggiornata.
 2. Verificare con ATS VEN_06 e Comune gli avvisi operativi 2026 per DGR 1266, DGR 1421 e DGR 830 (Fattore Famiglia 2026/2027), senza inviare richieste email finché non autorizzate.
@@ -174,7 +190,7 @@ Per il trasporto verso strutture ambulatoriali, l'Albo comunale pubblica un elen
 5. Preparare una modifica chirurgica a `vicenza.ts` solo quando è possibile non riscrivere il file intero; aggiornare il commento obsoleto su “Scrivi al Comune”.
 6. Verificare l'avviso visibile richiesto dall'issue #270 su un'anteprima reale prima di considerare la scheda completa.
 
-## 9. Fonti ufficiali consultate il 2 dicembre 2026
+## 10. Fonti ufficiali consultate il 2 dicembre 2026
 
 - ISTAT, [Codici delle unità amministrative](https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/) — aggiornamento 21 febbraio 2026; 7.894 Comuni.
 - Comune di Vicenza, [Sede Servizi Sociali](https://www.comune.vicenza.it/Vivere-il-Comune/Luoghi/Sede-Servizi-Sociali).
