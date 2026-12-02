@@ -20,6 +20,10 @@ import { INPS_TERZA_FASE } from "../percorso";
 // https://atertv.it/wp-content/uploads/2026/11/ERP_2026_OVER_65-VITTORIO-VENETO.pdf
 // Pagina comunale informativa: https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html
 // Trasporto scolastico studenti con disabilità: pagina comunale aggiornata 20/10/2026, ricontrollata 01/12/2026; termine 30/11/2026 scaduto.
+// Trasporto scolastico ordinario: servizio attivo, pagina aggiornata 01/07/2026; verificato 02/12/2026.
+ // https://www.comune.vittorio-veneto.tv.it/home/servizi/servizio/Servizio-3.html
+ // Regolamento approvato con DCC n. 41 del 05/09/2023, in vigore dal 06/10/2023; art. 2, commi 1 e 4.
+ // https://www.comune.vittorio-veneto.tv.it/dam/jcr%3A8dbe7d47-ebd1-43a0-b330-d3ece7e418a9/Regolamento_trasporto%20scolastico.pdf
 // https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html
 // Scheda parziale: altri bonus regionali, comunali/Ambito e destinatario Scrivi al Comune da verificare; avviso UI da controllare.
 // Centro di Sollievo “Le Farfalle”: riapertura confermata dal Comune il 10/04/2026 e il 21/09/2026; verificato 30/11/2026.
@@ -81,6 +85,12 @@ import { INPS_TERZA_FASE } from "../percorso";
       title: "Trasporto scolastico studenti con disabilità 2026",
       subtitle: "Il Comune ha pubblicato un bando per contributi economici al trasporto scolastico di studenti con disabilità. Il termine per presentare domanda era il 30/11/2026 ed è scaduto: non è più possibile presentare domanda per questa edizione. Consulta l’avviso ufficiale per i dettagli.",
       action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html" },
+    },
+    {
+      icon: "bus-outline",
+      title: "Trasporto scolastico comunale per alunni con disabilità",
+      subtitle: "Il regolamento comunale prevede il trasporto anche per alunni residenti con disabilità certificata ai sensi della Legge 104/1992, dalla scuola dell'infanzia alla secondaria di primo grado, se le condizioni consentono l'uso dei mezzi ordinari. Se non è possibile, il servizio può essere garantito tramite un contributo alla famiglia che organizza il trasporto, compatibilmente con le risorse comunali. Per iscrizione e casi specifici: Servizi Scolastici, 0438 569310 · scuola@comune.vittorio-veneto.tv.it. L'iscrizione ordinaria è annuale online su ECIVIS; il regolamento prevede il 30 giugno come termine e ammette richieste tardive se non modificano i percorsi.",
+      action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/servizi/servizio/Servizio-3.html" },
     },
     {
       icon: "water-outline",
