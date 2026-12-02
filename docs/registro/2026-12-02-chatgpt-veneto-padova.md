@@ -76,3 +76,8 @@ Ultimo confronto documentato il 01/12/2026, non ricalcolato in questa esecuzione
 
 Il presente intervento non modifica né ricalcola l'anagrafica nazionale.
 
+
+
+## Aggiornamento documentale — 02/12/2026
+
+Lettura puntuale DGR 836/2026, allegato A, pagg. 19–20: oltre a ICDb e ICDm, è confermata **ICDb Plus: 400 euro mensili, ISEE sociosanitario inferiore a 50.000 euro**, con possibile voucher/buono e coordinamento con assistenza domiciliare e centri diurni. La proposta regionale deve includere anche questa tipologia nell'unico oggetto ICD condiviso, senza duplicare la misura per Padova.
