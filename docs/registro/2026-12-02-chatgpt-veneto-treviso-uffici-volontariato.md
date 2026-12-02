@@ -318,3 +318,17 @@ https://trasparenza.israa.it/file/amm_trasp/concorsi/attivi/conc_attivi.php
 
 - Nessuna email inviata; nessuna modifica applicativa; nessun contatto diretto di ISRAA indicato come canale di domanda.
 - Treviso resta PARZIALE. Comuni completati 0; chiusi integralmente in attesa 0; dossier parziali aggiornati 1; obiettivo 0/20.
+
+
+## Verifica test locale 02/12/2026
+
+Tentati realmente i tre comandi richiesti:
+- node frontend/scripts/controlla-dati.js --confronta origin/main;
+- node frontend/scripts/controlla-dati.js --classifica origin/main;
+- node frontend/scripts/controlla-dati.js.
+
+Tutti e tre terminano con exit code **1** e lo stesso errore Node **MODULE_NOT_FOUND: Cannot find module '/frontend/scripts/controlla-dati.js'**. La directory di lavoro del container è `/`; il repository non è montato e il percorso relativo viene risolto come `/frontend/scripts/controlla-dati.js`. La ricerca nei percorsi `/mnt/data`, `/workspace` e `/app` non ha trovato il file. Non è stato modificato né copiato alcuno script protetto.
+
+La GitHub Actions della PR #423 sul commit head `2fa9b52a6a5b04395904d03d68501b94c03a702b` risulta **success** (run 46755265229); questo esito riguarda la PR #423, non il branch documentale corrente, che non ha una PR aperta. La Deploy Preview Netlify `6b0f43afbdb1b80479758d67` risulta **error**: Build script returned non-zero exit code: 2. Nessuna verifica visiva dell'avviso UI #270 è quindi possibile.
+
+Stato invariato: nessuna modifica applicativa, nessuna email, nessuna pubblicazione, nessun merge o deploy. Treviso resta **PARZIALE**; completati 0, chiusi integralmente in attesa 0, dossier parziali aggiornati 1; obiettivo giornaliero 0/20.
