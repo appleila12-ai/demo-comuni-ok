@@ -81,3 +81,8 @@ Il presente intervento non modifica né ricalcola l'anagrafica nazionale.
 ## Aggiornamento documentale — 02/12/2026
 
 Lettura puntuale DGR 836/2026, allegato A, pagg. 19–20: oltre a ICDb e ICDm, è confermata **ICDb Plus: 400 euro mensili, ISEE sociosanitario inferiore a 50.000 euro**, con possibile voucher/buono e coordinamento con assistenza domiciliare e centri diurni. La proposta regionale deve includere anche questa tipologia nell'unico oggetto ICD condiviso, senza duplicare la misura per Padova.
+
+
+## Correzione fonte ULSS 6 — 02/12/2026
+
+Apertura diretta dei documenti AULSS6 iddoc 6748 e 5659: timeout. Il numero verde 800 201 301 e gli orari non sono considerati verificati e non vanno inseriti nell'app. La pagina indicizzata dello Sportello Amministrativo Distrettuale conferma le tipologie di esenzione gestibili online e l'accesso con SPID; l'accesso diretto resta un impedimento tecnico documentato.
