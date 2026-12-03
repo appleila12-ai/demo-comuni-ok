@@ -2478,7 +2478,6 @@ export const BONUS: Bonus[] = [
     cosa: "Un piano personalizzato di sostegno. L'importo non è indicato nell'avviso di riapertura: dipende dal piano e dalle risorse.",
     stato: "scaduto",
     scade: "2026-11-16",
-    scade: "2026-11-16",
     quando: "Termine per le nuove domande scaduto il 16/11/2026: nella pagina del Comune non c'è nessuna proroga. Il Comune si riserva di riaprire i termini nel corso dell'anno, ma oggi non ha indicato nuove date. Le domande sono accolte in ordine cronologico, fino a esaurimento delle risorse. Pagina aggiornata il 29/06/2026.",
     comeSiChiede: "Secondo l'avviso di riapertura del Comune di Sassari (pagina e PDF).",
     fonte: {
@@ -2515,7 +2514,6 @@ export const BONUS: Bonus[] = [
       "Persone con disabilità con invalidità di almeno il 67% o equiparate (art. 21 L.R. 68/81 e art. 2 L.R. 9/92). Altre condizioni e costi sono nell'allegato dell'avviso, che non abbiamo potuto leggere: chiedi al Comune.",
     cosa: "La tessera di libera circolazione sui mezzi AST extraurbani. Nessun contributo in denaro indicato.",
     stato: "scaduto",
-    scade: "2026-11-16",
     scade: "2026-11-16",
     quando: "Termine scaduto alle 12:00 del 16/11/2026; nella pagina del Comune non c'è nessuna proroga. Pagina del Comune aggiornata il 14/10/2026.",
     comeSiChiede: "Secondo l'avviso del Comune di Ragusa (PDF allegato alla pagina).",

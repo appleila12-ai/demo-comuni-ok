@@ -16,7 +16,7 @@ export type SchedaEsenzioneAsl = {
   paginaLabel?: string;
   /** Altri collegamenti ufficiali indicati dall'ente (oltre a paginaUrl) */
   altriLink?: { label: string; url: string }[];
-  manca: string;
+  manca?: string;
   fonte: string;
 };
 
@@ -331,14 +331,6 @@ ESENZIONE_ASL.siracusa = {
   asl: "ASP Siracusa · Distretto di Siracusa",
   intro: "L'URP dell'ASP di Siracusa indica questo indirizzo e-mail per le esenzioni ticket per patologia del Distretto di Siracusa.",
   mail: "ticketpatologia.distrettosiracusa@asp.sr.it",
-  comeSiPresenta: [
-    "Di persona allo sportello del Distretto Ancona (Poli2000, palazzina 23, viale Cristoforo Colombo 106), il mercoledì e il giovedì",
-    "Per email, oppure con il servizio telematico",
-  ],
-  documenti: ["Documentazione sanitaria che attesta la patologia"],
-  mail: "pua.ancona.ast.an@sanita.marche.it",
-  importante:
-    "Gli orari dello sportello non sono certi: la guida dell'AST indica 8:30–11:30, un comunicato dell'AST indica 9:00–12:00. Scrivi o chiedi conferma prima di andare.",
   telefoni: [],
   manca:
     "L'ASP non ha indicato i documenti, se serve l'appuntamento né i tempi di rilascio: chiedili all'indirizzo qui sopra.",

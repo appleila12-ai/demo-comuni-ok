@@ -2351,13 +2351,13 @@ const VOLONTARIATO_NAZIONALI: Associazione[] = [
 // Raggio entro cui un'associazione si considera "vicina" (anche oltre il confine della provincia).
 export const RAGGIO_KM = 30;
 
-const COORD = COORDINATE as Record<string, [number, number]>;
+const COORD: Record<string, number[] | undefined> = COORDINATE;
 
 /** Distanza in km (linea d'aria) tra i municipi di due Comuni dell'app; null se manca una coordinata. */
 export function distanzaKm(slugA: string, slugB: string): number | null {
   const a = COORD[slugA];
   const b = COORD[slugB];
-  if (!a || !b) return null;
+  if (a?.length !== 2 || b?.length !== 2) return null;
   const rad = Math.PI / 180;
   const dLat = (b[0] - a[0]) * rad;
   const dLon = (b[1] - a[1]) * rad;
