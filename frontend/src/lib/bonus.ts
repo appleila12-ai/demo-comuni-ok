@@ -421,7 +421,7 @@ export const BONUS: Bonus[] = [
     id: "palermo-disabilita-gravissima-distretto42",
     regione: "Sicilia",
     comuni: ["palermo"],
-    titolo: "Disabilità gravissima: come fare domanda a Palermo (ASP, Distretto 42)",
+    titolo: "Palermo: contributo per chi ha una disabilità gravissima, come fare domanda (ASP, Distretto 42)",
     perChi:
       "Persone riconosciute con disabilità gravissima dalle Commissioni UVM, che hanno la certificazione della Legge 104/92 art. 3 comma 3 e il riconoscimento dell'indennità di accompagnamento. La domanda può farla la persona stessa, un familiare con delega o il rappresentante legale (amministratore di sostegno, tutore, procura notarile).",
     cosa:
@@ -506,7 +506,7 @@ export const BONUS: Bonus[] = [
     id: "genova-doge-domiciliarita-disabili",
     regione: "Liguria",
     comuni: ["genova"],
-    titolo: "Assistenza a domicilio DO.GE (Sistema Domiciliarità del Comune di Genova)",
+    titolo: "Genova: assistenza a casa per adulti con disabilità e ISEE sotto 12.000 euro (DO.GE, Sistema Domiciliarità)",
     perChi: "Persone con disabilità con più di 18 anni, residenti a Genova, con ISEE in corso di validità inferiore a 12.000 euro.",
     cosa:
       "Assistenza a casa da uno dei sei fornitori accreditati dal Comune, a tariffe concordate e controllate dal Comune: aiuto per alzarsi e andare a letto, igiene personale, preparazione dei pasti, pulizia della casa; assistente familiare (badante), anche per sostituzioni; interventi educativi per l'autonomia; aiuto per i contratti di lavoro. L'attivazione dipende dal progetto concordato con l'assistente sociale.",
@@ -1140,7 +1140,7 @@ export const BONUS: Bonus[] = [
     id: "torino-assistenza-domiciliare",
     regione: "Piemonte",
     comuni: ["torino"],
-    titolo: "Torino: assistenza a casa per persone con disabilità (assegni di cura e rimborsi)",
+    titolo: "Torino: aiuto a casa per persone con disabilità, con assegni di cura e rimborsi (assistenza domiciliare)",
     perChi:
       "Persone con disabilità, minori e adulte, che vogliono restare nella propria casa. Serve la valutazione dell'Unità Multidisciplinare di Valutazione delle Disabilità (U.M.V.D.), l'ISEE e un appuntamento con i servizi sociosanitari per il Progetto di Assistenza Individuale.",
     cosa:
@@ -1187,7 +1187,7 @@ export const BONUS: Bonus[] = [
     id: "roma-assegno-contributo-cura",
     regione: "Lazio",
     comuni: ["roma"],
-    titolo: "Roma Capitale: assegno di cura e contributo di cura (disabilità gravissima)",
+    titolo: "Roma: contributo mensile per vivere in famiglia con una disabilità gravissima (assegno di cura e contributo di cura)",
     perChi:
       "Persone con disabilità gravissima (fisica, psichica o sensoriale), minorenni, adulte e anziane, che vogliono restare in famiglia. Servono l'indennità di accompagnamento oppure la non autosufficienza ai sensi dell'allegato 3 del DPCM 159/2013, e almeno una delle condizioni dell'art. 3 del decreto ministeriale 26 settembre 2016. Non basta il verbale con accompagnamento: la disabilità gravissima deve essere riconosciuta dalle UVM.",
     cosa:
@@ -1237,7 +1237,7 @@ export const BONUS: Bonus[] = [
     id: "brescia-vita-indipendente",
     regione: "Lombardia",
     comuni: ["brescia"],
-    titolo: "Contributi per progetti di vita indipendente (Ambito 1: Brescia e Collebeato)",
+    titolo: "Brescia e Collebeato: contributo per vivere in autonomia con un progetto personale (vita indipendente, Ambito 1)",
     perChi:
       "Persone con disabilità tra 18 e 64 anni residenti nell'Ambito Territoriale Sociale 1 di Brescia (Comuni di Brescia e Collebeato), con ISEE socio-sanitario inferiore a 30.000 euro e verbale di invalidità.",
     cosa:
@@ -1279,7 +1279,7 @@ export const BONUS: Bonus[] = [
     id: "mantova-fna-2026-2027",
     regione: "Lombardia",
     comuni: ["mantova"],
-    titolo: "Fondo Non Autosufficienza 2026/2027 (ex Misura B2) nel Distretto di Mantova",
+    titolo: "Distretto di Mantova: contributi per chi assiste in casa una persona non autosufficiente o con disabilità grave (Fondo Non Autosufficienza 2026/2027, ex Misura B2)",
     perChi:
       "Residenti in uno dei 14 Comuni del Distretto di Mantova, a casa propria: persone con disabilità con necessità di sostegno intensivo elevato e anziani non autosufficienti a basso bisogno assistenziale. ISEE sociosanitario fino a 25.000 euro per adulti e anziani, ISEE ordinario fino a 40.000 euro per i minori.",
     cosa:
@@ -1300,7 +1300,7 @@ export const BONUS: Bonus[] = [
     id: "monza-fna-2026-2027",
     regione: "Lombardia",
     comuni: ["monza", "brugherio"],
-    titolo: "Fondo Non Autosufficienza 2026/2027 (ex Misura B2) nell'Ambito di Monza",
+    titolo: "Monza, Brugherio e Villasanta: contributi per chi assiste in casa una persona non autosufficiente o con disabilità grave (Fondo Non Autosufficienza 2026/2027, ex Misura B2)",
     perChi:
       "Anziani non autosufficienti a basso bisogno assistenziale e persone con disabilità con necessità di sostegno intensivo elevato, residenti a Monza, Brugherio e Villasanta.",
     cosa:
@@ -1309,13 +1309,34 @@ export const BONUS: Bonus[] = [
     quando:
       "Le nuove domande si accolgono fino a esaurimento delle risorse e comunque non oltre il 31/12/2027. Hanno la precedenza i progetti già in corso al 30/06/2026. Il documento consultato non indica una data di apertura né di scadenza.",
     comeSiChiede:
-      "La domanda si presenta al Comune di residenza. Dettagli e moduli sono nell'Avviso d'Ambito pubblicato dall'Ufficio di Piano (tel. 039 2372074, ufficiodipiano@ambitodimonza.it).",
+      "La domanda si presenta al Comune di residenza. Avviso e moduli (domanda e autodichiarazione caregiver) sono sulla pagina dell'Ambito. Informazioni: Servizio Sociale del Comune di residenza oppure Ufficio di Piano, tel. 039 2372074 / 039 2372020, ufficiodipiano@ambitodimonza.it.",
     fonte: {
-      label: "Ambito di Monza · Piano Operativo FNA 2026-2027 (pubblicato dal Comune di Brugherio)",
-      url: "https://brugherio-api.municipiumapp.it/s3/947/allegati/doc-pubbl/sociali/determina-1597.pdf",
+      label: "Ambito di Monza · Accesso al Fondo Non Autosufficienza ex Misura B2 (Avviso pubblicato il 01/09/2026)",
+      url: "https://www.ambitodimonza.it/servizi/notizie/notizie_fase02.aspx?ID=10766",
     },
-    verificatoIl: "25/11/2026",
+    verificatoIl: "30/11/2026",
     nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. Mancano in app le soglie ISEE e gli importi: li trovi nell'Avviso d'Ambito. Le date di apertura e chiusura dell'Avviso non sono ancora confermate dall'Ufficio di Piano: chiedile all'ufficio (tel. 039 2372074) prima di preparare la domanda.",
+  },
+  {
+    id: "desenzano-trasporto-scolastico-disabilita-2026",
+    regione: "Lombardia",
+    comuni: ["desenzano-del-garda"],
+    titolo: "Contributo per il trasporto scolastico di alunni con disabilità a Desenzano del Garda 2026",
+    perChi:
+      "Alunni residenti a Desenzano del Garda che frequentano la scuola dell'infanzia, primaria o secondaria di primo grado (anche in un altro Comune), con certificazione di disabilità ai sensi dell'art. 3, comma 1 o 3, della legge 104/1992, accompagnati a scuola con un mezzo privato della famiglia. La domanda la presenta chi esercita la responsabilità genitoriale, l'affidatario o il tutore.",
+    cosa:
+      "Contributo economico alle famiglie per organizzare il trasporto a scuola. La quota di 58.904,51 euro del Fondo speciale per l'equità del livello dei servizi viene divisa tra i richiedenti ammessi: l'importo effettivo si sa solo dopo l'istruttoria. Riduzione del 50% se l'alunno usa il trasporto comunale solo per l'andata o solo per il ritorno. Pagamento con bonifico. Il Comune conclude l'istruttoria entro 60 giorni.",
+    stato: "aperto",
+    quando:
+      "Domande dalle ore 10:00 del 20/11/2026 alle ore 23:00 dell'08/12/2026 (data confermata dall'ufficio il 01/12/2026).",
+    comeSiChiede:
+      "Solo online con SPID, sul portale Elixforms del Comune di Desenzano del Garda. La domanda conta solo se viene inviata e protocollata: dopo l'invio non si può modificare. Aiuto alla compilazione: Settore Servizi all'istruzione, tel. 030 9994160, istruzione@comune.desenzano.brescia.it.",
+    fonte: {
+      label: "Comune di Desenzano del Garda · Avviso pubblico contributi trasporto scolastico studenti con disabilità, anno 2026 (inviato dal Settore Servizi all'istruzione il 01/12/2026)",
+      url: "https://www.comune.desenzano.brescia.it/Novita/Avvisi/Fondo-speciale-per-l-equita-del-livello-dei-servizi-anno-2026.-Erogazione-contributi-economici-alle-famiglie-per-il-trasporto-scolastico-di-alunni-con-disabilita",
+    },
+    verificatoIl: "01/12/2026",
+    nota: "L'avviso non indica una soglia ISEE. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda.",
   },
   {
     id: "bollate-trasporto-scolastico-disabilita-2026-2027",
@@ -1619,7 +1640,7 @@ export const BONUS: Bonus[] = [
     id: "cagliari-legge-162-98-piani-2026",
     regione: "Sardegna",
     comuni: ["cagliari"],
-    titolo: "Piani personalizzati di sostegno (Legge 162/98), anno 2026",
+    titolo: "Cagliari: finanziamento di un piano personale di sostegno per chi ha una disabilità grave (Legge 162/98, anno 2026)",
     perChi:
       "Persone con disabilità grave riconosciuta ai sensi dell'art. 3, comma 3, della Legge 104/1992 (nuove domande). Chi ha già un piano deve aggiornare l'ISEE socio-sanitario ristretto 2026 o chiedere modifiche delle condizioni sanitarie e sociali.",
     cosa:
@@ -1714,7 +1735,7 @@ export const BONUS: Bonus[] = [
     id: "venezia-contributo-residenzialita",
     regione: "Veneto",
     comuni: ["venezia"],
-    titolo: "Contributo economico per la residenzialità",
+    titolo: "Venezia: contributo per pagare la retta di una struttura residenziale (residenzialità)",
     perChi:
       "Persone con disabilità certificata di 18-64 anni che hanno bisogno di una struttura residenziale accreditata, con autorizzazione dell'UVMD o del servizio competente; persone con problemi di salute mentale in carico al Dipartimento di Salute Mentale dell'ULSS 3 Serenissima. Ultima residenza nel Comune di Venezia; ISEE entro i limiti del regolamento comunale (soglie non scritte nella pagina).",
     cosa:
@@ -1752,7 +1773,7 @@ export const BONUS: Bonus[] = [
     id: "padova-sostegno-caregiver-familiare",
     regione: "Veneto",
     comuni: ["padova"],
-    titolo: "Sostegno economico al caregiver familiare di persone con disabilità",
+    titolo: "Padova: contributo per chi assiste in famiglia una persona con disabilità (sostegno al caregiver familiare)",
     perChi:
       "Caregiver familiari che assistono coniuge, partner di unione civile o convivente di fatto, un familiare o un affine fino al secondo grado non autosufficiente. Serve l'ISEE sociosanitario della persona assistita.",
     cosa:
@@ -1794,7 +1815,7 @@ export const BONUS: Bonus[] = [
     id: "salerno-assegni-di-cura",
     regione: "Campania",
     comuni: ["salerno"],
-    titolo: "Assegni di cura (Fondo per la Non Autosufficienza)",
+    titolo: "Salerno: assegno mensile per chi assiste a casa una persona non autosufficiente (assegni di cura, Fondo per la Non Autosufficienza)",
     perChi:
       "Persone con bisogno socio-sanitario complesso che hanno un Piano di Assistenza Individuale definito dall'Unità di Valutazione Integrata, e le famiglie che le assistono. Servono ISEE e ObsiM; la pagina non scrive soglie.",
     cosa:
@@ -1957,7 +1978,7 @@ export const BONUS: Bonus[] = [
     id: "reggio-calabria-assegno-cura-gravissima-fna-2022",
     regione: "Calabria",
     comuni: ["reggio-calabria"],
-    titolo: "Assegno di cura e autonomia per la disabilità gravissima a Reggio Calabria (FNA 2022)",
+    titolo: "Reggio Calabria: assegno mensile per chi ha una disabilità gravissima (assegno di cura e autonomia, FNA 2022)",
     perChi:
       "Persone con disabilità gravissima secondo il DM 26/09/2016, con valutazione multidimensionale. ISEE sociosanitario fino a 50.000 euro, 65.000 euro per i minorenni. L'elenco completo dei requisiti è nell'allegato dell'avviso.",
     cosa:
@@ -2269,7 +2290,7 @@ export const BONUS: Bonus[] = [
     id: "perugia-vita-indipendente-2026",
     regione: "Umbria",
     comuni: ["perugia"],
-    titolo: "Vita indipendente 2026: contributo per progetti personali (Zona sociale 2: Perugia, Corciano, Torgiano)",
+    titolo: "Perugia, Corciano e Torgiano: contributo per vivere in autonomia con un progetto personale (vita indipendente 2026, Zona sociale 2)",
     perChi:
       "Persone con disabilità grave (legge 104/1992, art. 3 comma 3), tra 18 e 64 anni, residenti a Perugia, Corciano o Torgiano, con i requisiti dell'avviso. Serve l'ISEE in corso di validità.",
     cosa:
@@ -2390,7 +2411,7 @@ export const BONUS: Bonus[] = [
     id: "prato-vita-indipendente-chi-fa-da-se",
     regione: "Toscana",
     comuni: ["prato"],
-    titolo: "Progetti di vita indipendente «Chi fa da sé» (Zona pratese)",
+    titolo: "Zona pratese: rimborso spese per vivere in autonomia (progetti di vita indipendente «Chi fa da sé»)",
     perChi:
       "Persone con disabilità e grave limitazione dell'autonomia, residenti nella Zona pratese, con la legge 104 (art. 3, comma 3), maggiori di 18 anni e capaci di autodeterminazione, anche con un sostegno. Soglia e tipo di ISEE non sono indicati nella fonte.",
     cosa:
@@ -2457,7 +2478,6 @@ export const BONUS: Bonus[] = [
     cosa: "Un piano personalizzato di sostegno. L'importo non è indicato nell'avviso di riapertura: dipende dal piano e dalle risorse.",
     stato: "scaduto",
     scade: "2026-11-16",
-    scade: "2026-11-16",
     quando: "Termine per le nuove domande scaduto il 16/11/2026: nella pagina del Comune non c'è nessuna proroga. Il Comune si riserva di riaprire i termini nel corso dell'anno, ma oggi non ha indicato nuove date. Le domande sono accolte in ordine cronologico, fino a esaurimento delle risorse. Pagina aggiornata il 29/06/2026.",
     comeSiChiede: "Secondo l'avviso di riapertura del Comune di Sassari (pagina e PDF).",
     fonte: {
@@ -2494,7 +2514,6 @@ export const BONUS: Bonus[] = [
       "Persone con disabilità con invalidità di almeno il 67% o equiparate (art. 21 L.R. 68/81 e art. 2 L.R. 9/92). Altre condizioni e costi sono nell'allegato dell'avviso, che non abbiamo potuto leggere: chiedi al Comune.",
     cosa: "La tessera di libera circolazione sui mezzi AST extraurbani. Nessun contributo in denaro indicato.",
     stato: "scaduto",
-    scade: "2026-11-16",
     scade: "2026-11-16",
     quando: "Termine scaduto alle 12:00 del 16/11/2026; nella pagina del Comune non c'è nessuna proroga. Pagina del Comune aggiornata il 14/10/2026.",
     comeSiChiede: "Secondo l'avviso del Comune di Ragusa (PDF allegato alla pagina).",
