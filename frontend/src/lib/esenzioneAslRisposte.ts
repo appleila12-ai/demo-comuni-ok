@@ -1707,3 +1707,29 @@ const AUSL_PARMA_SUDEST: SchedaEsenzioneAsl = {
   fonte: "AUSL di Parma · risposta scritta dell'URP del Distretto Sud-Est del 18/11/2026",
 };
 for (const slug of ["collecchio", "langhirano", "traversetolo"]) ESENZIONE_ASL[slug] = AUSL_PARMA_SUDEST;
+
+// ASM Matera: risposta scritta dell'URP (Supporto Reg. int. URP n. 244/2026, 02/12/2026).
+ESENZIONE_ASL.matera = {
+  asl: "ASM Matera",
+  intro:
+    "L'URP dell'ASM indica due modi alternativi per presentare la domanda di esenzione per patologia cronica o malattia rara: di persona agli sportelli di Scelta e Revoca dell'Azienda, oppure per e-mail ordinaria.",
+  titoloPassi: "Dove si presenta",
+  comeSiPresenta: [
+    "Di persona, agli sportelli di Scelta e Revoca presenti sul territorio dell'ASM Matera",
+    "Oppure per e-mail ordinaria all'ufficio competente, che istruisce la pratica e adotta il provvedimento finale",
+  ],
+  documenti: [
+    "Certificazione sanitaria rilasciata da una struttura pubblica o accreditata, con la diagnosi e il codice di patologia",
+    "Documento di riconoscimento in corso di validità",
+    "Tessera sanitaria / codice fiscale",
+  ],
+  importante:
+    "La stessa documentazione serve sia allo sportello (da esibire) sia per e-mail (in copia, allegata).",
+  mail: "sceltamedica@asmbasilicata.it",
+  telefoni: [{ etichetta: "Centralino ASM Matera", numero: "0835 253111" }],
+  paginaUrl: "https://www.asmbasilicata.it",
+  paginaLabel: "Sito dell'ASM Matera",
+  manca:
+    "L'ASM non ha indicato gli indirizzi e gli orari degli sportelli, se serve l'appuntamento, i tempi di rilascio né il link al modulo ufficiale: chiedili all'ufficio scrivendo a sceltamedica@asmbasilicata.it o al centralino.",
+  fonte: "ASM Matera · risposta scritta dell'URP, Supporto Reg. int. URP n. 244/2026, del 02/12/2026",
+};
