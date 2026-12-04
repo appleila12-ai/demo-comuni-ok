@@ -116,6 +116,8 @@ export const DESTINATARI: Record<string, Destinatario> = {
   "barletta": { email: "protocollo@cert.comune.barletta.bt.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Belluno (BL)
   "belluno": { email: "belluno.bl@cert.ip-veneto.net", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
+  // Godega di Sant'Urbano (TV)
+  "godega-di-sant-urbano": { email: "segreteria@comunegodega.tv.it", tipo: "ordinaria", fonte: "Comune di Godega di Sant'Urbano, Ufficio Segreteria–Protocollo–Informazioni al pubblico (https://comune.godegadisanturbano.tv.it/it/unita_organizzative/ufficio-segreteria-protocollo-informazioni-al-pubblico; aggiornato 29/01/2026, letto 30/11/2026)" },
   // Biella (BI)
   "biella": { email: "protocollo@cert.comune.biella.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Masserano (BI)
