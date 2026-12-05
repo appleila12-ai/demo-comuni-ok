@@ -924,16 +924,16 @@ export const BONUS: Bonus[] = [
       "Famiglie di minori residenti a Pisa con certificazione legge 104/1992 art. 3, comma 1 o 3, che nel 2026 hanno frequentato la scuola dell'infanzia, primaria o secondaria di primo grado. Sono esclusi chi ha usato il trasporto scolastico comunale o il trasporto sociale della Società della Salute Zona Pisana negli anni scolastici interessati.",
     cosa:
       "Contributo fino a 2.000 euro all'anno per ogni beneficiario; l'importo effettivo si stabilisce dopo l'esame delle domande (risorse complessive: 97.317,60 euro).",
-    stato: "aperto",
-    quando: "Domande entro il 27/11/2026, ore 23:59.",
+    stato: "chiuso",
+    quando: "Scaduto: le domande erano da presentare entro il 27/11/2026. Chiedi al Comune se è prevista una nuova finestra.",
     comeSiChiede:
       "Domanda online sul portale del Comune, una per ogni figlio con disabilità. Serve il certificato di invalidità e, se serve, la delega.",
     fonte: {
       label: "Comune di Pisa · Contributi per il trasporto scolastico degli alunni con disabilità (pagina del 30/10/2026)",
       url: "https://www.comune.pisa.it/Servizi/Contributi-per-nuclei-familiari-che-organizzano-in-autonomia-il-trasporto-scolastico-degli-alunni-con-disabilita-dai-3-ai-14-anni",
     },
-    verificatoIl: "10/11/2026",
-    nota: "Scade il 27/11/2026. Avviso approvato con determina n. 1806 del 30/10/2026.",
+    verificatoIl: "05/12/2026",
+    nota: "Avviso approvato con determina n. 1806 del 30/10/2026. Controllo del 05/12/2026: sulla pagina del Comune non risulta una proroga.",
   },
   {
     id: "toscana-centro-ascolto-caregiver",
@@ -1953,48 +1953,6 @@ export const BONUS: Bonus[] = [
     },
     verificatoIl: "10/11/2026",
     nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. Valgono tutte le condizioni dell'avviso, anche per i fratelli nella stessa scuola.",
-  },
-  {
-    id: "catanzaro-assegno-cura-gravissima-fna-2022",
-    regione: "Calabria",
-    comuni: ["catanzaro"],
-    titolo: "Assegno di cura per la disabilità gravissima a Catanzaro (FNA 2022)",
-    perChi:
-      "Residenti nell'ATS di Catanzaro con disabilità gravissima (DM 26/09/2016), invalidità civile al 100% con accompagnamento e legge 104 art. 3 comma 3. ISEE sociosanitario fino a 50.000 euro, 65.000 euro per i minorenni; altre condizioni e incompatibilità sono nell'avviso.",
-    cosa:
-      "1.000 euro al mese per la dipendenza vitale con assistenza continua nelle 24 ore, 600 euro al mese per le altre condizioni di disabilità gravissima, secondo la valutazione.",
-    stato: "chiuso",
-    quando:
-      "Scaduto: le domande erano da presentare entro il 19/11/2026. Chiedi al Comune se è prevista una nuova finestra.",
-    comeSiChiede:
-      "Con la modulistica dell'avviso del Comune di Catanzaro, scaricabile dalla pagina indicata come fonte.",
-    fonte: {
-      label: "Comune di Catanzaro · Avviso per il supporto alle persone in condizione di disabilità gravissima (pubblicato il 21/10/2026)",
-      url: "https://www.comune.catanzaro.it/novita/pubblicato-lavviso-per-il-supporto-alle-persone-in-condizione-di-disabilita-gravissima-e-al-nucleo-familiare-di-appartenenza-domande-entro-il-19-novembre/",
-    },
-    verificatoIl: "20/11/2026",
-    nota: "Scade tra pochi giorni: non aspettare l'ultimo giorno. Valgono tutte le condizioni dell'avviso integrale.",
-  },
-  {
-    id: "reggio-calabria-assegno-cura-gravissima-fna-2022",
-    regione: "Calabria",
-    comuni: ["reggio-calabria"],
-    titolo: "Reggio Calabria: assegno mensile per chi ha una disabilità gravissima (assegno di cura e autonomia, FNA 2022)",
-    perChi:
-      "Persone con disabilità gravissima secondo il DM 26/09/2016, con valutazione multidimensionale. ISEE sociosanitario fino a 50.000 euro, 65.000 euro per i minorenni. L'elenco completo dei requisiti è nell'allegato dell'avviso.",
-    cosa:
-      "Assegno per 12 mensilità riferite a gennaio-dicembre 2026, entro le risorse disponibili. L'importo individuale non è indicato nella pagina del Comune.",
-    stato: "aperto",
-    quando:
-      "Domande entro il 20/11/2026.",
-    comeSiChiede:
-      "Con la modulistica dell'avviso, trasmessa tramite PEC al Comune.",
-    fonte: {
-      label: "Comune di Reggio Calabria · Avviso assegno di cura e autonomia per la disabilità gravissima (21/10/2026)",
-      url: "https://comune.reggio-calabria.it/Notizie/Details/8681",
-    },
-    verificatoIl: "10/11/2026",
-    nota: "Scade tra pochi giorni: non aspettare l'ultimo giorno. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. Requisiti completi e importo non verificati: leggi l'allegato dell'avviso.",
   },
   // --- Raccolta 30/10/2026: Molise (misura regionale valida per tutta la Regione) ---
   {
