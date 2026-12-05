@@ -36,3 +36,6 @@ Frase «Finché non hai il verbale, usa la malattia ordinaria» (Primi passi).
 - `controlla-dati.js`: nessun errore strutturale.
 - `prova-ricerca.js`: 416 prove superate; «ticket», «verbale», «progeto di vita» portano alla pagina attesa, «trasporto», «104», «aiuto casa» danno una sola domanda.
 - Build e anteprima da telefono: da fare sull'anteprima Netlify della PR.
+
+## Nota di pubblicazione (05/12/2026)
+Al momento di unire, `main` conteneva già gli stessi interventi, arrivati dalla PR #432 e da altre sessioni (Home «Bastano poche parole» con domanda di chiarimento, Hub con «Vedi tutto il percorso», nota in «La mia pratica», contatti e indirizzo dei Servizi sociali di Sarzana). I miei commit duplicati sono stati scartati nel rebase: questa PR porta solo questo registro. Il chip «Di cosa hai bisogno?» in «Aiuti e contatti» provato in anteprima non è stato portato, perché `territorio.tsx` in `main` ha già una propria versione.
