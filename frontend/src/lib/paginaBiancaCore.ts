@@ -83,12 +83,14 @@ const L104: Record<NonNullable<Verbale["legge104"]>, string> = {
   nessuna: "Legge 104: non riconosciuta",
   art3c1: "Legge 104: articolo 3, comma 1",
   art3c3: "Legge 104: articolo 3, comma 3 (gravità)",
+  nonso: "Legge 104: non so o non lo trovo sul verbale",
 };
 const INVALIDITA: Record<NonNullable<Verbale["invalidita"]>, string> = {
   nessuna: "Invalidità civile: non riconosciuta",
   fino45: "Invalidità civile: fino al 45%",
   da46a99: "Invalidità civile: dal 46% al 99%",
   "100": "Invalidità civile: 100% (totale e permanente)",
+  nonso: "Invalidità civile: non so o non lo trovo sul verbale",
 };
 const ACCOMPAGNAMENTO: Record<NonNullable<Verbale["accompagnamento"]>, string> = {
   si: "Indennità di accompagnamento: scritta sul verbale",

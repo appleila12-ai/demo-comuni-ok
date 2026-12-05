@@ -161,6 +161,9 @@ export default function ProgettoDiVita() {
               Questo strumento ti aiuta a preparare i tuoi pensieri prima di
               presentare la richiesta ufficiale: non sostituisce né la domanda
               su SISDA (portale INPS) né il colloquio con l&apos;Ambito Territoriale Sociale (ATS).
+              Il riepilogo in PDF è un appunto personale: non viene inviato a nessuno e non
+              è una domanda. Per sapere come presentare la richiesta, chiedi a {comune.ente}
+              {comune.telefono ? ` (${comune.telefono})` : ""}.
             </Text>
           </View>
 
@@ -172,7 +175,8 @@ export default function ProgettoDiVita() {
             <Text style={styles.introText}>
               Con la Riforma 2027 il Progetto di Vita parte da te: dai tuoi
               desideri e da come vorresti vivere. Qui puoi appuntarli con
-              calma, per raccontarli all&apos;équipe (UVM) e al Comune.
+              calma, per raccontarli all&apos;équipe (UVM) e al Comune. Per esempio:
+              «Vorrei continuare a vivere a casa mia e uscire ogni martedì con i miei amici.»
             </Text>
           </View>
 

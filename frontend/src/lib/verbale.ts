@@ -11,8 +11,8 @@
 import { bonusDelComune, type Bonus } from "@/src/lib/bonus";
 
 export type Verbale = {
-  legge104?: "nessuna" | "art3c1" | "art3c3";
-  invalidita?: "nessuna" | "fino45" | "da46a99" | "100";
+  legge104?: "nessuna" | "art3c1" | "art3c3" | "nonso";
+  invalidita?: "nessuna" | "fino45" | "da46a99" | "100" | "nonso";
   accompagnamento?: "si" | "no";
   eta?: "minore" | "adulto" | "over67";
   struttura?: "no" | "si";
@@ -91,7 +91,10 @@ function esitoBadanti(v: Verbale): { esito: Esito; nota: string } {
   else if (v.isee === "f50" || v.isee === "f65") problemi.push("per il bonus badanti l'ISEE deve essere fino a 35.000 euro");
   else if (!v.isee || v.isee === "nonso") dubbi.push("serve l'ISEE sociosanitario (fino a 35.000 euro)");
   const sanitari = v.invalidita === "100" || v.legge104 === "art3c1" || v.legge104 === "art3c3";
-  if (!sanitari) problemi.push("serve invalidità al 100% oppure Legge 104 art. 3 comma 1 o 3");
+  // «Non riconosciuta» (c'è scritto di no) è diverso da «Non lo so / non lo trovo» (manca un dato): nel secondo caso non si esclude il diritto
+  const nonSoVerbale = !sanitari && (v.invalidita === "nonso" || v.legge104 === "nonso");
+  if (nonSoVerbale) dubbi.push("controlla sul verbale la percentuale di invalidità e la Legge 104 (serve il 100% oppure l'art. 3 comma 1 o 3)");
+  else if (!sanitari) problemi.push("serve invalidità al 100% oppure Legge 104 art. 3 comma 1 o 3");
   if (problemi.length > 0) {
     return { esito: "verificare", nota: `Dai tuoi dati: ${problemi.join("; ")}. Controlla con l'ente.` };
   }

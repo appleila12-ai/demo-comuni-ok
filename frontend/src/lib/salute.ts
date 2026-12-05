@@ -302,11 +302,21 @@ export const FARMACIE_TURNO: Record<string, FarmacieTurno> = {
   }
 };
 
+/**
+ * Numero della continuità assistenziale (guardia medica) dove il 116117 non è attivo in tutta la zona.
+ * ASL 5: «Numero Unico 0187 026198» (delibera Regione Liguria n. 715/2023; elenco «Numeri utili» della Regione Liguria).
+ * Gli orari non sono indicati perché cambiano: chi legge è rimandato al sito dell'azienda sanitaria.
+ */
+export const GUARDIA_MEDICA_PROVINCIA: Record<string, { titolo: string; tel: string }> = {
+  SP: { titolo: "ASL 5 Spezzino", tel: "0187 026 198" },
+};
+
 /** I dati sanitari del Comune attivo (regione e provincia prese dal Comune). */
 export function saluteDelComune() {
   return {
     regione: SANITA_REGIONI[comune.regione] ?? null,
     farmacie: FARMACIE_TURNO[comune.provincia] ?? null,
     asl: comune.esenzioneTicket,
+    guardia: GUARDIA_MEDICA_PROVINCIA[comune.provincia] ?? null,
   };
 }
