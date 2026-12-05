@@ -156,9 +156,9 @@ function DateVerbale({ onScadenze }: { onScadenze: () => void }) {
         Salviamo le date sul telefono e ti mostriamo le scadenze, anche in "Le mie scadenze" e nel calendario.
       </Text>
       <View style={{ marginBottom: spacing.sm }}>
-        <Text style={[styles.testo, { fontWeight: "800" }]}>Data del verbale</Text>
-        <Text style={styles.testo}>Il giorno in cui ti è arrivato. Serve a calcolare una data indicativa per un eventuale ricorso (in genere 6 mesi dalla notifica del verbale).</Text>
-        <CampoData valore={dataVerbale} onChange={setDataVerbale} label="Data del verbale" testID="verbale-data" />
+        <Text style={[styles.testo, { fontWeight: "800" }]}>Data in cui hai ricevuto la notifica</Text>
+        <Text style={styles.testo}>È il giorno in cui il verbale ti è stato notificato, non quello della visita. Serve a calcolare una data indicativa per un eventuale ricorso in tribunale: secondo l'INPS il termine è di 6 mesi dalla notifica. Controlla sempre le date scritte nei tuoi documenti e chiedi conferma a un patronato.</Text>
+        <CampoData valore={dataVerbale} onChange={setDataVerbale} label="Data in cui hai ricevuto la notifica" testID="verbale-data" />
       </View>
       <View style={{ marginBottom: spacing.sm }}>
         <Text style={[styles.testo, { fontWeight: "800" }]}>Data di revisione (se scritta)</Text>
@@ -268,11 +268,12 @@ export default function VerbalePagina() {
       <View style={paginaStili.card}>
         <Scelte
           domanda="Legge 104"
-          aiuto="Cerca «Condizione di disabilità (Legge 104/92)»."
+          aiuto="Cerca «Condizione di disabilità (Legge 104/92)». Scegli «Non riconosciuta» solo se sul verbale c'è scritto che non è riconosciuta."
           opzioni={[
             { id: "nessuna", label: "Non riconosciuta" },
             { id: "art3c1", label: "Art. 3 comma 1" },
             { id: "art3c3", label: "Art. 3 comma 3 (gravità)" },
+            { id: "nonso", label: "Non lo so / non lo trovo" },
           ]}
           valore={v.legge104}
           onScegli={(x) => scegli("legge104", x)}
@@ -280,12 +281,13 @@ export default function VerbalePagina() {
         />
         <Scelte
           domanda="Invalidità civile"
-          aiuto="Cerca «Invalido con...» e la percentuale."
+          aiuto="Cerca «Invalido con...» e la percentuale. Se non la trovi, scegli «Non lo so»: «Non riconosciuta» vale solo se è scritto sul verbale."
           opzioni={[
             { id: "nessuna", label: "Non riconosciuta" },
             { id: "fino45", label: "Fino al 45%" },
             { id: "da46a99", label: "Dal 46% al 99%" },
             { id: "100", label: "100% (totale e permanente)" },
+            { id: "nonso", label: "Non lo so / non lo trovo" },
           ]}
           valore={v.invalidita}
           onScegli={(x) => scegli("invalidita", x)}
