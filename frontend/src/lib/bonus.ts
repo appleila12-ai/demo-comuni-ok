@@ -1384,23 +1384,38 @@ export const BONUS: Bonus[] = [
   {
     id: "magenta-misura-sostegno-servizi-2026-2027",
     regione: "Lombardia",
-    comuni: ["magenta"],
+    comuni: [
+      "arluno",
+      "bareggio",
+      "boffalora-sopra-ticino",
+      "casorezzo",
+      "corbetta",
+      "magenta",
+      "marcallo-con-casone",
+      "mesero",
+      "ossona",
+      "robecco-sul-naviglio",
+      "santo-stefano-ticino",
+      "sedriano",
+      "vittuone",
+    ],
     titolo: "Misura Sostegno e Misura Servizi 2026/2027 (ex Misura B2) nell'Ambito Magentino",
     perChi:
-      "Residenti nell'Ambito che restano a domicilio e hanno la certificazione prevista. ISEE sociosanitario fino a 25.000 euro per adulti e anziani, ISEE ordinario fino a 40.000 euro per i minori.",
+      "Persone di ogni età residenti in uno dei 13 Comuni dell'Ambito che vivono a casa: persone con disabilità che hanno bisogno di un sostegno molto intenso (minori e adulti) e anziani non autosufficienti dai 70 anni. Serve la condizione di gravità della legge 104 (articolo 3, comma 3), oppure l'indennità di accompagnamento, oppure il certificato di disabilità del decreto legislativo 62/2024. ISEE sociosanitario fino a 25.000 euro per adulti e anziani, ISEE ordinario fino a 40.000 euro per i minori con disabilità.",
     cosa:
-      "Caregiver familiare: 100 euro al mese. Assistente personale assunto: 400, 700 o 800 euro al mese secondo il contratto.",
+      "Misura Sostegno: buono per il caregiver familiare di 100 euro al mese (al massimo 12 mesi); per l'assistente familiare con contratto regolare 400 euro al mese (meno di 20 ore a settimana), 700 euro (da 20 a 40 ore) o 800 euro (convivente, 54 ore a settimana). Misura Servizi: interventi di sollievo e di supporto al caregiver, formazione, socializzazione e autonomia, fino a 3.000 euro per le persone con disabilità e 4.800 euro per gli anziani non autosufficienti, da gennaio a dicembre 2027. Un solo buono sociale per famiglia.",
     stato: "aperto",
+    scade: "2026-12-04",
     quando:
-      "Domande entro il 04/12/2026, ore 12:00.",
+      "Domande dalle 08:00 del 06/11/2026 alle 12:00 del 04/12/2026. Se la certificazione di gravità è ancora in corso, si può presentare la domanda e consegnare i documenti entro il 20/12/2026.",
     comeSiChiede:
-      "Le modalità sono nell'avviso dell'Ambito di Magenta, nella pagina indicata come fonte.",
+      "Solo online, sulla piattaforma iCARE, con SPID o CIE. Servono documento d'identità, verbale o certificazione (oppure accompagnamento), ISEE 2026 e, se richiesto, il contratto dell'assistente. Per la Misura Sostegno serve un IBAN intestato a chi riceve il buono. Se l'ufficio chiede documenti in più, bisogna rispondere entro 3 giorni lavorativi. Dopo la domanda c'è una valutazione dell'assistente sociale.",
     fonte: {
-      label: "Ambito Magentino · Misura Sostegno e Misura Servizi, avviso 2026/2027 (aggiornata il 10/11/2026)",
+      label: "Ambito Magentino · Misura Sostegno e Misura Servizi, avviso del 03/11/2026 (pagina aggiornata il 13/11/2026, controllata il 02/12/2026)",
       url: "https://pdzmagentino.comune.magenta.mi.it/novita/notizia/misura-sostegno-e-misura-servizi-ex-misura-b2-avviso-pubblico-2026-2027/",
     },
-    verificatoIl: "10/11/2026",
-    nota: "Requisiti riassunti: valgono tutte le condizioni dell'avviso integrale.",
+    verificatoIl: "02/12/2026",
+    nota: "Chi aveva già chiesto la continuità della vecchia Misura B2 fino al 31/12/2026 non deve ripresentare la domanda, salvo cambi al progetto o richiesta di una misura in più. La valutazione non garantisce il finanziamento, che dipende dai fondi. Non si può avere la misura insieme ad accoglienza residenziale definitiva, ex Misura B1, PRO.VI per l'assistente personale e RSA Aperta; per la Misura Sostegno anche con HCP e Prestazione Universale. Le regole complete sono nell'avviso integrale, in particolare l'articolo 4.",
   },
   {
     id: "lodi-misura-sostegno-servizi-2026-2027",
@@ -2317,18 +2332,17 @@ export const BONUS: Bonus[] = [
       "Anziani non autosufficienti e adulti con disabilità. Servono un PAI valido (prestazioni sociosanitarie) oppure la Scheda di valutazione sociale (prestazioni socioassistenziali) e un ISEE ordinario fino a 40.000 euro. Per le prestazioni non residenziali serve anche l'ISEE ristretto: fino a 10.000 euro per gli adulti con disabilità e fino a 20.000 euro per gli anziani non autosufficienti.",
     cosa:
       "Copertura della quota sociale di servizi a ciclo diurno e a casa, con compartecipazione. La seconda finestra riguarda prestazioni dal 1° gennaio al 30 giugno 2027, fino a sei mesi.",
-    stato: "aperto",
-    scade: "2026-11-30",
+    stato: "chiuso",
     quando:
-      "Seconda finestra: dalle 12:00 del 30 ottobre alle 12:00 del 30 novembre 2026 (art. 8, comma 1, pagine 12-13 dell'avviso).",
+      "La seconda finestra di domanda non è stata attivata: lo dice la determina dirigenziale n. 933 del 28/10/2026 della Regione Puglia. Per ora non ci sono domande aperte.",
     comeSiChiede:
       "Online sulla piattaforma regionale PugliaSociale con identità digitale. La domanda la presenta la persona, un familiare di riferimento o un delegato; poi il gestore del servizio abbina la persona al servizio.",
     fonte: {
-      label: "Regione Puglia · Avviso Buoni Servizio 2026/2027 (testo pubblicato dal Comune di Taranto)",
-      url: "https://comune.taranto.it/it/news/buoni-servizio-2026-2027-per-anziani-e-persone-con-disabilita-aperto-il-nuovo-avviso-regionale?type=3",
+      label: "Regione Puglia · Albo Pretorio, determina n. 933 del 28/10/2026 (non attivazione della seconda finestra), controllata il 02/12/2026",
+      url: "https://albonline.regione.puglia.it/web/guest/archivio",
     },
-    verificatoIl: "10/11/2026",
-    nota: "La seconda finestra non è garantita in ogni Ambito (art. 8, comma 3: servono fondi residui di almeno 15.000 euro o finanziamenti aggiuntivi). I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda.",
+    verificatoIl: "02/12/2026",
+    nota: "La delibera di giunta regionale n. 1423 del 21/10/2026 aggiunge 4.747.000 euro, ma solo per finanziare le domande della prima finestra che erano ammissibili e non erano state finanziate: non riapre le domande. Per novità chiedi al tuo Ambito sociale o alla Regione Puglia.",
   },
   {
     id: "messina-tessere-ast-2027-2028",
@@ -2537,6 +2551,7 @@ export const BONUS: Bonus[] = [
     cosa:
       "Contributo fino a 250 euro a minore per le attività sportive. Le risorse sono 1.750 euro in tutto, quindi bastano per al massimo sette contributi.",
     stato: "aperto",
+    scade: "2026-12-02",
     quando:
       "Domande entro il 2 dicembre 2026, ore 13:00 (la notizia del Comune scrive «martedì», ma il 2 dicembre 2026 è un mercoledì: conferma la scadenza all'ufficio). La graduatoria si fa per ISEE crescente. Le ricevute di pagamento e l'attestazione di avvio delle attività vanno consegnate entro il 15 gennaio 2027.",
     comeSiChiede:
