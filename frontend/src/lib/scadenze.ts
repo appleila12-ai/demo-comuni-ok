@@ -185,7 +185,7 @@ export function calcolaEventi(lista: Scadenza[], oggi = new Date()): Evento[] {
             titolo: "Revisione del verbale",
             data: d,
             spiegazione:
-              "Intorno a questa data l'INPS ti convocherà per la visita di revisione. Fino alla nuova visita i benefici già riconosciuti continuano. Prepara la documentazione medica aggiornata.",
+              "Intorno a questa data di norma l'INPS ti convoca per la visita di revisione: controlla la lettera o il tuo fascicolo sul sito INPS, perché la data esatta è quella scritta nella convocazione. Prepara la documentazione medica aggiornata e, se hai dubbi su cosa succede ai benefici nel frattempo, chiedilo all'INPS o a un patronato.",
             anticipo: 60,
           });
         break;
