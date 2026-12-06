@@ -101,10 +101,10 @@ export const DOMANDE: Domanda[] = [
   },
   {
     id: "isee",
-    testo: "L'ISEE della famiglia è sotto i 9.796 €?",
-    aiuto: "Soglia 2026 per i bonus luce, gas, acqua e rifiuti (20.000 € con almeno 4 figli a carico).",
+    testo: "L'ISEE della famiglia è fino a 9.796 € (compresi)? Con almeno quattro figli a carico il limite è 20.000 € (compresi).",
+    aiuto: "Limiti 2026 dell'ARERA per i bonus luce, gas, acqua e rifiuti. Il bonus per disagio economico si calcola sull'ISEE.",
     opzioni: [
-      { id: "basso", label: "Sì, è sotto" },
+      { id: "basso", label: "Sì, rientra nel limite" },
       { id: "alto", label: "No, è più alto" },
       { id: "nonso", label: "Non lo so / non ce l'ho" },
     ],
@@ -372,7 +372,7 @@ export function calcola(r: Risposte): Agevolazione[] {
       id: "bonus-sociale",
       area: "Casa e bollette",
       titolo: "Bonus sociale luce, gas, acqua e rifiuti",
-      perche: "Con l'ISEE sotto i 9.796 € (20.000 € con almeno 4 figli).",
+      perche: "Con l'ISEE fino a 9.796 € compresi (fino a 20.000 € compresi con almeno quattro figli a carico).",
       come: "È automatico: basta avere un ISEE valido. Lo sconto compare direttamente in bolletta.",
       link: { label: "Ricordati di rinnovare l'ISEE", href: "/scadenze" },
     });
