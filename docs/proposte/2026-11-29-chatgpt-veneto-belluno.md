@@ -150,3 +150,50 @@ Fonte: https://www.comune.belluno.it/myportal/C_A757/api/content/download?id=681
 La fonte del 11/12/2025 è la più recente individuata per il contatto diretto dell'Ufficio Sociale; il documento del 08/04/2025 conferma la sede e la casella, ma presenta numeri diversi. Per questo si propone il numero più recente e si lascia vuoto l'orario. La richiesta del 16/11/2026 resta utile per ottenere conferma e orari; nessuna risposta è arrivata.
 
 La riga 138 del CSV operativo (verifica 27/11/2026) con email vuota e `NON TROVATA NELLA RICERCA INIZIALE` è quindi **superata dalla nuova verifica istituzionale**; non usare `info@comune.belluno.it` come email dei Servizi Sociali: resta il recapito generale per «Scrivi al tuo Comune». L'email `ambitoven01@comune.belluno.it` rimane riferita alla misura Fattore Famiglia 2025/26, non al contatto generale.
+
+## Addendum 01/12/2026 — bonus elettrico, ULSS 1 e rete ATS
+
+### Bonus elettrico per disagio fisico — servizio gestito dal Comune
+
+Un atto comunale 2026 prova che Belluno mantiene il servizio di gestione delle domande tramite SGAte: **determinazione n. 762/2026 del 02/09/2026**, affidamento del servizio di gestione delle pratiche relative al Bonus elettrico per disagio fisico fino al **31/12/2028**. L'atto conferma la gestione comunale, ma non basta da solo a identificare un recapito o uno sportello aperto al pubblico: usare i recapiti sociali già documentati e chiedere conferma solo in un successivo contatto autorizzato.
+
+ARERA chiarisce che il beneficio è nazionale e spetta ai clienti domestici affetti da grave malattia, oppure ai clienti presso i quali viva una persona che necessita di apparecchiature elettromedicali per il mantenimento in vita. Non basta il riconoscimento di invalidità: serve la certificazione ASL con condizione di salute, apparecchiature utilizzate, ore giornaliere e indirizzo di installazione. La domanda si presenta al Comune di residenza del titolare della fornitura (anche se diverso dal malato) o a un CAF/ente delegato. Occorrono certificato ASL, modulo B, documento e codice fiscale del richiedente e della persona malata se diversa, codice POD e potenza impegnata/disponibile. **Non è richiesto ISEE**; il bonus è cumulabile con quello per disagio economico se ricorrono entrambi i requisiti.
+
+Per il 2026 ARERA pubblica questi importi annuali per punto di prelievo, determinati dalla fascia di consumo aggiuntivo e dalla potenza contrattuale:
+
+| Fascia di consumo aggiuntivo | fino a 3 kW | 3,5 kW | 4 kW | da 4,5 kW |
+|---|---:|---:|---:|---:|
+| Minima, fino a 600 kWh/anno | €142,35 | €182,50 | €197,10 | €208,05 |
+| Media, 600–1.200 kWh/anno | €284,70 | €310,25 | €321,20 | €335,80 |
+| Massima, oltre 1.200 kWh/anno | €423,40 | €434,35 | €448,95 | €463,55 |
+
+Il valore effettivo dipende anche da apparecchiature e ore d'uso certificate; non presentare il valore minimo o massimo come importo fisso per tutti. L'erogazione avviene in bolletta e continua finché permane l'utilizzo delle apparecchiature salvavita.
+
+Fonti ufficiali consultate il 01/12/2026:
+- Comune di Belluno, Amministrazione Trasparente, determinazione 762/2026, pubblicata 02/09/2026: https://trasparenza.comune.belluno.it/L190/atto/lista/238862?activePage=1&idSezione=80&justGrid=1&menu=1&search=&sort=
+- ARERA, requisiti e domanda: https://www.arera.it/consumatori/bonus-sociale/bonus-per-gravi-condizioni-di-salute/quali-sono-i-requisiti-per-accedere-al-bonus-per-disagio-fisico ; https://www.arera.it/consumatori/bonus-sociale/bonus-per-gravi-condizioni-di-salute/come-si-ottiene-il-bonus-per-disagio-fisico
+- ARERA, importi 2026: https://www.arera.it/consumatori/bonus-sociale/bonus-per-gravi-condizioni-di-salute/a-quanto-ammonta-il-bonus-per-disagio-fisico
+
+### ULSS 1 Dolomiti — aggiornamento contatti disabilità e ticket
+
+La pagina ULSS 1 «Non Autosufficienza», consultata il 01/12/2026, conferma per Belluno: Via Feltre 57; telefono **0437 516834**; email **disabilita.bl@aulss1.veneto.it**; lunedì, mercoledì e venerdì 08:30–12:00; martedì e giovedì 08:30–12:00 e 14:00–16:00; accesso preferibilmente su appuntamento. L'Unità Operativa Disabilità coordina Servizio Sociale Disabili, Impegnativa di Cura Domiciliare, integrazione lavorativa, centri diurni, comunità alloggio/strutture residenziali e UVMD. Questa fonte più recente conferma e dettaglia il contatto già individuato nella verifica del 29/11.
+
+Fonte: https://www.aulss1.veneto.it/non-autosufficienza-belluno (consultata 01/12/2026).
+
+La guida ULSS 1 «Esenzioni ticket: guida pratica», pubblicata il 31/03/2026 e aggiornata il 18/06/2026, precisa che dal 01/04/2026 i codici regionali economici 7R2, 7R3, 7R4 e 7R5 sono sostituiti dai codici nazionali E01, E02, E03 ed E04; i benefici restano invariati. Le esenzioni economiche hanno validità annuale e scadenza il 31 marzo. Per il Distretto di Belluno il numero di riferimento è **0437 516757**; per le esenzioni da reddito la guida indica anche **esenzioni@aulss1.veneto.it** e il canale online Sistema TS/Sanità Km Zero. Non confondere la procedura economica con le esenzioni per invalidità civile o lavoro, che restano distinte.
+
+Fonte: https://www.aulss1.veneto.it/news-esenzioni-ticket-guida-pratica-marzo (pubblicata 31/03/2026; aggiornata 18/06/2026; consultata 01/12/2026).
+
+### ATS VEN_01 — nuovo Centro per la Famiglia a Cibiana di Cadore
+
+La DGR Veneto n. 201 del 24/03/2026, BUR n. 36 del 25/03/2026, assegna **€48.251,87 all'ATS VEN_01, capofila Comune di Belluno**, per attivare un nuovo Centro per la Famiglia nel Comune di Cibiana di Cadore. È una risorsa di rete/informazione territoriale, non un contributo individuale; la deliberazione non prova da sola che il Centro sia già operativo né pubblica orari o modalità di accesso. Non presentarlo come sportello già aperto a Belluno città.
+
+- Regione del Veneto, DGR n. 201 del 24/03/2026, BUR n. 36 del 25/03/2026: testo del provvedimento, pag. 125, https://bur.regione.veneto.it/BurvServices/pubblica/stampapdfburv.aspx?date=25%2F03%2F2026&num=36#page=125 ; Allegato C con il riparto ATS, pag. 144, https://bur.regione.veneto.it/BurvServices/pubblica/stampapdfburv.aspx?date=25%2F03%2F2026&num=36#page=144 (consultati 01/12/2026).
+
+### Blocco di completezza UI — issue #270
+
+Controllato su `main` il file `frontend/src/config/comuni/types.ts`: il commento al campo `daVerificare` dice espressamente che il flag «Non viene mostrato ai cittadini: serve solo come promemoria interno». La issue #270 richiede invece un avviso visibile, accessibile e ad alto contrasto su tutte le schede non complete. Il banner `dimostrativo` non sostituisce l'avviso specifico di incompletezza. Di conseguenza non modificare la scheda Belluno né dichiararla completa finché la UI non è corretta e verificata su anteprima; nessuna modifica UI è stata effettuata o pubblicata in questa esecuzione.
+
+## Stato Belluno dopo l'addendum
+
+Belluno resta PARZIALE. Sono ora documentati il servizio locale di gestione del bonus elettrico per disagio fisico fino al 31/12/2028, i requisiti e gli importi ARERA 2026, il contatto e i servizi ULSS 1 Disabilità e l'aggiornamento delle esenzioni economiche ticket. Restano da chiarire il canale comunale preciso per la domanda del bonus elettrico, l'avvio operativo del Centro per la Famiglia VEN_01, gli avvisi locali RIA/SoA/povertà minorile, gli orari aggiornati dell'Ufficio Politiche Sociali e la verifica visibile #270. Nessuna nuova richiesta o email inviata; non duplicare quella già spedita il 16/11/2026.
