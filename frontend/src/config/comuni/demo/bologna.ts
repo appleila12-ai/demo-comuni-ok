@@ -68,12 +68,12 @@ bologna.percorsoTerritorio = percorso(bologna.puntiSupporto, [0]);
 
 // Passo 1: provincia nella terza fase della sperimentazione INPS (dal 1° marzo 2026).
 // 12/11/2026: due voci locali sotto quella generale, da fonti AUSL Bologna (notizia del 02/03/2026) e INPS (notizia del 27/05/2026, in vigore dal 01/06/2026).
-// Non inseriti sede, telefono e orari della commissione: non indicati nelle fonti consultate; la scheda «Medicina legale» dell'AUSL non era leggibile.
+// 02/12/2026: aggiunto il telefono della Medicina legale AUSL (risposta scritta dell'URP Distretto Città di Bologna, 11/11/2026). Sede della commissione INPS non indicata: resta non inserita.
 const BOLOGNA_INVALIDITA_AUSL: PuntoSupporto = {
   icon: "information-circle-outline",
   title: "Invalidità civile a Bologna: chi fa la visita",
   subtitle:
-    "Dal 1° marzo 2026 il certificato del medico avvia il percorso e poi aspetti la convocazione dell'INPS: le visite le fa l'INPS provinciale di Bologna. L'AUSL porta a termine solo le domande presentate fino al 28 febbraio 2026, convocando gli interessati nei propri ambulatori. Sede e orari della commissione non risultano nelle fonti consultate: chiedili all'INPS o a un patronato",
+    "Dal 1° marzo 2026 il certificato del medico avvia il percorso e poi aspetti la convocazione dell'INPS: le visite le fa l'INPS provinciale di Bologna. L'AUSL porta a termine solo le domande presentate fino al 28 febbraio 2026, convocando gli interessati nei propri ambulatori. Per le pratiche che restano all'AUSL puoi chiamare la Medicina legale al 051 6079748, dal lunedì al venerdì dalle 13 alle 14 (orari indicativi, possono cambiare: conferma all'ufficio prima di chiamare). Fonte: risposta dell'URP Distretto Città di Bologna, 11/11/2026",
   action: {
     type: "web",
     value:
