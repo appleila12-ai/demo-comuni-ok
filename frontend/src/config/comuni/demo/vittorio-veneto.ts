@@ -16,8 +16,8 @@ import { INPS_TERZA_FASE } from "../percorso";
 // Famiglie fragili Regione Veneto: pagina aggiornata 26/02/2025, consultata 19/11/2026.
 // https://www.regione.veneto.it/web/sociale/famiglie-fragili
 // Solo orientamento, nessun bando 2026 aperto confermato.
-// Mini alloggi ERP anziani autosufficienti 65+: pagina comunale aggiornata 06/11/2026, consultata 19/11/2026.
-// https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html
+// Mini-alloggi ERP over 65: bando comunale prot. 0042659/2026 del 05/11/2026, artt. 3–4, verificato 07/12/2026.
+// https://atertv.it/wp-content/uploads/2026/11/ERP_2026_OVER_65-VITTORIO-VENETO.pdf#page=6
 // Trasporto scolastico studenti con disabilità: pagina comunale aggiornata 20/10/2026, verificata 20/11/2026.
 // https://www.comune.vittorio-veneto.tv.it/home/vivere/Scuola/contributi.html
 // Scheda parziale: altri bonus regionali, comunali/Ambito e destinatario Scrivi al Comune da verificare; avviso UI da controllare.
@@ -95,8 +95,8 @@ export const vittorioVeneto: ComuneConfig = {
     {
       icon: "home-outline",
       title: "Mini alloggi comunali per anziani 2026",
-      subtitle: "Bando speciale per anziani autosufficienti con almeno 65 anni. Domande dal 9/11 al 10/12/2026, solo su appuntamento con l'Ufficio Servizi Sociali: 0438 569319 (lun–ven 9:00–13:00, gio anche 15:00–17:00). Per informazioni: ufficiocasa@comune.vittorio-veneto.tv.it. Verifica nel bando tutti i requisiti.",
-      action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html" },
+      subtitle: "Bando speciale per anziani autosufficienti. Domande dal 9 novembre al 10 dicembre 2026. Per presentarla in Comune, prenota al 0438 569319: puoi andare di persona o mandare qualcuno con una delega e una copia del tuo documento d’identità. In alternativa, invia la domanda firmata e completa di allegati con raccomandata A/R: deve arrivare al Protocollo comunale entro il 10 dicembre 2026. Consulta il bando per requisiti, modulo e allegati.",
+      action: { type: "web", value: "https://atertv.it/wp-content/uploads/2026/11/ERP_2026_OVER_65-VITTORIO-VENETO.pdf#page=6" },
     },
     {
       icon: "people-outline",
