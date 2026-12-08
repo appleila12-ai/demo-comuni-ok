@@ -2423,25 +2423,6 @@ export const BONUS: Bonus[] = [
   },
   // --- Raccolta 11/11/2026 (3): bandi comunali con scadenza dopo il 10 novembre ---
   {
-    id: "sassari-trasporto-scolastico-autonomo-2026",
-    regione: "Sardegna",
-    comuni: ["sassari"],
-    titolo: "Rimborso del trasporto scolastico organizzato dalla famiglia (2026)",
-    perChi:
-      "Famiglie di alunni di 3-14 anni residenti a Sassari, con disabilità grave (legge 104, art. 3, comma 3), che frequentano l'infanzia, la primaria o la secondaria di primo grado e non usano il trasporto scolastico comunale. L'ISEE decide la priorità: senza ISEE o con ISEE irregolare la domanda va in coda.",
-    cosa: "Un rimborso calcolato a 0,55 euro per chilometro, secondo il percorso e i limiti dell'avviso. Non è un importo fisso per famiglia.",
-    stato: "aperto",
-    scade: "2026-11-23",
-    quando: "Domande entro le 23:59 del 23/11/2026. Pagina del Comune aggiornata il 03/11/2026.",
-    comeSiChiede: "Un genitore, tutore o affidatario presenta una domanda per ciascun minore, esclusivamente online su https://cizrm.municipia.eng.it/?ente=I452 con il proprio SPID. Nell'area personale apri Domande Online, i servizi del Settore Politiche Educative e il modulo Contributo trasporto scolastico in favore di alunni con disabilità. Allega obbligatoriamente la certificazione legge 104, art. 3, comma 3. Indica un IBAN intestato o cointestato al richiedente. Per informazioni: contributi.trasporto@comune.sassari.it; telefoni 079 279699, 079 279689, 079 279675. L'email serve per informazioni, non per inviare la domanda.",
-    fonte: {
-      label: "Comune di Sassari · Voucher per il servizio di trasporto scolastico per studenti con disabilità, anno 2026",
-      url: "https://www.comune.sassari.it/it/amministrazione/documenti-dati/documento-pubblico/Voucher-per-il-servizio-di-trasporto-scolastico-in-favore-di-studenti-disabili-frequentanti-il-primo-ciclo-di-studi-residenti-nel-Comune-di-Sassari-anno-2026/",
-    },
-    verificatoIl: "19/11/2026",
-    nota: "Fondi limitati: se le richieste superano le risorse, si applica una graduatoria. Per correggere una domanda già inviata devi presentarne una nuova; viene considerata l'ultima per lo stesso minore. Il PDF del 03/11/2026 chiarisce che l'ISEE assente o irregolare comporta l'inserimento in coda, anche se la pagina di sintesi lo elenca tra i documenti richiesti.",
-  },
-  {
     id: "sassari-piani-162-98-nuove-domande-2026",
     regione: "Sardegna",
     comuni: ["sassari"],
@@ -2459,24 +2440,6 @@ export const BONUS: Bonus[] = [
     },
     verificatoIl: "20/11/2026",
     nota: "Per sapere se i termini riaprono chiedi al Settore Diritti sociali o all'URP del Comune.",
-  },
-  {
-    id: "trapani-tessere-atm-2027",
-    regione: "Sicilia",
-    comuni: ["trapani"],
-    titolo: "Tessere ATM 2027 per persone con disabilità",
-    perChi:
-      "Residenti a Trapani con certificazione della legge 104 oppure invalidità civile di almeno il 66%. Il PDF indica un limite di ISE (non ISEE): 10.200 euro per una persona sola, 20.400 euro per due o più componenti. La pagina chiede anche l'attestazione ISEE da allegare.",
-    cosa: "Il Comune contribuisce con 20 euro al mese; la quota a carico dell'utente è di 5 euro al mese, più le eventuali spese di prima emissione.",
-    stato: "aperto",
-    scade: "2026-11-20",
-    quando: "Domande entro il 20/11/2026. Pagina aggiornata il 01/10/2026.",
-    comeSiChiede: "Invia la domanda via PEC a servizi.sociali@pec.comune.trapani.it oppure consegnala a mano al Protocollo dei Servizi Sociali, via Archimede 1. Allega l'ISEE in corso di validità e gli altri documenti previsti dall'avviso.",
-    fonte: {
-      label: "Comune di Trapani · Tessere ATM 2027, aperte le domande",
-      url: "https://comune.trapani.it/novita/tessere-atm-2027-aperte-le-domande-per-gli-aventi-diritto/",
-    },
-    verificatoIl: "19/11/2026",
   },
   {
     id: "ragusa-tessere-ast-2027-2028",
