@@ -355,6 +355,29 @@ const ASP_CATANIA: SchedaEsenzioneAsl = {
 };
 for (const slug of ["catania", "acireale", "adrano", "mascalucia", "misterbianco", "paterno", "caltagirone"]) ESENZIONE_ASL[slug] = ASP_CATANIA;
 
+// ASM Matera: risposta scritta dell'URP del 02/12/2026 (rif. interno 244/2026).
+ESENZIONE_ASL.matera = {
+  asl: "ASM Matera",
+  intro:
+    "Secondo l'URP dell'ASM Matera, la richiesta di esenzione ticket per patologia cronica o malattia rara si presenta agli sportelli di Scelta e Revoca oppure per mail.",
+  comeSiPresenta: [
+    "Di persona: agli sportelli di Scelta e Revoca dell'ASM Matera",
+    "Per mail: scrivendo a sceltamedica@asmbasilicata.it, che è anche l'ufficio competente",
+  ],
+  documenti: [
+    "Certificazione sanitaria con il codice della patologia",
+    "Documento d'identità",
+    "Tessera sanitaria o codice fiscale",
+  ],
+  mail: "sceltamedica@asmbasilicata.it",
+  telefoni: [],
+  paginaUrl: "https://www.asmbasilicata.it",
+  paginaLabel: "Sito dell'ASM Matera",
+  manca:
+    "L'ASM non ha indicato i tempi di rilascio, se serve l'appuntamento né il link al modulo: chiedili agli sportelli di Scelta e Revoca o all'indirizzo qui sopra.",
+  fonte: "ASM Matera · risposta scritta dell'URP del 02/12/2026",
+};
+
 // ASL Roma 5: risposta scritta dell'URP e Comunicazione (29/10/2026).
 const ASL_ROMA5: SchedaEsenzioneAsl = {
   asl: "ASL Roma 5",
