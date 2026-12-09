@@ -378,6 +378,35 @@ ESENZIONE_ASL.matera = {
   fonte: "ASM Matera · risposta scritta dell'URP del 02/12/2026",
 };
 
+// ASL VCO (Verbano Cusio Ossola): risposta scritta dell'Ufficio Comunicazione e URP del 09/12/2026 (prot. 91114/2026).
+const ASL_VCO: SchedaEsenzioneAsl = {
+  asl: "ASL VCO",
+  intro:
+    "Secondo l'URP dell'ASL VCO, per l'esenzione per patologia ti presenti di persona, senza prenotazione, a uno degli sportelli del Distretto Sanitario di Omegna, Verbania o Domodossola. La richiesta non si fa per mail: devi firmare l'inserimento dell'esenzione e ricevi subito l'attestato con il codice e l'elenco delle prestazioni esenti.",
+  comeSiPresenta: [
+    "Di persona, senza prenotazione, agli sportelli del Distretto Sanitario di Omegna, Verbania o Domodossola",
+    "Se il codice è già stato assegnato dal medico specialista, la pratica è gestita dall'Ufficio Scelta e Revoca; altrimenti la valuta il Medico del Distretto e il certificato ti viene consegnato subito",
+    "Se non puoi andare tu, può andare un familiare con delega scritta e firmata, con i documenti di chi delega e del delegato",
+  ],
+  documenti: [
+    "Certificato medico recente che attesta la malattia, rilasciato da uno specialista di struttura pubblica o accreditata",
+    "Copia della cartella clinica, valutata dal Medico del Distretto",
+    "Copia del verbale di invalidità civile",
+    "Copia della tessera sanitaria",
+    "Copia di un documento d'identità non scaduto",
+  ],
+  importante:
+    "Malattie rare: il certificato di diagnosi lo redige il Referente aziendale con il Gruppo di Lavoro dell'ASL VCO; poi l'attestato si registra agli sportelli dell'Ufficio Scelta e Revoca dei Distretti di Verbania, Omegna e Domodossola. A livello nazionale non sono comprese le prestazioni per la prima diagnosi né, di norma, l'assistenza farmaceutica.",
+  mail: "urp@aslvco.it",
+  telefoni: [{ etichetta: "URP ASL VCO (numero verde)", numero: "800 307114" }],
+  paginaUrl: "https://www.aslvco.it",
+  paginaLabel: "Sito dell'ASL VCO",
+  manca:
+    "L'ASL non ha indicato gli indirizzi e gli orari dei singoli sportelli dei tre Distretti: chiedili all'URP ai recapiti qui sopra.",
+  fonte: "ASL VCO · risposta scritta dell'Ufficio Comunicazione e URP del 09/12/2026 (prot. 91114/2026)",
+};
+ESENZIONE_ASL.verbania = ASL_VCO;
+
 // ASL Roma 5: risposta scritta dell'URP e Comunicazione (29/10/2026).
 const ASL_ROMA5: SchedaEsenzioneAsl = {
   asl: "ASL Roma 5",
