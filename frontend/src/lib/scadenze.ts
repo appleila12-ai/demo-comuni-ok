@@ -173,7 +173,7 @@ export function calcolaEventi(lista: Scadenza[], oggi = new Date()): Evento[] {
             titolo: "Termine indicativo per il ricorso contro il verbale",
             data: piuMesi(d, 6),
             spiegazione:
-              "Data orientativa, calcolata aggiungendo 6 mesi alla data che hai inserito. Il termine vero, in genere di 6 mesi dalla notifica del verbale, può essere diverso nel tuo caso e questa non è una scadenza legalmente certa: controlla il verbale e rivolgiti per tempo a un patronato o a un avvocato.",
+              "Data orientativa, calcolata aggiungendo 6 mesi alla data che hai inserito. Il termine vero, in genere di 6 mesi dalla notifica del verbale (per un diniego, dalla data del provvedimento), può essere diverso nel tuo caso e questa non è una scadenza legalmente certa: controlla il verbale e rivolgiti per tempo a un patronato o a un avvocato.",
             anticipo: 45,
             urgente: true,
           });

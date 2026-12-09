@@ -157,7 +157,7 @@ function DateVerbale({ onScadenze }: { onScadenze: () => void }) {
       </Text>
       <View style={{ marginBottom: spacing.sm }}>
         <Text style={[styles.testo, { fontWeight: "800" }]}>Data in cui hai ricevuto la notifica</Text>
-        <Text style={styles.testo}>È il giorno in cui il verbale ti è stato notificato, non quello della visita. Serve a calcolare una data indicativa per un eventuale ricorso in tribunale: secondo l'INPS il termine è di 6 mesi dalla notifica. Controlla sempre le date scritte nei tuoi documenti e chiedi conferma a un patronato.</Text>
+        <Text style={styles.testo}>È il giorno in cui il verbale ti è stato notificato, non quello della visita. Serve a calcolare una data indicativa per un eventuale ricorso in tribunale: secondo l'INPS il termine è di 6 mesi dalla notifica del verbale; per un provvedimento di diniego l'INPS indica 6 mesi dalla sua emissione. Controlla sempre le date scritte nei tuoi documenti e chiedi conferma a un patronato.</Text>
         <CampoData valore={dataVerbale} onChange={setDataVerbale} label="Data in cui hai ricevuto la notifica" testID="verbale-data" />
       </View>
       <View style={{ marginBottom: spacing.sm }}>
