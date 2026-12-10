@@ -2260,6 +2260,22 @@ PER_PROVINCIA.SS.volontariato.push({
   comuni: ["sassari"],
 });
 
+// 09/12/2026: la Presidenza della Fondazione Lega del Filo d'Oro ha approvato l'inserimento in TutelApp e ha mandato il logo
+// (mail di Valeria Gulli, Comunicazione e Eventi, del 09/12/2026). Recapiti e sedi letti sul sito della Fondazione (legadelfilodoro.it,
+// pagine "Contatti" e "Dove aiutiamo") il 09/12/2026. Compare nei Comuni delle sedi con indirizzo verificato; le sedi di Padova, Novara
+// e San Benedetto dei Marsi non hanno ancora l'indirizzo in app (non verificato): restano sul sito della Fondazione.
+PER_PROVINCIA["AN"] = PER_PROVINCIA["AN"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["AN"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro",
+  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Ha il Centro Nazionale a Osimo, centri residenziali e servizi territoriali a Lesmo, Modena, Molfetta e Termini Imerese, sedi territoriali a Roma, Napoli, Pisa, Rende, Padova, Novara e San Benedetto dei Marsi. Telefona alla sede più vicina o al Centro Nazionale per sapere come chiedere aiuto.",
+  dove: "Centro Nazionale: Via Linguetta 3, 60027 Osimo (AN). Sedi: Roma, Via Gaetano Casati 40/42 (tel. 06 5755055); Napoli, Via Nicola e Tullio Porcelli 20/22 (tel. 081 2397516); Pisa, Via Vittorio Frascani 24 (tel. 050 44281); Rende (CS), Via Sant'Umile da Bisignano 17 (tel. 098 440901); Modena, Via delle Costellazioni 141/143; Lesmo (MB), Via della Stazione 2; Molfetta (BA), Strada Provinciale 112 Molfetta-Terlizzi km 2; Termini Imerese (PA), Via Salvatore Cimino snc (tel. 091 8142945)",
+  telefono: "071 72451",
+  email: "info@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["osimo", "roma", "napoli", "pisa", "modena", "molfetta", "rende"],
+});
+
 const VOLONTARIATO_NAZIONALI: Associazione[] = [
   {
     nome: "Centri di Servizio per il Volontariato (CSVnet)",
