@@ -8,7 +8,8 @@ import { INPS_TERZA_FASE } from "../percorso";
 // Esenzione ticket ULSS 2: pagina ufficiale aggiornata 28/03/2024, consultata 18/11/2026.
 // https://www.aulss2.veneto.it/Richiedere-lesenzione-per-patologia
 // Invalidità civile ULSS 2: https://www.aulss2.veneto.it/Richiedere-lesenzione-per-invalidit-civile
-// Email ordinaria protocollo@comune.conegliano.tv.it e sede Municipio Piazza Cima 8: sito istituzionale, consultato 19/11/2026.\n// Data di ultimo aggiornamento della pagina non indicata; recapiti verificati sul portale comunale.
+// Email ordinaria protocollo@comune.conegliano.tv.it e sede Municipio Piazza Cima 8: sito istituzionale, consultato 19/11/2026.
+// Data di ultimo aggiornamento della pagina non indicata; recapiti verificati sul portale comunale.
 // https://pagopa.comune.conegliano.tv.it/it
 // Ufficio ATS VEN-07: fonte primaria, avviso comunale DGR 69/2024, consultato 19/11/2026.
 // https://www.comune.conegliano.tv.it/myportal/C_C957/api/content/download?id=66a8d225103327008c224481
@@ -21,7 +22,9 @@ import { INPS_TERZA_FASE } from "../percorso";
 // https://www.regione.veneto.it/web/sociale/famiglie-fragili
 // Solo orientamento, nessun bando 2026 aperto confermato.
 // Scheda parziale: bonus regionali, comunali/Ambito e destinatario Scrivi al Comune da verificare.
-// Sportello amministrativo ULSS 2 Conegliano: registrazione esenzioni patologia/reddito; ultimo aggiornamento 20/03/2026, verificato 01/12/2026.\n// https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo\nexport const conegliano: ComuneConfig = {
+// Sportello amministrativo ULSS 2 Conegliano: registrazione esenzioni patologia/reddito; ultimo aggiornamento 20/03/2026, verificato 01/12/2026.
+// https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo
+export const conegliano: ComuneConfig = {
   slug: "conegliano",
   tipo: "comune",
   nome: "Comune di Conegliano",
