@@ -17,12 +17,12 @@ import {
   caricaCassetto,
   subscribeVault,
   type CassettoData,
-  type VaultFile,
 } from "@/src/lib/cassetto";
 import {
   addVaultFile,
   removeVaultFileEntry,
   updateVaultFileData,
+  type VaultFile,
 } from "@/src/lib/vault";
 import {
   estraiDatiDocumento,
@@ -129,7 +129,7 @@ export default function Cassetto() {
           <Text style={styles.badgeText}>Sul dispositivo</Text>
         </View>
         <View style={styles.badge}>
-          <Ionicons name="cloud-off-outline" size={14} color={colors.onSurface} />
+          <Ionicons name="cloud-offline-outline" size={14} color={colors.onSurface} />
           <Text style={styles.badgeText}>Nessun invio</Text>
         </View>
       </View>
@@ -589,19 +589,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.xs,
     marginBottom: spacing.xs,
-  },
-  campoRiga: {
-    flexDirection: "row" as const,
-    alignItems: "baseline" as const,
-    gap: spacing.sm,
-    paddingVertical: 3,
-    flexWrap: "wrap" as const,
-  },
-  campoLabel: {
-    fontSize: 11,
-    fontWeight: "800" as const,
-    color: colors.onSurfaceSecondary,
-    minWidth: 110,
   },
   campoValore: {
     fontSize: 13,

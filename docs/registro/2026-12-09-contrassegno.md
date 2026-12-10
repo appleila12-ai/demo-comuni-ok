@@ -1,0 +1,2 @@
+# Contrassegno — 09/12/2026
+Ripristino della correzione non confluita nella #445. Modificata soltanto la voce contrassegno in ricerca.ts. Fonte ACI https://aci.gov.it/approfondimento/disabilita-e-diritto-alla-mobilita/contrassegno-disabili/ aggiornata 16/04/2026, consultata 09/12/2026; art. 381 regolamento CdS. Validità ordinaria quinquennale o temporanea secondo certificazione. PR #209 tocca lo stesso file ma altre voci; verificare merge. App pubblicata non leggibile dallo strumento; varianti e test da verificare. Nessuna autorizzazione al merge.

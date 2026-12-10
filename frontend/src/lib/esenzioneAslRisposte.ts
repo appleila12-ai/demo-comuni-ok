@@ -16,7 +16,7 @@ export type SchedaEsenzioneAsl = {
   paginaLabel?: string;
   /** Altri collegamenti ufficiali indicati dall'ente (oltre a paginaUrl) */
   altriLink?: { label: string; url: string }[];
-  manca: string;
+  manca?: string;
   fonte: string;
 };
 
@@ -331,14 +331,6 @@ ESENZIONE_ASL.siracusa = {
   asl: "ASP Siracusa · Distretto di Siracusa",
   intro: "L'URP dell'ASP di Siracusa indica questo indirizzo e-mail per le esenzioni ticket per patologia del Distretto di Siracusa.",
   mail: "ticketpatologia.distrettosiracusa@asp.sr.it",
-  comeSiPresenta: [
-    "Di persona allo sportello del Distretto Ancona (Poli2000, palazzina 23, viale Cristoforo Colombo 106), il mercoledì e il giovedì",
-    "Per email, oppure con il servizio telematico",
-  ],
-  documenti: ["Documentazione sanitaria che attesta la patologia"],
-  mail: "pua.ancona.ast.an@sanita.marche.it",
-  importante:
-    "Gli orari dello sportello non sono certi: la guida dell'AST indica 8:30–11:30, un comunicato dell'AST indica 9:00–12:00. Scrivi o chiedi conferma prima di andare.",
   telefoni: [],
   manca:
     "L'ASP non ha indicato i documenti, se serve l'appuntamento né i tempi di rilascio: chiedili all'indirizzo qui sopra.",
@@ -362,6 +354,58 @@ const ASP_CATANIA: SchedaEsenzioneAsl = {
   fonte: "ASP Catania · risposta scritta dell'URP del 29/10/2026",
 };
 for (const slug of ["catania", "acireale", "adrano", "mascalucia", "misterbianco", "paterno", "caltagirone"]) ESENZIONE_ASL[slug] = ASP_CATANIA;
+
+// ASM Matera: risposta scritta dell'URP del 02/12/2026 (rif. interno 244/2026).
+ESENZIONE_ASL.matera = {
+  asl: "ASM Matera",
+  intro:
+    "Secondo l'URP dell'ASM Matera, la richiesta di esenzione ticket per patologia cronica o malattia rara si presenta agli sportelli di Scelta e Revoca oppure per mail.",
+  comeSiPresenta: [
+    "Di persona: agli sportelli di Scelta e Revoca dell'ASM Matera",
+    "Per mail: scrivendo a sceltamedica@asmbasilicata.it, che è anche l'ufficio competente",
+  ],
+  documenti: [
+    "Certificazione sanitaria con il codice della patologia",
+    "Documento d'identità",
+    "Tessera sanitaria o codice fiscale",
+  ],
+  mail: "sceltamedica@asmbasilicata.it",
+  telefoni: [],
+  paginaUrl: "https://www.asmbasilicata.it",
+  paginaLabel: "Sito dell'ASM Matera",
+  manca:
+    "L'ASM non ha indicato i tempi di rilascio, se serve l'appuntamento né il link al modulo: chiedili agli sportelli di Scelta e Revoca o all'indirizzo qui sopra.",
+  fonte: "ASM Matera · risposta scritta dell'URP del 02/12/2026",
+};
+
+// ASL VCO (Verbano Cusio Ossola): risposta scritta dell'Ufficio Comunicazione e URP del 09/12/2026 (prot. 91114/2026).
+const ASL_VCO: SchedaEsenzioneAsl = {
+  asl: "ASL VCO",
+  intro:
+    "Secondo l'URP dell'ASL VCO, per l'esenzione per patologia ti presenti di persona, senza prenotazione, a uno degli sportelli del Distretto Sanitario di Omegna, Verbania o Domodossola. La richiesta non si fa per mail: devi firmare l'inserimento dell'esenzione e ricevi subito l'attestato con il codice e l'elenco delle prestazioni esenti.",
+  comeSiPresenta: [
+    "Di persona, senza prenotazione, agli sportelli del Distretto Sanitario di Omegna, Verbania o Domodossola",
+    "Se il codice è già stato assegnato dal medico specialista, la pratica è gestita dall'Ufficio Scelta e Revoca; altrimenti la valuta il Medico del Distretto e il certificato ti viene consegnato subito",
+    "Se non puoi andare tu, può andare un familiare con delega scritta e firmata, con i documenti di chi delega e del delegato",
+  ],
+  documenti: [
+    "Certificato medico recente che attesta la malattia, rilasciato da uno specialista di struttura pubblica o accreditata",
+    "Copia della cartella clinica, valutata dal Medico del Distretto",
+    "Copia del verbale di invalidità civile",
+    "Copia della tessera sanitaria",
+    "Copia di un documento d'identità non scaduto",
+  ],
+  importante:
+    "Malattie rare: il certificato di diagnosi lo redige il Referente aziendale con il Gruppo di Lavoro dell'ASL VCO; poi l'attestato si registra agli sportelli dell'Ufficio Scelta e Revoca dei Distretti di Verbania, Omegna e Domodossola. A livello nazionale non sono comprese le prestazioni per la prima diagnosi né, di norma, l'assistenza farmaceutica.",
+  mail: "urp@aslvco.it",
+  telefoni: [{ etichetta: "URP ASL VCO (numero verde)", numero: "800 307114" }],
+  paginaUrl: "https://www.aslvco.it",
+  paginaLabel: "Sito dell'ASL VCO",
+  manca:
+    "L'ASL non ha indicato gli indirizzi e gli orari dei singoli sportelli dei tre Distretti: chiedili all'URP ai recapiti qui sopra.",
+  fonte: "ASL VCO · risposta scritta dell'Ufficio Comunicazione e URP del 09/12/2026 (prot. 91114/2026)",
+};
+ESENZIONE_ASL.verbania = ASL_VCO;
 
 // ASL Roma 5: risposta scritta dell'URP e Comunicazione (29/10/2026).
 const ASL_ROMA5: SchedaEsenzioneAsl = {

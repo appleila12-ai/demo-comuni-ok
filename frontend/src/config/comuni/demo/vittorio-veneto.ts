@@ -16,9 +16,8 @@ import { INPS_TERZA_FASE } from "../percorso";
 // Famiglie fragili Regione Veneto: pagina aggiornata 26/02/2025, consultata 19/11/2026.
 // https://www.regione.veneto.it/web/sociale/famiglie-fragili
 // Solo orientamento, nessun bando 2026 aperto confermato.
-// Mini alloggi ERP over 65: bando speciale 2026, prot. 0042659/2026 del 05/11/2026, verificato 30/11/2026.
-// https://atertv.it/wp-content/uploads/2026/11/ERP_2026_OVER_65-VITTORIO-VENETO.pdf
-// Pagina comunale informativa: https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html
+// Mini-alloggi ERP over 65: bando comunale prot. 0042659/2026 del 05/11/2026, artt. 3–4, verificato 07/12/2026.
+// https://atertv.it/wp-content/uploads/2026/11/ERP_2026_OVER_65-VITTORIO-VENETO.pdf#page=6
 // Trasporto scolastico studenti con disabilità: pagina comunale aggiornata 20/10/2026, ricontrollata 01/12/2026; termine 30/11/2026 scaduto.
 // Trasporto scolastico ordinario: servizio attivo, pagina aggiornata 01/07/2026; verificato 02/12/2026.
  // https://www.comune.vittorio-veneto.tv.it/home/servizi/servizio/Servizio-3.html
@@ -29,7 +28,9 @@ import { INPS_TERZA_FASE } from "../percorso";
 // Centro di Sollievo “Le Farfalle”: riapertura confermata dal Comune il 10/04/2026 e il 21/09/2026; verificato 30/11/2026.
  // https://www.comune.vittorio-veneto.tv.it/notizie/cs58_Riparte-il-Centro-di-Sollievo--Le-Farfalle-.html
  // https://www.comune.vittorio-veneto.tv.it/notizie/papaveri.html
-// Sportello amministrativo ULSS 2 Vittorio Veneto: registrazione esenzioni patologia/reddito; ultimo aggiornamento 20/03/2026, verificato 01/12/2026.\n// https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo\nexport const vittorioVeneto: ComuneConfig = {
+// Sportello amministrativo ULSS 2 Vittorio Veneto: registrazione esenzioni patologia/reddito; ultimo aggiornamento 20/03/2026, verificato 01/12/2026.
+// https://www.aulss2.veneto.it/Sportelli-Amministrativi-di-Distretto-Pieve-di-Soligo
+export const vittorioVeneto: ComuneConfig = {
   slug: "vittorio-veneto",
   tipo: "comune",
   nome: "Comune di Vittorio Veneto",
@@ -107,8 +108,8 @@ import { INPS_TERZA_FASE } from "../percorso";
     {
       icon: "home-outline",
       title: "Mini alloggi comunali per anziani 2026",
-      subtitle: "Bando speciale per la graduatoria di 18 mini-alloggi ERP, destinato ad anziani autosufficienti che abbiano superato 65 anni. ISEE-ERP 2026 non superiore a 22.990 euro. Domande dal 9/11 al 10/12/2026: presentazione cartacea in Comune previo appuntamento con i Servizi Sociali (0438 569319), oppure raccomandata A/R che deve pervenire al Protocollo entro la scadenza. Consulta il bando completo per gli altri requisiti e gli allegati.",
-      action: { type: "web", value: "https://www.comune.vittorio-veneto.tv.it/home/vivere/Servizi-Sociali/Case-popolari---E.R.P..html" },
+      subtitle: "Bando speciale per anziani autosufficienti. Domande dal 9 novembre al 10 dicembre 2026. Per presentarla in Comune, prenota al 0438 569319: puoi andare di persona o mandare qualcuno con una delega e una copia del tuo documento d’identità. In alternativa, invia la domanda firmata e completa di allegati con raccomandata A/R: deve arrivare al Protocollo comunale entro il 10 dicembre 2026. Consulta il bando per requisiti, modulo e allegati.",
+      action: { type: "web", value: "https://atertv.it/wp-content/uploads/2026/11/ERP_2026_OVER_65-VITTORIO-VENETO.pdf#page=6" },
     },
     {
       icon: "people-outline",

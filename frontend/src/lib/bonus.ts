@@ -924,16 +924,16 @@ export const BONUS: Bonus[] = [
       "Famiglie di minori residenti a Pisa con certificazione legge 104/1992 art. 3, comma 1 o 3, che nel 2026 hanno frequentato la scuola dell'infanzia, primaria o secondaria di primo grado. Sono esclusi chi ha usato il trasporto scolastico comunale o il trasporto sociale della Società della Salute Zona Pisana negli anni scolastici interessati.",
     cosa:
       "Contributo fino a 2.000 euro all'anno per ogni beneficiario; l'importo effettivo si stabilisce dopo l'esame delle domande (risorse complessive: 97.317,60 euro).",
-    stato: "aperto",
-    quando: "Domande entro il 27/11/2026, ore 23:59.",
+    stato: "chiuso",
+    quando: "Scaduto: le domande erano da presentare entro il 27/11/2026. Chiedi al Comune se è prevista una nuova finestra.",
     comeSiChiede:
       "Domanda online sul portale del Comune, una per ogni figlio con disabilità. Serve il certificato di invalidità e, se serve, la delega.",
     fonte: {
       label: "Comune di Pisa · Contributi per il trasporto scolastico degli alunni con disabilità (pagina del 30/10/2026)",
       url: "https://www.comune.pisa.it/Servizi/Contributi-per-nuclei-familiari-che-organizzano-in-autonomia-il-trasporto-scolastico-degli-alunni-con-disabilita-dai-3-ai-14-anni",
     },
-    verificatoIl: "10/11/2026",
-    nota: "Scade il 27/11/2026. Avviso approvato con determina n. 1806 del 30/10/2026.",
+    verificatoIl: "05/12/2026",
+    nota: "Avviso approvato con determina n. 1806 del 30/10/2026. Controllo del 05/12/2026: sulla pagina del Comune non risulta una proroga.",
   },
   {
     id: "toscana-centro-ascolto-caregiver",
@@ -1327,16 +1327,17 @@ export const BONUS: Bonus[] = [
     cosa:
       "Contributo economico alle famiglie per organizzare il trasporto a scuola. La quota di 58.904,51 euro del Fondo speciale per l'equità del livello dei servizi viene divisa tra i richiedenti ammessi: l'importo effettivo si sa solo dopo l'istruttoria. Riduzione del 50% se l'alunno usa il trasporto comunale solo per l'andata o solo per il ritorno. Pagamento con bonifico. Il Comune conclude l'istruttoria entro 60 giorni.",
     stato: "aperto",
+    scade: "2026-12-08",
     quando:
       "Domande dalle ore 10:00 del 20/11/2026 alle ore 23:00 dell'08/12/2026 (data confermata dall'ufficio il 01/12/2026).",
     comeSiChiede:
       "Solo online con SPID, sul portale Elixforms del Comune di Desenzano del Garda. La domanda conta solo se viene inviata e protocollata: dopo l'invio non si può modificare. Aiuto alla compilazione: Settore Servizi all'istruzione, tel. 030 9994160, istruzione@comune.desenzano.brescia.it.",
     fonte: {
-      label: "Comune di Desenzano del Garda · Avviso pubblico contributi trasporto scolastico studenti con disabilità, anno 2026 (inviato dal Settore Servizi all'istruzione il 01/12/2026)",
-      url: "https://www.comune.desenzano.brescia.it/Novita/Avvisi/Fondo-speciale-per-l-equita-del-livello-dei-servizi-anno-2026.-Erogazione-contributi-economici-alle-famiglie-per-il-trasporto-scolastico-di-alunni-con-disabilita",
+      label: "Comune di Desenzano del Garda · Avviso pubblico contributi trasporto scolastico studenti con disabilità, anno 2026 (PDF, artt. 1–3, inviato dal Settore Servizi all'istruzione il 01/12/2026)",
+      url: "https://www.comune.desenzano.brescia.it/ocmultibinary/download/9881/241871/2/2a76f28abacbc9fe97b1aa11a44d78a0.pdf/file/Avviso%2Bpubblico_erogazione%2Bcontributi%2Btrasporto%2Bpersone%2Bcon%2Bdisabilita.pdf",
     },
-    verificatoIl: "01/12/2026",
-    nota: "L'avviso non indica una soglia ISEE. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda.",
+    verificatoIl: "02/12/2026",
+    nota: "L’avviso non indica una soglia ISEE né un elenco dettagliato dei documenti da allegare. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda.",
   },
   {
     id: "bollate-trasporto-scolastico-disabilita-2026-2027",
@@ -1383,23 +1384,38 @@ export const BONUS: Bonus[] = [
   {
     id: "magenta-misura-sostegno-servizi-2026-2027",
     regione: "Lombardia",
-    comuni: ["magenta"],
+    comuni: [
+      "arluno",
+      "bareggio",
+      "boffalora-sopra-ticino",
+      "casorezzo",
+      "corbetta",
+      "magenta",
+      "marcallo-con-casone",
+      "mesero",
+      "ossona",
+      "robecco-sul-naviglio",
+      "santo-stefano-ticino",
+      "sedriano",
+      "vittuone",
+    ],
     titolo: "Misura Sostegno e Misura Servizi 2026/2027 (ex Misura B2) nell'Ambito Magentino",
     perChi:
-      "Residenti nell'Ambito che restano a domicilio e hanno la certificazione prevista. ISEE sociosanitario fino a 25.000 euro per adulti e anziani, ISEE ordinario fino a 40.000 euro per i minori.",
+      "Persone di ogni età residenti in uno dei 13 Comuni dell'Ambito che vivono a casa: persone con disabilità che hanno bisogno di un sostegno molto intenso (minori e adulti) e anziani non autosufficienti dai 70 anni. Serve la condizione di gravità della legge 104 (articolo 3, comma 3), oppure l'indennità di accompagnamento, oppure il certificato di disabilità del decreto legislativo 62/2024. ISEE sociosanitario fino a 25.000 euro per adulti e anziani, ISEE ordinario fino a 40.000 euro per i minori con disabilità.",
     cosa:
-      "Caregiver familiare: 100 euro al mese. Assistente personale assunto: 400, 700 o 800 euro al mese secondo il contratto.",
+      "Misura Sostegno: buono per il caregiver familiare di 100 euro al mese (al massimo 12 mesi); per l'assistente familiare con contratto regolare 400 euro al mese (meno di 20 ore a settimana), 700 euro (da 20 a 40 ore) o 800 euro (convivente, 54 ore a settimana). Misura Servizi: interventi di sollievo e di supporto al caregiver, formazione, socializzazione e autonomia, fino a 3.000 euro per le persone con disabilità e 4.800 euro per gli anziani non autosufficienti, da gennaio a dicembre 2027. Un solo buono sociale per famiglia.",
     stato: "aperto",
+    scade: "2026-12-04",
     quando:
-      "Domande entro il 04/12/2026, ore 12:00.",
+      "Domande dalle 08:00 del 06/11/2026 alle 12:00 del 04/12/2026. Se la certificazione di gravità è ancora in corso, si può presentare la domanda e consegnare i documenti entro il 20/12/2026.",
     comeSiChiede:
-      "Le modalità sono nell'avviso dell'Ambito di Magenta, nella pagina indicata come fonte.",
+      "Solo online, sulla piattaforma iCARE, con SPID o CIE. Servono documento d'identità, verbale o certificazione (oppure accompagnamento), ISEE 2026 e, se richiesto, il contratto dell'assistente. Per la Misura Sostegno serve un IBAN intestato a chi riceve il buono. Se l'ufficio chiede documenti in più, bisogna rispondere entro 3 giorni lavorativi. Dopo la domanda c'è una valutazione dell'assistente sociale.",
     fonte: {
-      label: "Ambito Magentino · Misura Sostegno e Misura Servizi, avviso 2026/2027 (aggiornata il 10/11/2026)",
+      label: "Ambito Magentino · Misura Sostegno e Misura Servizi, avviso del 03/11/2026 (pagina aggiornata il 13/11/2026, controllata il 02/12/2026)",
       url: "https://pdzmagentino.comune.magenta.mi.it/novita/notizia/misura-sostegno-e-misura-servizi-ex-misura-b2-avviso-pubblico-2026-2027/",
     },
-    verificatoIl: "10/11/2026",
-    nota: "Requisiti riassunti: valgono tutte le condizioni dell'avviso integrale.",
+    verificatoIl: "02/12/2026",
+    nota: "Chi aveva già chiesto la continuità della vecchia Misura B2 fino al 31/12/2026 non deve ripresentare la domanda, salvo cambi al progetto o richiesta di una misura in più. La valutazione non garantisce il finanziamento, che dipende dai fondi. Non si può avere la misura insieme ad accoglienza residenziale definitiva, ex Misura B1, PRO.VI per l'assistente personale e RSA Aperta; per la Misura Sostegno anche con HCP e Prestazione Universale. Le regole complete sono nell'avviso integrale, in particolare l'articolo 4.",
   },
   {
     id: "lodi-misura-sostegno-servizi-2026-2027",
@@ -1953,48 +1969,6 @@ export const BONUS: Bonus[] = [
     verificatoIl: "10/11/2026",
     nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. Valgono tutte le condizioni dell'avviso, anche per i fratelli nella stessa scuola.",
   },
-  {
-    id: "catanzaro-assegno-cura-gravissima-fna-2022",
-    regione: "Calabria",
-    comuni: ["catanzaro"],
-    titolo: "Assegno di cura per la disabilità gravissima a Catanzaro (FNA 2022)",
-    perChi:
-      "Residenti nell'ATS di Catanzaro con disabilità gravissima (DM 26/09/2016), invalidità civile al 100% con accompagnamento e legge 104 art. 3 comma 3. ISEE sociosanitario fino a 50.000 euro, 65.000 euro per i minorenni; altre condizioni e incompatibilità sono nell'avviso.",
-    cosa:
-      "1.000 euro al mese per la dipendenza vitale con assistenza continua nelle 24 ore, 600 euro al mese per le altre condizioni di disabilità gravissima, secondo la valutazione.",
-    stato: "chiuso",
-    quando:
-      "Scaduto: le domande erano da presentare entro il 19/11/2026. Chiedi al Comune se è prevista una nuova finestra.",
-    comeSiChiede:
-      "Con la modulistica dell'avviso del Comune di Catanzaro, scaricabile dalla pagina indicata come fonte.",
-    fonte: {
-      label: "Comune di Catanzaro · Avviso per il supporto alle persone in condizione di disabilità gravissima (pubblicato il 21/10/2026)",
-      url: "https://www.comune.catanzaro.it/novita/pubblicato-lavviso-per-il-supporto-alle-persone-in-condizione-di-disabilita-gravissima-e-al-nucleo-familiare-di-appartenenza-domande-entro-il-19-novembre/",
-    },
-    verificatoIl: "20/11/2026",
-    nota: "Scade tra pochi giorni: non aspettare l'ultimo giorno. Valgono tutte le condizioni dell'avviso integrale.",
-  },
-  {
-    id: "reggio-calabria-assegno-cura-gravissima-fna-2022",
-    regione: "Calabria",
-    comuni: ["reggio-calabria"],
-    titolo: "Reggio Calabria: assegno mensile per chi ha una disabilità gravissima (assegno di cura e autonomia, FNA 2022)",
-    perChi:
-      "Persone con disabilità gravissima secondo il DM 26/09/2016, con valutazione multidimensionale. ISEE sociosanitario fino a 50.000 euro, 65.000 euro per i minorenni. L'elenco completo dei requisiti è nell'allegato dell'avviso.",
-    cosa:
-      "Assegno per 12 mensilità riferite a gennaio-dicembre 2026, entro le risorse disponibili. L'importo individuale non è indicato nella pagina del Comune.",
-    stato: "aperto",
-    quando:
-      "Domande entro il 20/11/2026.",
-    comeSiChiede:
-      "Con la modulistica dell'avviso, trasmessa tramite PEC al Comune.",
-    fonte: {
-      label: "Comune di Reggio Calabria · Avviso assegno di cura e autonomia per la disabilità gravissima (21/10/2026)",
-      url: "https://comune.reggio-calabria.it/Notizie/Details/8681",
-    },
-    verificatoIl: "10/11/2026",
-    nota: "Scade tra pochi giorni: non aspettare l'ultimo giorno. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. Requisiti completi e importo non verificati: leggi l'allegato dell'avviso.",
-  },
   // --- Raccolta 30/10/2026: Molise (misura regionale valida per tutta la Regione) ---
   {
     id: "molise-caregiver-2026-2027",
@@ -2316,18 +2290,17 @@ export const BONUS: Bonus[] = [
       "Anziani non autosufficienti e adulti con disabilità. Servono un PAI valido (prestazioni sociosanitarie) oppure la Scheda di valutazione sociale (prestazioni socioassistenziali) e un ISEE ordinario fino a 40.000 euro. Per le prestazioni non residenziali serve anche l'ISEE ristretto: fino a 10.000 euro per gli adulti con disabilità e fino a 20.000 euro per gli anziani non autosufficienti.",
     cosa:
       "Copertura della quota sociale di servizi a ciclo diurno e a casa, con compartecipazione. La seconda finestra riguarda prestazioni dal 1° gennaio al 30 giugno 2027, fino a sei mesi.",
-    stato: "aperto",
-    scade: "2026-11-30",
+    stato: "chiuso",
     quando:
-      "Seconda finestra: dalle 12:00 del 30 ottobre alle 12:00 del 30 novembre 2026 (art. 8, comma 1, pagine 12-13 dell'avviso).",
+      "La seconda finestra di domanda non è stata attivata: lo dice la determina dirigenziale n. 933 del 28/10/2026 della Regione Puglia. Per ora non ci sono domande aperte.",
     comeSiChiede:
       "Online sulla piattaforma regionale PugliaSociale con identità digitale. La domanda la presenta la persona, un familiare di riferimento o un delegato; poi il gestore del servizio abbina la persona al servizio.",
     fonte: {
-      label: "Regione Puglia · Avviso Buoni Servizio 2026/2027 (testo pubblicato dal Comune di Taranto)",
-      url: "https://comune.taranto.it/it/news/buoni-servizio-2026-2027-per-anziani-e-persone-con-disabilita-aperto-il-nuovo-avviso-regionale?type=3",
+      label: "Regione Puglia · Albo Pretorio, determina n. 933 del 28/10/2026 (non attivazione della seconda finestra), controllata il 02/12/2026",
+      url: "https://albonline.regione.puglia.it/web/guest/archivio",
     },
-    verificatoIl: "10/11/2026",
-    nota: "La seconda finestra non è garantita in ogni Ambito (art. 8, comma 3: servono fondi residui di almeno 15.000 euro o finanziamenti aggiuntivi). I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda.",
+    verificatoIl: "02/12/2026",
+    nota: "La delibera di giunta regionale n. 1423 del 21/10/2026 aggiunge 4.747.000 euro, ma solo per finanziare le domande della prima finestra che erano ammissibili e non erano state finanziate: non riapre le domande. Per novità chiedi al tuo Ambito sociale o alla Regione Puglia.",
   },
   {
     id: "messina-tessere-ast-2027-2028",
@@ -2450,25 +2423,6 @@ export const BONUS: Bonus[] = [
   },
   // --- Raccolta 11/11/2026 (3): bandi comunali con scadenza dopo il 10 novembre ---
   {
-    id: "sassari-trasporto-scolastico-autonomo-2026",
-    regione: "Sardegna",
-    comuni: ["sassari"],
-    titolo: "Rimborso del trasporto scolastico organizzato dalla famiglia (2026)",
-    perChi:
-      "Famiglie di alunni di 3-14 anni residenti a Sassari, con disabilità grave (legge 104, art. 3, comma 3), che frequentano l'infanzia, la primaria o la secondaria di primo grado e non usano il trasporto scolastico comunale. L'ISEE decide la priorità: senza ISEE o con ISEE irregolare la domanda va in coda.",
-    cosa: "Un rimborso calcolato a 0,55 euro per chilometro, secondo il percorso e i limiti dell'avviso. Non è un importo fisso per famiglia.",
-    stato: "aperto",
-    scade: "2026-11-23",
-    quando: "Domande entro le 23:59 del 23/11/2026. Pagina del Comune aggiornata il 03/11/2026.",
-    comeSiChiede: "Un genitore, tutore o affidatario presenta una domanda per ciascun minore, esclusivamente online su https://cizrm.municipia.eng.it/?ente=I452 con il proprio SPID. Nell'area personale apri Domande Online, i servizi del Settore Politiche Educative e il modulo Contributo trasporto scolastico in favore di alunni con disabilità. Allega obbligatoriamente la certificazione legge 104, art. 3, comma 3. Indica un IBAN intestato o cointestato al richiedente. Per informazioni: contributi.trasporto@comune.sassari.it; telefoni 079 279699, 079 279689, 079 279675. L'email serve per informazioni, non per inviare la domanda.",
-    fonte: {
-      label: "Comune di Sassari · Voucher per il servizio di trasporto scolastico per studenti con disabilità, anno 2026",
-      url: "https://www.comune.sassari.it/it/amministrazione/documenti-dati/documento-pubblico/Voucher-per-il-servizio-di-trasporto-scolastico-in-favore-di-studenti-disabili-frequentanti-il-primo-ciclo-di-studi-residenti-nel-Comune-di-Sassari-anno-2026/",
-    },
-    verificatoIl: "19/11/2026",
-    nota: "Fondi limitati: se le richieste superano le risorse, si applica una graduatoria. Per correggere una domanda già inviata devi presentarne una nuova; viene considerata l'ultima per lo stesso minore. Il PDF del 03/11/2026 chiarisce che l'ISEE assente o irregolare comporta l'inserimento in coda, anche se la pagina di sintesi lo elenca tra i documenti richiesti.",
-  },
-  {
     id: "sassari-piani-162-98-nuove-domande-2026",
     regione: "Sardegna",
     comuni: ["sassari"],
@@ -2477,7 +2431,6 @@ export const BONUS: Bonus[] = [
       "Persone con disabilità grave (legge 104, art. 3, comma 3, anche con certificazione provvisoria) residenti a Sassari. Servono la scheda salute, i documenti richiesti e l'ISEE adatto: senza ISEE il finanziamento è ridotto dell'80%. Ci sono incompatibilità, con eccezioni per «Ritornare a casa».",
     cosa: "Un piano personalizzato di sostegno. L'importo non è indicato nell'avviso di riapertura: dipende dal piano e dalle risorse.",
     stato: "scaduto",
-    scade: "2026-11-16",
     scade: "2026-11-16",
     quando: "Termine per le nuove domande scaduto il 16/11/2026: nella pagina del Comune non c'è nessuna proroga. Il Comune si riserva di riaprire i termini nel corso dell'anno, ma oggi non ha indicato nuove date. Le domande sono accolte in ordine cronologico, fino a esaurimento delle risorse. Pagina aggiornata il 29/06/2026.",
     comeSiChiede: "Secondo l'avviso di riapertura del Comune di Sassari (pagina e PDF).",
@@ -2489,24 +2442,6 @@ export const BONUS: Bonus[] = [
     nota: "Per sapere se i termini riaprono chiedi al Settore Diritti sociali o all'URP del Comune.",
   },
   {
-    id: "trapani-tessere-atm-2027",
-    regione: "Sicilia",
-    comuni: ["trapani"],
-    titolo: "Tessere ATM 2027 per persone con disabilità",
-    perChi:
-      "Residenti a Trapani con certificazione della legge 104 oppure invalidità civile di almeno il 66%. Il PDF indica un limite di ISE (non ISEE): 10.200 euro per una persona sola, 20.400 euro per due o più componenti. La pagina chiede anche l'attestazione ISEE da allegare.",
-    cosa: "Il Comune contribuisce con 20 euro al mese; la quota a carico dell'utente è di 5 euro al mese, più le eventuali spese di prima emissione.",
-    stato: "aperto",
-    scade: "2026-11-20",
-    quando: "Domande entro il 20/11/2026. Pagina aggiornata il 01/10/2026.",
-    comeSiChiede: "Invia la domanda via PEC a servizi.sociali@pec.comune.trapani.it oppure consegnala a mano al Protocollo dei Servizi Sociali, via Archimede 1. Allega l'ISEE in corso di validità e gli altri documenti previsti dall'avviso.",
-    fonte: {
-      label: "Comune di Trapani · Tessere ATM 2027, aperte le domande",
-      url: "https://comune.trapani.it/novita/tessere-atm-2027-aperte-le-domande-per-gli-aventi-diritto/",
-    },
-    verificatoIl: "19/11/2026",
-  },
-  {
     id: "ragusa-tessere-ast-2027-2028",
     regione: "Sicilia",
     comuni: ["ragusa"],
@@ -2515,7 +2450,6 @@ export const BONUS: Bonus[] = [
       "Persone con disabilità con invalidità di almeno il 67% o equiparate (art. 21 L.R. 68/81 e art. 2 L.R. 9/92). Altre condizioni e costi sono nell'allegato dell'avviso, che non abbiamo potuto leggere: chiedi al Comune.",
     cosa: "La tessera di libera circolazione sui mezzi AST extraurbani. Nessun contributo in denaro indicato.",
     stato: "scaduto",
-    scade: "2026-11-16",
     scade: "2026-11-16",
     quando: "Termine scaduto alle 12:00 del 16/11/2026; nella pagina del Comune non c'è nessuna proroga. Pagina del Comune aggiornata il 14/10/2026.",
     comeSiChiede: "Secondo l'avviso del Comune di Ragusa (PDF allegato alla pagina).",
@@ -2538,6 +2472,7 @@ export const BONUS: Bonus[] = [
     cosa:
       "Contributo fino a 250 euro a minore per le attività sportive. Le risorse sono 1.750 euro in tutto, quindi bastano per al massimo sette contributi.",
     stato: "aperto",
+    scade: "2026-12-02",
     quando:
       "Domande entro il 2 dicembre 2026, ore 13:00 (la notizia del Comune scrive «martedì», ma il 2 dicembre 2026 è un mercoledì: conferma la scadenza all'ufficio). La graduatoria si fa per ISEE crescente. Le ricevute di pagamento e l'attestazione di avvio delle attività vanno consegnate entro il 15 gennaio 2027.",
     comeSiChiede:

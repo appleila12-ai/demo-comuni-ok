@@ -1,13 +1,13 @@
 # Assegnazioni di lavoro tra assistenti (11/11/2026)
 
-Obiettivo: portare i 7.867 Comuni dell'anagrafica a scheda «completa» (servizi sociali, bonus regionali e comunali, ticket, destinatario «Scrivi al tuo Comune»), partendo dai più popolosi. Regole: `CHATGPT_WORKFLOW.md`.
+Obiettivo: portare i 7.857 Comuni dell'anagrafica a scheda «completa» (servizi sociali, bonus regionali e comunali, ticket, destinatario «Scrivi al tuo Comune»), partendo dai più popolosi. Regole: `CHATGPT_WORKFLOW.md`.
 
 ## Divisione per Regione (nessuno tocca le Regioni dell'altro)
 
 | Assistente | Regioni | Comuni |
 |---|---|---|
 | Claude | Liguria, Toscana, Emilia-Romagna, Lazio, Campania, Calabria, Sicilia, Sardegna, Abruzzo, Marche, Umbria, Molise, Basilicata | 3.826 |
-| ChatGPT | Lombardia, Piemonte, Veneto, Trentino-Alto Adige, Friuli-Venezia Giulia, Puglia, Valle d'Aosta | 4.041 |
+| ChatGPT | Lombardia, Piemonte, Veneto, Trentino-Alto Adige, Friuli-Venezia Giulia, Puglia, Valle d'Aosta | 4.031 |
 
 Dentro la propria quota si va per popolazione decrescente (capoluoghi, poi Comuni sopra i 15.000 abitanti, poi gli altri). Priorità assoluta resta ai territori «banco di prova» (La Spezia, Massa-Carrara, Val di Magra, Genova), che sono di Claude.
 
