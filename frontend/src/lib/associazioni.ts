@@ -2262,14 +2262,14 @@ PER_PROVINCIA.SS.volontariato.push({
 
 // 09/12/2026: la Presidenza della Fondazione Lega del Filo d'Oro ha approvato l'inserimento in TutelApp e ha mandato il logo
 // (mail di Valeria Gulli, Comunicazione e Eventi, del 09/12/2026). Recapiti e sedi letti sul sito della Fondazione (legadelfilodoro.it,
-// pagine "Contatti" e "Dove aiutiamo") il 09/12/2026. 10/12/2026: una scheda per Comune, con la sola sede di quel Comune
+// pagine "Contatti" e "Dove aiutiamo") il 09/12/2026. 10/12/2026: una scheda per Comune, scritta come quelle UICI (nome "– sede di X", una riga, indirizzo, recapiti), con la sola sede di quel Comune
 // (a Osimo il Centro Nazionale), invece dell'elenco di tutte le sedi. Padova, Novara, Lesmo, Termini Imerese e San Benedetto dei Marsi:
 // non ancora in app (indirizzo non verificato o Comune non presente).
 PER_PROVINCIA["AN"] = PER_PROVINCIA["AN"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["AN"].volontariato.unshift({
-  nome: "Lega del Filo d'Oro",
-  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Qui c'è il Centro Nazionale: telefona per sapere come chiedere aiuto.",
-  dove: "Centro Nazionale: Via Linguetta 3, 60027 Osimo (AN)",
+  nome: "Lega del Filo d'Oro – Centro Nazionale",
+  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Linguetta 3, 60027 Osimo (AN)",
   telefono: "071 72451",
   email: "info@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
@@ -2278,9 +2278,9 @@ PER_PROVINCIA["AN"].volontariato.unshift({
 });
 PER_PROVINCIA["RM"] = PER_PROVINCIA["RM"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["RM"].volontariato.unshift({
-  nome: "Lega del Filo d'Oro",
-  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
-  dove: "Sede di Roma: Via Gaetano Casati 40/42",
+  nome: "Lega del Filo d'Oro – sede di Roma",
+  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Gaetano Casati 40/42, Roma",
   telefono: "06 5755055",
   email: "info@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
@@ -2289,9 +2289,9 @@ PER_PROVINCIA["RM"].volontariato.unshift({
 });
 PER_PROVINCIA["NA"] = PER_PROVINCIA["NA"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["NA"].volontariato.unshift({
-  nome: "Lega del Filo d'Oro",
-  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
-  dove: "Sede di Napoli: Via Nicola e Tullio Porcelli 20/22",
+  nome: "Lega del Filo d'Oro – sede di Napoli",
+  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Nicola e Tullio Porcelli 20/22, Napoli",
   telefono: "081 2397516",
   email: "info@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
@@ -2300,9 +2300,9 @@ PER_PROVINCIA["NA"].volontariato.unshift({
 });
 PER_PROVINCIA["PI"] = PER_PROVINCIA["PI"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["PI"].volontariato.unshift({
-  nome: "Lega del Filo d'Oro",
-  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
-  dove: "Sede di Pisa: Via Vittorio Frascani 24",
+  nome: "Lega del Filo d'Oro – sede di Pisa",
+  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Vittorio Frascani 24, Pisa",
   telefono: "050 44281",
   email: "info@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
@@ -2311,9 +2311,9 @@ PER_PROVINCIA["PI"].volontariato.unshift({
 });
 PER_PROVINCIA["CS"] = PER_PROVINCIA["CS"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["CS"].volontariato.unshift({
-  nome: "Lega del Filo d'Oro",
-  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
-  dove: "Sede di Rende (CS): Via Sant'Umile da Bisignano 17",
+  nome: "Lega del Filo d'Oro – sede di Rende",
+  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Sant'Umile da Bisignano 17, Rende (CS)",
   telefono: "098 440901",
   email: "info@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
@@ -2322,9 +2322,9 @@ PER_PROVINCIA["CS"].volontariato.unshift({
 });
 PER_PROVINCIA["MO"] = PER_PROVINCIA["MO"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["MO"].volontariato.unshift({
-  nome: "Lega del Filo d'Oro",
-  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
-  dove: "Centro di Modena: Via delle Costellazioni 141/143",
+  nome: "Lega del Filo d'Oro – centro di Modena",
+  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via delle Costellazioni 141/143, Modena",
   telefono: "071 72451",
   email: "info@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
@@ -2333,9 +2333,9 @@ PER_PROVINCIA["MO"].volontariato.unshift({
 });
 PER_PROVINCIA["BA"] = PER_PROVINCIA["BA"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["BA"].volontariato.unshift({
-  nome: "Lega del Filo d'Oro",
-  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
-  dove: "Centro di Molfetta: Strada Provinciale 112 Molfetta-Terlizzi km 2",
+  nome: "Lega del Filo d'Oro – centro di Molfetta",
+  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Strada Provinciale 112 Molfetta-Terlizzi km 2, Molfetta (BA)",
   telefono: "071 72451",
   email: "info@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
