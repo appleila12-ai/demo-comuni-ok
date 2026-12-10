@@ -2262,18 +2262,85 @@ PER_PROVINCIA.SS.volontariato.push({
 
 // 09/12/2026: la Presidenza della Fondazione Lega del Filo d'Oro ha approvato l'inserimento in TutelApp e ha mandato il logo
 // (mail di Valeria Gulli, Comunicazione e Eventi, del 09/12/2026). Recapiti e sedi letti sul sito della Fondazione (legadelfilodoro.it,
-// pagine "Contatti" e "Dove aiutiamo") il 09/12/2026. Compare nei Comuni delle sedi con indirizzo verificato; le sedi di Padova, Novara
-// e San Benedetto dei Marsi non hanno ancora l'indirizzo in app (non verificato): restano sul sito della Fondazione.
+// pagine "Contatti" e "Dove aiutiamo") il 09/12/2026. 10/12/2026: una scheda per Comune, con la sola sede di quel Comune
+// (a Osimo il Centro Nazionale), invece dell'elenco di tutte le sedi. Padova, Novara, Lesmo, Termini Imerese e San Benedetto dei Marsi:
+// non ancora in app (indirizzo non verificato o Comune non presente).
 PER_PROVINCIA["AN"] = PER_PROVINCIA["AN"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["AN"].volontariato.unshift({
   nome: "Lega del Filo d'Oro",
-  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Ha il Centro Nazionale a Osimo, centri residenziali e servizi territoriali a Lesmo, Modena, Molfetta e Termini Imerese, sedi territoriali a Roma, Napoli, Pisa, Rende, Padova, Novara e San Benedetto dei Marsi. Telefona alla sede più vicina o al Centro Nazionale per sapere come chiedere aiuto.",
-  dove: "Centro Nazionale: Via Linguetta 3, 60027 Osimo (AN). Sedi: Roma, Via Gaetano Casati 40/42 (tel. 06 5755055); Napoli, Via Nicola e Tullio Porcelli 20/22 (tel. 081 2397516); Pisa, Via Vittorio Frascani 24 (tel. 050 44281); Rende (CS), Via Sant'Umile da Bisignano 17 (tel. 098 440901); Modena, Via delle Costellazioni 141/143; Lesmo (MB), Via della Stazione 2; Molfetta (BA), Strada Provinciale 112 Molfetta-Terlizzi km 2; Termini Imerese (PA), Via Salvatore Cimino snc (tel. 091 8142945)",
+  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Qui c'è il Centro Nazionale: telefona per sapere come chiedere aiuto.",
+  dove: "Centro Nazionale: Via Linguetta 3, 60027 Osimo (AN)",
   telefono: "071 72451",
   email: "info@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
   logo: "/associazioni/lega-del-filo-d-oro.png",
-  comuni: ["osimo", "roma", "napoli", "pisa", "modena", "molfetta", "rende"],
+  comuni: ["osimo"],
+});
+PER_PROVINCIA["RM"] = PER_PROVINCIA["RM"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["RM"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro",
+  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
+  dove: "Sede di Roma: Via Gaetano Casati 40/42",
+  telefono: "06 5755055",
+  email: "info@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["roma"],
+});
+PER_PROVINCIA["NA"] = PER_PROVINCIA["NA"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["NA"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro",
+  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
+  dove: "Sede di Napoli: Via Nicola e Tullio Porcelli 20/22",
+  telefono: "081 2397516",
+  email: "info@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["napoli"],
+});
+PER_PROVINCIA["PI"] = PER_PROVINCIA["PI"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PI"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro",
+  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
+  dove: "Sede di Pisa: Via Vittorio Frascani 24",
+  telefono: "050 44281",
+  email: "info@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["pisa"],
+});
+PER_PROVINCIA["CS"] = PER_PROVINCIA["CS"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["CS"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro",
+  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
+  dove: "Sede di Rende (CS): Via Sant'Umile da Bisignano 17",
+  telefono: "098 440901",
+  email: "info@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["rende"],
+});
+PER_PROVINCIA["MO"] = PER_PROVINCIA["MO"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["MO"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro",
+  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
+  dove: "Centro di Modena: Via delle Costellazioni 141/143",
+  telefono: "071 72451",
+  email: "info@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["modena"],
+});
+PER_PROVINCIA["BA"] = PER_PROVINCIA["BA"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["BA"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro",
+  cosa: "Fondazione che dal 1964 educa e riabilita le persone sordocieche e con pluridisabilità psicosensoriale e sostiene le loro famiglie. Telefona per sapere come chiedere aiuto.",
+  dove: "Centro di Molfetta: Strada Provinciale 112 Molfetta-Terlizzi km 2",
+  telefono: "071 72451",
+  email: "info@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["molfetta"],
 });
 
 const VOLONTARIATO_NAZIONALI: Associazione[] = [
