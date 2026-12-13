@@ -727,6 +727,31 @@ ESENZIONE_ASL.cremona = {
     "ASST Cremona · risposta scritta dell'Ufficio di Pubblica Tutela del 18/11/2026 · Regione Lombardia, pagina «Ticket ed esenzioni» (controllata il 18/11/2026) · pagine ASST e Regione verificate il 23/11/2026 · seconda risposta scritta dell'UPT del 25/11/2026 (accesso senza appuntamento, presentazione di persona o per e-mail ordinaria)",
 };
 
+// ASST Franciacorta: risposta scritta dell'Ufficio Pubblica Tutela (11/12/2026). Distretti indicati: Chiari, Iseo, Palazzolo sull'Oglio, Orzinuovi.
+const ASST_FRANCIACORTA: SchedaEsenzioneAsl = {
+  asl: "ASST Franciacorta",
+  intro:
+    "Secondo l'Ufficio Pubblica Tutela dell'ASST Franciacorta, per l'esenzione per patologia cronica o malattia rara ti rivolgi all'ufficio Scelta e Revoca del Distretto in cui sei assistito. Puoi farlo di persona, online oppure con appuntamento.",
+  titoloPassi: "Come si presenta",
+  comeSiPresenta: [
+    "Di persona all'ufficio Scelta e Revoca, dal lunedì al venerdì non festivo, 8:30–12:30",
+    "Online sul sito dell'ASST (non con Internet Explorer): in primo piano, «Portale di Scelta e Revoca del Medico», «Pratiche di Scelta-Revoca», «Richiesta/Rinnovo/Revoca Esenzione per Patologia cronica/Patologia Rara»; inserisci i dati richiesti e invia dal portale",
+    "Di persona con appuntamento preso online («Prenota con ZeroCoda»: «Scelta Revoca cambio del Medico», sede Chiari, poi scegli il Distretto: Chiari, Iseo, Palazzolo sull'Oglio o Orzinuovi)",
+    "Per telefono al call center unico degli uffici Scelta e Revoca, 8:30–12:30, per prenotare l'appuntamento",
+  ],
+  mail: "upt@asst-franciacorta.it",
+  telefoni: [
+    { etichetta: "Call center unico Scelta e Revoca · 8:30–12:30", numero: "030 7103031" },
+    { etichetta: "Ufficio Pubblica Tutela", numero: "030 7102313" },
+  ],
+  paginaUrl: "https://www.asst-franciacorta.it",
+  paginaLabel: "Sito dell'ASST Franciacorta",
+  manca:
+    "L'ASST non ha indicato l'elenco dei documenti, il link al modulo né i tempi di rilascio dell'attestato: chiedili all'ufficio Scelta e Revoca del tuo Distretto o al call center.",
+  fonte: "ASST Franciacorta · risposta scritta dell'Ufficio Pubblica Tutela dell'11/12/2026",
+};
+for (const slug of ["chiari", "iseo", "palazzolo-sull-oglio", "orzinuovi"]) ESENZIONE_ASL[slug] = ASST_FRANCIACORTA;
+
 // Azienda ULSS 2 Marca Trevigiana: risposta scritta dell'URP (29/10/2026).
 const ULSS2_TREVISO: SchedaEsenzioneAsl = {
   asl: "Azienda ULSS 2 Marca Trevigiana",
