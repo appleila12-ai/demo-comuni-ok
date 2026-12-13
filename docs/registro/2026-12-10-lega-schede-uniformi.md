@@ -13,7 +13,9 @@
 
 ## Rimozioni
 
-RIMOSSO: Lega del Filo d'Oro · il nome semplice diventa «Lega del Filo d'Oro – sede di X» (7 schede), stessi indirizzi e recapiti
+RIMOSSO: Lega del Filo d'Oro
+
+Il nome semplice diventa «Lega del Filo d'Oro – sede di X» (7 schede), stessi indirizzi e recapiti.
 
 ## Controlli
 
