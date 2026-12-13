@@ -18,12 +18,13 @@ export function AttivaProgettoSection() {
       <View style={styles.okCard}>
         <View style={styles.okHead}>
           <Ionicons name="checkmark-circle" size={22} color={colors.success} />
-          <Text style={styles.okTitle}>Puoi attivare il Progetto di Vita</Text>
+          <Text style={styles.okTitle}>Puoi chiedere il Progetto di Vita</Text>
         </View>
         <Text style={styles.okText}>
-          Con un verbale in mano hai diritto a chiedere il tuo Progetto di
-          Vita: un piano personalizzato, costruito con te, che mette insieme
-          sostegni sanitari, sociali, scuola, lavoro e vita indipendente.
+          È un piano personalizzato, costruito con te, che mette insieme
+          sostegni sanitari, sociali, scuola, lavoro e vita indipendente. Lo
+          chiedi tu, quando vuoi. I requisiti minimi sono elencati dall&apos;INPS
+          nella scheda del servizio: puoi leggerli con il pulsante qui sotto.
         </Text>
       </View>
 
@@ -52,6 +53,31 @@ export function AttivaProgettoSection() {
             Rivolgiti direttamente all&apos;ATS (Ambito Territoriale Sociale)
             del tuo Comune: puoi presentare la richiesta anche senza moduli
             particolari. Per {comune.nomeBreve}: {comune.ente}, {comune.telefono}.
+          </Text>
+        </View>
+      </View>
+
+      <Text style={styles.sezTitle}>Dopo la richiesta</Text>
+      <View style={styles.stradaCard} testID="progetto-dopo-richiesta">
+        <View style={styles.stradaIcon}>
+          <Ionicons name="time-outline" size={20} color={colors.brandPrimary} />
+        </View>
+        <View style={styles.flex}>
+          <Text style={styles.stradaTitle}>Cosa succede, un passo alla volta</Text>
+          <Text style={styles.stradaText}>
+            1. L&apos;INPS passa all&apos;ATS (Ambito Territoriale Sociale) il tuo
+            certificato di disabilità, il questionario WHODAS e i recapiti che
+            hai indicato.{"\n"}
+            2. L&apos;ATS ti contatta per avviare la valutazione e il Progetto di
+            Vita: se non ti chiamano, chiedi tu all&apos;ATS.{"\n"}
+            3. Non sei obbligato a farlo subito: scegli tu il momento.{"\n"}
+            4. Se decidi di non chiederlo, non cambiano le prestazioni
+            economiche legate al riconoscimento e i servizi del territorio
+            restano accessibili.
+          </Text>
+          <Text style={styles.fonteText}>
+            Fonte: INPS, scheda del servizio SISDA e FAQ del servizio.
+            Controllata il 13/12/2026.
           </Text>
         </View>
       </View>
@@ -133,6 +159,12 @@ const styles = StyleSheet.create({
     marginBottom: 4,
   },
   stradaText: { fontSize: 13, lineHeight: 19, color: colors.onSurfaceSecondary },
+  fonteText: {
+    fontSize: 12,
+    lineHeight: 17,
+    color: colors.onSurfaceTertiary,
+    marginTop: spacing.sm,
+  },
   primaryBtn: {
     flexDirection: "row",
     alignItems: "center",
