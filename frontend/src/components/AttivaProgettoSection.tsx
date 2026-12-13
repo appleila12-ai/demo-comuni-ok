@@ -6,11 +6,51 @@ import Ionicons from "@react-native-vector-icons/ionicons";
 
 import { colors, fonts, radius, spacing } from "@/src/theme";
 import { comune } from "@/src/config/comune";
+import {
+  INPS_PRIMA_FASE,
+  INPS_SPERIMENTAZIONE,
+  INPS_TERZA_FASE,
+} from "@/src/config/comuni/percorso";
+import { NOTA_CONTROLLA, riformaInTuttaItalia } from "@/src/lib/riformaDisabilita";
 
 const SISDA_URL =
   "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.sisda-trasmissione-istanze-per-il-progetto-di-vita.html";
 
+const FASI_SPERIMENTAZIONE = [INPS_PRIMA_FASE, INPS_SPERIMENTAZIONE, INPS_TERZA_FASE];
+
+// La provincia è «in sperimentazione» se il passo 1 del percorso del Comune usa uno dei tre
+// blocchi INPS già verificati in `percorso.ts`. Se il Comune non ha il dato, non lo dichiariamo.
+function provinciaInSperimentazione(): boolean {
+  const passo1 = comune.percorsoTerritorio?.[1] ?? [];
+  return passo1.some((p) => FASI_SPERIMENTAZIONE.includes(p));
+}
+
+function avvisoTerritorio(): { titolo: string; testo: string; fonte: string } {
+  if (riformaInTuttaItalia()) {
+    return {
+      titolo: "Dal 1° gennaio 2027 la riforma vale in tutta Italia",
+      testo: `Le regole per presentare la richiesta possono essere cambiate rispetto alla sperimentazione: ${NOTA_CONTROLLA}.`,
+      fonte: "Fonte: INPS, scheda del Certificato medico introduttivo.",
+    };
+  }
+  if (provinciaInSperimentazione()) {
+    return {
+      titolo: "Nella tua provincia puoi chiederlo online",
+      testo:
+        "La tua provincia è tra quelle della sperimentazione della riforma: chi ci risiede può presentare la richiesta con il servizio online dell'INPS.",
+      fonte: "Fonte: INPS, scheda del servizio SISDA. Controllata il 13/12/2026.",
+    };
+  }
+  return {
+    titolo: "Il servizio online è per le province della sperimentazione",
+    testo:
+      "Per ora nei nostri dati la tua provincia non risulta tra queste: controlla la scheda INPS. Dal 1° gennaio 2027 la riforma vale in tutta Italia; nel frattempo chiedi all'ATS del tuo Comune come fare.",
+    fonte: "Fonte: INPS, scheda del servizio SISDA. Controllata il 13/12/2026.",
+  };
+}
+
 export function AttivaProgettoSection() {
+  const territorio = avvisoTerritorio();
   return (
     <View style={styles.wrap} testID="attiva-progetto-section">
       <Text style={styles.sectionLabel}>COME ATTIVARE IL PROGETTO DI VITA</Text>
@@ -26,6 +66,17 @@ export function AttivaProgettoSection() {
           chiedi tu, quando vuoi. I requisiti minimi sono elencati dall&apos;INPS
           nella scheda del servizio: puoi leggerli con il pulsante qui sotto.
         </Text>
+      </View>
+
+      <View style={styles.stradaCard} testID="progetto-territorio">
+        <View style={styles.stradaIcon}>
+          <Ionicons name="location-outline" size={20} color={colors.brandPrimary} />
+        </View>
+        <View style={styles.flex}>
+          <Text style={styles.stradaTitle}>{territorio.titolo}</Text>
+          <Text style={styles.stradaText}>{territorio.testo}</Text>
+          <Text style={styles.fonteText}>{territorio.fonte}</Text>
+        </View>
       </View>
 
       <Text style={styles.sezTitle}>Le due strade ufficiali</Text>
