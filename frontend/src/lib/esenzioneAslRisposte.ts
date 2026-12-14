@@ -1784,3 +1784,33 @@ const AUSL_PARMA_SUDEST: SchedaEsenzioneAsl = {
   fonte: "AUSL di Parma · risposta scritta dell'URP del Distretto Sud-Est del 18/11/2026",
 };
 for (const slug of ["collecchio", "langhirano", "traversetolo"]) ESENZIONE_ASL[slug] = AUSL_PARMA_SUDEST;
+
+// ASL 1 Liguria (Imperiese): risposta scritta dell'URP del 14/12/2026 (richiesta TutelApp del 29/10/2026).
+// Nessun indirizzo personale: solo l'ufficio. Slug assegnati: i Comuni in app di competenza ASL 1.
+const ASL1_LIGURIA: SchedaEsenzioneAsl = {
+  asl: "ASL 1 Liguria",
+  intro:
+    "L'URP dell'ASL 1 indica che la domanda di esenzione dal ticket per patologia si presenta allo sportello del Distretto sanitario di appartenenza.",
+  titoloPassi: "Come si fa",
+  comeSiPresenta: [
+    "Vai allo sportello del Distretto sanitario di appartenenza: non serve fissare un appuntamento",
+    "Può andare la persona interessata oppure un suo delegato",
+    "Le sedi degli sportelli sono nella pagina dell'ASL 1 sugli sportelli polifunzionali (pulsante qui sotto)",
+  ],
+  documenti: [
+    "Documentazione sanitaria che attesta la patologia, rilasciata da uno specialista",
+    "Se la documentazione è di uno specialista che non rilascia in automatico il codice di esenzione (per esempio strutture fuori regione), oppure se la domanda è dubbia o incompleta, la documentazione è valutata dal Direttore",
+  ],
+  importante:
+    "Con il codice di esenzione non paghi il ticket per le prestazioni di specialistica ambulatoriale collegate alla patologia riconosciuta.",
+  telefoni: [{ etichetta: "URP ASL 1", numero: "0184 536656" }],
+  paginaUrl: "https://www.asl1.liguria.it/servizi-dalla-a-alla-z/2243-sportelli-polifunzionali.html?highlight=WyJzcG9ydGVsbGkiXQ==",
+  paginaLabel: "Sportelli polifunzionali dell'ASL 1",
+  altriLink: [
+    { label: "ASL 1 · Esenzione ticket per reddito (pagina indicata dall'URP per le informazioni sulle esenzioni)", url: "https://www.asl1.liguria.it/prenotazioni-e-ticket/esenzione-ticket-per-reddito.html" },
+  ],
+  manca:
+    "L'URP non ha indicato gli orari degli sportelli, il modulo ufficiale, l'elenco completo dei documenti né i tempi di rilascio: per i dettagli rivolgiti a uno sportello del tuo Distretto, come indica l'URP.",
+  fonte: "ASL 1 Liguria · risposta scritta dell'URP del 14/12/2026",
+};
+for (const slug of ["imperia", "sanremo"]) ESENZIONE_ASL[slug] = ASL1_LIGURIA;
