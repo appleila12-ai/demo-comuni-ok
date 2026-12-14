@@ -1,0 +1,60 @@
+# PROPOSTA — NON ATTIVA. Questo file sta in docs/proposte/ e GitHub non lo esegue.
+# Per attivarlo serve l'ok esplicito della dott.ssa Baudone a creare
+#   .github/workflows/verifica-app-pubblicata.yml   (file protetto)
+# con questo contenuto. Issue #462.
+#
+# Sola lettura: non pubblica, non fa merge, non usa segreti, non consuma crediti Netlify.
+# Repository pubblico: i minuti di GitHub Actions sono gratuiti.
+name: Verifica app pubblicata
+
+on:
+  schedule:
+    - cron: "37 5 * * *" # ogni giorno, 05:37 UTC (06:37/07:37 a Roma): PRIMA dello Scadenzario
+  workflow_dispatch:
+    inputs:
+      comuni:
+        description: "Slug dei Comuni, separati da virgola"
+        default: "bari,trani"
+      giorni:
+        description: "Misure con scadenza entro N giorni"
+        default: "3"
+  # Dopo ogni deploy: Netlify non scrive su GitHub; si lancia a mano con workflow_dispatch
+  # oppure si aggiunge un "deployment_status" solo se l'ok copre anche questo.
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verifica-app-pubblicata
+  cancel-in-progress: true
+
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Installa Playwright (fuori dal repository)
+        run: |
+          npm install --no-save --prefix "$RUNNER_TEMP/pw" playwright
+          NODE_PATH="$RUNNER_TEMP/pw/node_modules" npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
+      - name: Verifica in browser reale
+        env:
+          COMUNI: ${{ inputs.comuni || 'bari,trani' }}
+          GIORNI: ${{ inputs.giorni || '3' }}
+        run: |
+          NODE_PATH="$RUNNER_TEMP/pw/node_modules" node docs/strumenti/verifica-app-pubblicata/verifica.mjs \
+            --base https://tutelapp.it --comuni "$COMUNI" --giorni "$GIORNI" \
+            --commit "$GITHUB_SHA" --max 30 --pausa 1500 --out verifica-out
+      - name: Riepilogo
+        if: always()
+        run: cat verifica-out/rapporto.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapporto-verifica-app
+          path: verifica-out/
+          retention-days: 14 # conservazione limitata; nessun dato personale negli artefatti

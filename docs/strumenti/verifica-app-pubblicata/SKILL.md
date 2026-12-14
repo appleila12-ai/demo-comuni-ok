@@ -1,0 +1,43 @@
+---
+name: tutelapp-verifica-app-pubblicata
+description: Verifica in browser reale che le misure con scadenza ravvicinata siano mostrate correttamente nell'app pubblicata TutelApp (tutelapp.it), Comune per Comune, e produce un rapporto Markdown + JSON. Da usare prima dello Scadenzario, dopo ogni deploy e prima di scrivere post con bonus concreti.
+---
+
+# TutelApp – Verifica app pubblicata
+
+Serve a rispondere a una sola domanda: **«quello che c'è scritto nei dati è davvero visibile, giusto e coerente nell'app online?»**
+Non basta HTTP 200, la presenza nel sorgente, la build verde o la foto della home: si apre l'app come un cittadino.
+
+## Regole che non si negoziano
+1. **Sola lettura.** Nessun invio, nessuna pubblicazione (Facebook compresa), nessun merge, nessun deploy. Non si scrive nell'app e non si inseriscono dati personali.
+2. **Mai «verificato» ciò che non è stato testato.** Ogni combinazione ha uno di quattro esiti: `verificata`, `difformita`, `misura_assente`, `accesso_fallito`. Tutto ciò che non compare nel rapporto è **NON VERIFICATO**.
+3. **Due verifiche separate.** (a) *Fonte istituzionale*: URL e data di controllo, scritti nei dati (`bonus.ts`); (b) *Verifica UI*: questa skill. Una misura entra in una bozza di post solo se **entrambe** sono positive. La verifica UI **non** rilegge la fonte.
+4. **Non dedurre orari.** Se la fonte non scrive l'ora di chiusura, il rapporto lo dice; non si inventa.
+5. **Nessun credito Netlify Agent Runner**, nessuna installazione nel repository. Playwright si installa fuori dal repository (`npm install --no-save --prefix /tmp/pw playwright`).
+6. File protetti (`.github/`, `package.json`, lockfile, `frontend/scripts/`, `netlify.toml`): non si toccano senza l'ok esplicito della dott.ssa Baudone per quel file.
+
+## Procedura
+1. Leggere `CHATGPT_WORKFLOW.md`, `docs/AUTORIZZAZIONI.md`, PR aperte e ultimi 10 commit di `main`.
+2. Elenco delle misure da testare (senza browser):
+   `node docs/strumenti/verifica-app-pubblicata/verifica.mjs --comuni bari,trani --giorni 3 --solo-elenco`
+   (misure con scadenza entro 3 giorni da oggi, in ora di Roma, e scadute da non oltre 10 giorni; le misure con `comuni:` si provano solo nei Comuni pertinenti).
+3. Esecuzione:
+   `NODE_PATH=/tmp/pw/node_modules node docs/strumenti/verifica-app-pubblicata/verifica.mjs --base https://tutelapp.it --comuni bari,trani --giorni 3 --canale chrome --out /tmp/verifica`
+4. Per ogni misura × Comune × schermo (desktop 1280 e mobile 375) lo script: apre `/<slug-comune>`, controlla il Comune scelto, apre «Bonus e contributi», trova la scheda e controlla **titolo, stato (in scadenza / scaduto), «Quando», fonte, «Controllato il …»**, e se il testo indica l'ora di chiusura segnala se è già passata ma la scheda dice ancora «In scadenza».
+5. Esiti: `rapporto.md` (leggibile), `rapporto.json` (strutturato, per ChatGPT e Claude), `schermate/` (solo schede di misure, nessun dato personale).
+6. Registrare l'esito nell'issue #267 e nel registro `docs/registro/`, con link alla PR/al rapporto.
+
+## Come si leggono gli esiti
+| Esito | Significato | Cosa fare |
+|---|---|---|
+| `verificata` | Tutte le asserzioni passate | La misura può entrare in una bozza (se la fonte è istituzionale e recente) |
+| `difformita` | La scheda c'è ma un'asserzione fallisce (stato, testo, fonte…) | Non usare la misura; aprire una correzione dei dati |
+| `misura_assente` | La scheda non compare ma dovrebbe | Non usare; controllare dati e filtri per Comune |
+| `accesso_fallito` | Pagina non raggiungibile o errore di rete | Ripetere; non è un giudizio sulla misura |
+
+## Limiti noti (versione 1)
+- Il percorso verso «Bonus e contributi» è l'**URL diretta** `/bonus` dopo la scelta del Comune da `/<slug>`: non è ancora un clic dalla home.
+- Il sito non espone l'ID del deploy Netlify: si registrano ETag e Last-Modified della home e lo SHA del commit passato con `--commit`.
+- Lo stato dopo la scadenza **oraria** cambia solo il giorno dopo (regola in `bonus.ts`): lo script lo segnala come osservazione.
+- Esecuzione automatica quotidiana: richiede il workflow proposto in `docs/proposte/2026-12-14-verifica-app-pubblicata-workflow.yml` (file protetto: serve l'ok).
+- Limiti di carico: un Comune e una misura alla volta, pausa di 1,5 s, massimo 30 misure per esecuzione, timeout di 45 s per pagina.
