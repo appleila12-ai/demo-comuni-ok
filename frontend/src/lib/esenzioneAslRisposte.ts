@@ -1814,3 +1814,33 @@ const ASL1_LIGURIA: SchedaEsenzioneAsl = {
   fonte: "ASL 1 Liguria · risposta scritta dell'URP del 14/12/2026",
 };
 for (const slug of ["imperia", "sanremo"]) ESENZIONE_ASL[slug] = ASL1_LIGURIA;
+
+// ASL VCO (Verbano-Cusio-Ossola): risposta scritta dell'Ufficio Comunicazione e URP del 09/12/2026 (richiesta TutelApp del 28-29/10/2026).
+// Nessun indirizzo personale: solo l'ufficio. Slug assegnati: i Comuni in app di competenza ASL VCO.
+const ASL_VCO: SchedaEsenzioneAsl = {
+  asl: "ASL VCO",
+  intro:
+    "L'URP dell'ASL VCO indica che per avere il codice di esenzione per patologia devi andare di persona, senza prenotazione, a uno degli sportelli del Distretto sanitario di Omegna, Verbania o Domodossola. La richiesta non si fa per email, perché devi firmare l'inserimento dell'esenzione e ricevi subito l'attestato con il codice e l'elenco delle prestazioni esenti.",
+  titoloPassi: "Come si fa",
+  comeSiPresenta: [
+    "Vai di persona, senza prenotazione, allo sportello del Distretto di Omegna, Verbania o Domodossola",
+    "Porta un documento d'identità e la tessera sanitaria, con la documentazione medica specialistica di una struttura pubblica che attesta la patologia (D.M. 329/1999 o D.M. 279/2001)",
+    "Se il codice di esenzione è già stato assegnato dallo specialista, la pratica la gestisce l'Ufficio Scelta e Revoca. Altrimenti la valuta il medico del Distretto e il certificato ti viene consegnato subito",
+    "Se non puoi andare, puoi delegare un familiare con una delega scritta e firmata",
+  ],
+  documenti: [
+    "Certificato medico recente che attesta la malattia, rilasciato da uno specialista di struttura pubblica o accreditata",
+    "Copia della cartella clinica, che viene valutata dal medico del Distretto",
+    "Copia del verbale di invalidità civile",
+    "Copia della tessera sanitaria",
+    "Copia del documento d'identità non scaduto",
+    "Per la delega: delega scritta e firmata, con copia del documento d'identità e della tessera sanitaria o del codice fiscale di chi delega e del delegato, più la documentazione clinica",
+  ],
+  importante:
+    "L'esenzione per patologie croniche e invalidanti non fa pagare il ticket per le prestazioni collegate alla malattia. A livello nazionale non sono comprese le prestazioni per la prima diagnosi né, di norma, l'assistenza farmaceutica. Per le malattie rare il certificato di diagnosi lo redige il Referente aziendale con il gruppo di lavoro dell'ASL VCO e l'attestato si registra agli sportelli dell'Ufficio Scelta e Revoca di Verbania, Omegna e Domodossola.",
+  telefoni: [{ etichetta: "URP ASL VCO (numero verde)", numero: "800 307114" }],
+  manca:
+    "L'URP non ha indicato gli orari degli sportelli, il modulo di delega né i tempi di rilascio: per i dettagli rivolgiti a uno sportello del tuo Distretto.",
+  fonte: "ASL VCO · risposta scritta dell'URP del 09/12/2026",
+};
+for (const slug of ["verbania"]) ESENZIONE_ASL[slug] = ASL_VCO;
