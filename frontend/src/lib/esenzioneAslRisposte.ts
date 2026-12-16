@@ -1795,6 +1795,7 @@ const ASL1_LIGURIA: SchedaEsenzioneAsl = {
   comeSiPresenta: [
     "Vai allo sportello del Distretto sanitario di appartenenza: non serve fissare un appuntamento",
     "Può andare la persona interessata oppure un suo delegato",
+    "Se non puoi andare tu, scegli un delegato: l'invio per mail o PEC non è una modalità prevista (i Distretti possono valutare caso per caso, ma non è prassi)",
     "Le sedi degli sportelli sono nella pagina dell'ASL 1 sugli sportelli polifunzionali (pulsante qui sotto)",
   ],
   documenti: [
@@ -1811,6 +1812,6 @@ const ASL1_LIGURIA: SchedaEsenzioneAsl = {
   ],
   manca:
     "L'URP non ha indicato gli orari degli sportelli, il modulo ufficiale, l'elenco completo dei documenti né i tempi di rilascio: per i dettagli rivolgiti a uno sportello del tuo Distretto, come indica l'URP.",
-  fonte: "ASL 1 Liguria · risposta scritta dell'URP del 14/12/2026",
+  fonte: "ASL 1 Liguria · risposte scritte dell'URP del 14/12/2026 e del 16/12/2026",
 };
 for (const slug of ["imperia", "sanremo"]) ESENZIONE_ASL[slug] = ASL1_LIGURIA;
