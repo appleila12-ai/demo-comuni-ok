@@ -1606,7 +1606,7 @@ export const BONUS: Bonus[] = [
       url: "https://www.regione.fvg.it/rafvg/cms/RAFVG/salute-sociale/interventi-socio-sanitari/FOGLIA23/",
     },
     verificatoIl: "22/11/2026",
-    nota: "Pagina della Regione aggiornata il 16/11/2026. Non sappiamo se il tuo Ambito ha già pubblicato il bando 2026 e quando scade: chiedilo al Servizio sociale del tuo Comune. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda.",
+    nota: "Pagina della Regione aggiornata il 16/11/2026. Non sappiamo se il tuo Ambito ha già pubblicato il bando 2026 e quando scade: chiedilo al Servizio sociale del tuo Comune. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda. Ambito Friuli Centrale (Comune di Udine, ente gestore): nella risposta scritta del 09/12/2026 il Comune scrive che gli uffici stanno definendo gli aspetti organizzativi e che il bando non è ancora pubblicato; tempi di apertura, criteri, modalità, documenti e contatti saranno pubblicati sul sito del Comune di Udine.",
   },
   {
     id: "fvg-barriere-architettoniche",
