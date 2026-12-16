@@ -2263,12 +2263,12 @@ PER_PROVINCIA.SS.volontariato.push({
 // 09/12/2026: la Presidenza della Fondazione Lega del Filo d'Oro ha approvato l'inserimento in TutelApp e ha mandato il logo
 // (mail di Valeria Gulli, Comunicazione e Eventi, del 09/12/2026). Recapiti e sedi letti sul sito della Fondazione (legadelfilodoro.it,
 // pagine "Contatti" e "Dove aiutiamo") il 09/12/2026. 10/12/2026: una scheda per Comune, scritta come quelle UICI (nome "– sede di X", una riga, indirizzo, recapiti), con la sola sede di quel Comune
-// (a Osimo il Centro Nazionale), invece dell'elenco di tutte le sedi. Padova, Novara, Lesmo, Termini Imerese e San Benedetto dei Marsi:
-// non ancora in app (indirizzo non verificato o Comune non presente).
+// (a Osimo il Centro Nazionale), invece dell'elenco di tutte le sedi. Lesmo, Termini Imerese e San Benedetto dei Marsi: non in app (Comune non presente).
+// 16/12/2026: Valeria Gulli ha chiesto di usare le mail di ogni sede (non quella generica), di reinserire "psicosensoriale" e di aggiungere Nuoro; indirizzi e telefoni delle sedi dalla cartina della Fondazione che ci ha mandato (Padova, Novara e Nuoro ora in app; sito lasciato generico, come chiesto).
 PER_PROVINCIA["AN"] = PER_PROVINCIA["AN"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["AN"].volontariato.unshift({
   nome: "Lega del Filo d'Oro – Centro Nazionale",
-  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
   dove: "Via Linguetta 3, 60027 Osimo (AN)",
   telefono: "071 72451",
   email: "info@legadelfilodoro.it",
@@ -2279,10 +2279,10 @@ PER_PROVINCIA["AN"].volontariato.unshift({
 PER_PROVINCIA["RM"] = PER_PROVINCIA["RM"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["RM"].volontariato.unshift({
   nome: "Lega del Filo d'Oro – sede di Roma",
-  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
   dove: "Via Gaetano Casati 40/42, Roma",
   telefono: "06 5755055",
-  email: "info@legadelfilodoro.it",
+  email: "sede.roma@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
   logo: "/associazioni/lega-del-filo-d-oro.png",
   comuni: ["roma"],
@@ -2290,10 +2290,10 @@ PER_PROVINCIA["RM"].volontariato.unshift({
 PER_PROVINCIA["NA"] = PER_PROVINCIA["NA"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["NA"].volontariato.unshift({
   nome: "Lega del Filo d'Oro – sede di Napoli",
-  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
   dove: "Via Nicola e Tullio Porcelli 20/22, Napoli",
   telefono: "081 2397516",
-  email: "info@legadelfilodoro.it",
+  email: "sede.napoli@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
   logo: "/associazioni/lega-del-filo-d-oro.png",
   comuni: ["napoli"],
@@ -2301,10 +2301,10 @@ PER_PROVINCIA["NA"].volontariato.unshift({
 PER_PROVINCIA["PI"] = PER_PROVINCIA["PI"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["PI"].volontariato.unshift({
   nome: "Lega del Filo d'Oro – sede di Pisa",
-  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
   dove: "Via Vittorio Frascani 24, Pisa",
   telefono: "050 44281",
-  email: "info@legadelfilodoro.it",
+  email: "sede.pisa@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
   logo: "/associazioni/lega-del-filo-d-oro.png",
   comuni: ["pisa"],
@@ -2312,10 +2312,10 @@ PER_PROVINCIA["PI"].volontariato.unshift({
 PER_PROVINCIA["CS"] = PER_PROVINCIA["CS"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["CS"].volontariato.unshift({
   nome: "Lega del Filo d'Oro – sede di Rende",
-  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
   dove: "Via Sant'Umile da Bisignano 17, Rende (CS)",
-  telefono: "098 440901",
-  email: "info@legadelfilodoro.it",
+  telefono: "0984 40901",
+  email: "sede.rende@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
   logo: "/associazioni/lega-del-filo-d-oro.png",
   comuni: ["rende"],
@@ -2323,10 +2323,10 @@ PER_PROVINCIA["CS"].volontariato.unshift({
 PER_PROVINCIA["MO"] = PER_PROVINCIA["MO"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["MO"].volontariato.unshift({
   nome: "Lega del Filo d'Oro – centro di Modena",
-  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
   dove: "Via delle Costellazioni 141/143, Modena",
-  telefono: "071 72451",
-  email: "info@legadelfilodoro.it",
+  telefono: "059 342059",
+  email: "segreteria.modena@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
   logo: "/associazioni/lega-del-filo-d-oro.png",
   comuni: ["modena"],
@@ -2334,13 +2334,46 @@ PER_PROVINCIA["MO"].volontariato.unshift({
 PER_PROVINCIA["BA"] = PER_PROVINCIA["BA"] ?? { volontariato: [], sport: [] };
 PER_PROVINCIA["BA"].volontariato.unshift({
   nome: "Lega del Filo d'Oro – centro di Molfetta",
-  cosa: "Per le persone sordocieche e con pluridisabilità e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
   dove: "Strada Provinciale 112 Molfetta-Terlizzi km 2, Molfetta (BA)",
-  telefono: "071 72451",
-  email: "info@legadelfilodoro.it",
+  telefono: "080 3971653",
+  email: "segreteria.molfetta@legadelfilodoro.it",
   sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
   logo: "/associazioni/lega-del-filo-d-oro.png",
   comuni: ["molfetta"],
+});
+PER_PROVINCIA["PD"] = PER_PROVINCIA["PD"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PD"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – sede di Padova",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Chioggia 2 int. 3, 35142 Padova",
+  telefono: "049 715827",
+  email: "sede.padova@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["padova"],
+});
+PER_PROVINCIA["NO"] = PER_PROVINCIA["NO"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["NO"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – sede di Novara",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Cagliari 3, 28100 Novara",
+  telefono: "0321 410673",
+  email: "sede.novara@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["novara"],
+});
+PER_PROVINCIA["NU"] = PER_PROVINCIA["NU"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["NU"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – sede di Nuoro",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Redipuglia 5, 08100 Nuoro",
+  telefono: "0784 208036",
+  email: "sede.nuoro@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["nuoro"],
 });
 
 const VOLONTARIATO_NAZIONALI: Associazione[] = [
