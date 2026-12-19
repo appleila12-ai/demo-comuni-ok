@@ -4,8 +4,8 @@ import { percorso } from "../percorso";
 
 // Comune di Campobasso (CB) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (14 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Sono verificati solo il sito del Comune e il sito dell'azienda sanitaria. Home del sito del Comune, controllata il 14 ottobre 2026: la pagina dei servizi sociali va cercata e confermata.
-// Da fare: telefono, email, indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
+// Recapiti (19/12/2026): Ufficio di Piano e Sportello unico dei Servizi alla Persona dell'Ambito Territoriale Sociale di Campobasso (sito dell'Ambito e avvisi pubblici dell'Ambito, ultimi del 12/2024).
+// Da fare: orari aggiornati dello Sportello (negli avvisi cambiano da un anno all'altro, non inseriti); bonus del Comune, associazioni, sport e tempo libero.
 export const campobasso: ComuneConfig = {
   slug: "campobasso",
   tipo: "comune",
@@ -18,12 +18,12 @@ export const campobasso: ComuneConfig = {
 
   ente: "Servizi Sociali",
   responsabile: "",
-  indirizzo: "",
-  telefono: "0874 4051",
-  email: "",
+  indirizzo: "Via Cavour 5, 86100 Campobasso (CB)",
+  telefono: "0874 405718",
+  email: "atsufficiodipiano@comune.campobasso.it",
   pec: "",
   orari: "",
-  sitoWeb: "https://www.comune.campobasso.it",
+  sitoWeb: "https://www.ambitosocialecb.it",
 
   logo: null,
 
