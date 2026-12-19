@@ -143,7 +143,7 @@ export const DESTINATARI: Record<string, Destinatario> = {
   // Campi Bisenzio (FI)
   "campi-bisenzio": { email: "comune.campi-bisenzio@postacert.toscana.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Campobasso (CB)
-  "campobasso": { email: "comune.campobasso.protocollo@pec.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
+  "campobasso": { email: "atsufficiodipiano@comune.campobasso.it", tipo: "ordinaria", fonte: "Ufficio di Piano ATS di Campobasso, avvisi pubblici dell'Ambito (ultimo 12/2024), letto il 19/12/2026" },
   // Cantù (CO)
   "cantu": { email: "comune.cantu@pec.regione.lombardia.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Carbonia (SU)
@@ -476,7 +476,7 @@ export const DESTINATARI: Record<string, Destinatario> = {
   // Taranto (TA)
   "taranto": { email: "protocollo.comunetaranto@pec.rupar.puglia.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Termoli (CB)
-  "termoli": { email: "protocollo@pec.comune.termoli.cb.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
+  "termoli": { email: "ambito.termoli@comune.termoli.cb.it", tipo: "ordinaria", fonte: "scheda dell'Ufficio di Piano ATS di Termoli sul sito del Comune, letta il 19/12/2026" },
   // Terni (TR)
   "terni": { email: "comune.terni@postacert.umbria.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Terracina (LT)

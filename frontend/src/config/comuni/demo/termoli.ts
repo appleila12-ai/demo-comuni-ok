@@ -3,8 +3,8 @@ import { INPS_TERZA_FASE } from "../percorso";
 
 // Comune di Termoli (CB) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (14 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Nessun link ancora verificato: l'indirizzo del sito del Comune non è stato aperto in questo giro. Il link dell'azienda sanitaria è da verificare.
-// Da fare: telefono, email, indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
+// Recapiti (19/12/2026): pagina «Programmazione attività sociali intercomunali» e scheda dell'Avv. Antonio Russo (Ufficio di Piano, ATS di Termoli, 19 Comuni) sul sito del Comune; l'orario è quello dell'ufficio indicato sulla pagina.
+// Da fare: orari di Segretariato Sociale e Servizio Sociale Professionale; bonus del Comune, associazioni, sport e tempo libero.
 export const termoli: ComuneConfig = {
   slug: "termoli",
   tipo: "comune",
@@ -17,12 +17,12 @@ export const termoli: ComuneConfig = {
 
   ente: "Servizi Sociali",
   responsabile: "",
-  indirizzo: "",
-  telefono: "0875 7121",
-  email: "ufficiosassistenza@comune.termoli.cb.it",
+  indirizzo: "Via Sannitica 5, 86039 Termoli (CB)",
+  telefono: "0875 712201",
+  email: "ambito.termoli@comune.termoli.cb.it",
   pec: "",
-  orari: "",
-  sitoWeb: "https://www.comune.termoli.cb.it",
+  orari: "Ufficio di Piano dell'Ambito: lunedì, mercoledì e venerdì 9:00-11:00; martedì e giovedì 15:30-17:00. Orari indicativi, possono cambiare: conferma all'ufficio prima di andare.",
+  sitoWeb: "https://www.comune.termoli.cb.it/amministrazione/unita_organizzativa/programmazione-attivita-sociali-intercomunali/",
 
   logo: null,
 
