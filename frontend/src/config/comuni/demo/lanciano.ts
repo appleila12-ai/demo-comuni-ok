@@ -3,8 +3,8 @@ import { INPS_TERZA_FASE } from "../percorso";
 
 // Comune di Lanciano (CH) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (14 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Nessun link ancora verificato: l'indirizzo del sito del Comune non è stato aperto in questo giro. Il link dell'azienda sanitaria è da verificare.
-// Da fare: telefono, email, indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
+// Email dell'Ufficio di Piano dell'Ambito Distrettuale Sociale n. 11 Frentano (Lanciano ente capofila): avviso pubblico dell'Ambito, 2026, letto il 20/12/2026; telefono 0872 7071 dallo stesso avviso.
+// Da fare: indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
 export const lanciano: ComuneConfig = {
   slug: "lanciano",
   tipo: "comune",
@@ -19,7 +19,7 @@ export const lanciano: ComuneConfig = {
   responsabile: "",
   indirizzo: "",
   telefono: "0872 7071",
-  email: "",
+  email: "ambitosociale11@lanciano.eu",
   pec: "",
   orari: "",
   sitoWeb: "https://www.comune.lanciano.ch.it",
