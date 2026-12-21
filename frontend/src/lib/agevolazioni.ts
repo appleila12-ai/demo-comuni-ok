@@ -294,7 +294,8 @@ export function calcola(r: Risposte): Agevolazione[] {
       area: "Auto e spostamenti",
       titolo: "Contrassegno per il parcheggio (CUDE)",
       perche: "Per chi ha gravi difficoltà a camminare o è non vedente.",
-      come: "Si chiede al Comune con la certificazione medica. Vale 5 anni ed è personale: si usa su qualsiasi auto che trasporta la persona.",
+      // Fonte: ACI, pagina aggiornata 16/04/2026, verificata 21/12/2026: https://aci.gov.it/approfondimento/disabilita-e-diritto-alla-mobilita/contrassegno-disabili/
+      come: "Si chiede al Comune con la certificazione medica. Il contrassegno definitivo vale 5 anni; quello temporaneo vale per il periodo indicato nella certificazione sanitaria. È personale e si usa su qualsiasi auto che trasporta la persona.",
       link: { label: "Metti la scadenza in calendario", href: "/scadenze" },
     });
   }
