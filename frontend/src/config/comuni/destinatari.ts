@@ -190,6 +190,7 @@ export const DESTINATARI: Record<string, Destinatario> = {
   // Corigliano-Rossano (CS)
   "corigliano-rossano": { email: "protocollo.coriglianorossano@asmepec.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Cosenza (CS)
+  "cordignano": { email: "sociale@comune.cordignano.tv.it", tipo: "ordinaria", fonte: "Servizi Sociali del Comune di Cordignano, risposta del 18/12/2026" },
   "cosenza": { email: "protocollo@pec.comune.cosenza.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale), confermato da IPA (19/10/2026)" },
   // Cremona (CR)
   "cremona": { email: "protocollo@comunedicremona.legalmail.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
