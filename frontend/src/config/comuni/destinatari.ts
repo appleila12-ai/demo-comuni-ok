@@ -169,7 +169,7 @@ export const DESTINATARI: Record<string, Destinatario> = {
   // Cernusco sul Naviglio (MI)
   "cernusco-sul-naviglio": { email: "comune.cernuscosulnaviglio@pec.regione.lombardia.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Chieti (CH)
-  "chieti": { email: "protocollo@pec.comune.chieti.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
+  "chieti": { email: "segretariato.sociale@comune.chieti.it", tipo: "ordinaria", fonte: "Carta dei servizi del Comune di Chieti, Segretariato Sociale, letta il 10/11/2026" },
   // Chioggia (VE)
   "chioggia": { email: "chioggia@pec.chioggia.org", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Civita Castellana (VT)
@@ -240,7 +240,7 @@ export const DESTINATARI: Record<string, Destinatario> = {
   // Lamezia Terme (CZ)
   "lamezia-terme": { email: "protocollo@pec.comunelameziaterme.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Lanciano (CH)
-  "lanciano": { email: "comune.lanciano.chieti@legalmail.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
+  "lanciano": { email: "ambitosociale11@lanciano.eu", tipo: "ordinaria", fonte: "Ufficio di Piano ADS 11 Frentano, avviso pubblico 2026, letto il 20/12/2026" },
   // Latina (LT)
   "latina": { email: "protocollo@pec.comune.latina.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Lecce (LE)
