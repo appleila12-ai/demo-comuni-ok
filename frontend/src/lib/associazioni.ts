@@ -1254,6 +1254,13 @@ PER_PROVINCIA.IM.sport.push(
     comuni: ["sanremo"],
   },
 );
+// ANMIC Imperia: recapiti dati dall'associazione stessa (risposta del 21/12/2026)
+PER_PROVINCIA.IM.volontariato.unshift({
+  nome: "ANMIC Imperia",
+  cosa: "Sede di ANMIC (Associazione Nazionale Mutilati e Invalidi Civili): orientamento su invalidità civile e diritti collegati. Riceve su appuntamento il martedì e il giovedì pomeriggio: scrivi per prenotare.",
+  email: "anmicim@libero.it",
+  comuni: ["imperia"],
+});
 PER_PROVINCIA.SP = PER_PROVINCIA.SP ?? { volontariato: [], sport: [] };
 PER_PROVINCIA.SP.sport.push(
   {
