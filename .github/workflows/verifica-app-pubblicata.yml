@@ -52,7 +52,8 @@ jobs:
             --commit "$GITHUB_SHA" --max 8 --pausa 1500 --out verifica-out
       - name: Riepilogo
         if: always()
-        run: if test -f verifica-out/rapporto.md; then cat verifica-out/rapporto.md >> "$GITHUB_STEP_SUMMARY"; else echo "Rapporto non prodotto: verificare i log; nessuna misura verificata." >> "$GITHUB_STEP_SUMMARY"; fi
+        run: |
+          if test -f verifica-out/rapporto.md; then cat verifica-out/rapporto.md >> "$GITHUB_STEP_SUMMARY"; else echo "Rapporto non prodotto: verificare i log; nessuna misura verificata." >> "$GITHUB_STEP_SUMMARY"; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
