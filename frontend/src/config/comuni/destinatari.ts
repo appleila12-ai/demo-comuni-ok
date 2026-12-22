@@ -475,6 +475,22 @@ export const DESTINATARI: Record<string, Destinatario> = {
   "siracusa": { email: "protocollo@comune.siracusa.legalmail.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Taranto (TA)
   "taranto": { email: "protocollo.comunetaranto@pec.rupar.puglia.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
+  // Guglionesi (CB)
+  "guglionesi": { email: "ambito.termoli@comune.termoli.cb.it", tipo: "ordinaria", fonte: "pagina del Comune di Termoli sull'Ambito sociale, letta il 22/12/2026; Ambito Basso Molise (33 Comuni) confermato dal sito del Comune di Montenero di Bisaccia" },
+  // San Martino in Pensilis (CB)
+  "san-martino-in-pensilis": { email: "ambito.termoli@comune.termoli.cb.it", tipo: "ordinaria", fonte: "pagina del Comune di Termoli sull'Ambito sociale, letta il 22/12/2026; Ambito Basso Molise (33 Comuni) confermato dal sito del Comune di Montenero di Bisaccia" },
+  // Agnone (IS)
+  "agnone": { email: "info@ambitoagnone.it", tipo: "ordinaria", fonte: "avviso dell'Ambito Alto Molise del 13/02/2026 ed email dalla pagina Contatti di ambitoagnone.it, lette il 22/12/2026" },
+  // Bagnoli del Trigno (IS)
+  "bagnoli-del-trigno": { email: "ufficiodipiano@ambitosociale.isernia.it", tipo: "ordinaria", fonte: "avviso dell'Ambito Alto Molise del 13/02/2026 ed email dalla pagina Segretariato sociale di atsisernia.com, lette il 22/12/2026" },
+  // Mondolfo (PU)
+  "mondolfo": { email: "assistentesociale@comune.mondolfo.pu.it", tipo: "ordinaria", fonte: "pagina Contatti Comuni dell'ATS 6 e avviso Assegno di cura 2026 (telefono) su ambitofano.it, letti il 22/12/2026" },
+  // San Costanzo (PU)
+  "san-costanzo": { email: "assistentesociale@comune.san-costanzo.pu.it", tipo: "ordinaria", fonte: "pagina Contatti Comuni dell'ATS 6 su ambitofano.it, letta il 22/12/2026" },
+  // Colli al Metauro (PU)
+  "colli-al-metauro": { email: "assistentesociale@comune.collialmetauro.pu.it", tipo: "ordinaria", fonte: "pagina Contatti dell'ATS 7 su ambito7fossombrone.it, letta il 22/12/2026" },
+  // Cartoceto (PU)
+  "cartoceto": { email: "assistentesociale@comune.cartoceto.pu.it", tipo: "ordinaria", fonte: "pagina Contatti dell'ATS 7 su ambito7fossombrone.it, letta il 22/12/2026" },
   // Termoli (CB)
   "termoli": { email: "ambito.termoli@comune.termoli.cb.it", tipo: "ordinaria", fonte: "scheda dell'Ufficio di Piano ATS di Termoli sul sito del Comune, letta il 19/12/2026" },
   // Terni (TR)
