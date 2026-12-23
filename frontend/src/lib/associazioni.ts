@@ -2531,6 +2531,45 @@ export function associazioniDelComune() {
   };
 }
 
+// 23/12/2026: area di Fano. Fonte: Comune di San Costanzo, elenco comunale delle associazioni aggiornato al 22/08/2024 (letto il 23/12/2026). Telefoni non presenti nell'elenco.
+PER_PROVINCIA["PU"] = PER_PROVINCIA["PU"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PU"].volontariato.push({
+  nome: "Croce Rossa Italiana – Comitato di Marotta Mondolfo",
+  cosa: "Volontariato in ambito sanitario.",
+  dove: "Viale Europa 1, Marotta",
+  email: "marottamondolfo@cri.it",
+  sito: "https://crimarottamondolfo.org",
+  comuni: ["mondolfo"],
+});
+PER_PROVINCIA["PU"].volontariato.push({
+  nome: "AVIS Sezione di San Costanzo",
+  cosa: "Donazione di sangue ed emocomponenti.",
+  dove: "Via della Libertà 34, San Costanzo",
+  email: "avissancostanzo@libero.it",
+  comuni: ["san-costanzo"],
+});
+PER_PROVINCIA["PU"].sport.push({
+  nome: "ASD Marotta Mondolfo Run",
+  cosa: "Atletica leggera.",
+  dove: "Via Cesanense 20 B, Mondolfo",
+  email: "marottamondolforun@mail.com",
+  comuni: ["mondolfo"],
+});
+PER_PROVINCIA["PU"].sport.push({
+  nome: "AVIS Mondolfo Bikers ASD",
+  cosa: "Ciclismo su strada.",
+  dove: "Via Sardegna 17, Marotta",
+  email: "avismondolfobikers@gmail.com",
+  comuni: ["mondolfo"],
+});
+PER_PROVINCIA["PU"].sport.push({
+  nome: "U.S. San Costanzo ASD",
+  cosa: "Calcio.",
+  dove: "Via degli Astronauti, San Costanzo",
+  email: "ussancostanzo@libero.it",
+  comuni: ["san-costanzo"],
+});
+
 // 21/10/2026: tolte le associazioni con recapito non confermato (regola: nessuna informazione dubbia in app).
 
 /**
