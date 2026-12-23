@@ -1,10 +1,10 @@
 import type { ComuneConfig } from "../types";
-import { INPS_TERZA_FASE } from "../percorso";
+import { INPS_TERZA_FASE, percorso } from "../percorso";
 
 // Comune di Senigallia (AN) — VERSIONE DIMOSTRATIVA.
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Dati presi dal sito ufficiale del Comune/ente (settembre 2026), da verificare.
-// Da verificare: email, orari
+// Recapiti verificati il 23/12/2026: Avviso assegno di cura ATS 8 del novembre 2026, pag. 7: https://www.leterredellamarcasenone.it/wp-content/uploads/2026/11/All_A_Avviso_2026.pdf. Distingue la sede locale dalla sede legale e dall'ufficio di Ambito.
+// Da fare: email specifica dello sportello comunale; bonus del Comune, associazioni, sport e tempo libero.
 export const senigallia: ComuneConfig = {
   slug: "senigallia",
   tipo: "comune",
@@ -16,13 +16,13 @@ export const senigallia: ComuneConfig = {
   regione: "Marche",
 
   ente: "Servizi Sociali",
-  responsabile: "Unione dei Comuni Le Terre della Marca Senone – Servizi Sociali (ATS n. 8)",
-  indirizzo: "Piazza Roma 8, 60019 Senigallia (AN)",
-  telefono: "071 795951",
+  responsabile: "Sportello Sociale – Unione Le Terre della Marca Senone (Ambito Territoriale Sociale 8)",
+  indirizzo: "Via Fratelli Bandiera 11, 60019 Senigallia (AN)",
+  telefono: "071 6629276",
   email: "info@leterredellamarcasenone.it",
   pec: "comune.senigallia@emarche.it",
-  orari: "Orari: vedi il sito del Comune o telefona",
-  sitoWeb: "https://www.comune.senigallia.an.it/amministrazione/unita_organizzativa/ufficio-politiche-sociali-e-integrazione-socio-sanitaria/",
+  orari: "Lunedì–venerdì 9:00–12:00; martedì anche 15:15–17:15",
+  sitoWeb: "https://www.leterredellamarcasenone.it/uffici-amministrativi/servizi-sociali/",
 
   logo: null,
 
@@ -36,9 +36,9 @@ export const senigallia: ComuneConfig = {
   puntiSupporto: [
     {
       icon: "people-outline",
-      title: "Servizi Sociali – Senigallia",
-      subtitle: "Unione dei Comuni Le Terre della Marca Senone – Servizi Sociali (ATS n. 8) · Piazza Roma 8, 60019 Senigallia (AN) · Tel. 071 795951",
-      action: { type: "tel", value: "071795951" },
+      title: "Sportello Sociale – Senigallia",
+      subtitle: "Via Fratelli Bandiera 11 · Tel. 071 6629276 o 071 6629277. Email generale dell'Unione dei Comuni.",
+      action: { type: "tel", value: "0716629276" },
     },
     {
       icon: "business-outline",
@@ -54,7 +54,7 @@ export const senigallia: ComuneConfig = {
     },
   ],
 
-  trasporto: "Chiedi ai Servizi Sociali di Senigallia (071 795951) quali servizi di trasporto sociale sono attivi. Puoi rivolgerti anche alle associazioni di volontariato della zona (Croce Rossa, Pubbliche Assistenze, Misericordie).",
+  trasporto: "Chiedi ai Servizi Sociali di Senigallia (071 6629276) quali servizi di trasporto sociale sono attivi. Puoi rivolgerti anche alle associazioni di volontariato della zona (Croce Rossa, Pubbliche Assistenze, Misericordie).",
 
   esenzioneTicket: {
     label: "AST Ancona · Esenzioni ticket",
@@ -66,4 +66,4 @@ export const senigallia: ComuneConfig = {
 };
 
 // Passo 1: provincia nella terza fase della sperimentazione INPS (dal 1° marzo 2026).
-senigallia.percorsoTerritorio = { ...senigallia.percorsoTerritorio, 1: [INPS_TERZA_FASE] };
+senigallia.percorsoTerritorio = { ...percorso(senigallia.puntiSupporto, [0]), ...senigallia.percorsoTerritorio, 1: [INPS_TERZA_FASE] };
