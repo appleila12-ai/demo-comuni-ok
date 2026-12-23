@@ -334,6 +334,14 @@ import { tarquinia } from "./tarquinia";
 import { tempioPausania } from "./tempio-pausania";
 import { teramo } from "./teramo";
 import { termoli } from "./termoli";
+import { cartoceto } from "./cartoceto";
+import { colliAlMetauro } from "./colli-al-metauro";
+import { sanCostanzo } from "./san-costanzo";
+import { mondolfo } from "./mondolfo";
+import { bagnoliDelTrigno } from "./bagnoli-del-trigno";
+import { agnone } from "./agnone";
+import { sanMartinoInPensilis } from "./san-martino-in-pensilis";
+import { guglionesi } from "./guglionesi";
 import { terni } from "./terni";
 import { terracina } from "./terracina";
 import { molaDiBari } from "./mola-di-bari";
@@ -757,6 +765,14 @@ export const COMUNI_DEMO: ComuneConfig[] = [
   tempioPausania,
   teramo,
   termoli,
+  cartoceto,
+  colliAlMetauro,
+  sanCostanzo,
+  mondolfo,
+  bagnoliDelTrigno,
+  agnone,
+  sanMartinoInPensilis,
+  guglionesi,
   terni,
   terracina,
   molaDiBari,
