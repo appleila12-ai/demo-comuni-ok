@@ -133,10 +133,11 @@ async function verificaUna(b, comuneSlug, vp) {
       await input.fill("bonus regionali");
       const risultati = page.getByTestId("home-ricerca-risultati");
       await risultati.waitFor({state:"visible",timeout:15000});
-      const primario = risultati.getByRole("button",{name:"Bonus e contributi",exact:true});
-      const alternativa = risultati.getByRole("button",{name:/Bonus e contributi della Regione e del Comune/i});
-      if (await primario.count()) await primario.first().click({timeout:10000});
-      else await alternativa.first().click({timeout:10000});
+      // Il nome accessibile può includere l'icona finale (font a uso privato).
+      // Ancorare il testo evita di cliccare il pulsante "Salva ... per dopo".
+      const primario = risultati.getByRole("button",{name:/^Bonus e contributi(?:\s+[\uE000-\uF8FF])?$/i});
+      const alternativa = risultati.getByRole("button",{name:/^Bonus e contributi della Regione e del Comune(?:\s+[\uE000-\uF8FF])?$/i});
+      await primario.or(alternativa).click({timeout:10000});
     }
     await page.getByTestId("bonus-screen").waitFor({state:"visible",timeout:20000});
     r.percorso.push({passo:"Bonus e contributi tramite navigazione UI",url:page.url()});
