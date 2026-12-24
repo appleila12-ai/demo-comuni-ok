@@ -4,7 +4,8 @@ import { percorso } from "../percorso";
 // Comune di Pesaro (PU) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (14 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
 // Pagina contatti dei Servizi Sociali del Comune letta il 14 ottobre 2026: indirizzo, telefono, PEC e orari (la pagina li dice precedenti all'emergenza Covid: da riconfermare). Il link dell'azienda sanitaria è da verificare.
-// Da fare: bonus del Comune, associazioni, sport e tempo libero; controllare l'azienda sanitaria.
+// Recapiti del segretariato verificati il 23/12/2026 su https://www.comune.pesaro.pu.it/servizisociali/assistenti-sociali/; contatti disabilità e non autosufficienza su https://www.comune.pesaro.pu.it/ambitoterritorialesociale/contatti/ (pagine senza data).
+// Da fare: bonus, associazioni, sport e tempo libero; confermare modalità dei colloqui e azienda sanitaria.
 export const pesaro: ComuneConfig = {
   slug: "pesaro",
   tipo: "comune",
@@ -16,13 +17,13 @@ export const pesaro: ComuneConfig = {
   regione: "Marche",
 
   ente: "Servizi Sociali",
-  responsabile: "",
+  responsabile: "Servizio Politiche Sociali – Segretariato Sociale Professionale",
   indirizzo: "Via Mameli 9, 3° piano, 61121 Pesaro",
   telefono: "0721 387401",
   email: "servizi.sociali@comune.pesaro.pu.it",
   pec: "comune.pesaro@emarche.it",
   orari: "Segretariato sociale: lun, mar e gio 10:00-13:00, gio anche 15:00-17:00 (colloqui per telefono fino a nuove disposizioni). Informazioni: lun-ven 8:00-14:00, mar e gio anche 15:00-17:00",
-  sitoWeb: "https://www.comune.pesaro.pu.it/servizisociali/",
+  sitoWeb: "https://www.comune.pesaro.pu.it/servizisociali/assistenti-sociali/",
 
   logo: null,
 
@@ -37,8 +38,20 @@ export const pesaro: ComuneConfig = {
     {
       icon: "people-outline",
       title: "Servizi Sociali del Comune",
-      subtitle: "Primo ascolto sociale: recapiti e orari in questa scheda e sul sito del Comune",
+      subtitle: "Per un colloquio gratuito con un assistente sociale, chiama 0721 387401: lunedì, martedì e giovedì 10:00–13:00; giovedì anche 15:00–17:00. Conferma la modalità di ricevimento prima di andare.",
       action: { type: "tel", value: "0721387401" },
+    },
+    {
+      icon: "people-outline",
+      title: "ATS 1 – Disabilità",
+      subtitle: "Contatto dell’Ambito Territoriale Sociale 1 per informazioni sul sostegno alle persone con disabilità · Tel. 0721 387562",
+      action: { type: "tel", value: "0721387562" },
+    },
+    {
+      icon: "people-outline",
+      title: "ATS 1 – Anziani e non autosufficienza",
+      subtitle: "Contatto dell’Ambito Territoriale Sociale 1 per informazioni sui servizi per anziani e persone non autosufficienti · Tel. 0721 387449",
+      action: { type: "tel", value: "0721387449" },
     },
     {
       icon: "medkit-outline",
@@ -61,4 +74,4 @@ export const pesaro: ComuneConfig = {
 };
 
 // Passi 4 e 5: servizi sociali già in scheda con fonte (lotto 18, 02/11/2026). Passi 1-3 vuoti: nessun recapito verificato.
-pesaro.percorsoTerritorio = percorso(pesaro.puntiSupporto, [0]);
+pesaro.percorsoTerritorio = percorso(pesaro.puntiSupporto, [0, 1, 2]);

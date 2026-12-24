@@ -3,7 +3,7 @@ import { INPS_TERZA_FASE, percorso } from "../percorso";
 
 // Comune di San Martino in Pensilis (CB) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (22 dicembre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Fonte dei recapiti: pagina del Comune di Termoli sull'Ambito sociale, letta il 22/12/2026; Ambito Basso Molise (33 Comuni) confermato dal sito del Comune di Montenero di Bisaccia.
+// Recapiti locali verificati il 23/12/2026 sulla pagina Ufficio Servizi Sociali del Comune, aggiornata il 05/11/2025, e sulla scheda mensa aggiornata il 06/08/2026. Per i diversi riferimenti agli Ambiti vedi registro.
 // Da fare: bonus del Comune, associazioni, sport e tempo libero.
 export const sanMartinoInPensilis: ComuneConfig = {
   slug: "san-martino-in-pensilis",
@@ -16,13 +16,13 @@ export const sanMartinoInPensilis: ComuneConfig = {
   regione: "Molise",
 
   ente: "Servizi Sociali",
-  responsabile: "Ambito Territoriale Sociale Basso Molise (capofila Comune di Termoli)",
-  indirizzo: "Via Sannitica 5, 86039 Termoli (CB)",
-  telefono: "0875 712201",
-  email: "ambito.termoli@comune.termoli.cb.it",
-  pec: "",
-  orari: "Ufficio di Piano dell'Ambito, a Termoli: lunedì, mercoledì e venerdì 9:00-11:00; martedì e giovedì 15:30-17:00. Orari indicativi, possono cambiare: conferma all'ufficio prima di andare.",
-  sitoWeb: "https://www.comune.termoli.cb.it/amministrazione/unita_organizzativa/programmazione-attivita-sociali-intercomunali/",
+  responsabile: "Ufficio Servizi Sociali del Comune",
+  indirizzo: "Largo Baronale 15, 86046 San Martino in Pensilis (CB)",
+  telefono: "0875 604243",
+  email: "sociale@comune.sanmartinoinpensilis.cb.it",
+  pec: "comune.sanmartinoinpensiliscb@legalmail.it",
+  orari: "Al telefono seleziona l’interno 4. Su prenotazione: lunedì–venerdì 8:30–12:30; martedì e giovedì anche 16:00–18:00.",
+  sitoWeb: "https://www.comune.sanmartinoinpensilis.cb.it/amministrazione/uffici/ufficio_11.html",
 
   logo: null,
 
@@ -37,8 +37,8 @@ export const sanMartinoInPensilis: ComuneConfig = {
     {
       icon: "people-outline",
       title: "Servizi Sociali – San Martino in Pensilis",
-      subtitle: "Ambito Territoriale Sociale Basso Molise (capofila Comune di Termoli) · Via Sannitica 5, 86039 Termoli (CB) · Tel. 0875 712201",
-      action: { type: "tel", value: "0875712201" },
+      subtitle: "Ufficio Servizi Sociali del Comune · Largo Baronale 15, 86046 San Martino in Pensilis (CB) · Tel. 0875 604243 (interno 4)",
+      action: { type: "tel", value: "0875604243" },
     },
     {
       icon: "medkit-outline",
@@ -48,7 +48,7 @@ export const sanMartinoInPensilis: ComuneConfig = {
     },
   ],
 
-  trasporto: "Chiedi ai Servizi Sociali (0875 712201) quali servizi di trasporto sociale sono attivi. Puoi rivolgerti anche alle associazioni di volontariato della zona (Croce Rossa, Pubbliche Assistenze, Misericordie).",
+  trasporto: "Chiedi ai Servizi Sociali (0875 604243, interno 4) quali servizi di trasporto sociale sono attivi. Puoi rivolgerti anche alle associazioni di volontariato della zona (Croce Rossa, Pubbliche Assistenze, Misericordie).",
 
   esenzioneTicket: {
     label: "ASReM Molise · Esenzioni ticket",
