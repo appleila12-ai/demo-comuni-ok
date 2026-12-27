@@ -2548,34 +2548,6 @@ PER_PROVINCIA["PU"].volontariato.push({
   sito: "https://crimarottamondolfo.org",
   comuni: ["mondolfo"],
 });
-PER_PROVINCIA["PU"].volontariato.push({
-  nome: "AVIS Sezione di San Costanzo",
-  cosa: "Donazione di sangue ed emocomponenti.",
-  dove: "Via della Libertà 34, San Costanzo",
-  email: "avissancostanzo@libero.it",
-  comuni: ["san-costanzo"],
-});
-PER_PROVINCIA["PU"].sport.push({
-  nome: "ASD Marotta Mondolfo Run",
-  cosa: "Atletica leggera.",
-  dove: "Via Cesanense 20 B, Mondolfo",
-  email: "marottamondolforun@mail.com",
-  comuni: ["mondolfo"],
-});
-PER_PROVINCIA["PU"].sport.push({
-  nome: "AVIS Mondolfo Bikers ASD",
-  cosa: "Ciclismo su strada.",
-  dove: "Via Sardegna 17, Marotta",
-  email: "avismondolfobikers@gmail.com",
-  comuni: ["mondolfo"],
-});
-PER_PROVINCIA["PU"].sport.push({
-  nome: "U.S. San Costanzo ASD",
-  cosa: "Calcio.",
-  dove: "Via degli Astronauti, San Costanzo",
-  email: "ussancostanzo@libero.it",
-  comuni: ["san-costanzo"],
-});
 
 // 27/12/2026: Anffas dall'elenco del sito nazionale (anffas.net, "Dove siamo" e indirizzario); Croce Rossa di Isernia dai documenti del Comitato (isernia.cri.it). Letti il 27/12/2026.
 PER_PROVINCIA["PU"] = PER_PROVINCIA["PU"] ?? { volontariato: [], sport: [] };

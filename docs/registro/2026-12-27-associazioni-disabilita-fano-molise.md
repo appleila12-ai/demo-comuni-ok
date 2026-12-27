@@ -11,3 +11,7 @@
 
 - Colli al Metauro, Cartoceto e i quattro Comuni molisani: nessuna associazione di disabilità locale confermata.
 - AVIS Cartoceto presente sul sito del Comune (0721 898347): non inserita, non si occupa di disabilità.
+
+## Tolte (27/12/2026, su indicazione della fondatrice)
+
+AVIS Sezione di San Costanzo, ASD Marotta Mondolfo Run, AVIS Mondolfo Bikers ASD, U.S. San Costanzo ASD: inserite il 23/12 ma non risultano attività per persone con disabilità.
