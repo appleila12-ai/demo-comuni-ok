@@ -15,3 +15,5 @@
 ## Tolte (27/12/2026, su indicazione della fondatrice)
 
 AVIS Sezione di San Costanzo, ASD Marotta Mondolfo Run, AVIS Mondolfo Bikers ASD, U.S. San Costanzo ASD: inserite il 23/12 ma non risultano attività per persone con disabilità.
+
+RIMOSSO: avis sezione di san costanzo; asd marotta mondolfo run; avis mondolfo bikers asd; u.s. san costanzo asd
