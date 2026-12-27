@@ -1,10 +1,10 @@
 import type { ComuneConfig } from "../types";
-import { INPS_TERZA_FASE } from "../percorso";
+import { INPS_TERZA_FASE, percorso } from "../percorso";
 
 // Comune di Jesi (AN) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (19 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Sito del Comune e pagina dei servizi sociali aperti e controllati il 19 ottobre 2026. Il link dell'azienda sanitaria è ripreso dalle schede dei Comuni vicini: da verificare. Categoria "Salute, benessere e assistenza" del sito del Comune; il sito indica l'ASP Ambito 9 come azienda che gestisce le funzioni socio-assistenziali.
-// Da fare: telefono, email, indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
+// Recapiti verificati il 23/12/2026: La pagina del Comune https://www.comune.jesi.an.it/w/asp-ambito-9-2 conferma sede e telefono; email ordinaria dal sito dell'ASP (senza data esposta).
+// Da fare: contatto diretto e orari del segretariato sociale; bonus del Comune, associazioni, sport e tempo libero; verificare l'azienda sanitaria.
 export const jesi: ComuneConfig = {
   slug: "jesi",
   tipo: "comune",
@@ -16,13 +16,13 @@ export const jesi: ComuneConfig = {
   regione: "Marche",
 
   ente: "Servizi Sociali",
-  responsabile: "",
-  indirizzo: "",
-  telefono: "",
-  email: "",
+  responsabile: "Azienda pubblica Servizi alla Persona (ASP) Ambito 9 – recapiti generali",
+  indirizzo: "Via Gramsci 95, 60035 Jesi (AN)",
+  telefono: "0731 236911",
+  email: "asp.ambitonove@aspambitonove.it",
   pec: "protocollo.comune.jesi@legalmail.it",
   orari: "",
-  sitoWeb: "https://www.comune.jesi.an.it",
+  sitoWeb: "https://www.aspambitonove.it/chisiamo/",
 
   logo: null,
 
@@ -36,15 +36,15 @@ export const jesi: ComuneConfig = {
   puntiSupporto: [
     {
       icon: "people-outline",
-      title: "Servizi Sociali del Comune",
-      subtitle: "Primo ascolto sociale: recapiti e orari sono sul sito del Comune",
-      action: { type: "web", value: "https://www.comune.jesi.an.it/servizi-categoria/-/category_servizi-categoria/41886" },
+      title: "ASP Ambito 9 – Jesi",
+      subtitle: "Chiama l'Azienda per sapere come accedere al servizio sociale competente · Via Gramsci 95 · Tel. 0731 236911",
+      action: { type: "tel", value: "0731236911" },
     },
     {
       icon: "business-outline",
       title: "ASP Ambito 9",
       subtitle: "Azienda Servizi alla Persona: gestisce le funzioni socio-assistenziali dell'ambito di Jesi",
-      action: { type: "web", value: "http://www.aspambitonove.it/" },
+      action: { type: "web", value: "https://www.aspambitonove.it/" },
     },
     {
       icon: "medkit-outline",
@@ -67,4 +67,4 @@ export const jesi: ComuneConfig = {
 };
 
 // Passo 1: provincia nella terza fase della sperimentazione INPS (dal 1° marzo 2026).
-jesi.percorsoTerritorio = { ...jesi.percorsoTerritorio, 1: [INPS_TERZA_FASE] };
+jesi.percorsoTerritorio = { ...percorso(jesi.puntiSupporto, [0]), ...jesi.percorsoTerritorio, 1: [INPS_TERZA_FASE] };

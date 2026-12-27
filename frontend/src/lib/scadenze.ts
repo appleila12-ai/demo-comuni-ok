@@ -173,7 +173,7 @@ export function calcolaEventi(lista: Scadenza[], oggi = new Date()): Evento[] {
             titolo: "Termine indicativo per il ricorso contro il verbale",
             data: piuMesi(d, 6),
             spiegazione:
-              "Data orientativa, calcolata aggiungendo 6 mesi alla data che hai inserito. Il termine vero, in genere di 6 mesi dalla notifica del verbale, può essere diverso nel tuo caso e questa non è una scadenza legalmente certa: controlla il verbale e rivolgiti per tempo a un patronato o a un avvocato.",
+              "Data orientativa, calcolata aggiungendo 6 mesi alla data che hai inserito. Il termine vero, in genere di 6 mesi dalla notifica del verbale (per un diniego, dalla data del provvedimento), può essere diverso nel tuo caso e questa non è una scadenza legalmente certa: controlla il verbale e rivolgiti per tempo a un patronato o a un avvocato.",
             anticipo: 45,
             urgente: true,
           });
@@ -185,7 +185,7 @@ export function calcolaEventi(lista: Scadenza[], oggi = new Date()): Evento[] {
             titolo: "Revisione del verbale",
             data: d,
             spiegazione:
-              "Intorno a questa data l'INPS ti convocherà per la visita di revisione. Fino alla nuova visita i benefici già riconosciuti continuano. Prepara la documentazione medica aggiornata.",
+              "Intorno a questa data di norma l'INPS ti convoca per la visita di revisione: controlla la lettera o il tuo fascicolo sul sito INPS, perché la data esatta è quella scritta nella convocazione. Prepara la documentazione medica aggiornata e, se hai dubbi su cosa succede ai benefici nel frattempo, chiedilo all'INPS o a un patronato.",
             anticipo: 60,
           });
         break;

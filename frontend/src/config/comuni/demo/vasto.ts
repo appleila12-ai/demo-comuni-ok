@@ -3,8 +3,8 @@ import { INPS_TERZA_FASE } from "../percorso";
 
 // Comune di Vasto (CH) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (14 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Nessun link ancora verificato: l'indirizzo del sito del Comune non è stato aperto in questo giro. Il link dell'azienda sanitaria è da verificare.
-// Da fare: telefono, email, indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
+// Sede e telefono dell'ente capofila dell'Ambito Distrettuale Sociale n. 7 Vastese (Comune di Vasto): avviso pubblico dell'Ambito del 14/08/2025, letto il 20/12/2026.
+// Da fare: email ordinaria, orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
 export const vasto: ComuneConfig = {
   slug: "vasto",
   tipo: "comune",
@@ -17,8 +17,8 @@ export const vasto: ComuneConfig = {
 
   ente: "Servizi Sociali",
   responsabile: "",
-  indirizzo: "",
-  telefono: "0873 3091",
+  indirizzo: "Piazza Barbacani 2, 66054 Vasto (CH)",
+  telefono: "0873 309311",
   email: "",
   pec: "",
   orari: "",

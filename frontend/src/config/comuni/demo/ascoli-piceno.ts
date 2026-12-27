@@ -4,8 +4,8 @@ import { percorso } from "../percorso";
 
 // Comune di Ascoli Piceno (AP) — VERSIONE DIMOSTRATIVA.
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Dati presi dal sito ufficiale del Comune/ente (settembre 2026), da verificare.
-// Da verificare: email, pec, orari, indirizzo
+// Recapiti verificati il 23/12/2026: Pagina Politiche Sociali (senza data esposta): orari e numero di prenotazione dello sportello, distinti dagli uffici amministrativi. Email dell'Ambito confermata dall'avviso autismo 29/04/2026: https://www.comune.ap.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252F9%252F5%252FD.5928322914e279391e69/P/BLOB%3AID%3D27692/E/pdf?mode=download.
+// Da fare: email propria dello sportello; bonus del Comune, associazioni, sport e tempo libero.
 export const ascoliPiceno: ComuneConfig = {
   slug: "ascoli-piceno",
   tipo: "comune",
@@ -17,13 +17,13 @@ export const ascoliPiceno: ComuneConfig = {
   regione: "Marche",
 
   ente: "Servizi Sociali",
-  responsabile: "Settore 3 – Politiche per il Benessere della Persona / Servizio Politiche Sociali",
+  responsabile: "Sportello Sociale – Servizio Politiche Sociali (email dell'Ambito 22)",
   indirizzo: "Via Berardo Tucci 3 (Casa Albergo Ferrucci), 63100 Ascoli Piceno (AP)",
-  telefono: "0736 298603",
-  email: "",
+  telefono: "329 3603850",
+  email: "ambitosociale22@comune.ap.it",
   pec: "comune.ap@pec.it",
-  orari: "Lun–Ven 9:00–11:00; Mar 16:00–17:00",
-  sitoWeb: "https://www.comune.ap.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/5720",
+  orari: "Lunedì, mercoledì e venerdì 8:30–12:30, su appuntamento da prendere telefonicamente negli orari dello sportello",
+  sitoWeb: "https://www.comune.ap.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/20765",
 
   logo: null,
 
@@ -37,9 +37,9 @@ export const ascoliPiceno: ComuneConfig = {
   puntiSupporto: [
     {
       icon: "people-outline",
-      title: "Servizi Sociali – Ascoli Piceno",
-      subtitle: "Settore 3 – Politiche per il Benessere della Persona / Servizio Politiche Sociali · Via Berardo Tucci 3 (Casa Albergo Ferrucci), 63100 Ascoli Piceno (AP) · Tel. 0736 298603",
-      action: { type: "tel", value: "0736298603" },
+      title: "Sportello Sociale – Ascoli Piceno",
+      subtitle: "Casa Albergo Ferrucci, Via Berardo Tucci 3 · Per appuntamenti tel. 329 3603850 negli orari dello sportello",
+      action: { type: "tel", value: "3293603850" },
     },
     {
       icon: "business-outline",
@@ -55,7 +55,7 @@ export const ascoliPiceno: ComuneConfig = {
     },
   ],
 
-  trasporto: "Chiedi ai Servizi Sociali di Ascoli Piceno (0736 298603) quali servizi di trasporto sociale sono attivi. Puoi rivolgerti anche alle associazioni di volontariato della zona (Croce Rossa, Pubbliche Assistenze, Misericordie).",
+  trasporto: "Chiedi ai Servizi Sociali di Ascoli Piceno (329 3603850) quali servizi di trasporto sociale sono attivi. Puoi rivolgerti anche alle associazioni di volontariato della zona (Croce Rossa, Pubbliche Assistenze, Misericordie).",
 
   esenzioneTicket: {
     label: "AST Ascoli Piceno · Esenzioni ticket",

@@ -1,10 +1,10 @@
 import type { ComuneConfig } from "../types";
-import { INPS_SPERIMENTAZIONE } from "../percorso";
+import { INPS_SPERIMENTAZIONE, percorso } from "../percorso";
 
 // Comune di Isernia (IS) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (14 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Pagina Assistenza sociale del Comune letta il 15 ottobre 2026: centralino, indirizzo e PEC generali; esiste un Ufficio politiche sociali senza recapiti sulla pagina e l'Ambito sociale territoriale (atsisernia.com). Il link dell'azienda sanitaria è da verificare.
-// Da fare: bonus del Comune, associazioni, sport e tempo libero; controllare l'azienda sanitaria.
+// Recapiti verificati il 23/12/2026: Sito dell'Ambito, pagina Segretariato Sociale (senza data esposta); contatti dell'ufficio e accesso libero. Il nuovo assetto regionale Alto Molise è documentato nel Piano sociale regionale 2025, ma gli orari locali non sono pubblicati.
+// Da fare: orari dello sportello nel nuovo assetto di Ambito; bonus del Comune, associazioni, sport e tempo libero; verificare l'azienda sanitaria.
 export const isernia: ComuneConfig = {
   slug: "isernia",
   tipo: "comune",
@@ -16,13 +16,13 @@ export const isernia: ComuneConfig = {
   regione: "Molise",
 
   ente: "Servizi Sociali",
-  responsabile: "",
-  indirizzo: "Piazza Marconi 3, 86170 Isernia",
-  telefono: "0865 4491",
-  email: "",
+  responsabile: "Ambito Territoriale Sociale – Segretariato sociale (recapiti dell'Ufficio di Piano)",
+  indirizzo: "Piazza Marconi 3, 86170 Isernia (IS)",
+  telefono: "0865 449275",
+  email: "ufficiodipiano@ambitosociale.isernia.it",
   pec: "comuneisernia@pec.it",
-  orari: "Chiedi dei Servizi Sociali al centralino del Comune: orari dell'ufficio non pubblicati sulla pagina",
-  sitoWeb: "https://comune.isernia.it/argomento/assistenza-sociale/",
+  orari: "",
+  sitoWeb: "https://www.atsisernia.com/segretariato-sociale/",
 
   logo: null,
 
@@ -36,9 +36,9 @@ export const isernia: ComuneConfig = {
   puntiSupporto: [
     {
       icon: "people-outline",
-      title: "Servizi Sociali del Comune",
-      subtitle: "Primo ascolto sociale: recapiti e orari in questa scheda e sul sito del Comune",
-      action: { type: "tel", value: "08654491" },
+      title: "Segretariato sociale – Isernia",
+      subtitle: "Per orientarti tra i servizi sociali e sociosanitari, contatta l'Ambito: Piazza Marconi 3 · Tel. 0865 449275",
+      action: { type: "tel", value: "0865449275" },
     },
     {
       icon: "medkit-outline",
@@ -61,4 +61,4 @@ export const isernia: ComuneConfig = {
 };
 
 // Passo 1: provincia in sperimentazione INPS (messaggio INPS n. 2600 del 05/09/2025).
-isernia.percorsoTerritorio = { ...isernia.percorsoTerritorio, 1: [INPS_SPERIMENTAZIONE] };
+isernia.percorsoTerritorio = { ...percorso(isernia.puntiSupporto, [0]), ...isernia.percorsoTerritorio, 1: [INPS_SPERIMENTAZIONE] };

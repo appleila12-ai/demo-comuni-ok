@@ -5,7 +5,8 @@ import { percorso } from "../percorso";
 // Comune di Chieti (CH) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (14 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
 // Verificato solo il sito del Comune (link ufficiale). Pagina "Salute, benessere e assistenza" del sito del Comune (controllato il 14 ottobre 2026). Il link dell'azienda sanitaria è da verificare.
-// Da fare: telefono, email, indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
+// Sede e orari del Segretariato Sociale: avviso «Carta Dedicata a Te 2026» sul sito del Comune (dicembre 2026); sportello di Chieti Scalo (Villaggio Celdit, lunedì 9-13) da notizia del 13/03/2026.
+// Da fare: bonus del Comune, associazioni, sport e tempo libero.
 export const chieti: ComuneConfig = {
   slug: "chieti",
   tipo: "comune",
@@ -18,12 +19,12 @@ export const chieti: ComuneConfig = {
 
   ente: "Servizi Sociali",
   responsabile: "",
-  indirizzo: "",
+  indirizzo: "Segretariato Sociale, Viale Amendola 53, 66100 Chieti",
   // Segretariato sociale, Carta dei servizi del Comune (data non indicata), consultata il 10/11/2026. Altro numero: 0871 341330.
   telefono: "0871 341566",
   email: "segretariato.sociale@comune.chieti.it",
   pec: "",
-  orari: "",
+  orari: "Dal lunedì al venerdì 9:00-12:30; martedì e giovedì anche 15:30-17:00. Sportello a Chieti Scalo (Villaggio Celdit): lunedì 9:00-13:00. Orari indicativi, possono cambiare: conferma all'ufficio prima di andare.",
   sitoWeb: "https://comune.chieti.it/servizi-categoria/salute-benessere-e-assistenza/",
 
   logo: null,

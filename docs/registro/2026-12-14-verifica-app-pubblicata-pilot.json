@@ -1,0 +1,24 @@
+{
+  "generatoIl": "2026-12-14T09:40:00+01:00",
+  "oraLocale": "2026-12-14 ~09:30-09:40 Europe/Rome",
+  "metodo": "Browser reale (pannello browser di Claude, Chrome), eseguito A MANO da Claude; NON eseguito dallo script verifica.mjs. Lo script è stato provato solo su una pagina locale di prova.",
+  "base": "https://tutelapp.it",
+  "commitMainRepository": "ec2535bbeb9359deac9f7fdc647bf10aa96db219",
+  "deployPubblicato": "non verificabile: il sito non espone l'ID del deploy",
+  "percorso": "/<slug-comune> (scelta del Comune) poi URL diretta /bonus; nessun clic dalla home fino a Bonus",
+  "risultati": [
+    {"misura":"puglia-dopo-di-noi-linea-b-2026","comune":"bari","schermo":"desktop","esito":"verificata","statoMostrato":"In scadenza: ultimo giorno 16 dicembre 2026","asserzioni":{"titolo":true,"quando (12:00 del 16/12/2026)":true,"stato":true,"fonte e Controllato il 19/11/2026":true}},
+    {"misura":"puglia-sostegno-familiare-2027-2028","comune":"bari","schermo":"desktop","esito":"verificata","statoMostrato":"In scadenza: ultimo giorno 17 dicembre 2026","asserzioni":{"titolo":true,"quando (12:00 del 17/12/2026)":true,"stato":true,"fonte e Controllato il 17/11/2026":true}},
+    {"misura":"puglia-patto-di-cura-2027-2029","comune":"bari","schermo":"desktop","esito":"verificata","statoMostrato":"In scadenza: ultimo giorno 17 dicembre 2026","asserzioni":{"titolo":true,"quando (12:00 del 17/12/2026)":true,"stato":true,"fonte e Controllato il 17/11/2026":true}},
+    {"misura":"puglia-dopo-di-noi-linea-b-2026","comune":"trani","schermo":"mobile 375x812","esito":"verificata_parziale","nota":"Solo stato e data letti (ultimo giorno 16/12); testo completo non riletto"},
+    {"misura":"puglia-sostegno-familiare-2027-2028","comune":"trani","schermo":"mobile 375x812","esito":"verificata_parziale","nota":"Solo stato e data letti (ultimo giorno 17/12)"},
+    {"misura":"puglia-patto-di-cura-2027-2029","comune":"trani","schermo":"mobile 375x812","esito":"verificata_parziale","nota":"Solo stato e data letti (ultimo giorno 17/12)"},
+    {"misura":"marino-ciampino-caregiver-2026","comune":"marino","schermo":"desktop","esito":"verificata_parziale","statoMostrato":"Scaduto il 10 dicembre 2026 + avviso «non si può più chiedere… 10 giorni»","nota":"Stato e avviso letti; testo completo non riletto"},
+    {"misura":"(Garbagnate/Abruzzo 15/12)","comune":"garbagnate-milanese / Abruzzo","esito":"misura_assente_nei_dati","nota":"Nessuna misura con scadenza 15/12/2026 in bonus.ts né nella scheda di Garbagnate Milanese. Non è un errore dell'app: non c'è nulla da pubblicare finché non c'è una fonte istituzionale riconfermata."}
+  ],
+  "osservazioni": [
+    "Il termine reale è alle ore 12:00 del 16/12 (Dopo di Noi) e del 17/12 (Sostegno Familiare, Patto di Cura); la scheda dice «In scadenza: ultimo giorno …» per tutta la giornata, anche dopo le 12:00, e diventa «Scaduto» solo il giorno dopo. Il testo «Quando» riporta l'ora, quindi l'informazione c'è, ma il badge può sembrare ancora valido dopo mezzogiorno."
+  ],
+  "fonteIstituzionale": "NON riletta oggi: valgono le date di controllo scritte in bonus.ts (17/11/2026 e 19/11/2026). Le fonti dei bandi pugliesi sono PDF/pagine pubblicate da Comuni (Trani, Altamura) e non la pagina primaria della Regione.",
+  "nonVerificati": "Tutti gli altri Comuni (Puglia: Altamura, Lecce, Taranto, Foggia, Brindisi…), schermo mobile per Bari, Veneto ERP Conegliano (scade 28/12), tutte le altre misure."
+}

@@ -30,7 +30,7 @@
 
 import { comune } from "@/src/config/comune";
 
-export type StatoBonus = "aperto" | "attivo" | "chiuso" | "scaduto" | "da-verificare";
+export type StatoBonus = "aperto" | "attivo" | "in-scadenza" | "chiuso" | "scaduto" | "da-verificare";
 
 export type Bonus = {
   id: string;
@@ -65,6 +65,7 @@ export type Bonus = {
 export const STATO_BONUS: Record<StatoBonus, { etichetta: string; spiegazione: string }> = {
   aperto: { etichetta: "Aperto", spiegazione: "Si può presentare domanda adesso" },
   attivo: { etichetta: "Attivo", spiegazione: "Misura in corso: controlla le date con l'ente" },
+  "in-scadenza": { etichetta: "In scadenza", spiegazione: "Si può ancora chiedere, ma il termine è vicino" },
   chiuso: { etichetta: "Chiuso", spiegazione: "La finestra per le domande è finita" },
   scaduto: { etichetta: "Scaduto", spiegazione: "Non si può più chiedere: lo vedi ancora per pochi giorni" },
   "da-verificare": { etichetta: "Da confermare con l'ente", spiegazione: "Informazioni incomplete o non recenti" },
@@ -72,6 +73,9 @@ export const STATO_BONUS: Record<StatoBonus, { etichetta: string; spiegazione: s
 
 /** Giorni in cui una misura scaduta resta visibile, con l'avviso «scaduto». Dall'undicesimo giorno non compare più. */
 export const GIORNI_SCADUTO_VISIBILE = 10;
+
+/** Quando mancano questi giorni (o meno) alla scadenza, la scheda passa a «in scadenza» (arancione). */
+export const GIORNI_IN_SCADENZA = 7;
 
 const MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"];
 
@@ -81,7 +85,7 @@ export function dataScadenzaLeggibile(scade: string): string {
   return `${d} ${MESI[m - 1]} ${y}`;
 }
 
-function giorniDallaScadenza(scade: string, oggi: Date): number {
+export function giorniDallaScadenza(scade: string, oggi: Date): number {
   const [y, m, d] = scade.split("-").map(Number);
   const fine = Date.UTC(y, m - 1, d);
   const adesso = Date.UTC(oggi.getFullYear(), oggi.getMonth(), oggi.getDate());
@@ -90,7 +94,8 @@ function giorniDallaScadenza(scade: string, oggi: Date): number {
 
 /**
  * Applica la regola dei dieci giorni:
- *  - fino al giorno della scadenza: la scheda resta com'è
+ *  - fino a 7 giorni prima della scadenza (compreso il giorno stesso): stato "in scadenza" (arancione), se la misura era aperta o attiva
+ *  - prima: la scheda resta com'è
  *  - dal giorno dopo, per 10 giorni: stato "scaduto" (si vede, con l'avviso)
  *  - dall'undicesimo giorno: null (non compare più negli elenchi)
  * Senza `scade` la scheda non cambia mai.
@@ -98,7 +103,11 @@ function giorniDallaScadenza(scade: string, oggi: Date): number {
 export function conScadenza(b: Bonus, oggi: Date = new Date()): Bonus | null {
   if (!b.scade) return b;
   const g = giorniDallaScadenza(b.scade, oggi);
-  if (g <= 0) return b;
+  if (g <= 0) {
+    // g = 0 è l'ultimo giorno utile, g = -7 mancano sette giorni. Solo le misure ancora aperte o attive diventano «in scadenza».
+    if (-g <= GIORNI_IN_SCADENZA && (b.stato === "aperto" || b.stato === "attivo")) return { ...b, stato: "in-scadenza" };
+    return b;
+  }
   if (g > GIORNI_SCADUTO_VISIBILE) return null;
   return { ...b, stato: "scaduto" };
 }
@@ -303,25 +312,6 @@ export const BONUS: Bonus[] = [
     nota: "Pagina aggiornata dal Comune l'08/06/2026.",
   },
 
-  {
-    id: "luni-fondo-affitti-2026",
-    regione: "Liguria",
-    comuni: ["luni"],
-    titolo: "Contributi per l'affitto (Fondo sociale affitti 2026)",
-    perChi: "Residenti a Luni che pagano un affitto, secondo il bando del Comune (Legge 431/1998, art. 11).",
-    cosa: "Un contributo per le spese di affitto. Importi e requisiti sono nel bando e nel modulo di domanda sul sito del Comune.",
-    stato: "chiuso",
-    scade: "2026-11-12",
-    quando: "Domande dal 12/10/2026 alle ore 12:00 del 12/11/2026. Termine scaduto.",
-    comeSiChiede:
-      "Si presenta il modulo di domanda allegato al bando, pubblicato sul sito del Comune insieme alla scheda di monitoraggio. Per informazioni: Servizio 6 – Servizi socio-educativi, tel. 0187 690111.",
-    fonte: {
-      label: "Comune di Luni · Bando contributi a sostegno delle abitazioni in locazione",
-      url: "https://www.comune.luni.sp.it/it-it/novita/avvisi/2026/bandi/bando-per-l-erogazione-di-contributi-a-sostegno-delle-abitazioni-in-locazione-404204-1-3604a8a0dd4e4cc60fd583a7f34e0d11",
-    },
-    verificatoIl: "21/10/2026",
-    nota: "Pagina aggiornata dal Comune il 12/10/2026.",
-  },
 
 
   {
@@ -431,7 +421,7 @@ export const BONUS: Bonus[] = [
     id: "palermo-disabilita-gravissima-distretto42",
     regione: "Sicilia",
     comuni: ["palermo"],
-    titolo: "Disabilità gravissima: come fare domanda a Palermo (ASP, Distretto 42)",
+    titolo: "Palermo: contributo per chi ha una disabilità gravissima, come fare domanda (ASP, Distretto 42)",
     perChi:
       "Persone riconosciute con disabilità gravissima dalle Commissioni UVM, che hanno la certificazione della Legge 104/92 art. 3 comma 3 e il riconoscimento dell'indennità di accompagnamento. La domanda può farla la persona stessa, un familiare con delega o il rappresentante legale (amministratore di sostegno, tutore, procura notarile).",
     cosa:
@@ -516,7 +506,7 @@ export const BONUS: Bonus[] = [
     id: "genova-doge-domiciliarita-disabili",
     regione: "Liguria",
     comuni: ["genova"],
-    titolo: "Assistenza a domicilio DO.GE (Sistema Domiciliarità del Comune di Genova)",
+    titolo: "Genova: assistenza a casa per adulti con disabilità e ISEE sotto 12.000 euro (DO.GE, Sistema Domiciliarità)",
     perChi: "Persone con disabilità con più di 18 anni, residenti a Genova, con ISEE in corso di validità inferiore a 12.000 euro.",
     cosa:
       "Assistenza a casa da uno dei sei fornitori accreditati dal Comune, a tariffe concordate e controllate dal Comune: aiuto per alzarsi e andare a letto, igiene personale, preparazione dei pasti, pulizia della casa; assistente familiare (badante), anche per sostituzioni; interventi educativi per l'autonomia; aiuto per i contratti di lavoro. L'attivazione dipende dal progetto concordato con l'assistente sociale.",
@@ -934,16 +924,16 @@ export const BONUS: Bonus[] = [
       "Famiglie di minori residenti a Pisa con certificazione legge 104/1992 art. 3, comma 1 o 3, che nel 2026 hanno frequentato la scuola dell'infanzia, primaria o secondaria di primo grado. Sono esclusi chi ha usato il trasporto scolastico comunale o il trasporto sociale della Società della Salute Zona Pisana negli anni scolastici interessati.",
     cosa:
       "Contributo fino a 2.000 euro all'anno per ogni beneficiario; l'importo effettivo si stabilisce dopo l'esame delle domande (risorse complessive: 97.317,60 euro).",
-    stato: "aperto",
-    quando: "Domande entro il 27/11/2026, ore 23:59.",
+    stato: "chiuso",
+    quando: "Scaduto: le domande erano da presentare entro il 27/11/2026. Chiedi al Comune se è prevista una nuova finestra.",
     comeSiChiede:
       "Domanda online sul portale del Comune, una per ogni figlio con disabilità. Serve il certificato di invalidità e, se serve, la delega.",
     fonte: {
       label: "Comune di Pisa · Contributi per il trasporto scolastico degli alunni con disabilità (pagina del 30/10/2026)",
       url: "https://www.comune.pisa.it/Servizi/Contributi-per-nuclei-familiari-che-organizzano-in-autonomia-il-trasporto-scolastico-degli-alunni-con-disabilita-dai-3-ai-14-anni",
     },
-    verificatoIl: "10/11/2026",
-    nota: "Scade il 27/11/2026. Avviso approvato con determina n. 1806 del 30/10/2026.",
+    verificatoIl: "05/12/2026",
+    nota: "Avviso approvato con determina n. 1806 del 30/10/2026. Controllo del 05/12/2026: sulla pagina del Comune non risulta una proroga.",
   },
   {
     id: "toscana-centro-ascolto-caregiver",
@@ -1062,6 +1052,70 @@ export const BONUS: Bonus[] = [
     nota: "La pagina regionale non indica la data di aggiornamento degli importi: confermali con il tuo Distretto o con l'ULSS prima di fare conto sul contributo. Esistono altre tipologie (ad esempio ICDb e ICDm) non descritte nella pagina letta.",
   },
 
+  {
+    id: "spinea-trasporto-scolastico-disabilita-2026",
+    regione: "Veneto",
+    comuni: [
+      "spinea"
+    ],
+    titolo: "Spinea: contributo per il trasporto scolastico 2026",
+    perChi: "Famiglie di alunni residenti a Spinea, privi di autonomia, con certificazione valida ai sensi dell'art. 3, comma 3, della legge 104/1992. Devono aver frequentato nel 2026 una scuola pubblica o paritaria dell'infanzia, primaria o secondaria di primo grado, anche in un altro Comune, con trasporto organizzato dalla famiglia con mezzi propri.",
+    cosa: "Contributo a rimborso delle spese di trasporto: massimo 4.383,58 euro per alunno, non garantiti. L'importo dipende dalle domande ammesse e dai mesi di frequenza nel 2026; il fondo complessivo è di 56.987,55 euro. Pagamento unico tramite bonifico.",
+    stato: "aperto",
+    scade: "2027-02-16",
+    quando: "Entro il 16 febbraio 2027.",
+    comeSiChiede: "Compila e firma il Modello B (una domanda per ciascun figlio minore): https://www.comune.spinea.ve.it/s3/7038/allegati/modello-b-contributo-disabili-trasporto-comune-di-spinea-anno-solare-2026.pdf. Indica IBAN e mesi di frequenza; allega documento d'identità, certificazione di disabilità e diagnosi funzionale, informativa privacy firmata. Consegna al Protocollo del Municipio (lun-ven 8:30-12:30, mar e gio anche 15:00-17:00) oppure invia documenti PDF, non JPG, a protocollo.comune.spinea.ve@pecveneto.it, anche da email ordinaria.",
+    fonte: {
+      label: "Comune di Spinea · Avviso 21/12/2026",
+      url: "https://www.comune.spinea.ve.it/s3/7038/allegati/avviso-pubblico-contributo-disabili-trasporto-comune-di-spinea-anno-solare-2026.pdf"
+    },
+    verificatoIl: "23/12/2026",
+    nota: "L'importo effettivo è determinato dopo l'istruttoria, entro le risorse disponibili."
+  },
+
+  {
+    id: "conselve-terrassa-padovana-trasporto-scolastico-disabilita-2026",
+    regione: "Veneto",
+    comuni: [
+      "conselve",
+      "terrassa-padovana"
+    ],
+    titolo: "Conselve e Terrassa Padovana: contributo trasporto scolastico 2026/27",
+    perChi: "Famiglie di alunni residenti in uno dei due Comuni, iscritti nell'anno scolastico 2026/27 a scuola dell'infanzia, primaria o secondaria di primo grado, statale o paritaria, anche fuori Comune. Serve una certificazione di disabilità dalla quale risulti la mancanza di autonomia; il modulo richiede dichiarazioni sulla non fruizione e impossibilità di usare il trasporto scolastico esistente. Per richiedenti non UE, soggiorno regolare.",
+    cosa: "Contributo straordinario al trasporto casa-scuola organizzato autonomamente. L'importo individuale dipende dalle domande e dalle risorse disponibili, entro il costo standard previsto. Fondo: 7.728,29 euro per Conselve e 4.383,66 euro per Terrassa Padovana; non sono importi individuali. Pagamento su conto intestato al richiedente.",
+    stato: "aperto",
+    scade: "2027-01-15",
+    quando: "Entro le ore 12:00 del 15 gennaio 2027.",
+    comeSiChiede: "Compila il modulo https://www.comune.conselve.pd.it/s3/2308/allegati/modulo-richiesta-contributo-2026.pdf, indicando IBAN. Allegati richiesti dall'avviso e dal modulo: documenti d'identità validi di richiedente e studente, codice fiscale del dichiarante, certificazione di disabilità, attestazione di iscrizione/frequenza o autocertificazione e, se necessario, titolo di soggiorno valido o ricevuta di rinnovo. Consegna al Protocollo di Conselve o Terrassa Padovana oppure via PEC a segreteria@pec.unioneconselvano.it. Informazioni: Servizi sociali, 049 9596563, servizisociali1@comune.conselve.pd.it.",
+    fonte: {
+      label: "Comune di Conselve · Avviso famiglie, notizia 09/12/2026",
+      url: "https://www.comune.conselve.pd.it/it/news/2095271"
+    },
+    verificatoIl: "23/12/2026",
+    nota: "L'importo effettivo dipende dalle risorse disponibili; verifica le condizioni con l'ufficio prima di presentare domanda."
+  },
+
+  {
+    id: "conegliano-erp-2026",
+    regione: "Veneto",
+    comuni: ["conegliano"],
+    titolo: "Conegliano: bando alloggi pubblici ERP 2026",
+    perChi:
+      "Chi ha la residenza anagrafica in Veneto quando presenta la domanda e un ISEE-ERP non superiore a 22.990 euro. Il bando indica anche i requisiti di cittadinanza o soggiorno, quelli relativi agli immobili e le altre condizioni di accesso. Si può partecipare in un solo Comune del Veneto.",
+    cosa:
+      "Assegnazione in affitto di alloggi di edilizia residenziale pubblica tramite graduatoria. La presenza nel nucleo di una persona con invalidità superiore ai due terzi vale 3 punti. La presenza di una persona con riconoscimento ai sensi dell’articolo 3, comma 3, della legge 104 vale 5 punti. Questi due punteggi non si sommano.",
+    stato: "aperto",
+    scade: "2026-12-28",
+    quando: "Domande dal 19 novembre 2026 fino alle ore 12:00 del 28 dicembre 2026.",
+    comeSiChiede:
+      "Online su https://erp.regione.veneto.it con SPID o CIE. Servono una DSU ISEE in corso di validità e una marca da bollo da 16 euro. Solo chi risiede a Conegliano può chiedere assistenza per caricare la domanda all’Ufficio casa: 0438 413418 o 0438 413212, dal lunedì al venerdì dalle 9:30 alle 12:30.",
+    fonte: {
+      label: "Comune di Conegliano · Bando ERP 2026 (PDF su ATER Treviso, 18/11/2026)",
+      url: "https://atertv.it/wp-content/uploads/2026/11/ERP-2026-CONEGLIANO.pdf",
+    },
+    verificatoIl: "23/11/2026",
+  },
+
   // ----------------------------------------------------------------- PIEMONTE
 
   {
@@ -1129,7 +1183,7 @@ export const BONUS: Bonus[] = [
     id: "torino-assistenza-domiciliare",
     regione: "Piemonte",
     comuni: ["torino"],
-    titolo: "Torino: assistenza a casa per persone con disabilità (assegni di cura e rimborsi)",
+    titolo: "Torino: aiuto a casa per persone con disabilità, con assegni di cura e rimborsi (assistenza domiciliare)",
     perChi:
       "Persone con disabilità, minori e adulte, che vogliono restare nella propria casa. Serve la valutazione dell'Unità Multidisciplinare di Valutazione delle Disabilità (U.M.V.D.), l'ISEE e un appuntamento con i servizi sociosanitari per il Progetto di Assistenza Individuale.",
     cosa:
@@ -1176,7 +1230,7 @@ export const BONUS: Bonus[] = [
     id: "roma-assegno-contributo-cura",
     regione: "Lazio",
     comuni: ["roma"],
-    titolo: "Roma Capitale: assegno di cura e contributo di cura (disabilità gravissima)",
+    titolo: "Roma: contributo mensile per vivere in famiglia con una disabilità gravissima (assegno di cura e contributo di cura)",
     perChi:
       "Persone con disabilità gravissima (fisica, psichica o sensoriale), minorenni, adulte e anziane, che vogliono restare in famiglia. Servono l'indennità di accompagnamento oppure la non autosufficienza ai sensi dell'allegato 3 del DPCM 159/2013, e almeno una delle condizioni dell'art. 3 del decreto ministeriale 26 settembre 2016. Non basta il verbale con accompagnamento: la disabilità gravissima deve essere riconosciuta dalle UVM.",
     cosa:
@@ -1187,11 +1241,11 @@ export const BONUS: Bonus[] = [
     comeSiChiede:
       "La scheda rimanda al sito di Roma Capitale (scheda INF117423) per contatti e moduli. Puoi anche chiedere informazioni al PUA o all'Agenzia per la Vita Indipendente.",
     fonte: {
-      label: "Agenzia per la Vita Indipendente di Roma Capitale · Assegno di cura e contributo di cura",
-      url: "https://www.vitaindipendenteroma.it/schede/assegno-di-cura-e-contributo-di-cura-caregiver/",
+      label: "Roma Capitale · Assegno di cura e contributo caregiver familiare per disabilità gravissima (scheda del servizio, non aggiornata di recente)",
+      url: "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF117423",
     },
-    verificatoIl: "13/10/2026",
-    nota: "La scheda non riporta la data di aggiornamento. L'assegno è sospeso con ricoveri di sollievo a carico del Fondo Sanitario Regionale, residenzialità continuativa o cambio di regione. Conferma importi e moduli con il Comune.",
+    verificatoIl: "24/11/2026",
+    nota: "Attenzione: la scheda ufficiale di Roma Capitale è vecchia e gli importi potrebbero essere cambiati. Prima di preparare la domanda chiama il PUA (Punto Unico di Accesso) del tuo Municipio: i numeri sono sul sito di Roma Capitale, alla pagina «Disabilità gravissima: presentazione nuove domande». L'assegno è sospeso con ricoveri di sollievo a carico del Fondo Sanitario Regionale, residenzialità continuativa o cambio di regione.",
   },
 
   // ----------------------------------------------------------- COMUNE DI FIUMICINO
@@ -1226,7 +1280,7 @@ export const BONUS: Bonus[] = [
     id: "brescia-vita-indipendente",
     regione: "Lombardia",
     comuni: ["brescia"],
-    titolo: "Contributi per progetti di vita indipendente (Ambito 1: Brescia e Collebeato)",
+    titolo: "Brescia e Collebeato: contributo per vivere in autonomia con un progetto personale (vita indipendente, Ambito 1)",
     perChi:
       "Persone con disabilità tra 18 e 64 anni residenti nell'Ambito Territoriale Sociale 1 di Brescia (Comuni di Brescia e Collebeato), con ISEE socio-sanitario inferiore a 30.000 euro e verbale di invalidità.",
     cosa:
@@ -1265,6 +1319,70 @@ export const BONUS: Bonus[] = [
 
   // ------------------------------------------------------------- MONZA
   {
+    id: "mantova-fna-2026-2027",
+    regione: "Lombardia",
+    comuni: ["mantova"],
+    titolo: "Distretto di Mantova: contributi per chi assiste in casa una persona non autosufficiente o con disabilità grave (Fondo Non Autosufficienza 2026/2027, ex Misura B2)",
+    perChi:
+      "Residenti in uno dei 14 Comuni del Distretto di Mantova, a casa propria: persone con disabilità con necessità di sostegno intensivo elevato e anziani non autosufficienti a basso bisogno assistenziale. ISEE sociosanitario fino a 25.000 euro per adulti e anziani, ISEE ordinario fino a 40.000 euro per i minori.",
+    cosa:
+      "Misura Sostegno (solo continuità): contributo per il caregiver familiare e per il personale di assistenza regolarmente impiegato. Misura Servizi: supporto e sollievo per i caregiver familiari e interventi per il benessere della persona. Gli importi non sono indicati nell'avviso consultato.",
+    stato: "attivo",
+    quando:
+      "Misura Sostegno (continuità, per chi ha già un progetto FNA 2024): domande dal 24/08/2026 al 12/09/2026, già chiuse. Misura Servizi, a sportello: dal 24/08/2026 al 31/10/2026 per il 2026 e dal 15/01/2027 al 31/10/2027 per il 2027.",
+    comeSiChiede:
+      "La Misura Sostegno si chiede al Comune di residenza. Per la Misura Servizi, l'avviso consultato non indica l'ufficio: chiedilo ai Servizi Sociali del tuo Comune.",
+    fonte: {
+      label: "Distretto di Mantova · Avviso FNA 2025-26, esercizio 2026-27 (pubblicato dal Comune di Castel d'Ario; delibera dell'Assemblea consortile n. 20 del 04/08/2026)",
+      url: "https://castel-d-ario-api.municipiumapp.it/s3/1591/allegati/misura-b2-2026/avviso_fna.pdf",
+    },
+    verificatoIl: "25/11/2026",
+    nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. La scadenza della Misura Sostegno è passata: vale solo per chi era già in carico.",
+  },
+  {
+    id: "monza-fna-2026-2027",
+    regione: "Lombardia",
+    comuni: ["monza", "brugherio"],
+    titolo: "Monza, Brugherio e Villasanta: contributi per chi assiste in casa una persona non autosufficiente o con disabilità grave (Fondo Non Autosufficienza 2026/2027, ex Misura B2)",
+    perChi:
+      "Anziani non autosufficienti a basso bisogno assistenziale e persone con disabilità con necessità di sostegno intensivo elevato, residenti a Monza, Brugherio e Villasanta.",
+    cosa:
+      "Misura Sostegno: contributo per il caregiver familiare, contributo per l'assistente personale regolarmente assunto, assegno di autonomia (Vita Indipendente). Misura Servizi: interventi di sollievo e a supporto del caregiver, voucher per minori e per adulti con disabilità. Gli importi dipendono dall'ISEE e non sono indicati nel documento consultato.",
+    stato: "attivo",
+    quando:
+      "Le nuove domande si accolgono fino a esaurimento delle risorse e comunque non oltre il 31/12/2027. Hanno la precedenza i progetti già in corso al 30/06/2026. Il documento consultato non indica una data di apertura né di scadenza.",
+    comeSiChiede:
+      "La domanda si presenta al Comune di residenza. Avviso e moduli (domanda e autodichiarazione caregiver) sono sulla pagina dell'Ambito. Informazioni: Servizio Sociale del Comune di residenza oppure Ufficio di Piano, tel. 039 2372074 / 039 2372020, ufficiodipiano@ambitodimonza.it.",
+    fonte: {
+      label: "Ambito di Monza · Accesso al Fondo Non Autosufficienza ex Misura B2 (Avviso pubblicato il 01/09/2026)",
+      url: "https://www.ambitodimonza.it/servizi/notizie/notizie_fase02.aspx?ID=10766",
+    },
+    verificatoIl: "30/11/2026",
+    nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. Mancano in app le soglie ISEE e gli importi: li trovi nell'Avviso d'Ambito. Le date di apertura e chiusura dell'Avviso non sono ancora confermate dall'Ufficio di Piano: chiedile all'ufficio (tel. 039 2372074) prima di preparare la domanda.",
+  },
+  {
+    id: "desenzano-trasporto-scolastico-disabilita-2026",
+    regione: "Lombardia",
+    comuni: ["desenzano-del-garda"],
+    titolo: "Contributo per il trasporto scolastico di alunni con disabilità a Desenzano del Garda 2026",
+    perChi:
+      "Alunni residenti a Desenzano del Garda che frequentano la scuola dell'infanzia, primaria o secondaria di primo grado (anche in un altro Comune), con certificazione di disabilità ai sensi dell'art. 3, comma 1 o 3, della legge 104/1992, accompagnati a scuola con un mezzo privato della famiglia. La domanda la presenta chi esercita la responsabilità genitoriale, l'affidatario o il tutore.",
+    cosa:
+      "Contributo economico alle famiglie per organizzare il trasporto a scuola. La quota di 58.904,51 euro del Fondo speciale per l'equità del livello dei servizi viene divisa tra i richiedenti ammessi: l'importo effettivo si sa solo dopo l'istruttoria. Riduzione del 50% se l'alunno usa il trasporto comunale solo per l'andata o solo per il ritorno. Pagamento con bonifico. Il Comune conclude l'istruttoria entro 60 giorni.",
+    stato: "aperto",
+    scade: "2026-12-08",
+    quando:
+      "Domande dalle ore 10:00 del 20/11/2026 alle ore 23:00 dell'08/12/2026 (data confermata dall'ufficio il 01/12/2026).",
+    comeSiChiede:
+      "Solo online con SPID, sul portale Elixforms del Comune di Desenzano del Garda. La domanda conta solo se viene inviata e protocollata: dopo l'invio non si può modificare. Aiuto alla compilazione: Settore Servizi all'istruzione, tel. 030 9994160, istruzione@comune.desenzano.brescia.it.",
+    fonte: {
+      label: "Comune di Desenzano del Garda · Avviso pubblico contributi trasporto scolastico studenti con disabilità, anno 2026 (PDF, artt. 1–3, inviato dal Settore Servizi all'istruzione il 01/12/2026)",
+      url: "https://www.comune.desenzano.brescia.it/ocmultibinary/download/9881/241871/2/2a76f28abacbc9fe97b1aa11a44d78a0.pdf/file/Avviso%2Bpubblico_erogazione%2Bcontributi%2Btrasporto%2Bpersone%2Bcon%2Bdisabilita.pdf",
+    },
+    verificatoIl: "02/12/2026",
+    nota: "L’avviso non indica una soglia ISEE né un elenco dettagliato dei documenti da allegare. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda.",
+  },
+  {
     id: "bollate-trasporto-scolastico-disabilita-2026-2027",
     regione: "Lombardia",
     comuni: ["bollate"],
@@ -1294,38 +1412,53 @@ export const BONUS: Bonus[] = [
       "Residenti nel periodo interessato che frequentano la scuola primaria o secondaria di primo grado, con certificazione della legge 104 oppure invalidità con accompagnamento o frequenza.",
     cosa:
       "Contributo da 350 a 4.383,66 euro, con possibile superamento della soglia alle condizioni del bando.",
-    stato: "aperto",
+    stato: "chiuso",
     quando:
-      "Domande entro il 15/11/2026.",
+      "Scaduto: le domande erano da presentare entro il 15/11/2026. Chiedi al Comune se è prevista una nuova finestra.",
     comeSiChiede:
       "Le modalità sono nell'avviso del Comune di Legnano, nella pagina indicata come fonte.",
     fonte: {
       label: "Comune di Legnano · Contributo trasporto scolastico (aggiornata il 30/09/2026)",
       url: "https://comune.legnano.mi.it/notizie/3654974/richiesta-contributo-trasporto-scolastico",
     },
-    verificatoIl: "10/11/2026",
+    verificatoIl: "20/11/2026",
     nota: "Il bando è per l'anno scolastico 2025/26 e scade tra pochi giorni: non aspettare l'ultimo giorno. Requisiti riassunti: valgono tutte le condizioni dell'avviso.",
   },
   {
     id: "magenta-misura-sostegno-servizi-2026-2027",
     regione: "Lombardia",
-    comuni: ["magenta"],
+    comuni: [
+      "arluno",
+      "bareggio",
+      "boffalora-sopra-ticino",
+      "casorezzo",
+      "corbetta",
+      "magenta",
+      "marcallo-con-casone",
+      "mesero",
+      "ossona",
+      "robecco-sul-naviglio",
+      "santo-stefano-ticino",
+      "sedriano",
+      "vittuone",
+    ],
     titolo: "Misura Sostegno e Misura Servizi 2026/2027 (ex Misura B2) nell'Ambito Magentino",
     perChi:
-      "Residenti nell'Ambito che restano a domicilio e hanno la certificazione prevista. ISEE sociosanitario fino a 25.000 euro per adulti e anziani, ISEE ordinario fino a 40.000 euro per i minori.",
+      "Persone di ogni età residenti in uno dei 13 Comuni dell'Ambito che vivono a casa: persone con disabilità che hanno bisogno di un sostegno molto intenso (minori e adulti) e anziani non autosufficienti dai 70 anni. Serve la condizione di gravità della legge 104 (articolo 3, comma 3), oppure l'indennità di accompagnamento, oppure il certificato di disabilità del decreto legislativo 62/2024. ISEE sociosanitario fino a 25.000 euro per adulti e anziani, ISEE ordinario fino a 40.000 euro per i minori con disabilità.",
     cosa:
-      "Caregiver familiare: 100 euro al mese. Assistente personale assunto: 400, 700 o 800 euro al mese secondo il contratto.",
+      "Misura Sostegno: buono per il caregiver familiare di 100 euro al mese (al massimo 12 mesi); per l'assistente familiare con contratto regolare 400 euro al mese (meno di 20 ore a settimana), 700 euro (da 20 a 40 ore) o 800 euro (convivente, 54 ore a settimana). Misura Servizi: interventi di sollievo e di supporto al caregiver, formazione, socializzazione e autonomia, fino a 3.000 euro per le persone con disabilità e 4.800 euro per gli anziani non autosufficienti, da gennaio a dicembre 2027. Un solo buono sociale per famiglia.",
     stato: "aperto",
+    scade: "2026-12-04",
     quando:
-      "Domande entro il 04/12/2026, ore 12:00.",
+      "Domande dalle 08:00 del 06/11/2026 alle 12:00 del 04/12/2026. Se la certificazione di gravità è ancora in corso, si può presentare la domanda e consegnare i documenti entro il 20/12/2026.",
     comeSiChiede:
-      "Le modalità sono nell'avviso dell'Ambito di Magenta, nella pagina indicata come fonte.",
+      "Solo online, sulla piattaforma iCARE, con SPID o CIE. Servono documento d'identità, verbale o certificazione (oppure accompagnamento), ISEE 2026 e, se richiesto, il contratto dell'assistente. Per la Misura Sostegno serve un IBAN intestato a chi riceve il buono. Se l'ufficio chiede documenti in più, bisogna rispondere entro 3 giorni lavorativi. Dopo la domanda c'è una valutazione dell'assistente sociale.",
     fonte: {
-      label: "Ambito Magentino · Misura Sostegno e Misura Servizi, avviso 2026/2027 (aggiornata il 10/11/2026)",
+      label: "Ambito Magentino · Misura Sostegno e Misura Servizi, avviso del 03/11/2026 (pagina aggiornata il 13/11/2026, controllata il 02/12/2026)",
       url: "https://pdzmagentino.comune.magenta.mi.it/novita/notizia/misura-sostegno-e-misura-servizi-ex-misura-b2-avviso-pubblico-2026-2027/",
     },
-    verificatoIl: "10/11/2026",
-    nota: "Requisiti riassunti: valgono tutte le condizioni dell'avviso integrale.",
+    verificatoIl: "02/12/2026",
+    nota: "Chi aveva già chiesto la continuità della vecchia Misura B2 fino al 31/12/2026 non deve ripresentare la domanda, salvo cambi al progetto o richiesta di una misura in più. La valutazione non garantisce il finanziamento, che dipende dai fondi. Non si può avere la misura insieme ad accoglienza residenziale definitiva, ex Misura B1, PRO.VI per l'assistente personale e RSA Aperta; per la Misura Sostegno anche con HCP e Prestazione Universale. Le regole complete sono nell'avviso integrale, in particolare l'articolo 4.",
   },
   {
     id: "lodi-misura-sostegno-servizi-2026-2027",
@@ -1345,8 +1478,8 @@ export const BONUS: Bonus[] = [
       label: "Ufficio di Piano di Lodi · Misura Sostegno e Misura Servizi (aggiornamento non indicato)",
       url: "https://www.ufficiodipiano.lodi.it/attivita-dettaglio.php?id=162",
     },
-    verificatoIl: "10/11/2026",
-    nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda.",
+    verificatoIl: "24/11/2026",
+    nota: "Attenzione: abbiamo trovato questo avviso solo sul sito dell'Ufficio di Piano di Lodi e non abbiamo trovato una conferma sul sito del Comune o di Regione Lombardia. Prima di preparare la domanda chiama l'Ufficio di Piano: 0371 442905, da lunedì a venerdì dalle 9 alle 13. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi.",
   },
   {
     id: "parabiago-misura-sostegno-servizi-2026-2027",
@@ -1499,6 +1632,26 @@ export const BONUS: Bonus[] = [
     nota: "Pagina della Regione aggiornata il 16/06/2026. Gli importi dipendono dalla valutazione e dal budget dell'Ambito: conferma con il Servizio sociale.",
   },
   {
+    id: "fvg-contributo-caregiver-familiari",
+    regione: "Friuli-Venezia Giulia",
+    titolo: "Contributo regionale ai caregiver familiari",
+    perChi:
+      "Caregiver familiari (coniuge, partner di unione civile, convivente di fatto, familiare o affine entro il secondo grado; il terzo grado nei casi dell'art. 33, comma 3, Legge 104/1992) residenti in Friuli-Venezia Giulia, che assistono a casa una persona residente in regione non autosufficiente: invalida con bisogno di assistenza globale e continua di lunga durata, oppure con indennità di accompagnamento. ISEE del nucleo del caregiver fino a 30.000 euro. Hanno priorità i caregiver di persone con disabilità gravissima. Non può chiederlo chi lo ha già ricevuto in passato né un secondo caregiver principale per la stessa persona.",
+    cosa:
+      "300 euro al mese per un massimo di 12 mesi, dentro un progetto personalizzato. Per il 2026 la Regione ha messo 702.000 euro dal Fondo statale e 400.000 euro propri.",
+    stato: "attivo",
+    quando:
+      "Ogni Ambito territoriale sociale pubblica il suo bando entro 30 giorni da quando riceve i fondi regionali; le domande vanno presentate entro 60 giorni dalla pubblicazione. A fondi esauriti il procedimento si chiude, senza lista d'attesa, fino a nuova assegnazione.",
+    comeSiChiede:
+      "Ci si rivolge al Servizio sociale del Comune o al punto unico di accesso per la valutazione in équipe; la domanda va presentata all'Ambito territoriale sociale, secondo il suo bando.",
+    fonte: {
+      label: "Regione FVG · Contributi ai caregiver familiari",
+      url: "https://www.regione.fvg.it/rafvg/cms/RAFVG/salute-sociale/interventi-socio-sanitari/FOGLIA23/",
+    },
+    verificatoIl: "22/11/2026",
+    nota: "Pagina della Regione aggiornata il 16/11/2026. Non sappiamo se il tuo Ambito ha già pubblicato il bando 2026 e quando scade: chiedilo al Servizio sociale del tuo Comune. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda. Ambito Friuli Centrale (Comune di Udine, ente gestore): nella risposta scritta del 09/12/2026 il Comune scrive che gli uffici stanno definendo gli aspetti organizzativi e che il bando non è ancora pubblicato; tempi di apertura, criteri, modalità, documenti e contatti saranno pubblicati sul sito del Comune di Udine.",
+  },
+  {
     id: "fvg-barriere-architettoniche",
     regione: "Friuli-Venezia Giulia",
     titolo: "Contributo regionale per abbattere le barriere architettoniche in casa",
@@ -1518,12 +1671,35 @@ export const BONUS: Bonus[] = [
     nota: "Pagina della Regione aggiornata il 24/03/2026. Chiedi al Comune i tempi di istruttoria e il modulo aggiornato.",
   },
 
+  // ------------------------------------------------------------ COMUNE DI TRIESTE (24/11/2026)
+  {
+    id: "trieste-sostegno-socio-educativo-invernale-2026-27",
+    regione: "Friuli-Venezia Giulia",
+    comuni: ["trieste"],
+    titolo: "Sostegno socio-educativo extrascolastico invernale, anno scolastico 2026/2027",
+    perChi:
+      "Minori e giovani adulti con disabilità che vogliono un supporto socio-educativo nei ricreatori, nel Servizio Integrativo Scolastico (S.I.S.), nei gruppi adolescenti e nei doposcuola privati.",
+    cosa:
+      "Un servizio di sostegno socio-educativo durante le attività extrascolastiche invernali. Non è un contributo in denaro: gli importi non sono indicati nell'avviso.",
+    stato: "attivo",
+    quando:
+      "L'avviso, pubblicato il 23/07/2026, dice che le domande di iscrizione online sono attive. Non indica una data di scadenza.",
+    comeSiChiede:
+      "Online dal portale Trieste Sociale, entrando con LoginFVG (SPID, CIE o CNS). L'avviso non indica recapiti. Per il servizio estivo dello stesso ufficio il portale indica minori.con.disabilita@comune.trieste.it.",
+    fonte: {
+      label: "Comune di Trieste · Trieste Sociale, avviso sostegno socio-educativo extra scolastico invernale AS 2026/2027",
+      url: "https://servizisociali.online.trieste.it/",
+    },
+    verificatoIl: "24/11/2026",
+    nota: "L'avviso non scrive una scadenza: chiedi conferma all'ufficio prima di preparare la domanda.",
+  },
+
   // ------------------------------------------------------------------ SARDEGNA
   {
     id: "cagliari-legge-162-98-piani-2026",
     regione: "Sardegna",
     comuni: ["cagliari"],
-    titolo: "Piani personalizzati di sostegno (Legge 162/98), anno 2026",
+    titolo: "Cagliari: finanziamento di un piano personale di sostegno per chi ha una disabilità grave (Legge 162/98, anno 2026)",
     perChi:
       "Persone con disabilità grave riconosciuta ai sensi dell'art. 3, comma 3, della Legge 104/1992 (nuove domande). Chi ha già un piano deve aggiornare l'ISEE socio-sanitario ristretto 2026 o chiedere modifiche delle condizioni sanitarie e sociali.",
     cosa:
@@ -1618,7 +1794,7 @@ export const BONUS: Bonus[] = [
     id: "venezia-contributo-residenzialita",
     regione: "Veneto",
     comuni: ["venezia"],
-    titolo: "Contributo economico per la residenzialità",
+    titolo: "Venezia: contributo per pagare la retta di una struttura residenziale (residenzialità)",
     perChi:
       "Persone con disabilità certificata di 18-64 anni che hanno bisogno di una struttura residenziale accreditata, con autorizzazione dell'UVMD o del servizio competente; persone con problemi di salute mentale in carico al Dipartimento di Salute Mentale dell'ULSS 3 Serenissima. Ultima residenza nel Comune di Venezia; ISEE entro i limiti del regolamento comunale (soglie non scritte nella pagina).",
     cosa:
@@ -1656,7 +1832,7 @@ export const BONUS: Bonus[] = [
     id: "padova-sostegno-caregiver-familiare",
     regione: "Veneto",
     comuni: ["padova"],
-    titolo: "Sostegno economico al caregiver familiare di persone con disabilità",
+    titolo: "Padova: contributo per chi assiste in famiglia una persona con disabilità (sostegno al caregiver familiare)",
     perChi:
       "Caregiver familiari che assistono coniuge, partner di unione civile o convivente di fatto, un familiare o un affine fino al secondo grado non autosufficiente. Serve l'ISEE sociosanitario della persona assistita.",
     cosa:
@@ -1682,22 +1858,23 @@ export const BONUS: Bonus[] = [
       "Persone ospiti di strutture residenziali autorizzate (aree anziani, disabilità, salute mentale) e loro familiari che pagano la retta. Per i familiari paganti: requisiti di territorio e ISEE ordinario e ISEE sociosanitario residenze non superiori a 25.000 euro. Per gli ospiti che pagano da soli valgono requisiti specifici di residenza e ISEE: leggi l'avviso.",
     cosa:
       "Contributo di 250 euro al mese, fino a 12 mensilità e 3.000 euro all'anno, per le rette delle strutture residenziali.",
-    stato: "aperto",
-    quando: "Domande entro il 16/11/2026.",
+    stato: "scaduto",
+    scade: "2026-11-16",
+    quando: "Termine scaduto il 16/11/2026 («termine perentorio» nella pagina del Comune). Nella pagina non c'è nessuna proroga.",
     comeSiChiede:
       "Con l'apposito modulo, per PEC, raccomandata o al protocollo del Comune di Ancona.",
     fonte: {
       label: "Comune di Ancona · Rette per strutture residenziali: contributi economici (pagina del 05/11/2026)",
       url: "https://www.comune.ancona.it/it/page/rette-per-strutture-residenziali-contributi-economici-a-sostegno-delle-famiglie-e-degli-ospiti",
     },
-    verificatoIl: "10/11/2026",
-    nota: "Scade il 16/11/2026.",
+    verificatoIl: "20/11/2026",
+    nota: "Domande chiuse il 16/11/2026. Per sapere se ci saranno nuove aperture chiedi all'Ufficio di Promozione Sociale del Comune.",
   },
   {
     id: "salerno-assegni-di-cura",
     regione: "Campania",
     comuni: ["salerno"],
-    titolo: "Assegni di cura (Fondo per la Non Autosufficienza)",
+    titolo: "Salerno: assegno mensile per chi assiste a casa una persona non autosufficiente (assegni di cura, Fondo per la Non Autosufficienza)",
     perChi:
       "Persone con bisogno socio-sanitario complesso che hanno un Piano di Assistenza Individuale definito dall'Unità di Valutazione Integrata, e le famiglie che le assistono. Servono ISEE e ObsiM; la pagina non scrive soglie.",
     cosa:
@@ -1754,6 +1931,26 @@ export const BONUS: Bonus[] = [
     },
     verificatoIl: "11/11/2026",
     nota: "Importi 2026 letti sulla pagina «Pagamento dell'assegno di cura» della Provincia. Novità di settembre 2026: per il primo livello, chi ha almeno 70 anni e un riconoscimento definitivo della legge 104 (art. 3, comma 3), non soggetto a revisione, ha una procedura semplificata: per le domande prima del 1° ottobre 2026 serve una richiesta scritta, per quelle successive, con i requisiti, il livello è assegnato d'ufficio.",
+  },
+  {
+    id: "taa-copertura-previdenziale-assistenza-familiari",
+    regione: "Trentino-Alto Adige",
+    titolo: "Contributo per la pensione di chi assiste un familiare non autosufficiente (Regione)",
+    perChi:
+      "Chi assiste a casa un familiare non autosufficiente: in provincia di Bolzano il familiare deve essere inserito nel 2°, 3° o 4° livello di assistenza dell'assegno di cura; in provincia di Trento deve ricevere l'indennità di accompagnamento. Chi assiste non deve avere una pensione diretta né fare contemporaneamente un lavoro, e serve la residenza ininterrotta in Trentino-Alto Adige da almeno 5 anni (oppure da almeno 1 anno con 15 anni di residenza nell'arco della vita). Può essere chi non lavora e può versare i contributi volontari, chi è in aspettativa non retribuita senza copertura, chi ha un part-time fino al 70%, un lavoratore autonomo o un collaboratore domestico. Non conta la situazione economica della famiglia.",
+    cosa:
+      "Un contributo per la pensione (obbligatoria o complementare) durante i periodi di assistenza a casa. Fino a 4.000 euro l'anno per chi non lavora, per gli autonomi e per la previdenza complementare; fino a 2.000 euro l'anno per il part-time. Per la pensione obbligatoria e volontaria è un rimborso: i contributi si pagano prima all'INPS o alla propria cassa. La Regione indica anche il bollo da 16 euro.",
+    stato: "attivo",
+    quando:
+      "La domanda va presentata ogni anno. Provincia di Trento: entro il 31 dicembre dell'anno successivo ai versamenti (per la previdenza complementare, entro il 31 dicembre dell'anno successivo all'assistenza). Provincia di Bolzano: entro il 31 ottobre dell'anno successivo ai versamenti.",
+    comeSiChiede:
+      "Presso un qualsiasi patronato del Trentino-Alto Adige. Chi risiede in provincia di Bolzano può rivolgersi anche all'Agenzia ASSE della Provincia. Per informazioni: Ufficio previdenza della Regione, telefono 0461 201444, email previdenza@regione.taa.it (lunedì-giovedì 8.45-12.30 e 14.30-16.00, venerdì 8.45-12.30).",
+    fonte: {
+      label: "Regione Trentino-Alto Adige · Copertura previdenziale periodi di assistenza a familiari non autosufficienti (pagina aggiornata il 06/03/2026)",
+      url: "https://www.regione.taa.it/Servizi/Copertura-previdenziale-periodi-di-assistenza-a-familiari-non-autosufficienti",
+    },
+    verificatoIl: "24/11/2026",
+    nota: "Gli orari e i recapiti dell'ufficio possono cambiare: conferma all'ufficio prima di andare.",
   },
   {
     id: "vda-fondo-inclusione-autismo-2026",
@@ -1814,48 +2011,6 @@ export const BONUS: Bonus[] = [
     },
     verificatoIl: "10/11/2026",
     nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. Valgono tutte le condizioni dell'avviso, anche per i fratelli nella stessa scuola.",
-  },
-  {
-    id: "catanzaro-assegno-cura-gravissima-fna-2022",
-    regione: "Calabria",
-    comuni: ["catanzaro"],
-    titolo: "Assegno di cura per la disabilità gravissima a Catanzaro (FNA 2022)",
-    perChi:
-      "Residenti nell'ATS di Catanzaro con disabilità gravissima (DM 26/09/2016), invalidità civile al 100% con accompagnamento e legge 104 art. 3 comma 3. ISEE sociosanitario fino a 50.000 euro, 65.000 euro per i minorenni; altre condizioni e incompatibilità sono nell'avviso.",
-    cosa:
-      "1.000 euro al mese per la dipendenza vitale con assistenza continua nelle 24 ore, 600 euro al mese per le altre condizioni di disabilità gravissima, secondo la valutazione.",
-    stato: "aperto",
-    quando:
-      "Domande entro il 19/11/2026.",
-    comeSiChiede:
-      "Con la modulistica dell'avviso del Comune di Catanzaro, scaricabile dalla pagina indicata come fonte.",
-    fonte: {
-      label: "Comune di Catanzaro · Avviso per il supporto alle persone in condizione di disabilità gravissima (pubblicato il 21/10/2026)",
-      url: "https://www.comune.catanzaro.it/novita/pubblicato-lavviso-per-il-supporto-alle-persone-in-condizione-di-disabilita-gravissima-e-al-nucleo-familiare-di-appartenenza-domande-entro-il-19-novembre/",
-    },
-    verificatoIl: "10/11/2026",
-    nota: "Scade tra pochi giorni: non aspettare l'ultimo giorno. Valgono tutte le condizioni dell'avviso integrale.",
-  },
-  {
-    id: "reggio-calabria-assegno-cura-gravissima-fna-2022",
-    regione: "Calabria",
-    comuni: ["reggio-calabria"],
-    titolo: "Assegno di cura e autonomia per la disabilità gravissima a Reggio Calabria (FNA 2022)",
-    perChi:
-      "Persone con disabilità gravissima secondo il DM 26/09/2016, con valutazione multidimensionale. ISEE sociosanitario fino a 50.000 euro, 65.000 euro per i minorenni. L'elenco completo dei requisiti è nell'allegato dell'avviso.",
-    cosa:
-      "Assegno per 12 mensilità riferite a gennaio-dicembre 2026, entro le risorse disponibili. L'importo individuale non è indicato nella pagina del Comune.",
-    stato: "aperto",
-    quando:
-      "Domande entro il 20/11/2026.",
-    comeSiChiede:
-      "Con la modulistica dell'avviso, trasmessa tramite PEC al Comune.",
-    fonte: {
-      label: "Comune di Reggio Calabria · Avviso assegno di cura e autonomia per la disabilità gravissima (21/10/2026)",
-      url: "https://comune.reggio-calabria.it/Notizie/Details/8681",
-    },
-    verificatoIl: "10/11/2026",
-    nota: "Scade tra pochi giorni: non aspettare l'ultimo giorno. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. Requisiti completi e importo non verificati: leggi l'allegato dell'avviso.",
   },
   // --- Raccolta 30/10/2026: Molise (misura regionale valida per tutta la Regione) ---
   {
@@ -1938,6 +2093,26 @@ export const BONUS: Bonus[] = [
 
   // ---------------------------------------------------------------- CAMPANIA
   {
+    id: "abruzzo-vita-indipendente-2026",
+    regione: "Abruzzo",
+    titolo: "Vita indipendente: sostegno ai progetti 2026",
+    perChi:
+      "Persone adulte con disabilità e necessità di sostegno elevato o molto elevato, che vogliono un progetto personalizzato di vita indipendente con assistenza personale scelta da loro (legge regionale 57/2012). Chi aveva già un progetto lo conferma con lo stesso avviso.",
+    cosa:
+      "Il finanziamento del progetto di assistenza personale. L'importo mensile dipende dal livello di bisogno di assistenza; gli importi non sono indicati nei testi letti. La Regione ha stanziato circa 12 milioni di euro, per finanziare almeno 1.380 progetti (notizia del 17/11/2026).",
+    stato: "chiuso",
+    quando:
+      "Avviso 2026: richiesta o conferma al Comune entro il 31 gennaio 2026. La Regione pubblica un nuovo avviso ogni anno: la data del prossimo non è ancora indicata.",
+    comeSiChiede:
+      "Al Comune di residenza, con il progetto personalizzato e il modello di domanda allegati all'avviso. Per il prossimo avviso chiedi all'Ufficio sociale del tuo Comune o all'Ambito distrettuale sociale.",
+    fonte: {
+      label: "Regione Abruzzo · Per la Vita Indipendente stanziati circa 12 milioni di euro (17/11/2026)",
+      url: "https://www.regione.abruzzo.it/notizie/sociale-la-vita-indipendente-stanziati-circa-12-milioni-di-euro",
+    },
+    verificatoIl: "20/11/2026",
+    nota: "Fondi del programma regionale FSE+ 2021-2027. La scadenza del 31/01/2026 è scritta negli avvisi pubblicati dai Comuni abruzzesi (L'Aquila, Silvi, Atri, Teramo). Non abbiamo potuto aprire la pagina della Regione: i numeri dello stanziamento vengono dall'anteprima ufficiale della notizia.",
+  },
+  {
     id: "campania-registro-caregiver",
     regione: "Campania",
     titolo: "Registro regionale dei caregiver familiari",
@@ -2012,6 +2187,26 @@ export const BONUS: Bonus[] = [
   },
 
   // ------------------------------------------------------------ COMUNE DI LESIGNANO DE' BAGNI
+  {
+    id: "basilicata-disabilita-gravissima",
+    regione: "Basilicata",
+    titolo: "Contributo per l'assistenza a casa di persone con disabilità gravissima",
+    perChi:
+      "Familiari residenti in Basilicata che hanno in casa una persona con disabilità gravissima (art. 3 del D.M. 26 settembre 2016) e le prestano cura, direttamente o pagando altri familiari o terzi. La persona deve essere residente in Basilicata da almeno 6 mesi dalla pubblicazione dell'avviso, essere non autosufficiente secondo la direttiva regionale e avere la certificazione medico-specialistica delle strutture sanitarie regionali. I familiari devono convivere con lei o garantire la presenza in casa.",
+    cosa:
+      "500 euro al mese (D.G.R. 1037/2018). Non spetta per periodi inferiori a 15 giorni di un mese. Non si cumula con altri contributi, come quelli per SLA o stato vegetativo e l'assegno di cura. Lo paga il Comune capofila dell'Ambito socio-territoriale, finché i requisiti restano e fino a esaurimento delle risorse.",
+    stato: "attivo",
+    quando:
+      "La pagina dell'avviso non indica né una scadenza né la data di pubblicazione. Le domande sono esaminate in ordine di arrivo e il contributo parte dal mese di presentazione.",
+    comeSiChiede:
+      "Si compila online il modello A sul portale regionale dell'avviso (con l'aiuto, se vuoi, dell'Ufficio sociale del Comune), poi si stampa in tre copie, si firma e si consegna con i documenti al Comune di residenza, a mano o per PEC. Servono: certificato di invalidità, certificazione medico-specialistica, stato di famiglia storico, autocertificazioni sull'assistenza e ISEE sociosanitario (o ISEE minorenni).",
+    fonte: {
+      label: "Regione Basilicata · Avviso Disabilità Gravissime",
+      url: "https://gravissimi.regione.basilicata.it/cose.html",
+    },
+    verificatoIl: "20/11/2026",
+    nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda. La Regione ha comunicato che le risorse del Fondo non autosufficienze 2022-2024 sono state trasferite agli Ambiti a novembre 2024.",
+  },
   {
     id: "lesignano-voucher-sportivi-2026-2027",
     regione: "Emilia-Romagna",
@@ -2112,7 +2307,7 @@ export const BONUS: Bonus[] = [
     id: "perugia-vita-indipendente-2026",
     regione: "Umbria",
     comuni: ["perugia"],
-    titolo: "Vita indipendente 2026: contributo per progetti personali (Zona sociale 2: Perugia, Corciano, Torgiano)",
+    titolo: "Perugia, Corciano e Torgiano: contributo per vivere in autonomia con un progetto personale (vita indipendente 2026, Zona sociale 2)",
     perChi:
       "Persone con disabilità grave (legge 104/1992, art. 3 comma 3), tra 18 e 64 anni, residenti a Perugia, Corciano o Torgiano, con i requisiti dell'avviso. Serve l'ISEE in corso di validità.",
     cosa:
@@ -2138,18 +2333,17 @@ export const BONUS: Bonus[] = [
       "Anziani non autosufficienti e adulti con disabilità. Servono un PAI valido (prestazioni sociosanitarie) oppure la Scheda di valutazione sociale (prestazioni socioassistenziali) e un ISEE ordinario fino a 40.000 euro. Per le prestazioni non residenziali serve anche l'ISEE ristretto: fino a 10.000 euro per gli adulti con disabilità e fino a 20.000 euro per gli anziani non autosufficienti.",
     cosa:
       "Copertura della quota sociale di servizi a ciclo diurno e a casa, con compartecipazione. La seconda finestra riguarda prestazioni dal 1° gennaio al 30 giugno 2027, fino a sei mesi.",
-    stato: "aperto",
-    scade: "2026-11-30",
+    stato: "chiuso",
     quando:
-      "Seconda finestra: dalle 12:00 del 30 ottobre alle 12:00 del 30 novembre 2026 (art. 8, comma 1, pagine 12-13 dell'avviso).",
+      "La seconda finestra di domanda non è stata attivata: lo dice la determina dirigenziale n. 933 del 28/10/2026 della Regione Puglia. Per ora non ci sono domande aperte.",
     comeSiChiede:
       "Online sulla piattaforma regionale PugliaSociale con identità digitale. La domanda la presenta la persona, un familiare di riferimento o un delegato; poi il gestore del servizio abbina la persona al servizio.",
     fonte: {
-      label: "Regione Puglia · Avviso Buoni Servizio 2026/2027 (testo pubblicato dal Comune di Taranto)",
-      url: "https://comune.taranto.it/it/news/buoni-servizio-2026-2027-per-anziani-e-persone-con-disabilita-aperto-il-nuovo-avviso-regionale?type=3",
+      label: "Regione Puglia · Albo Pretorio, determina n. 933 del 28/10/2026 (non attivazione della seconda finestra), controllata il 02/12/2026",
+      url: "https://albonline.regione.puglia.it/web/guest/archivio",
     },
-    verificatoIl: "10/11/2026",
-    nota: "La seconda finestra non è garantita in ogni Ambito (art. 8, comma 3: servono fondi residui di almeno 15.000 euro o finanziamenti aggiuntivi). I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda.",
+    verificatoIl: "02/12/2026",
+    nota: "La delibera di giunta regionale n. 1423 del 21/10/2026 aggiunge 4.747.000 euro, ma solo per finanziare le domande della prima finestra che erano ammissibili e non erano state finanziate: non riapre le domande. Per novità chiedi al tuo Ambito sociale o alla Regione Puglia.",
   },
   {
     id: "messina-tessere-ast-2027-2028",
@@ -2163,12 +2357,12 @@ export const BONUS: Bonus[] = [
     scade: "2026-11-23",
     quando: "Dal 27 ottobre 2026 alle 16:30 del 23 novembre 2026.",
     comeSiChiede:
-      "Si consegnano il modulo e gli allegati al Front-office Politiche sociali, Palazzo Satellite, piazza della Repubblica 40. La pagina non dice se può presentarla un rappresentante.",
+      "Si consegnano il modulo e gli allegati al Front-office Politiche sociali, Palazzo Satellite, piazza della Repubblica 40: lunedì-venerdì 8:30-12:30; martedì e giovedì anche 14:30-16:30. La pagina non dice se può presentarla un rappresentante.",
     fonte: {
       label: "Comune di Messina · Avviso tessere AST 2027/2028 (27/10/2026)",
-      url: "https://comune.messina.it/it/news/6488620",
+      url: "https://www.comune.messina.it/Novita/Comunicati/Tessere-AST-per-persone-con-disabilita-al-via-le-domande-per-il-biennio-2027-2028",
     },
-    verificatoIl: "10/11/2026",
+    verificatoIl: "19/11/2026",
   },
   {
     id: "vda-vita-indipendente-art22",
@@ -2197,17 +2391,17 @@ export const BONUS: Bonus[] = [
     perChi:
       "Persone con disabilità grave (legge 104, art. 3, comma 3) prive del sostegno familiare, da 18 a 64 anni (oltre i 64 solo per chi è già beneficiario), residenti in Puglia da almeno un anno, nelle condizioni familiari previste dall'art. 2 dell'avviso. È incompatibile con Pro.V.I. (linee A e C), Patto di cura e Sostegno familiare. Serve l'ISEE ordinario; la soglia non è indicata nella fonte.",
     cosa: "Un budget fino a 15.000 euro per un progetto personalizzato, per un massimo di 12 mesi.",
-    stato: "attivo",
+    stato: "aperto",
     scade: "2026-12-16",
     quando:
-      "Le domande si aprono alle 12:00 del 16 novembre 2026 e si chiudono alle 12:00 del 16 dicembre 2026 (art. 7 dell'avviso). Finora non è aperto.",
+      "Domande aperte dalle 12:00 del 16 novembre 2026 alle 12:00 del 16 dicembre 2026 (art. 7 dell'avviso).",
     comeSiChiede:
       "Online sulla piattaforma regionale PugliaSociale con SPID, CIE o CNS. La domanda la presenta la persona, un familiare di riferimento o un delegato.",
     fonte: {
       label: "Regione Puglia · Avviso Dopo di Noi (testo pubblicato dal Comune di Altamura, 06/11/2026)",
       url: "https://www.comune.altamura.ba.it/it/news/avviso-pubblico-dei-progetti-personalizzati-dopo-di-noi-linea-b",
     },
-    verificatoIl: "11/11/2026",
+    verificatoIl: "19/11/2026",
     nota: "Fondi dell'annualità 2024, determina n. 1722 del 03/11/2026. Chi ha rinunciato alla graduatoria Linea A o ha un progetto Dopo di Noi attivo ha condizioni particolari: leggi l'art. 2. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda.",
   },
   {
@@ -2233,7 +2427,7 @@ export const BONUS: Bonus[] = [
     id: "prato-vita-indipendente-chi-fa-da-se",
     regione: "Toscana",
     comuni: ["prato"],
-    titolo: "Progetti di vita indipendente «Chi fa da sé» (Zona pratese)",
+    titolo: "Zona pratese: rimborso spese per vivere in autonomia (progetti di vita indipendente «Chi fa da sé»)",
     perChi:
       "Persone con disabilità e grave limitazione dell'autonomia, residenti nella Zona pratese, con la legge 104 (art. 3, comma 3), maggiori di 18 anni e capaci di autodeterminazione, anche con un sostegno. Soglia e tipo di ISEE non sono indicati nella fonte.",
     cosa:
@@ -2248,8 +2442,8 @@ export const BONUS: Bonus[] = [
       label: "Società della Salute Area Pratese · Avviso progetti di Vita Indipendente «Chi fa da sé»",
       url: "https://www.sds.prato.it/it/bacheca/bandi-avvisi/attivi/progetti-vita-indipendente/pagina1182.html",
     },
-    verificatoIl: "11/11/2026",
-    nota: "Pagina della Società della Salute aggiornata il 04/08/2025. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda.",
+    verificatoIl: "24/11/2026",
+    nota: "Pagina della Società della Salute aggiornata il 04/08/2025. Il servizio è confermato anche sul sito del Comune di Prato, ma le date e le risorse vanno controllate. Per informazioni scrivi a vitaindipendente.prato@uslcentro.toscana.it oppure chiama il Numero Verde 800 922 912 del Servizio Sociale della Società della Salute. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi.",
   },
   {
     id: "piemonte-esenzione-bollo-disabilita",
@@ -2272,24 +2466,6 @@ export const BONUS: Bonus[] = [
   },
   // --- Raccolta 11/11/2026 (3): bandi comunali con scadenza dopo il 10 novembre ---
   {
-    id: "sassari-trasporto-scolastico-autonomo-2026",
-    regione: "Sardegna",
-    comuni: ["sassari"],
-    titolo: "Rimborso del trasporto scolastico organizzato dalla famiglia (2026)",
-    perChi:
-      "Famiglie di alunni di 3-14 anni residenti a Sassari, con disabilità grave (legge 104, art. 3, comma 3), che frequentano l'infanzia, la primaria o la secondaria di primo grado e non usano il trasporto scolastico comunale. L'ISEE decide la priorità: senza ISEE o con ISEE irregolare la domanda va in coda.",
-    cosa: "Un rimborso calcolato a 0,55 euro per chilometro, secondo il percorso e i limiti dell'avviso. Non è un importo fisso per famiglia.",
-    stato: "aperto",
-    scade: "2026-11-23",
-    quando: "Domande entro le 23:59 del 23/11/2026. Pagina del Comune aggiornata il 03/11/2026.",
-    comeSiChiede: "Con il modulo dell'avviso del Comune di Sassari: leggi la pagina e il PDF dell'avviso per i documenti e il modo di consegna.",
-    fonte: {
-      label: "Comune di Sassari · Voucher per il servizio di trasporto scolastico per studenti con disabilità, anno 2026",
-      url: "https://www.comune.sassari.it/it/amministrazione/documenti-dati/documento-pubblico/Voucher-per-il-servizio-di-trasporto-scolastico-in-favore-di-studenti-disabili-frequentanti-il-primo-ciclo-di-studi-residenti-nel-Comune-di-Sassari-anno-2026/",
-    },
-    verificatoIl: "11/11/2026",
-  },
-  {
     id: "sassari-piani-162-98-nuove-domande-2026",
     regione: "Sardegna",
     comuni: ["sassari"],
@@ -2297,34 +2473,16 @@ export const BONUS: Bonus[] = [
     perChi:
       "Persone con disabilità grave (legge 104, art. 3, comma 3, anche con certificazione provvisoria) residenti a Sassari. Servono la scheda salute, i documenti richiesti e l'ISEE adatto: senza ISEE il finanziamento è ridotto dell'80%. Ci sono incompatibilità, con eccezioni per «Ritornare a casa».",
     cosa: "Un piano personalizzato di sostegno. L'importo non è indicato nell'avviso di riapertura: dipende dal piano e dalle risorse.",
-    stato: "aperto",
+    stato: "scaduto",
     scade: "2026-11-16",
-    quando: "Nuove domande entro il 16/11/2026. Le domande sono accolte in ordine cronologico, fino a esaurimento delle risorse. Pagina aggiornata il 29/06/2026.",
+    quando: "Termine per le nuove domande scaduto il 16/11/2026: nella pagina del Comune non c'è nessuna proroga. Il Comune si riserva di riaprire i termini nel corso dell'anno, ma oggi non ha indicato nuove date. Le domande sono accolte in ordine cronologico, fino a esaurimento delle risorse. Pagina aggiornata il 29/06/2026.",
     comeSiChiede: "Secondo l'avviso di riapertura del Comune di Sassari (pagina e PDF).",
     fonte: {
       label: "Comune di Sassari · Bando 2026 L. 162/98, avviso per le nuove domande",
       url: "https://www.comune.sassari.it/it/amministrazione/documenti-dati/documento-pubblico/Bando-annualita-2026-L.162-98-piani-personalizzati-in-favore-di-persone-con-disabilita-grave-avviso-presentazione-nuove-domande/",
     },
-    verificatoIl: "11/11/2026",
-    nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda.",
-  },
-  {
-    id: "trapani-tessere-atm-2027",
-    regione: "Sicilia",
-    comuni: ["trapani"],
-    titolo: "Tessere ATM 2027 per persone con disabilità",
-    perChi:
-      "Residenti a Trapani con certificazione della legge 104 oppure invalidità civile di almeno il 66%. Il PDF indica un limite di ISE (non ISEE): 10.200 euro per una persona sola, 20.400 euro per due o più componenti. La pagina chiede anche l'attestazione ISEE da allegare.",
-    cosa: "Il Comune contribuisce con 20 euro al mese; la quota a carico dell'utente è di 5 euro al mese, più le eventuali spese di prima emissione.",
-    stato: "aperto",
-    scade: "2026-11-20",
-    quando: "Domande entro il 20/11/2026. Pagina aggiornata il 01/10/2026.",
-    comeSiChiede: "Secondo l'avviso del Comune di Trapani (pagina e PDF): leggi i documenti da allegare.",
-    fonte: {
-      label: "Comune di Trapani · Tessere ATM 2027, aperte le domande",
-      url: "https://comune.trapani.it/novita/tessere-atm-2027-aperte-le-domande-per-gli-aventi-diritto/",
-    },
-    verificatoIl: "11/11/2026",
+    verificatoIl: "20/11/2026",
+    nota: "Per sapere se i termini riaprono chiedi al Settore Diritti sociali o all'URP del Comune.",
   },
   {
     id: "ragusa-tessere-ast-2027-2028",
@@ -2334,16 +2492,16 @@ export const BONUS: Bonus[] = [
     perChi:
       "Persone con disabilità con invalidità di almeno il 67% o equiparate (art. 21 L.R. 68/81 e art. 2 L.R. 9/92). Altre condizioni e costi sono nell'allegato dell'avviso, che non abbiamo potuto leggere: chiedi al Comune.",
     cosa: "La tessera di libera circolazione sui mezzi AST extraurbani. Nessun contributo in denaro indicato.",
-    stato: "aperto",
+    stato: "scaduto",
     scade: "2026-11-16",
-    quando: "Domande entro le 12:00 del 16/11/2026. Pagina del Comune aggiornata il 14/10/2026.",
+    quando: "Termine scaduto alle 12:00 del 16/11/2026; nella pagina del Comune non c'è nessuna proroga. Pagina del Comune aggiornata il 14/10/2026.",
     comeSiChiede: "Secondo l'avviso del Comune di Ragusa (PDF allegato alla pagina).",
     fonte: {
       label: "Comune di Ragusa · Rilascio tessera di libera circolazione extraurbana AST, marzo 2027 - febbraio 2028",
       url: "https://comune.ragusa.it/en/news/rilascio-tessera-di-libera-circolazione-extraurbana-sui-mezzi-a-s-t-marzo-2027-febbraio-2028-per-soggetti-disabili-art21-l-r-68-81-e-art-2-l-r-9-92-con-invalidita-non-inferiore-al-67-o-equiparati",
     },
-    verificatoIl: "11/11/2026",
-    nota: "Pagina letta nella versione inglese del sito del Comune. Il PDF dell'avviso non si legge: controlla requisiti e documenti con l'ufficio prima di preparare la domanda.",
+    verificatoIl: "20/11/2026",
+    nota: "Per sapere se i termini riaprono chiedi al Settore Servizi alla persona del Comune. Pagina letta nella versione inglese del sito del Comune. Il PDF dell'avviso non si legge: controlla requisiti e documenti con l'ufficio prima di preparare la domanda.",
   },
 
   // --- 12/11/2026: Emilia-Romagna, Collecchio (notizia del Comune letta l'11/11/2026) ---
@@ -2357,6 +2515,7 @@ export const BONUS: Bonus[] = [
     cosa:
       "Contributo fino a 250 euro a minore per le attività sportive. Le risorse sono 1.750 euro in tutto, quindi bastano per al massimo sette contributi.",
     stato: "aperto",
+    scade: "2026-12-02",
     quando:
       "Domande entro il 2 dicembre 2026, ore 13:00 (la notizia del Comune scrive «martedì», ma il 2 dicembre 2026 è un mercoledì: conferma la scadenza all'ufficio). La graduatoria si fa per ISEE crescente. Le ricevute di pagamento e l'attestazione di avvio delle attività vanno consegnate entro il 15 gennaio 2027.",
     comeSiChiede:
@@ -2425,7 +2584,7 @@ export function bonusDelComune(): { locali: Bonus[]; regionali: Bonus[]; naziona
   const nazionali = vive(BONUS.filter((b) => b.regione === REGIONE_NAZIONALE));
   const locali = deLaRegione.filter((b) => b.comuni?.includes(comune.slug));
   const regionali = deLaRegione.filter((b) => !b.comuni);
-  const ordine: Record<StatoBonus, number> = { aperto: 0, attivo: 1, "da-verificare": 2, scaduto: 3, chiuso: 4 };
+  const ordine: Record<StatoBonus, number> = { "in-scadenza": 0, aperto: 1, attivo: 2, "da-verificare": 3, scaduto: 4, chiuso: 5 };
   const ordina = (l: Bonus[]) => [...l].sort((a, b) => ordine[a.stato] - ordine[b.stato]);
   return { locali: ordina(locali), regionali: ordina(regionali), nazionali: ordina(nazionali), regione };
 }

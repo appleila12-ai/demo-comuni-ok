@@ -40,7 +40,7 @@ function Blocco({
 
 export default function Salute() {
   useSezione("salute");
-  const { regione, farmacie, asl } = saluteDelComune();
+  const { regione, farmacie, asl, guardia } = saluteDelComune();
   const nomeAsl = asl?.label?.split(" · ")[0] ?? "la tua azienda sanitaria";
 
   return (
@@ -118,11 +118,21 @@ export default function Salute() {
         ) : (
           <>
             <Text style={paginaStili.testo}>
-              {regione?.g116117 === "parziale" && regione.g116117nota
+              {guardia
+                ? `Per problemi non urgenti, quando il medico di famiglia non c'è, chiama la continuità assistenziale (guardia medica) di ${guardia.titolo}: ${guardia.tel}. Orari e giorni possono cambiare: controllali sul sito dell'azienda sanitaria.`
+                : regione?.g116117 === "parziale" && regione.g116117nota
                 ? `${regione.g116117nota} Nelle altre zone trovi il numero della guardia medica sul sito di ${nomeAsl}.`
                 : `Il numero della guardia medica è sul sito di ${nomeAsl}.`}
             </Text>
-            {regione?.g116117 === "parziale" ? (
+            {guardia ? (
+              <Bottone
+                label={`Chiama la guardia medica ${guardia.tel}`}
+                icon="call-outline"
+                onPress={() => chiama(guardia.tel)}
+                testID="salute-guardia-tel"
+              />
+            ) : null}
+            {regione?.g116117 === "parziale" && !guardia ? (
               <Bottone label="Chiama 116117 (dove attivo)" icon="call-outline" onPress={() => chiama("116117")} />
             ) : null}
             {asl?.url ? (
@@ -148,7 +158,7 @@ export default function Salute() {
         <Ionicons name="alert-circle" size={26} color="#FFFFFF" />
         <View style={{ flex: 1 }}>
           <Text style={styles.emergenzaTitolo}>Emergenza? Chiama il 112</Text>
-          <Text style={styles.emergenzaSub}>Numero unico per ambulanza, vigili del fuoco e forze dell&apos;ordine</Text>
+          <Text style={styles.emergenzaSub}>Solo per le urgenze: ambulanza, vigili del fuoco, forze dell&apos;ordine. Per un problema non urgente chiama il medico di famiglia o la guardia medica</Text>
         </View>
       </Pressable>
 

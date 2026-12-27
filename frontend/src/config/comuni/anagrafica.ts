@@ -103,6 +103,22 @@ export function ambitoComune(slug: string): { ambito: string; capofila: string }
   return a ? { ambito: a[0], capofila: a[1] } : null;
 }
 
+type ServiziAmbiti = { servizi: string[]; ambiti: Record<string, number[]> };
+let SERVIZI: ServiziAmbiti | null = null;
+
+/**
+ * Servizi sociali segnalati come attivi nell'Ambito (SIOSS, Ministero del Lavoro): dato dichiarato
+ * dall'Ambito, senza data nel file. Elenco vuoto se l'Ambito non è nel file.
+ */
+export function serviziAmbito(nomeAmbito: string): string[] {
+  if (!SERVIZI) {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    SERVIZI = require("../../content/ambiti-servizi.json") as ServiziAmbiti;
+  }
+  const idx = SERVIZI.ambiti[nomeAmbito];
+  return idx ? idx.map((i) => SERVIZI!.servizi[i].replace(/^[A-Z]\.\d+\.\s*/, "")) : [];
+}
+
 /**
  * Cerca per nome tra i Comuni che NON hanno una scheda propria (gli altri si trovano
  * già nell'elenco delle schede). Prima chi inizia col testo scritto, poi gli altri.
@@ -208,4 +224,23 @@ export function schedaDaAnagrafica(v: VoceAnagrafica): ComuneConfig {
   };
   schede.set(v.slug, scheda);
   return scheda;
+}
+
+/** Distanza in linea d'aria (km) tra due punti, formula di Haversine. */
+function kmTra(lat1: number, lon1: number, lat2: number, lon2: number): number {
+  const q = Math.PI / 180;
+  const dl = (lat2 - lat1) * q;
+  const dn = (lon2 - lon1) * q;
+  const h = Math.sin(dl / 2) ** 2 + Math.cos(lat1 * q) * Math.cos(lat2 * q) * Math.sin(dn / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.sqrt(h));
+}
+
+/**
+ * I Comuni più vicini a un punto (di norma la posizione indicata dalla persona, che resta sul
+ * suo dispositivo). Le distanze sono dal municipio: servono a proporre il Comune, non a misurare.
+ */
+export function piuVicini(lat: number, lon: number, quanti = 5): { voce: VoceAnagrafica; km: number }[] {
+  const lista = anagrafica().map((voce) => ({ voce, km: kmTra(lat, lon, voce.lat, voce.lon) }));
+  lista.sort((a, b) => a.km - b.km);
+  return lista.slice(0, quanti);
 }

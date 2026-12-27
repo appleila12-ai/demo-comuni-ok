@@ -92,3 +92,6 @@ Non è un via libera alla pubblicazione generale: restano l'uniformazione del ve
 ### Priorità della Home confermata da Ilaria — 19/11/2026
 
 Dopo l'inserimento del nome, il box «Di cosa hai bisogno?» resta il primo elemento principale della Home. Oggi viene dopo il box, come supporto alle date e alla ripresa del percorso. Spostato solo l'ordine dei due componenti in frontend/app/index.tsx; nessuna modifica a salvataggio, calendario o archivi. Verificato nel sorgente che CasellaRicerca preceda OggiHome.
+
+## Ricontrollo 27/12/2026
+Ramo allineato al main successivo a #478. Merge locale pulito; 29/29 controlli della logica Oggi, confronto dati senza aggiunte/rimozioni, zero errori strutturali. Nessuna modifica ulteriore al lockfile autorizzato. Anteprima e collaudo con #209 ancora necessari: la Home usa OggiHome e non RiprendiHome, dove #209 mostra il richiamo post-incontro. Non unire prima di scegliere un solo punto di ripresa e verificare il flusso insieme. Nessuna pubblicazione autorizzata per questa PR.

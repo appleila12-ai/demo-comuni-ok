@@ -4,7 +4,7 @@
 // ordine di lettura = ordine a schermo, ogni azione ha un'etichetta parlata completa.
 
 import React from "react";
-import { Linking, Pressable, StyleSheet, Text, View } from "react-native";
+import { Image, Linking, Pressable, StyleSheet, Text, View } from "react-native";
 import Ionicons from "@react-native-vector-icons/ionicons";
 import { useRouter } from "expo-router";
 
@@ -123,6 +123,12 @@ export default function Uici() {
 
   return (
     <Pagina titolo="UICI: ciechi e ipovedenti" testID="uici" sottotitoloSalvato="Sede UICI del tuo Comune">
+      <Image
+        source={{ uri: "/associazioni/uici.png" }}
+        style={st.logoUici}
+        resizeMode="contain"
+        accessibilityLabel="Logo UICI, Unione Italiana dei Ciechi e degli Ipovedenti"
+      />
       <Intro>
         L'Unione Italiana dei Ciechi e degli Ipovedenti (UICI) ha sezioni in tutta Italia. Ti possono dare informazioni
         e aiuto su diritti, ausili, autonomia e vita quotidiana. Qui trovi la sede per {comune.nomeBreve}.
@@ -185,6 +191,7 @@ export default function Uici() {
 }
 
 const st = StyleSheet.create({
+  logoUici: { width: "100%", maxWidth: 200, height: 165, marginBottom: spacing.sm },
   nome: { fontSize: 17, lineHeight: 24, fontWeight: "700", color: colors.onSurface, marginBottom: spacing.sm },
   riga: { fontSize: 15, lineHeight: 22, color: colors.onSurface, marginBottom: spacing.xs },
   rigaTitolo: { fontWeight: "700" },

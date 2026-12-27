@@ -3,7 +3,7 @@
 Mappa di **dove stanno i dati** e **come si modificano senza rompere nulla**. Per le regole di lavoro leggi prima `CHATGPT_WORKFLOW.md`.
 
 > **Numeri sempre aggiornati:** `node frontend/scripts/controlla-dati.js` (solo Node, nessuna installazione).
-> Fotografia del 10/11/2026: 113 bonus · 422 schede (420 Comuni + 2 Unioni, di cui 417 in `demo/`) · 7.867 Comuni in anagrafica ISTAT · 315 destinatari · 258 associazioni.
+> Fotografia del 10/11/2026: 113 bonus · 422 schede (420 Comuni + 2 Unioni, di cui 417 in `demo/`) · 7.867 Comuni in anagrafica ISTAT (poi 7.857 dal 18/11/2026, dopo il rifacimento sull'elenco ISTAT al 21/02/2026) · 315 destinatari · 258 associazioni.
 
 ## 0. Quale cartella è quella viva
 

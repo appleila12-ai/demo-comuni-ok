@@ -81,7 +81,7 @@ const MEDICINA_LEGALE_ASP_PALERMO: PuntoSupporto = {
   icon: "medkit-outline",
   title: "ASP Palermo · Medicina Legale e Fiscale",
   subtitle:
-    "Via Mariano Stabile 261 · Solo su appuntamento: tel. 091 7032154 e 091 7034926, martedì e venerdì mattina. La visita la fa una commissione dell'ASP con un medico INPS",
+    "Via Mariano Stabile 261 · Solo su appuntamento: tel. 091 7032154 e 091 7034926, martedì e venerdì mattina. La visita la fa una commissione dell'ASP con un medico INPS. Per chiarimenti puoi chiamare il Numero Unico dell'ASP: 091 8286815 (fonte: risposta dell'ufficio comunicazione ASP Palermo, 29/10/2026). Orari indicativi, possono cambiare: conferma all'ufficio prima di andare",
   action: { type: "tel", value: "0917032154" },
 };
 palermo.percorsoTerritorio = percorso(palermo.puntiSupporto, [0, 1], [MEDICINA_LEGALE_ASP_PALERMO]);

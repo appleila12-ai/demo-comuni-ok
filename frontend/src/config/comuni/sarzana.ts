@@ -5,9 +5,9 @@ import { ASL5_CENTRALINO, ASL5_ESENZIONE, ASL5_INVALIDITA } from "./percorso";
 // Voci del territorio usate sia in "Punti di supporto" sia nei passi del percorso.
 const SEGRETARIATO: PuntoSupporto = {
   icon: "people-outline",
-  title: "Segretariato Sociale del Comune",
+  title: "Servizi sociali · Segretariato sociale",
   subtitle:
-    "Servizio informativo del Comune: ti orienta tra servizi e pratiche · Tel. 0187 614454",
+    "Ti orienta tra servizi e pratiche, anche se non hai ancora un verbale.",
   action: { type: "tel", value: "0187614454" },
 };
 
@@ -30,14 +30,16 @@ export const sarzana: ComuneConfig = {
   provincia: "SP",
   regione: "Liguria",
 
-  ente: "Servizi Sociali e Welfare",
+  ente: "Servizi sociali",
   responsabile: "",
-  indirizzo: "Piazza Matteotti 1, 19038 Sarzana (SP) (sede del Comune)",
-  telefono: "0187 614454",
+  // Sede e telefono verificati il 01/12/2026 nella scheda dell'ufficio:
+  // https://comune.sarzana.sp.it/amministrazione/uffici/servizi-sociali-welfare.html
+  indirizzo: "ex Tribunale, Piazza Don Dino Ricchetti, 19038 Sarzana (SP)",
+  telefono: "0187 614 454",
   // Telefono ed email: pagina «Welfare» del Comune, https://www.comune.sarzana.sp.it/punti-di-contatto/welfare.html (consultata il 10/11/2026; data di aggiornamento non indicata)
   email: "servizi.sociali@comune.sarzana.sp.it",
   orari: "",
-  sitoWeb: "https://www.comune.sarzana.sp.it/servizi-sociali.html",
+  sitoWeb: "https://comune.sarzana.sp.it/amministrazione/uffici/servizi-sociali-welfare.html",
 
   logo: null,
 
@@ -55,7 +57,7 @@ export const sarzana: ComuneConfig = {
       icon: "medkit-outline",
       title: "Servizio di Assistenza Domiciliare (SAD)",
       subtitle:
-        "Aiuto a casa per cura della persona e vita quotidiana · Si richiede ai Servizi Sociali tramite il Segretariato (Istanza unica + ISEE) · Tel. 0187 614454",
+        "Aiuto a casa per cura della persona e vita quotidiana · Si richiede ai Servizi sociali tramite il Segretariato sociale (Istanza unica + ISEE) · Tel. 0187 614 454",
       action: {
         type: "web",
         value:
@@ -75,7 +77,11 @@ export const sarzana: ComuneConfig = {
   },
 
   trasporto:
-    "Chiedi ai Servizi Sociali del Comune quali servizi di trasporto sociale sono attivi: 0187 614454. Puoi rivolgerti anche alle associazioni di volontariato della zona (Pubbliche Assistenze, Croce Rossa) e alle associazioni che trovi nella sezione Associazioni.",
+    "Se hai difficoltà a spostarti, chiedi ai Servizi sociali quali servizi di trasporto sociale sono disponibili e come fare richiesta.",
+
+  // Testo del primo ascolto (passo «Sportello sociale» di Primi passi): per chi ha appena ricevuto una diagnosi.
+  sportelloTesto:
+    "Hai appena ricevuto una diagnosi e non sai da dove cominciare? Il Segretariato sociale può orientarti anche se non hai ancora un verbale. Per esempio, se fai fatica a raggiungere il luogo delle terapie, può aiutarti a capire quali trasporti sono disponibili e come fare richiesta.",
 
   esenzioneTicket: {
     label: "ASL 5 Spezzino · Esenzione ticket",

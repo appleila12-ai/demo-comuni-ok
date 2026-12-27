@@ -16,7 +16,7 @@ export type SchedaEsenzioneAsl = {
   paginaLabel?: string;
   /** Altri collegamenti ufficiali indicati dall'ente (oltre a paginaUrl) */
   altriLink?: { label: string; url: string }[];
-  manca: string;
+  manca?: string;
   fonte: string;
 };
 
@@ -331,14 +331,6 @@ ESENZIONE_ASL.siracusa = {
   asl: "ASP Siracusa · Distretto di Siracusa",
   intro: "L'URP dell'ASP di Siracusa indica questo indirizzo e-mail per le esenzioni ticket per patologia del Distretto di Siracusa.",
   mail: "ticketpatologia.distrettosiracusa@asp.sr.it",
-  comeSiPresenta: [
-    "Di persona allo sportello del Distretto Ancona (Poli2000, palazzina 23, viale Cristoforo Colombo 106), il mercoledì e il giovedì",
-    "Per email, oppure con il servizio telematico",
-  ],
-  documenti: ["Documentazione sanitaria che attesta la patologia"],
-  mail: "pua.ancona.ast.an@sanita.marche.it",
-  importante:
-    "Gli orari dello sportello non sono certi: la guida dell'AST indica 8:30–11:30, un comunicato dell'AST indica 9:00–12:00. Scrivi o chiedi conferma prima di andare.",
   telefoni: [],
   manca:
     "L'ASP non ha indicato i documenti, se serve l'appuntamento né i tempi di rilascio: chiedili all'indirizzo qui sopra.",
@@ -362,6 +354,60 @@ const ASP_CATANIA: SchedaEsenzioneAsl = {
   fonte: "ASP Catania · risposta scritta dell'URP del 29/10/2026",
 };
 for (const slug of ["catania", "acireale", "adrano", "mascalucia", "misterbianco", "paterno", "caltagirone"]) ESENZIONE_ASL[slug] = ASP_CATANIA;
+
+// ASM Matera: risposta scritta dell'URP del 02/12/2026 (rif. interno 244/2026).
+ESENZIONE_ASL.matera = {
+  asl: "ASM Matera",
+  intro:
+    "Secondo l'URP dell'ASM Matera, la richiesta di esenzione ticket per patologia cronica o malattia rara si presenta agli sportelli di Scelta e Revoca oppure per mail.",
+  comeSiPresenta: [
+    "Di persona: agli sportelli di Scelta e Revoca dell'ASM Matera",
+    "Per mail: scrivendo a sceltamedica@asmbasilicata.it, che è anche l'ufficio competente",
+  ],
+  documenti: [
+    "Certificazione sanitaria con il codice della patologia",
+    "Documento d'identità",
+    "Tessera sanitaria o codice fiscale",
+  ],
+  mail: "sceltamedica@asmbasilicata.it",
+  telefoni: [],
+  paginaUrl: "https://www.asmbasilicata.it",
+  paginaLabel: "Sito dell'ASM Matera",
+  manca:
+    "L'ASM non ha indicato i tempi di rilascio, se serve l'appuntamento né il link al modulo: chiedili agli sportelli di Scelta e Revoca o all'indirizzo qui sopra.",
+  fonte: "ASM Matera · risposta scritta dell'URP del 02/12/2026",
+};
+
+// ASL VCO (Verbano Cusio Ossola): risposta scritta dell'Ufficio Comunicazione e URP del 09/12/2026 (prot. 91114/2026).
+const ASL_VCO: SchedaEsenzioneAsl = {
+  asl: "ASL VCO",
+  intro:
+    "Secondo l'URP dell'ASL VCO, per l'esenzione per patologia ti presenti di persona, senza prenotazione, a uno degli sportelli del Distretto Sanitario di Omegna, Verbania o Domodossola. La richiesta non si fa per mail: devi firmare l'inserimento dell'esenzione e ricevi subito l'attestato con il codice e l'elenco delle prestazioni esenti.",
+  comeSiPresenta: [
+    "Di persona, senza prenotazione, agli sportelli del Distretto Sanitario di Omegna, Verbania o Domodossola",
+    "Se il codice è già stato assegnato dal medico specialista, la pratica è gestita dall'Ufficio Scelta e Revoca; altrimenti la valuta il Medico del Distretto e il certificato ti viene consegnato subito",
+    "Se non puoi andare tu, può andare un familiare con delega scritta e firmata, con i documenti di chi delega e del delegato",
+    "Per la delega puoi usare il modulo dell'ASL VCO (pulsante qui sotto): allega la copia del documento d'identità di chi delega e porta la sua tessera sanitaria originale",
+  ],
+  documenti: [
+    "Certificato medico recente che attesta la malattia, rilasciato da uno specialista di struttura pubblica o accreditata",
+    "Copia della cartella clinica, valutata dal Medico del Distretto",
+    "Copia del verbale di invalidità civile",
+    "Copia della tessera sanitaria",
+    "Copia di un documento d'identità non scaduto",
+  ],
+  importante:
+    "Malattie rare: il certificato di diagnosi lo redige il Referente aziendale con il Gruppo di Lavoro dell'ASL VCO; poi l'attestato si registra agli sportelli dell'Ufficio Scelta e Revoca dei Distretti di Verbania, Omegna e Domodossola. A livello nazionale non sono comprese le prestazioni per la prima diagnosi né, di norma, l'assistenza farmaceutica.",
+  mail: "urp@aslvco.it",
+  telefoni: [{ etichetta: "URP ASL VCO (numero verde)", numero: "800 307114" }],
+  paginaUrl: "https://www.aslvco.it",
+  paginaLabel: "Sito dell'ASL VCO",
+  altriLink: [{ label: "Modulo di delega dell'ASL VCO (PDF)", url: "https://www.tutelapp.it/moduli/asl-vco-delega.pdf" }],
+  manca:
+    "L'ASL non ha indicato gli indirizzi e gli orari dei singoli sportelli dei tre Distretti: chiedili all'URP ai recapiti qui sopra.",
+  fonte: "ASL VCO · risposta scritta dell'Ufficio Comunicazione e URP del 09/12/2026 (prot. 91114/2026); modulo di delega inviato il 22/12/2026 (prot. 94704/2026)",
+};
+ESENZIONE_ASL.verbania = ASL_VCO;
 
 // ASL Roma 5: risposta scritta dell'URP e Comunicazione (29/10/2026).
 const ASL_ROMA5: SchedaEsenzioneAsl = {
@@ -658,23 +704,55 @@ ESENZIONE_ASL.cremona = {
     "L'Ufficio di Pubblica Tutela dell'ASST Cremona indica la pagina della Regione Lombardia, valida per tutte le ASST lombarde, e come sportelli di riferimento gli Uffici di Scelta e Revoca. Secondo la Regione Lombardia, chi ha una patologia cronica presenta la richiesta agli sportelli territoriali «Scelta e Revoca» della ASST.",
   titoloPassi: "Dove si presenta",
   comeSiPresenta: [
-    "Agli Uffici di Scelta e Revoca dell'ASST Cremona (contatti sulla pagina dell'ASST)",
+    "Sportello Scelta e Revoca, via San Sebastiano 14, edificio B. Accesso senza appuntamento negli orari di apertura al pubblico: l’attestato di esenzione viene rilasciato subito",
+    "Puoi anche inviare la richiesta per e-mail ordinaria (non serve la PEC): l’attestato ti viene mandato all’indirizzo e-mail che indichi",
+    "Per malattia rara, porta la tessera sanitaria e il certificato del presidio ospedaliero abilitato",
+    "Per reddito, puoi presentare l’autocertificazione allo sportello Scelta e Revoca o tramite il Fascicolo Sanitario Elettronico lombardo",
   ],
   documenti: [
     "Tessera sanitaria",
     "Certificazione rilasciata da un medico specialista di una struttura pubblica o privata accreditata",
   ],
-  telefoni: [],
+  telefoni: [
+    { etichetta: "Scelta e Revoca · lunedì–venerdì 9:00–12:30", numero: "0372 408635" },
+    { etichetta: "Scelta e Revoca · secondo recapito", numero: "0372 408636" },
+  ],
   paginaUrl: "https://www.regione.lombardia.it/sanita/ticket-ed-esenzioni/ticket-esenzioni-prestazioni-ssr",
   paginaLabel: "Ticket ed esenzioni · Regione Lombardia",
   altriLink: [
+    { label: "Assistenza sanitaria ed esenzioni · ASST Cremona", url: "https://www.asst-cremona.it/strutture/gestione-cronicita-cremona-ex-cure-primarie" },
     { label: "Scelta e revoca · ASST Cremona", url: "https://www.asst-cremona.it/strutture/scelta-e-revoca" },
   ],
   manca:
-    "Non è indicato se si può inviare la richiesta per e-mail o PEC, se serve l'appuntamento né i tempi di rilascio: chiedili allo sportello. Abbiamo scritto all'ASST per saperlo.",
+    "Per l’invio per e-mail, l’ufficio non ha indicato i tempi di rilascio dell’attestato: chiedili allo sportello.",
   fonte:
-    "ASST Cremona · risposta scritta dell'Ufficio di Pubblica Tutela del 18/11/2026 · Regione Lombardia, pagina «Ticket ed esenzioni» (controllata il 18/11/2026)",
+    "ASST Cremona · risposta scritta dell'Ufficio di Pubblica Tutela del 18/11/2026 · Regione Lombardia, pagina «Ticket ed esenzioni» (controllata il 18/11/2026) · pagine ASST e Regione verificate il 23/11/2026 · seconda risposta scritta dell'UPT del 25/11/2026 (accesso senza appuntamento, presentazione di persona o per e-mail ordinaria)",
 };
+
+// ASST Franciacorta: risposta scritta dell'Ufficio Pubblica Tutela (11/12/2026). Distretti indicati: Chiari, Iseo, Palazzolo sull'Oglio, Orzinuovi.
+const ASST_FRANCIACORTA: SchedaEsenzioneAsl = {
+  asl: "ASST Franciacorta",
+  intro:
+    "Secondo l'Ufficio Pubblica Tutela dell'ASST Franciacorta, per l'esenzione per patologia cronica o malattia rara ti rivolgi all'ufficio Scelta e Revoca del Distretto in cui sei assistito. Puoi farlo di persona, online oppure con appuntamento.",
+  titoloPassi: "Come si presenta",
+  comeSiPresenta: [
+    "Di persona all'ufficio Scelta e Revoca, dal lunedì al venerdì non festivo, 8:30–12:30",
+    "Online sul sito dell'ASST (non con Internet Explorer): in primo piano, «Portale di Scelta e Revoca del Medico», «Pratiche di Scelta-Revoca», «Richiesta/Rinnovo/Revoca Esenzione per Patologia cronica/Patologia Rara»; inserisci i dati richiesti e invia dal portale",
+    "Di persona con appuntamento preso online («Prenota con ZeroCoda»: «Scelta Revoca cambio del Medico», sede Chiari, poi scegli il Distretto: Chiari, Iseo, Palazzolo sull'Oglio o Orzinuovi)",
+    "Per telefono al call center unico degli uffici Scelta e Revoca, 8:30–12:30, per prenotare l'appuntamento",
+  ],
+  mail: "upt@asst-franciacorta.it",
+  telefoni: [
+    { etichetta: "Call center unico Scelta e Revoca · 8:30–12:30", numero: "030 7103031" },
+    { etichetta: "Ufficio Pubblica Tutela", numero: "030 7102313" },
+  ],
+  paginaUrl: "https://www.asst-franciacorta.it",
+  paginaLabel: "Sito dell'ASST Franciacorta",
+  manca:
+    "L'ASST non ha indicato l'elenco dei documenti, il link al modulo né i tempi di rilascio dell'attestato: chiedili all'ufficio Scelta e Revoca del tuo Distretto o al call center.",
+  fonte: "ASST Franciacorta · risposta scritta dell'Ufficio Pubblica Tutela dell'11/12/2026",
+};
+for (const slug of ["chiari", "iseo", "palazzolo-sull-oglio", "orzinuovi"]) ESENZIONE_ASL[slug] = ASST_FRANCIACORTA;
 
 // Azienda ULSS 2 Marca Trevigiana: risposta scritta dell'URP (29/10/2026).
 const ULSS2_TREVISO: SchedaEsenzioneAsl = {
@@ -899,6 +977,7 @@ ESENZIONE_ASL.ferrara = {
     "Agli Sportelli Unici CUP: la persona interessata, o chi ha una delega, presenta la certificazione della patologia, rilasciata su apposito modulo da uno specialista di una struttura pubblica",
     "Il diritto all'esenzione risulta sul documento di iscrizione al Servizio sanitario regionale che rilasciano gli Sportelli Unici CUP. L'AUSL registra l'esenzione e la comunica al tuo medico di famiglia o pediatra",
     "Malattia rara: ti rivolgi allo Sportello Unico CUP dell'AUSL di residenza con il certificato di diagnosi rilasciato da uno dei Centri accreditati della Rete nazionale malattie rare",
+    "Puoi chiedere la registrazione dell’esenzione per invalidità anche dal Portale del Cittadino, con SPID, se risiedi in provincia di Ferrara o sei assistito dall’AUSL di Ferrara",
     "Invalidità: lo Sportello Unico CUP dell'AUSL di residenza rilascia la certificazione di esenzione a chi (o il suo delegato) presenta il documento che attesta lo stato di invalidità. Stato e grado di invalidità li accerta la Commissione medica dell'AUSL di residenza",
     "Hanno diritto all'esenzione per invalidità, tra gli altri, i cittadini con invalidità civile, di guerra o del lavoro, con cecità o sordomutismo, iscritti al Servizio sanitario nazionale. Per i cittadini comunitari con tessera TEAM, la certificazione di invalidità rilasciata all'estero la valuta un medico funzionario del Distretto",
   ],
@@ -908,6 +987,7 @@ ESENZIONE_ASL.ferrara = {
   paginaUrl: "https://www.ausl.fe.it/come-fare-per/esenzioni-ticket",
   paginaLabel: "Esenzioni ticket · AUSL Ferrara",
   altriLink: [
+    { label: "Portale del Cittadino · AUSL Ferrara", url: "https://www.ausl.fe.it/servizi-e-prestazioni/portalecittadino" },
     {
       label: "Sportelli Unici CUP · AUSL Ferrara",
       url: "https://www.ausl.fe.it/servizi-e-prestazioni/esami-e-analisi/c-u-p",
@@ -919,7 +999,34 @@ ESENZIONE_ASL.ferrara = {
   ],
   manca:
     "La pagina dello Sportello Unico CUP non dice se per le esenzioni serva l'appuntamento (lo indica solo per l'iscrizione al Servizio sanitario dei cittadini extracomunitari) né i tempi di rilascio e le regole sulla delega: chiedili allo Sportello Unico CUP.",
-  fonte: "AUSL Ferrara · risposta scritta dell'URP del 02/11/2026 e pagine ufficiali «Esenzioni ticket» (aggiornata l'11/06/2025) e «Sportello Unico - CUP» (aggiornata il 29/10/2026)",
+  fonte: "AUSL Ferrara · risposte scritte dell'URP del 02/11/2026 e del 16/11/2026 (che rimanda alla stessa pagina «Esenzioni ticket») e pagine ufficiali «Esenzioni ticket» (aggiornata l'11/06/2025) e «Sportello Unico - CUP» (aggiornata il 29/10/2026) · Portale del Cittadino verificato il 23/11/2026",
+};
+
+// AUSL di Imola: risposta scritta dell'URP del 18/11/2026 (solo indicazione delle pagine ufficiali; dettagli non inseriti).
+ESENZIONE_ASL.imola = {
+  asl: "AUSL di Imola",
+  intro:
+    "L'URP dell'AUSL di Imola indica che le esenzioni vengono registrate presso l'Anagrafe sanitaria dell'Azienda USL e che tutte le informazioni sono nelle due pagine ufficiali qui sotto.",
+  comeSiPresenta: [
+    "Sportello Unico distrettuale – Anagrafe sanitaria, piazzale Giovanni dalle Bande Nere 11. Orari: lunedì–venerdì 8:00–12:45, martedì anche 14:30–17:30, sabato 8:00–12:00",
+    "Per patologia, presenta allo sportello il certificato dello specialista su apposito modulo",
+    "Per reddito, controlla il Fascicolo Sanitario Elettronico. Se l’esenzione non risulta e hai i requisiti, consulta la procedura regionale di autocertificazione",
+  ],
+  telefoni: [{ etichetta: "Anagrafe sanitaria · 8:00–10:00", numero: "0542 604313" }, { etichetta: "URP · Azienda USL di Imola", numero: "0542 604121" }],
+  paginaUrl: "https://www.ausl.imola.bo.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/5055",
+  paginaLabel: "Esenzioni · pagina indicata dall'URP dell'AUSL di Imola",
+  altriLink: [
+    { label: "Anagrafe sanitaria e orari · Guida regionale", url: "https://guidaservizi.fascicolo-sanitario.it/dettaglio/luogo/3155530/3152788" },
+    { label: "Esenzione per patologia · Guida regionale", url: "https://guidaservizi.fascicolo-sanitario.it/dettaglio/prestazione/3152780" },
+    { label: "Esenzione per reddito · Regione Emilia-Romagna", url: "https://salute.regione.emilia-romagna.it/cure-primarie/ticket-esenzioni/esenzioni/esenzione-ticket-per-reddito" },
+    {
+      label: "Seconda pagina indicata dall'URP dell'AUSL di Imola",
+      url: "https://www.ausl.imola.bo.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/30",
+    },
+  ],
+  manca:
+    "Per i tempi di rilascio puoi chiedere allo sportello.",
+  fonte: "AUSL di Imola · risposta scritta dell'URP del 18/11/2026 · Guida ai servizi e Regione Emilia-Romagna, consultate il 23/11/2026",
 };
 
 // ASP Catanzaro: risposta scritta dell'URP del 02/11/2026 (distretti citati: Catanzaro e Lamezia Terme).
@@ -1312,7 +1419,7 @@ ESENZIONE_ASL.padova = {
     "Per richiedere le esenzioni dal ticket l'ULSS 6 Euganea indica lo Sportello Amministrativo Distrettuale Online, con accesso SPID. Restano possibili gli sportelli fisici.",
   comeSiPresenta: [
     "Online, dallo Sportello Amministrativo Distrettuale, con SPID",
-    "Tra i servizi online ci sono l'esenzione per patologia e per malattia rara",
+    "Tra i servizi online ci sono le esenzioni per reddito, patologia e malattia rara",
     "Per le invalidità la guida elenca quelle sul lavoro, di servizio, di guerra e altre categorie specifiche",
   ],
   telefoni: [{ etichetta: "URP · lunedì–venerdì 8:30–14:00", numero: "800 201 301" }],
@@ -1320,7 +1427,14 @@ ESENZIONE_ASL.padova = {
   paginaLabel: "Sportello amministrativo distrettuale · ULSS 6 Euganea",
   manca:
     "I documenti da allegare sono indicati solo nelle istruzioni di ogni richiesta, e la guida non chiarisce tutti i casi di invalidità civile. Non ho trovato gli orari degli sportelli fisici: chiedili all'URP.",
-  fonte: "ULSS 6 Euganea · guida allo sportello online (aggiornamento non indicato) e Carta di accoglienza del Distretto Padova Bacchiglione (novembre 2025), consultate il 10/11/2026",
+  altriLink: [
+    { label: "Guida allo sportello online · ULSS 6 Euganea", url: "https://www.aulss6.veneto.it/mys/apridoc/iddoc/5659" },
+    {
+      label: "Medicina legale · ULSS 6 Euganea (visite per invalidità civile e L. 104)",
+      url: "https://www.aulss6.veneto.it/servizio-di-medicina-legale",
+    },
+  ],
+  fonte: "ULSS 6 Euganea · risposte scritte dell'URP del 19/11/2026 (pagina «Sportello amministrativo distrettuale», sezione «Esenzioni», e pagina «Servizio di medicina legale») · guida allo sportello online (aggiornamento non indicato) e Carta di accoglienza del Distretto Padova Bacchiglione (novembre 2025), consultate il 10/11/2026 · guida ricontrollata il 23/11/2026",
 };
 
 // ASL Latina: Carta dei servizi 2026 (rev. 25/03/2026) e pagine dei Distretti 2 (04/12/2025) e 4 (02/12/2025), controllate il 10/11/2026.
@@ -1672,3 +1786,34 @@ const AUSL_PARMA_SUDEST: SchedaEsenzioneAsl = {
   fonte: "AUSL di Parma · risposta scritta dell'URP del Distretto Sud-Est del 18/11/2026",
 };
 for (const slug of ["collecchio", "langhirano", "traversetolo"]) ESENZIONE_ASL[slug] = AUSL_PARMA_SUDEST;
+
+// ASL 1 Liguria (Imperiese): risposta scritta dell'URP del 14/12/2026 (richiesta TutelApp del 29/10/2026).
+// Nessun indirizzo personale: solo l'ufficio. Slug assegnati: i Comuni in app di competenza ASL 1.
+const ASL1_LIGURIA: SchedaEsenzioneAsl = {
+  asl: "ASL 1 Liguria",
+  intro:
+    "L'URP dell'ASL 1 indica che la domanda di esenzione dal ticket per patologia si presenta allo sportello del Distretto sanitario di appartenenza.",
+  titoloPassi: "Come si fa",
+  comeSiPresenta: [
+    "Vai allo sportello del Distretto sanitario di appartenenza: non serve fissare un appuntamento",
+    "Può andare la persona interessata oppure un suo delegato",
+    "Se non puoi andare tu, scegli un delegato: l'invio per mail o PEC non è una modalità prevista (i Distretti possono valutare caso per caso, ma non è prassi)",
+    "Le sedi degli sportelli sono nella pagina dell'ASL 1 sugli sportelli polifunzionali (pulsante qui sotto)",
+  ],
+  documenti: [
+    "Documentazione sanitaria che attesta la patologia, rilasciata da uno specialista",
+    "Se la documentazione è di uno specialista che non rilascia in automatico il codice di esenzione (per esempio strutture fuori regione), oppure se la domanda è dubbia o incompleta, la documentazione è valutata dal Direttore",
+  ],
+  importante:
+    "Con il codice di esenzione non paghi il ticket per le prestazioni di specialistica ambulatoriale collegate alla patologia riconosciuta.",
+  telefoni: [{ etichetta: "URP ASL 1", numero: "0184 536656" }],
+  paginaUrl: "https://www.asl1.liguria.it/servizi-dalla-a-alla-z/2243-sportelli-polifunzionali.html?highlight=WyJzcG9ydGVsbGkiXQ==",
+  paginaLabel: "Sportelli polifunzionali dell'ASL 1",
+  altriLink: [
+    { label: "ASL 1 · Esenzione ticket per reddito (pagina indicata dall'URP per le informazioni sulle esenzioni)", url: "https://www.asl1.liguria.it/prenotazioni-e-ticket/esenzione-ticket-per-reddito.html" },
+  ],
+  manca:
+    "L'URP non ha indicato gli orari degli sportelli, il modulo ufficiale, l'elenco completo dei documenti né i tempi di rilascio: per i dettagli rivolgiti a uno sportello del tuo Distretto, come indica l'URP.",
+  fonte: "ASL 1 Liguria · risposte scritte dell'URP del 14/12/2026 e del 16/12/2026",
+};
+for (const slug of ["imperia", "sanremo"]) ESENZIONE_ASL[slug] = ASL1_LIGURIA;

@@ -13,7 +13,7 @@
 // Non inserire misure di cui non si è letta la fonte ufficiale (regola del 20/10/2026).
 
 import { comune } from "@/src/config/comune";
-import type { Bonus } from "@/src/lib/bonus";
+import type { Bonus, StatoBonus } from "@/src/lib/bonus";
 
 export const REGIONE_ITALIA = "Italia";
 
@@ -100,7 +100,7 @@ export function lavoroDelComune(): {
   regione: string;
 } {
   const regione = comune.regione;
-  const ordine = { aperto: 0, attivo: 1, "da-verificare": 2, scaduto: 3, chiuso: 4 } as const;
+  const ordine: Record<StatoBonus, number> = { "in-scadenza": 0, aperto: 1, attivo: 2, "da-verificare": 3, scaduto: 4, chiuso: 5 };
   const ordina = (l: Bonus[]) => [...l].sort((a, b) => ordine[a.stato] - ordine[b.stato]);
   const nazionali = LAVORO.filter((b) => b.regione === REGIONE_ITALIA);
   const dellaRegione = LAVORO.filter((b) => b.regione === regione);

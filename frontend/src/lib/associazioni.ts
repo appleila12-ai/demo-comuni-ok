@@ -1254,6 +1254,13 @@ PER_PROVINCIA.IM.sport.push(
     comuni: ["sanremo"],
   },
 );
+// ANMIC Imperia: recapiti dati dall'associazione stessa (risposta del 21/12/2026)
+PER_PROVINCIA.IM.volontariato.unshift({
+  nome: "ANMIC Imperia",
+  cosa: "Sede di ANMIC (Associazione Nazionale Mutilati e Invalidi Civili): orientamento su invalidità civile e diritti collegati. Riceve su appuntamento il martedì e il giovedì pomeriggio: scrivi per prenotare.",
+  email: "anmicim@libero.it",
+  comuni: ["imperia"],
+});
 PER_PROVINCIA.SP = PER_PROVINCIA.SP ?? { volontariato: [], sport: [] };
 PER_PROVINCIA.SP.sport.push(
   {
@@ -2152,6 +2159,230 @@ PER_PROVINCIA.PR.sport.unshift({
   comuni: ["fornovo-di-taro", "collecchio", "borgo-val-di-taro", "medesano", "langhirano", "lesignano-de-bagni"],
 });
 
+PER_PROVINCIA.SS = PER_PROVINCIA.SS ?? { volontariato: [], sport: [] };
+PER_PROVINCIA.SS.volontariato.push({
+  nome: "ENS – Ente Nazionale Sordi, sezione di Sassari",
+  cosa: "Sezione locale dell’Ente Nazionale Sordi. Contattala per informazioni e orientamento.",
+  dove: "Via Principessa Jolanda 73, Sassari",
+  telefono: "079 293747",
+  sito: "https://sassari.ens.it/?Itemid=109&id=191&option=com_content&view=article",
+  comuni: ["sassari"],
+});
+
+PER_PROVINCIA.ME = PER_PROVINCIA.ME ?? { volontariato: [], sport: [] };
+PER_PROVINCIA.ME.volontariato.push({
+  nome: "ENS – Ente Nazionale Sordi, sezione di Messina",
+  cosa: "Sezione locale dell’Ente Nazionale Sordi. Contattala per informazioni e orientamento.",
+  dove: "SS 114 km 5,800, Tremestieri 36, scala B, Palazzo Presti, Messina",
+  telefono: "090 6019986",
+  sito: "https://messina.ens.it/contatti-e-dove-siamo",
+  comuni: ["messina"],
+});
+
+PER_PROVINCIA.TP = PER_PROVINCIA.TP ?? { volontariato: [], sport: [] };
+PER_PROVINCIA.TP.volontariato.push({
+  nome: "ENS – Ente Nazionale Sordi, sezione di Trapani",
+  cosa: "Sezione locale dell’Ente Nazionale Sordi. Contattala per informazioni e orientamento.",
+  dove: "Via Col Romey 15, Trapani",
+  telefono: "0923 28340",
+  sito: "https://trapani.ens.it/contatti-e-dove-siamo",
+  comuni: ["trapani"],
+});
+
+PER_PROVINCIA.OR = PER_PROVINCIA.OR ?? { volontariato: [], sport: [] };
+PER_PROVINCIA.OR.volontariato.push({
+  nome: "ENS – Ente Nazionale Sordi, sezione di Oristano",
+  cosa: "Sezione locale dell’Ente Nazionale Sordi. Contattala per informazioni e orientamento.",
+  dove: "Via Grazia Deledda 29 A, piano terra, Oristano",
+  telefono: "0783 903710",
+  sito: "https://oristano.ens.it/contatti-e-dove-siamo",
+  comuni: ["oristano"],
+});
+
+PER_PROVINCIA.BT = PER_PROVINCIA.BT ?? { volontariato: [], sport: [] };
+PER_PROVINCIA.BT.volontariato.push({
+  nome: "ENS – Ente Nazionale Sordi, sezione di Trani",
+  cosa: "Sezione locale dell’Ente Nazionale Sordi. Contattala per informazioni e orientamento.",
+  dove: "Via Giuseppe e Cesare Gualandi 8/10, Trani",
+  telefono: "0883 957918",
+  sito: "https://bat.ens.it/contatti-e-dove-siamo",
+  comuni: ["trani"],
+});
+
+PER_PROVINCIA.SS.sport.push({
+  nome: "Dinamo Lab Sassari",
+  cosa: "Basket in carrozzina. La squadra è affiliata alla Federazione Italiana Pallacanestro in Carrozzina.",
+  dove: "Sassari",
+  sito: "https://www.fipic.online/attivita-sportiva/club-affiliati",
+  comuni: ["sassari"],
+});
+
+PER_PROVINCIA.CT = PER_PROVINCIA.CT ?? { volontariato: [], sport: [] };
+PER_PROVINCIA.CT.volontariato.push({
+  nome: "ENS – Ente Nazionale Sordi, sezione di Catania",
+  cosa: "Sezione locale dell’Ente Nazionale Sordi. Contattala per informazioni e orientamento.",
+  dove: "Piazza San Domenico 11, Catania",
+  telefono: "095 312021",
+  sito: "https://catania.ens.it/contatti-e-dove-siamo",
+  comuni: ["catania"],
+});
+
+PER_PROVINCIA.RG = PER_PROVINCIA.RG ?? { volontariato: [], sport: [] };
+PER_PROVINCIA.RG.volontariato.push({
+  nome: "ENS – Ente Nazionale Sordi, sezione di Ragusa",
+  cosa: "Sezione locale dell’Ente Nazionale Sordi. Contattala per informazioni e orientamento.",
+  dove: "Via Aldo Moro 31, lotto 54, scala B, Ragusa",
+  telefono: "0932 251818",
+  sito: "https://ragusa.ens.it/contatti-e-dove-siamo",
+  comuni: ["ragusa"],
+});
+
+PER_PROVINCIA.SR = PER_PROVINCIA.SR ?? { volontariato: [], sport: [] };
+PER_PROVINCIA.SR.volontariato.push({
+  nome: "ENS – Ente Nazionale Sordi, sezione di Siracusa",
+  cosa: "Sezione locale dell’Ente Nazionale Sordi. Contattala per informazioni e orientamento.",
+  dove: "Via Augusto Murri 20, Siracusa",
+  telefono: "0931 33567",
+  email: "siracusa@ens.it",
+  sito: "https://siracusa.ens.it/contatti-e-dove-siamo",
+  comuni: ["siracusa"],
+});
+
+PER_PROVINCIA.SS.volontariato.push({
+  nome: "Un incontro, una speranza – associazione per persone con disabilità e famiglie",
+  cosa: "Associazione di volontariato nell’area dell’assistenza sociale. Il recapito è pubblicato da Sardegna Salute. Verifica gli orari prima di andare.",
+  dove: "Via Fausto Noce 66, Olbia",
+  telefono: "0789 25066",
+  sito: "https://www.sardegnasalute.it/index.php?c=2964&f=330&na=1&p=33&qr=1&s=9&v=9&xsl=316",
+  comuni: ["olbia"],
+});
+
+PER_PROVINCIA.SS.volontariato.push({
+  nome: "Associazione Parkinson Sassari ODV",
+  cosa: "Organizza attività sociali e culturali a Casa Park per le persone con Parkinson.",
+  dove: "Casa Park, via Ardara 12, Sassari",
+  telefono: "079 4365502",
+  email: "info@associazioneparkinsonsassari.it",
+  sito: "https://www.associazioneparkinsonsassari.it/contatti/",
+  comuni: ["sassari"],
+});
+
+// 09/12/2026: la Presidenza della Fondazione Lega del Filo d'Oro ha approvato l'inserimento in TutelApp e ha mandato il logo
+// (mail di Valeria Gulli, Comunicazione e Eventi, del 09/12/2026). Recapiti e sedi letti sul sito della Fondazione (legadelfilodoro.it,
+// pagine "Contatti" e "Dove aiutiamo") il 09/12/2026. 10/12/2026: una scheda per Comune, scritta come quelle UICI (nome "– sede di X", una riga, indirizzo, recapiti), con la sola sede di quel Comune
+// (a Osimo il Centro Nazionale), invece dell'elenco di tutte le sedi. Lesmo, Termini Imerese e San Benedetto dei Marsi: non in app (Comune non presente).
+// 16/12/2026: Valeria Gulli ha chiesto di usare le mail di ogni sede (non quella generica), di reinserire "psicosensoriale" e di aggiungere Nuoro; indirizzi e telefoni delle sedi dalla cartina della Fondazione che ci ha mandato (Padova, Novara e Nuoro ora in app; sito lasciato generico, come chiesto).
+PER_PROVINCIA["AN"] = PER_PROVINCIA["AN"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["AN"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – Centro Nazionale",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Linguetta 3, 60027 Osimo (AN)",
+  telefono: "071 72451",
+  email: "info@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["osimo"],
+});
+PER_PROVINCIA["RM"] = PER_PROVINCIA["RM"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["RM"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – sede di Roma",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Gaetano Casati 40/42, Roma",
+  telefono: "06 5755055",
+  email: "sede.roma@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["roma"],
+});
+PER_PROVINCIA["NA"] = PER_PROVINCIA["NA"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["NA"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – sede di Napoli",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Nicola e Tullio Porcelli 20/22, Napoli",
+  telefono: "081 2397516",
+  email: "sede.napoli@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["napoli"],
+});
+PER_PROVINCIA["PI"] = PER_PROVINCIA["PI"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PI"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – sede di Pisa",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Vittorio Frascani 24, Pisa",
+  telefono: "050 44281",
+  email: "sede.pisa@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["pisa"],
+});
+PER_PROVINCIA["CS"] = PER_PROVINCIA["CS"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["CS"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – sede di Rende",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Sant'Umile da Bisignano 17, Rende (CS)",
+  telefono: "0984 40901",
+  email: "sede.rende@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["rende"],
+});
+PER_PROVINCIA["MO"] = PER_PROVINCIA["MO"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["MO"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – centro di Modena",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via delle Costellazioni 141/143, Modena",
+  telefono: "059 342059",
+  email: "segreteria.modena@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["modena"],
+});
+PER_PROVINCIA["BA"] = PER_PROVINCIA["BA"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["BA"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – centro di Molfetta",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Strada Provinciale 112 Molfetta-Terlizzi km 2, Molfetta (BA)",
+  telefono: "080 3971653",
+  email: "segreteria.molfetta@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["molfetta"],
+});
+PER_PROVINCIA["PD"] = PER_PROVINCIA["PD"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PD"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – sede di Padova",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Chioggia 2 int. 3, 35142 Padova",
+  telefono: "049 715827",
+  email: "sede.padova@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["padova"],
+});
+PER_PROVINCIA["NO"] = PER_PROVINCIA["NO"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["NO"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – sede di Novara",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Cagliari 3, 28100 Novara",
+  telefono: "0321 410673",
+  email: "sede.novara@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["novara"],
+});
+PER_PROVINCIA["NU"] = PER_PROVINCIA["NU"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["NU"].volontariato.unshift({
+  nome: "Lega del Filo d'Oro – sede di Nuoro",
+  cosa: "Per le persone sordocieche e con pluridisabilità psicosensoriale e per le loro famiglie: informazioni, riabilitazione e sostegno.",
+  dove: "Via Redipuglia 5, 08100 Nuoro",
+  telefono: "0784 208036",
+  email: "sede.nuoro@legadelfilodoro.it",
+  sito: "https://www.legadelfilodoro.it/it/dove-aiutiamo/presenza-sul-territorio-nazionale",
+  logo: "/associazioni/lega-del-filo-d-oro.png",
+  comuni: ["nuoro"],
+});
+
 const VOLONTARIATO_NAZIONALI: Associazione[] = [
   {
     nome: "Centri di Servizio per il Volontariato (CSVnet)",
@@ -2243,13 +2474,13 @@ const VOLONTARIATO_NAZIONALI: Associazione[] = [
 // Raggio entro cui un'associazione si considera "vicina" (anche oltre il confine della provincia).
 export const RAGGIO_KM = 30;
 
-const COORD = COORDINATE as Record<string, [number, number]>;
+const COORD: Record<string, number[] | undefined> = COORDINATE;
 
 /** Distanza in km (linea d'aria) tra i municipi di due Comuni dell'app; null se manca una coordinata. */
 export function distanzaKm(slugA: string, slugB: string): number | null {
   const a = COORD[slugA];
   const b = COORD[slugB];
-  if (!a || !b) return null;
+  if (a?.length !== 2 || b?.length !== 2) return null;
   const rad = Math.PI / 180;
   const dLat = (b[0] - a[0]) * rad;
   const dLon = (b[1] - a[1]) * rad;
@@ -2306,6 +2537,59 @@ export function associazioniDelComune() {
     vicina: eVicina,
   };
 }
+
+// 23/12/2026: area di Fano. Fonte: Comune di San Costanzo, elenco comunale delle associazioni aggiornato al 22/08/2024 (letto il 23/12/2026). Telefoni non presenti nell'elenco.
+PER_PROVINCIA["PU"] = PER_PROVINCIA["PU"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PU"].volontariato.push({
+  nome: "Croce Rossa Italiana – Comitato di Marotta Mondolfo",
+  cosa: "Volontariato in ambito sanitario.",
+  dove: "Viale Europa 1, Marotta",
+  email: "marottamondolfo@cri.it",
+  sito: "https://crimarottamondolfo.org",
+  comuni: ["mondolfo"],
+});
+
+// 27/12/2026: Anffas dall'elenco del sito nazionale (anffas.net, "Dove siamo" e indirizzario); Croce Rossa di Isernia dai documenti del Comitato (isernia.cri.it). Letti il 27/12/2026.
+PER_PROVINCIA["PU"] = PER_PROVINCIA["PU"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PU"].volontariato.push({
+  nome: "Anffas Fano",
+  cosa: "Associazione di famiglie e persone con disabilità intellettiva e del neurosviluppo.",
+  dove: "Via Ingualchiera 16, Fano",
+  telefono: "0721 804172",
+  email: "anffasfano@gmail.com",
+  sito: "https://www.anffas.net/it/chi-siamo/dove-siamo/",
+  comuni: ["fano"],
+});
+PER_PROVINCIA["PU"] = PER_PROVINCIA["PU"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PU"].volontariato.push({
+  nome: "Anffas Pesaro",
+  cosa: "Associazione di famiglie e persone con disabilità intellettiva e del neurosviluppo.",
+  dove: "Via del Miralfiore 6, Pesaro",
+  telefono: "0721 414011",
+  email: "anffaspesaro@libero.it",
+  sito: "https://www.anffaspesaro.it",
+  comuni: ["pesaro"],
+});
+PER_PROVINCIA["CB"] = PER_PROVINCIA["CB"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["CB"].volontariato.push({
+  nome: "Anffas Campobasso",
+  cosa: "Associazione di famiglie e persone con disabilità intellettiva e del neurosviluppo.",
+  dove: "Via Toscana 85, Campobasso",
+  telefono: "333 574 0069",
+  email: "anffas.campobasso@virgilio.it",
+  sito: "https://www.anffascb.it",
+  comuni: ["campobasso"],
+});
+PER_PROVINCIA["IS"] = PER_PROVINCIA["IS"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["IS"].volontariato.push({
+  nome: "Croce Rossa Italiana – Comitato di Isernia",
+  cosa: "Volontariato in ambito sanitario.",
+  dove: "Via G. Pascoli 1, Isernia",
+  telefono: "0865 412180",
+  email: "isernia@cri.it",
+  sito: "https://isernia.cri.it",
+  comuni: ["isernia"],
+});
 
 // 21/10/2026: tolte le associazioni con recapito non confermato (regola: nessuna informazione dubbia in app).
 

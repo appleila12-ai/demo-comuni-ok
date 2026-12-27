@@ -31,8 +31,8 @@ function Azione({ icon, label, onPress }: { icon: React.ComponentProps<typeof Io
   );
 }
 
-// Logo UICI: da mettere in public/associazioni/uici.png solo dopo l'ok scritto di UICI (poi scrivere qui il percorso).
-const LOGO_UICI: string | undefined = undefined;
+// Logo UICI: public/associazioni/uici.png. Ok all'uso dato a voce a Ilaria Baudone da UICI (10/12/2026); la conferma scritta è da archiviare.
+const LOGO_UICI: string | undefined = "/associazioni/uici.png";
 const eUici = (a: Associazione) => /^UICI\b/.test(a.nome);
 
 /** Le sedi UICI del Comune (dal censimento ufficiale UICI), come schede dell'elenco. */
