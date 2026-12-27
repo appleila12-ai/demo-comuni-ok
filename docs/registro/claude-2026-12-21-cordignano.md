@@ -28,3 +28,10 @@ nessuna
 1. Scadenza e stato (aperto/chiuso) del contributo trasporto scolastico studenti con disabilità 2026 · Cordignano · avviso sul sito del Comune (non leggibile in automatico) · Servizi Sociali di Cordignano. Per questo il contributo NON è inserito come bonus: la scheda rimanda ai Servizi Sociali.
 2. Indirizzo e orari dei Servizi Sociali · Cordignano · sito del Comune · Servizi Sociali.
 3. Bonus del Comune, associazioni, sport e tempo libero.
+
+
+## Riallineamento del 27/12/2026
+
+- Risolti i conflitti dell’anagrafica e delle coordinate partendo da `main` (`decd7e3`); usati gli script `segna-scheda.js --scrivi` e `--coordinate --scrivi`. Attivato esclusivamente Cordignano; nessun altro dato tolto.
+- Controlli locali: classe A, schede 438→439 (+1), destinatari 352→353 (+1), 119 bonus e 286 associazioni invariati; zero errori strutturali, anagrafica e ricerca valide.
+- Restano da verificare CI e anteprima sul nuovo commit. La scheda è parziale: nessuna scadenza del contributo inventata, nessuna email inviata, nessuna pubblicazione automatica.

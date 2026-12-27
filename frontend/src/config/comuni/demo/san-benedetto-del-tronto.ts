@@ -1,10 +1,10 @@
 import type { ComuneConfig } from "../types";
-import { INPS_TERZA_FASE } from "../percorso";
+import { INPS_TERZA_FASE, percorso } from "../percorso";
 
 // Comune di San Benedetto del Tronto (AP) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (18 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Dominio del Comune verificato il 18/10/2026 (sito non leggibile in automatico: robots). Il Comune è capofila dell'Ambito Territoriale Sociale 21. Azienda sanitaria: AST Ascoli Piceno (sito da confermare); per l'esenzione ticket si rimanda intanto al portale del Ministero della Salute.
-// Da fare: telefono, email, indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
+// Recapiti verificati il 23/12/2026: Pagina PUA dell'ATS 21 aggiornata il 13/07/2026. La locandina precedente indicava 0735 794341; si usa il contatto dello sportello pubblicato nella pagina specifica più recente.
+// Da fare: confermare il numero dello sportello con l'Ambito; bonus del Comune, associazioni, sport e tempo libero; verificare l'azienda sanitaria.
 export const sanBenedettoDelTronto: ComuneConfig = {
   slug: "san-benedetto-del-tronto",
   tipo: "comune",
@@ -16,13 +16,13 @@ export const sanBenedettoDelTronto: ComuneConfig = {
   regione: "Marche",
 
   ente: "Servizi Sociali",
-  responsabile: "",
-  indirizzo: "",
-  telefono: "",
-  email: "",
+  responsabile: "Punto Unico di Accesso (PUA) – sportello sociale dell'Ambito Territoriale Sociale 21",
+  indirizzo: "Viale De Gasperi 124, 63074 San Benedetto del Tronto (AP)",
+  telefono: "0735 794442",
+  email: "pua@comunesbt.it",
   pec: "",
-  orari: "",
-  sitoWeb: "https://www.comunesbt.it",
+  orari: "Lunedì, mercoledì e venerdì 9:00–13:00",
+  sitoWeb: "https://ambitosociale21.comunesbt.it/it/page/164460",
 
   logo: null,
 
@@ -36,9 +36,9 @@ export const sanBenedettoDelTronto: ComuneConfig = {
   puntiSupporto: [
     {
       icon: "people-outline",
-      title: "Servizi Sociali del Comune",
-      subtitle: "Primo ascolto sociale: recapiti e orari sono sul sito del Comune",
-      action: { type: "web", value: "https://www.comunesbt.it" },
+      title: "Sportello sociale PUA – San Benedetto del Tronto",
+      subtitle: "Informazioni e orientamento sui servizi sociali e sociosanitari · Viale De Gasperi 124 · Tel. 0735 794442",
+      action: { type: "tel", value: "0735794442" },
     },
     {
       icon: "medkit-outline",
@@ -61,4 +61,4 @@ export const sanBenedettoDelTronto: ComuneConfig = {
 };
 
 // Passo 1: provincia nella terza fase della sperimentazione INPS (dal 1° marzo 2026).
-sanBenedettoDelTronto.percorsoTerritorio = { ...sanBenedettoDelTronto.percorsoTerritorio, 1: [INPS_TERZA_FASE] };
+sanBenedettoDelTronto.percorsoTerritorio = { ...percorso(sanBenedettoDelTronto.puntiSupporto, [0]), ...sanBenedettoDelTronto.percorsoTerritorio, 1: [INPS_TERZA_FASE] };

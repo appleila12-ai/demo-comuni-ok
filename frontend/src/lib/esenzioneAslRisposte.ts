@@ -387,6 +387,7 @@ const ASL_VCO: SchedaEsenzioneAsl = {
     "Di persona, senza prenotazione, agli sportelli del Distretto Sanitario di Omegna, Verbania o Domodossola",
     "Se il codice è già stato assegnato dal medico specialista, la pratica è gestita dall'Ufficio Scelta e Revoca; altrimenti la valuta il Medico del Distretto e il certificato ti viene consegnato subito",
     "Se non puoi andare tu, può andare un familiare con delega scritta e firmata, con i documenti di chi delega e del delegato",
+    "Per la delega puoi usare il modulo dell'ASL VCO (pulsante qui sotto): allega la copia del documento d'identità di chi delega e porta la sua tessera sanitaria originale",
   ],
   documenti: [
     "Certificato medico recente che attesta la malattia, rilasciato da uno specialista di struttura pubblica o accreditata",
@@ -401,9 +402,10 @@ const ASL_VCO: SchedaEsenzioneAsl = {
   telefoni: [{ etichetta: "URP ASL VCO (numero verde)", numero: "800 307114" }],
   paginaUrl: "https://www.aslvco.it",
   paginaLabel: "Sito dell'ASL VCO",
+  altriLink: [{ label: "Modulo di delega dell'ASL VCO (PDF)", url: "https://www.tutelapp.it/moduli/asl-vco-delega.pdf" }],
   manca:
     "L'ASL non ha indicato gli indirizzi e gli orari dei singoli sportelli dei tre Distretti: chiedili all'URP ai recapiti qui sopra.",
-  fonte: "ASL VCO · risposta scritta dell'Ufficio Comunicazione e URP del 09/12/2026 (prot. 91114/2026)",
+  fonte: "ASL VCO · risposta scritta dell'Ufficio Comunicazione e URP del 09/12/2026 (prot. 91114/2026); modulo di delega inviato il 22/12/2026 (prot. 94704/2026)",
 };
 ESENZIONE_ASL.verbania = ASL_VCO;
 

@@ -1,10 +1,10 @@
 import type { ComuneConfig } from "../types";
-import { INPS_SPERIMENTAZIONE } from "../percorso";
+import { INPS_SPERIMENTAZIONE, percorso } from "../percorso";
 
 // Comune di Civitanova Marche (MC) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (18 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Dominio del Comune verificato il 18/10/2026 (sito non leggibile in automatico: robots). Azienda sanitaria di riferimento: AST Macerata (sito da confermare); per l'esenzione ticket si rimanda intanto al portale del Ministero della Salute.
-// Da fare: telefono, email, indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
+// Recapiti verificati il 23/12/2026: Confermato sia dall'ATS 14 sia dal sito comunale (https://www.comune.civitanova.mc.it/amministrazione-trasparente/org-uffici/assistenti-sociali/); pagine senza data esposta.
+// Da fare: bonus del Comune, associazioni, sport e tempo libero; verificare l'azienda sanitaria.
 export const civitanovaMarche: ComuneConfig = {
   slug: "civitanova-marche",
   tipo: "comune",
@@ -16,13 +16,13 @@ export const civitanovaMarche: ComuneConfig = {
   regione: "Marche",
 
   ente: "Servizi Sociali",
-  responsabile: "",
-  indirizzo: "",
-  telefono: "",
-  email: "",
+  responsabile: "Sportello di segretariato sociale – Ambito Territoriale Sociale 14",
+  indirizzo: "Vicolo Sforza snc, Civitanova Marche (MC)",
+  telefono: "0733 822608",
+  email: "sportellocivitanova@ambitosociale14.it",
   pec: "",
-  orari: "",
-  sitoWeb: "https://www.comune.civitanova.mc.it",
+  orari: "Martedì e giovedì 15:00–17:30; mercoledì 9:00–12:00; venerdì 9:00–13:00",
+  sitoWeb: "https://www.ambitosociale14.it/per-tutti/punto-unico-di-accesso/",
 
   logo: null,
 
@@ -36,9 +36,9 @@ export const civitanovaMarche: ComuneConfig = {
   puntiSupporto: [
     {
       icon: "people-outline",
-      title: "Servizi Sociali del Comune",
-      subtitle: "Primo ascolto sociale: recapiti e orari sono sul sito del Comune",
-      action: { type: "web", value: "https://www.comune.civitanova.mc.it" },
+      title: "Sportello di segretariato sociale – Civitanova Marche",
+      subtitle: "Per chiedere informazioni e un colloquio sui tuoi bisogni sociali · Vicolo Sforza snc · Tel. 0733 822608",
+      action: { type: "tel", value: "0733822608" },
     },
     {
       icon: "medkit-outline",
@@ -61,4 +61,4 @@ export const civitanovaMarche: ComuneConfig = {
 };
 
 // Passo 1: provincia in sperimentazione INPS (messaggio INPS n. 2600 del 05/09/2025).
-civitanovaMarche.percorsoTerritorio = { ...civitanovaMarche.percorsoTerritorio, 1: [INPS_SPERIMENTAZIONE] };
+civitanovaMarche.percorsoTerritorio = { ...percorso(civitanovaMarche.puntiSupporto, [0]), ...civitanovaMarche.percorsoTerritorio, 1: [INPS_SPERIMENTAZIONE] };

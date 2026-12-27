@@ -4,8 +4,8 @@ import { percorso } from "../percorso";
 
 // Comune di Macerata (MC) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (14 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
-// Nessun link ancora verificato: l'indirizzo del sito del Comune non è stato aperto in questo giro. Il link dell'azienda sanitaria è da verificare.
-// Da fare: telefono, email, indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
+// Recapiti verificati il 23/12/2026: Pagina del Comune aggiornata il 01/10/2024, servizio tuttora indicato come attivo; recapiti e orari dello sportello.
+// Da fare: confermare eventuali variazioni agli orari; bonus del Comune, associazioni, sport e tempo libero; verificare l'azienda sanitaria.
 export const macerata: ComuneConfig = {
   slug: "macerata",
   tipo: "comune",
@@ -17,13 +17,13 @@ export const macerata: ComuneConfig = {
   regione: "Marche",
 
   ente: "Servizi Sociali",
-  responsabile: "",
-  indirizzo: "",
-  telefono: "0733 2561",
-  email: "",
+  responsabile: "Ufficio di Promozione Sociale – Ambito Territoriale Sociale 15",
+  indirizzo: "Viale Trieste 24, 62100 Macerata (MC)",
+  telefono: "0733 256465",
+  email: "ups@comune.macerata.it",
   pec: "",
-  orari: "",
-  sitoWeb: "https://www.comune.macerata.it",
+  orari: "Lunedì, mercoledì e venerdì 9:00–13:00",
+  sitoWeb: "https://www.comune.macerata.it/servizio/ufficio-di-promozione-sociale-u-p-s-ambito-territoriale-sociale-n-15/",
 
   logo: null,
 
@@ -37,9 +37,9 @@ export const macerata: ComuneConfig = {
   puntiSupporto: [
     {
       icon: "people-outline",
-      title: "Servizi Sociali del Comune",
-      subtitle: "Primo ascolto sociale: recapiti e orari sono sul sito del Comune",
-      action: { type: "web", value: "https://www.comune.macerata.it" },
+      title: "Ufficio di Promozione Sociale – Macerata",
+      subtitle: "Orientamento gratuito ai servizi per i residenti · Viale Trieste 24 · Tel. 0733 256465 (anche 0733 256243 e 0733 256563)",
+      action: { type: "tel", value: "0733256465" },
     },
     {
       icon: "medkit-outline",

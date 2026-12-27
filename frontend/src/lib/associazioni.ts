@@ -1254,6 +1254,13 @@ PER_PROVINCIA.IM.sport.push(
     comuni: ["sanremo"],
   },
 );
+// ANMIC Imperia: recapiti dati dall'associazione stessa (risposta del 21/12/2026)
+PER_PROVINCIA.IM.volontariato.unshift({
+  nome: "ANMIC Imperia",
+  cosa: "Sede di ANMIC (Associazione Nazionale Mutilati e Invalidi Civili): orientamento su invalidità civile e diritti collegati. Riceve su appuntamento il martedì e il giovedì pomeriggio: scrivi per prenotare.",
+  email: "anmicim@libero.it",
+  comuni: ["imperia"],
+});
 PER_PROVINCIA.SP = PER_PROVINCIA.SP ?? { volontariato: [], sport: [] };
 PER_PROVINCIA.SP.sport.push(
   {
@@ -2530,6 +2537,59 @@ export function associazioniDelComune() {
     vicina: eVicina,
   };
 }
+
+// 23/12/2026: area di Fano. Fonte: Comune di San Costanzo, elenco comunale delle associazioni aggiornato al 22/08/2024 (letto il 23/12/2026). Telefoni non presenti nell'elenco.
+PER_PROVINCIA["PU"] = PER_PROVINCIA["PU"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PU"].volontariato.push({
+  nome: "Croce Rossa Italiana – Comitato di Marotta Mondolfo",
+  cosa: "Volontariato in ambito sanitario.",
+  dove: "Viale Europa 1, Marotta",
+  email: "marottamondolfo@cri.it",
+  sito: "https://crimarottamondolfo.org",
+  comuni: ["mondolfo"],
+});
+
+// 27/12/2026: Anffas dall'elenco del sito nazionale (anffas.net, "Dove siamo" e indirizzario); Croce Rossa di Isernia dai documenti del Comitato (isernia.cri.it). Letti il 27/12/2026.
+PER_PROVINCIA["PU"] = PER_PROVINCIA["PU"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PU"].volontariato.push({
+  nome: "Anffas Fano",
+  cosa: "Associazione di famiglie e persone con disabilità intellettiva e del neurosviluppo.",
+  dove: "Via Ingualchiera 16, Fano",
+  telefono: "0721 804172",
+  email: "anffasfano@gmail.com",
+  sito: "https://www.anffas.net/it/chi-siamo/dove-siamo/",
+  comuni: ["fano"],
+});
+PER_PROVINCIA["PU"] = PER_PROVINCIA["PU"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["PU"].volontariato.push({
+  nome: "Anffas Pesaro",
+  cosa: "Associazione di famiglie e persone con disabilità intellettiva e del neurosviluppo.",
+  dove: "Via del Miralfiore 6, Pesaro",
+  telefono: "0721 414011",
+  email: "anffaspesaro@libero.it",
+  sito: "https://www.anffaspesaro.it",
+  comuni: ["pesaro"],
+});
+PER_PROVINCIA["CB"] = PER_PROVINCIA["CB"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["CB"].volontariato.push({
+  nome: "Anffas Campobasso",
+  cosa: "Associazione di famiglie e persone con disabilità intellettiva e del neurosviluppo.",
+  dove: "Via Toscana 85, Campobasso",
+  telefono: "333 574 0069",
+  email: "anffas.campobasso@virgilio.it",
+  sito: "https://www.anffascb.it",
+  comuni: ["campobasso"],
+});
+PER_PROVINCIA["IS"] = PER_PROVINCIA["IS"] ?? { volontariato: [], sport: [] };
+PER_PROVINCIA["IS"].volontariato.push({
+  nome: "Croce Rossa Italiana – Comitato di Isernia",
+  cosa: "Volontariato in ambito sanitario.",
+  dove: "Via G. Pascoli 1, Isernia",
+  telefono: "0865 412180",
+  email: "isernia@cri.it",
+  sito: "https://isernia.cri.it",
+  comuni: ["isernia"],
+});
 
 // 21/10/2026: tolte le associazioni con recapito non confermato (regola: nessuna informazione dubbia in app).
 
