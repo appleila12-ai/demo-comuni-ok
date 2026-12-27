@@ -16,3 +16,8 @@ Riferimenti: https://github.com/appleila12-ai/demo-comuni-ok/issues/270 e https:
 ## Cosa manca
 - Certificazione di completezza per i cinque requisiti della issue #270, inclusi casi richiesta inviata ma nessuna risposta; il giallo è prudenziale, non una certificazione che ogni scheda sia parziale.
 - Verificare anteprima a vista prima dell'unione, attendere «pubblica» esplicito. Riprendere le ricerche indipendenti per Comuni e bonus dai checkpoint condivisi.
+
+## Verifica e riallineamento del 27/12/2026
+- Anteprima del commit `aba89bca`: verificata nel browser desktop. Conselve (solo anagrafica) risulta «Pochi dati», con avviso di raccolta in corso; Finale Ligure (parziale) risulta «Informazioni da verificare», con avviso anche su Aiuti e contatti e Bonus, che restano consultabili; Sarzana (aderente, non marcata daVerificare) ha avviso prudenziale separato dall'adesione. Scelta Comune, navigazione ed etichette accessibili funzionanti. Nessuna certificazione di completezza.
+- Ramo riallineato a `main` (`decd7e3`): controlli locali superati, classe B, nessuna variazione degli archivi (119 bonus, 438 schede, 352 destinatari, 286 associazioni), zero errori strutturali.
+- Restano CI, verifica della nuova anteprima e collaudo con schermo piccolo / ingrandimento testo; nessuna pubblicazione automatica.
