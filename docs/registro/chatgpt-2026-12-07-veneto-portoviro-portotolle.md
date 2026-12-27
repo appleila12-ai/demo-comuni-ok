@@ -1,0 +1,7 @@
+# Registro 07/12/2026 — VEN_19
+
+Porto Viro: proposta natalità in docs/proposte/2026-12-07-chatgpt-veneto-portoviro-natalita.md, bando integrale verificato 07/12/2026. Nessuna voce applicativa modificata o rimossa.
+
+Porto Tolle: https://www.comune.portotolle.ro.it/amministrazione/unita_organizzativa/assistenza-sociale-sportello-integrato/ conferma 0426 394444 e sociosanitario@comune.portotolle.ro.it. Sede e orari discordanti con https://servizionline.comune.portotolle.ro.it/c029039/zf/index.php/trasparenza/index/index/categoria/80 (piazza Ciceruacchio 9 vs 12; lun-ven vs lun-gio); non inserire sede/orari prima di chiarimento. Consultazione 07/12/2026.
+
+Inventario file PR aperte acquisito (446,445,442,440,439,437,434,423,365,209); bonus.ts su main non restituisce corrispondenze Porto Viro nella ricerca testuale. Nessuna riscrittura file condiviso. Proposta nel draft esistente #423, non nuova PR. Archivio Drive individuato, righe risposte non ancora verificate. Ultimi dieci commit restituiti dalla ricerca repository, appartenenza a main non certificata. CI e anteprima da verificare dopo commit; nessuna modifica applicativa. Due Comuni parziali documentali, zero nuovi completi o chiusi in attesa; totale giornaliero non certificato. Prossimo: verificare slug, archivio risposte, procedura ticket e sede Porto Tolle. Nessun invio o merge.

@@ -15,7 +15,7 @@ import {
 } from "react-native";
 import { SafeAreaView, useSafeAreaInsets } from "react-native-safe-area-context";
 import Ionicons from "@react-native-vector-icons/ionicons";
-import { useRouter } from "expo-router";
+import { useLocalSearchParams, useRouter } from "expo-router";
 import * as Print from "expo-print";
 import * as Sharing from "expo-sharing";
 import * as FileSystem from "expo-file-system/legacy";
@@ -36,6 +36,7 @@ import { comune } from "@/src/config/comune";
 import { useSezione } from "@/src/lib/statistiche";
 import { HeaderComune } from "@/src/components/HeaderComune";
 import { AvantiTappa } from "@/src/components/AvantiTappa";
+import { AiutiPerBisogno } from "@/src/components/AiutiPerBisogno";
 
 const ALTRI_CONTATTI = [
   { icon: "call-outline", title: "INPS — 803 164", subtitle: "Gratuito da telefono fisso · Lun–Ven 8–20, Sab 8–14", type: "tel", value: "803164" },
@@ -44,6 +45,25 @@ const ALTRI_CONTATTI = [
   { icon: "cash-outline", title: "Agenzia delle Entrate — 800 909 696", subtitle: "Agevolazioni fiscali: IVA 4%, detrazioni, bollo auto", type: "tel", value: "800909696" },
   { icon: "medkit-outline", title: "Ministero della Salute — 1500", subtitle: "Numero di pubblica utilità per informazioni sanitarie", type: "tel", value: "1500" },
 ] as const;
+
+function stampaGuidaWeb(html: string): Promise<void> {
+  return new Promise((resolve) => {
+    const frame = document.createElement("iframe");
+    frame.setAttribute("aria-hidden", "true");
+    frame.style.cssText = "position:fixed;right:0;bottom:0;width:0;height:0;border:0;";
+    frame.onload = () => {
+      const w = frame.contentWindow;
+      if (w) {
+        w.focus();
+        w.print();
+      }
+      setTimeout(() => frame.remove(), 60000);
+      resolve();
+    };
+    frame.srcdoc = html;
+    document.body.appendChild(frame);
+  });
+}
 
 function toast(msg: string) {
   if (Platform.OS === "android") ToastAndroid.show(msg, ToastAndroid.SHORT);
@@ -57,6 +77,7 @@ export default function Territorio() {
   // La regione è sempre quella del Comune (non si sceglie a mano)
   const regione = comune.regione;
   const [downloading, setDownloading] = useState(false);
+  const { bisogno } = useLocalSearchParams<{ bisogno?: string }>();
 
 
   const portal = REGIONAL_PORTALS[regione];
@@ -67,11 +88,12 @@ export default function Territorio() {
   const downloadGuide = async () => {
     if (downloading) return;
     setDownloading(true);
-    const html = buildGuideHtml(regione);
+    const html = buildGuideHtml(regione, ALTRI_CONTATTI);
     const guideName = `Guida_Servizi_${comune.slug}.pdf`;
     try {
       if (Platform.OS === "web") {
-        await Print.printAsync({ html });
+        // Sul web Print.printAsync stampa la pagina aperta e non la guida: si stampa la guida in un frame nascosto.
+        await stampaGuidaWeb(html);
         await addVaultFile(guideName);
         toast("Guida aggiunta all'elenco documenti sul dispositivo");
         return;
@@ -103,7 +125,7 @@ export default function Territorio() {
     <SafeAreaView style={styles.safe} edges={["top"]} testID="territorio-screen">
       <StatusBar barStyle="dark-content" backgroundColor={colors.surface} />
       <View style={styles.header}>
-        <Pressable
+        <Pressable accessibilityRole="button"
           onPress={() => router.back()}
           style={styles.iconBtn}
           hitSlop={12}
@@ -139,7 +161,9 @@ export default function Territorio() {
           </Text>
         </ImageBackground>
 
-        {/* Il Comune: primo riferimento per tutti gli aiuti */}
+        {typeof bisogno === "string" && <AiutiPerBisogno key={bisogno} aperto={bisogno} />}
+
+        {/* Contatti comunali per l'orientamento ai servizi sociali */}
         <View
           style={[styles.comuneCard, { borderColor: t.warm, backgroundColor: t.warmSoft }]}
           testID="territorio-comune"
@@ -148,15 +172,14 @@ export default function Territorio() {
             <ComuneLogo size={comune.logo ? 56 : 40} />
             <View style={styles.flex}>
               <Text style={[styles.comuneEyebrow, { color: t.warmDark }]}>
-                IL PRIMO PASSO È {comune.soggetto.toUpperCase()}
+                ORIENTAMENTO AI SERVIZI SOCIALI
               </Text>
               <Text style={styles.comuneNome}>{comune.nome}</Text>
               <Text style={styles.comuneEnte}>{comune.ente}</Text>
             </View>
           </View>
           <Text style={styles.comuneText}>
-            Assistenza a casa, trasporto, contributi e ausili passano quasi sempre dai{" "}
-            {comune.ente}: chiedi un colloquio, ti aiutano a capire a cosa hai diritto.
+            Per orientarti tra i servizi sociali del territorio, puoi chiedere un colloquio a {comune.ente}.
           </Text>
           {!!comune.indirizzo && (
             <Text style={styles.comuneInfo}>
@@ -204,6 +227,9 @@ export default function Territorio() {
             )}
           </View>
         </View>
+
+        {/* I bisogni, con il primo contatto (si apre da solo quello scelto in Home) */}
+        {typeof bisogno !== "string" && <AiutiPerBisogno />}
 
         {/* Unioni: il municipio di residenza */}
         <PaeseCard testID="territorio-paese" />
@@ -349,7 +375,7 @@ export default function Territorio() {
 
         {/* Portale regionale: informazione secondaria */}
         {portal && (
-          <Pressable
+          <Pressable accessibilityRole="button"
             onPress={() => apri(portal.url)}
             style={styles.regionLine}
             hitSlop={6}

@@ -4,7 +4,9 @@ import { percorso } from "../percorso";
 // Comune di Imperia (IM) — VERSIONE DIMOSTRATIVA, SCHEDA SNELLA (14 ottobre 2026).
 // Il Comune NON ha aderito a TutelApp: l'app lo segnala ai cittadini con un avviso.
 // Verificato solo il sito del Comune (link ufficiale). Pagina dell'Assessorato alla Comunità Solidale del sito del Comune. Il sito dell'azienda sanitaria non è stato controllato.
-// Da fare: telefono, email, indirizzo e orari dei Servizi Sociali; bonus del Comune, associazioni, sport e tempo libero.
+// Recapiti Servizi Sociali: scheda «Servizi Sociali ATS 11» del Comune di Imperia (aggiornata il 10/03/2025); orari non indicati, letta il 14/11/2026.
+// Referente Servizi Sociali: Dott.ssa Claudia Lanteri, indicata dal Comune nella risposta del 23/11/2026 (la mail è già in «email»).
+// Da fare: bonus del Comune, associazioni, sport e tempo libero.
 export const imperia: ComuneConfig = {
   slug: "imperia",
   tipo: "comune",
@@ -16,10 +18,10 @@ export const imperia: ComuneConfig = {
   regione: "Liguria",
 
   ente: "Servizi Sociali",
-  responsabile: "",
-  indirizzo: "",
-  telefono: "0183 7011",
-  email: "",
+  responsabile: "Dott.ssa Claudia Lanteri",
+  indirizzo: "Piazza Dante 4 (ex Palazzo Comunale)",
+  telefono: "0183 701401",
+  email: "sportelloalpubblico_servizisociali@comune.imperia.it",
   pec: "",
   orari: "",
   sitoWeb: "https://www.comune.imperia.it/it/page/146987",

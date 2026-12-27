@@ -1,0 +1,4 @@
+# Ricontrollo PR #209 – Diario incontri
+Data 27/12/2026. Allineamento al main dopo #478. Due conflitti effettivi risolti: tracker.tsx mantiene DiarioSezione e QualePratica; ScadenzeSezione mantiene le azioni del diario e accessibilityRole del pulsante di rimozione. Il merge automatico preserva aggiornamenti di ricerca e scadenze. Nessuna nuova modifica ai file protetti rispetto alla proposta originaria: lo script di prova e la voce package.json restano quelli della bozza.
+
+Controlli locali: 9/9 prove diario, ricerca completa (36 schermate), confronto dati senza aggiunte/rimozioni, zero errori strutturali. La Home di #365 usa OggiHome mentre #209 inserisce il richiamo post-incontro in RiprendiHome: le PR non sono pronte per l'uso combinato. Da verificare percorso integrato appuntamento, nota, passo, scadenza, file calendario senza note, copia, ripristino e cancellazione con soli dati fittizi. Nessun merge sul main o pubblicazione.

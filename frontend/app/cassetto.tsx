@@ -17,12 +17,12 @@ import {
   caricaCassetto,
   subscribeVault,
   type CassettoData,
-  type VaultFile,
 } from "@/src/lib/cassetto";
 import {
   addVaultFile,
   removeVaultFileEntry,
   updateVaultFileData,
+  type VaultFile,
 } from "@/src/lib/vault";
 import {
   estraiDatiDocumento,
@@ -129,7 +129,7 @@ export default function Cassetto() {
           <Text style={styles.badgeText}>Sul dispositivo</Text>
         </View>
         <View style={styles.badge}>
-          <Ionicons name="cloud-off-outline" size={14} color={colors.onSurface} />
+          <Ionicons name="cloud-offline-outline" size={14} color={colors.onSurface} />
           <Text style={styles.badgeText}>Nessun invio</Text>
         </View>
       </View>
@@ -393,7 +393,7 @@ function DocumentoRiga({ file, indice, onRemove }: { file: VaultFile; indice: nu
           color={haFile ? topics.patronato.main : colors.borderStrong}
         />
         <View style={styles.flex}>
-          <Pressable onPress={apri} disabled={!haFile}>
+          <Pressable accessibilityRole="button" onPress={apri} disabled={!haFile}>
             <Text style={styles.docNome} numberOfLines={1}>{file.name}</Text>
           </Pressable>
           <Text style={paginaStili.piccolo}>
@@ -405,7 +405,7 @@ function DocumentoRiga({ file, indice, onRemove }: { file: VaultFile; indice: nu
 
         {/* Bottone leggi documento */}
         {haFile && (
-          <Pressable
+          <Pressable accessibilityRole="button"
             onPress={haEstrazione ? () => setEspanso(!espanso) : leggiDocumento}
             hitSlop={8}
             disabled={estraendo}
@@ -420,7 +420,7 @@ function DocumentoRiga({ file, indice, onRemove }: { file: VaultFile; indice: nu
           </Pressable>
         )}
 
-        <Pressable
+        <Pressable accessibilityRole="button"
           onPress={rimuovi}
           hitSlop={8}
           accessibilityLabel={`Elimina ${file.name}`}
@@ -464,7 +464,7 @@ function DocumentoRiga({ file, indice, onRemove }: { file: VaultFile; indice: nu
           )}
 
           {/* Riesegui estrazione */}
-          <Pressable
+          <Pressable accessibilityRole="button"
             onPress={leggiDocumento}
             disabled={estraendo}
             style={({ pressed }) => [styles.rieseguiBtn, pressed && { opacity: 0.85 }]}
@@ -589,19 +589,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.xs,
     marginBottom: spacing.xs,
-  },
-  campoRiga: {
-    flexDirection: "row" as const,
-    alignItems: "baseline" as const,
-    gap: spacing.sm,
-    paddingVertical: 3,
-    flexWrap: "wrap" as const,
-  },
-  campoLabel: {
-    fontSize: 11,
-    fontWeight: "800" as const,
-    color: colors.onSurfaceSecondary,
-    minWidth: 110,
   },
   campoValore: {
     fontSize: 13,

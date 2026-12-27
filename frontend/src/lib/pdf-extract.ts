@@ -53,9 +53,7 @@ export async function estraiTestoPdf(uri: string): Promise<PdfTestResult> {
     for (let i = 1; i <= pdf.numPages; i++) {
       const pagina = await pdf.getPage(i);
       const contenuto = await pagina.getTextContent();
-      const righe = contenuto.items
-        .filter((item): item is { str: string } => "str" in item)
-        .map((item) => item.str);
+      const righe = contenuto.items.flatMap((item) => "str" in item ? [item.str] : []);
       parti.push(righe.join(" "));
     }
 

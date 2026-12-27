@@ -63,7 +63,7 @@ const PRIME_COSE: Suggerimento = {
   tipo: "primi-passi",
   titolo: "Primi passi dopo una diagnosi",
   motivo:
-    "Esenzione dal ticket, malattia al lavoro, sportello sociale. Non è un passaggio obbligato: puoi anche scegliere un'altra tappa.",
+    "Esenzione dal ticket, malattia e permessi Legge 104, sportello sociale. Non è un passaggio obbligato: puoi anche scegliere un'altra tappa.",
   route: "/primi-passi",
   bottone: "Apri i primi passi",
   predefinito: true,

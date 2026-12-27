@@ -1,0 +1,4928 @@
+{
+  "ameglia": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "beverino": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "bolano": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "bonassola": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "borghetto-di-vara": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "brugnato": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "calice-al-cornoviglio": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "carrodano": {
+    "bonus-comunali": {
+      "dal": "2026-11-17",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "castelnuovo-magra": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "deiva-marina": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "follo": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "framura": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "levanto": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "monterosso-al-mare": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "pignone": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "portovenere": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "ricco-del-golfo": {
+    "bonus-comunali": {
+      "dal": "2026-11-17",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "riomaggiore": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "rocchetta-di-vara": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "santo-stefano-di-magra": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "sesta-godano": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "vernazza": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "vezzano-ligure": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "zignago": {
+    "bonus-comunali": {
+      "dal": "2026-11-12",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "ventimiglia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "acerra": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "acireale": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "adrano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "afragola": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "agrigento": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "agropoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "albenga": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "alcamo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "alghero": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "angri": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "anzio": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "ardea": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-14",
+      "chiesto": "ASL Roma 6 (mail del 14/11/2026)",
+      "stato": "chiesto"
+    }
+  },
+  "arenzano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "arezzo": {
+    "bonus-comunali": {
+      "dal": "2026-11-25",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "ariano-irpino": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "arzano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "ascoli-piceno": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "augusta": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "aulla": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "avellino": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "aversa": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "avezzano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "avola": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "bagheria": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "barcellona-pozzo-di-gotto": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "battipaglia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "benevento": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "bologna": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "borgo-val-di-taro": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "caivano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "calcata": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "caltagirone": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "caltanissetta": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "camogli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "campi-bisenzio": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "campobasso": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "campodimele": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "canicatti": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "capannori": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "caprarola": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "carbonia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "carini": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "carpi": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "carrara": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "casalecchio-di-reno": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "casalnuovo-di-napoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "cascina": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "caserta": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "casoria": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "cassino": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "castel-san-giovanni": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "castel-sant-elia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "castelfranco-emilia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "castellammare-di-stabia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "castelvetrano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "catania": {
+    "bonus-comunali": {
+      "dal": "2026-11-25",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "cava-de-tirreni": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "cento": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "cerveteri": {
+    "esenzione-ticket": {
+      "dal": "2026-11-14",
+      "chiesto": "ASL Roma 4 · Distretto 2 (mail del 14/11/2026)",
+      "stato": "chiesto"
+    }
+  },
+  "cesena": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "chiavari": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "chieti": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "citta-di-castello": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "civita-castellana": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "civitanova-marche": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "corchiano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "corigliano-rossano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "cortemaggiore": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "cosenza": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "crotone": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "eboli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "empoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "enna": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "ercolano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "fabrica-di-roma": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "faenza": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "faleria": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "fano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "favara": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "ferentino": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "fermo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "ferrara": {
+    "bonus-comunali": {
+      "dal": "2026-11-25",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "fiorenzuola-d-arda": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "firenze": {
+    "bonus-comunali": {
+      "dal": "2026-11-25",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "fiumicino": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "foligno": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "fonte-nuova": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "forli": {
+    "bonus-comunali": {
+      "dal": "2026-11-25",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "formia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "formigine": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "fornovo-di-taro": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "frascati": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "frattamaggiore": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "frosinone": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "gallese": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "gela": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "genzano-di-roma": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "giugliano-in-campania": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "gragnano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "grosseto": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "gubbio": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "guidonia-montecelio": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "iglesias": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "imola": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "imperia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "isernia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "jesi": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "ladispoli": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "lamezia-terme": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "lanciano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "langhirano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "lanusei": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "lenola": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "licata": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "livorno": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "lucca": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "macerata": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "maddaloni": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "marano-di-napoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "marcianise": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "marigliano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "marino": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "marsala": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "mascalucia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "matera": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "mazara-del-vallo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "medesano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "melito-di-napoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "milazzo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "misterbianco": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "modica": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "mondragone": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "monreale": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "monte-san-biagio": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "montefiascone": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "monterotondo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "montesilvano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "mugnano-di-napoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "napoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "nepi": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "nettuno": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "nocera-inferiore": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "nola": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "nuoro": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "ocre": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "olbia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "oristano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "ortona": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "osimo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "pagani": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "parma": {
+    "bonus-comunali": {
+      "dal": "2026-11-25",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "partinico": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "paterno": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "perugia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "pesaro": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "piacenza": {
+    "bonus-comunali": {
+      "dal": "2026-11-25",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "piombino": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "pistoia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "podenzano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "pomezia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "pomigliano-d-arco": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "pompei": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "pontedera": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "portici": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "potenza": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "pozzuoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "quarto": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "quartu-sant-elena": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "rapallo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "ravenna": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "recco": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "rende": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "riccione": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "rieti": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "rimini": {
+    "bonus-comunali": {
+      "dal": "2026-11-25",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "rosignano-marittimo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "rottofreno": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "san-benedetto-del-tronto": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "san-felice-circeo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "san-giorgio-a-cremano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "san-lazzaro-di-savena": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "sanluri": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "sanremo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "sant-antimo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "santa-maria-capua-vetere": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "sarno": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "sassuolo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "savona": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "scafati": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "scandicci": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "sciacca": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "senigallia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "sesto-fiorentino": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "sestri-levante": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "siena": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "siracusa": {
+    "bonus-comunali": {
+      "dal": "2026-11-25",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "somma-vesuviana": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "sperlonga": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "spoleto": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "tarquinia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "tempio-pausania": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "teramo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "termoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "terni": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "tivoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "torre-annunziata": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "torre-del-greco": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "tortoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "urbino": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "vallerano": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "vasanello": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "vasto": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "velletri": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "vetralla": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "viareggio": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "vibo-valentia": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "vignanello": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "villacidro": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "villaricca": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "viterbo": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "vittoria": {
+    "bonus-comunali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "lesignano-de-bagni": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "messina": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "modena": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "pescara": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "prato": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "ragusa": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "roma": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    },
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "terracina": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "trapani": {
+    "esenzione-ticket": {
+      "dal": "2026-11-13",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "cagliari": {
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "salerno": {
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "sassari": {
+    "servizi-sociali": {
+      "dal": "2026-11-13",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "laquila": {
+    "bonus-comunali": {
+      "dal": "2026-11-10",
+      "chiesto": "Sportello Unificato del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "erba": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "mediglia": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "abbiategrasso": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "alba": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "alessandria": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "altamura": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "ancona": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "andria": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "aosta": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "asti": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "bari": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "barletta": {
+    "bonus-comunali": {
+      "dal": "2026-11-25",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "bassano-del-grappa": {
+    "bonus-comunali": {
+      "dal": "2026-11-28",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "belluno": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "bergamo": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "biella": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "bisceglie": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "bitonto": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "bolzano": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "bra": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "brindisi": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "brugherio": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "busto-arsizio": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "calolziocorte": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "cantu": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "carmagnola": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "casale-monferrato": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "casatenovo": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "castelfranco-veneto": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "catanzaro": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "cerignola": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "cernusco-sul-naviglio": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "cesano-maderno": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "chieri": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "chioggia": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-28",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "cinisello-balsamo": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "collegno": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "cologno-monzese": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "como": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "corato": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "corsico": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "crema": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "cremona": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "cuneo": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "desio": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "duino-aurisina": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "fasano": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "foggia": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "francavilla-fontana": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "galbiate": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "gallarate": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "garbagnate-milanese": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "gorizia": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "gravina-in-puglia": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "grottaglie": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "grugliasco": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "jesolo": {
+    "bonus-comunali": {
+      "dal": "2026-11-28",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "lecce": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "lecco": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "legnago": {
+    "bonus-comunali": {
+      "dal": "2026-11-28",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "legnano": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "limbiate": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "lissone": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "lucera": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "manduria": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "manfredonia": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "mantova": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "martina-franca": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "massafra": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "masserano": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "merano": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "merate": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "milano": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "mira": {
+    "bonus-comunali": {
+      "dal": "2026-11-06",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "mirano": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-28",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "modugno": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "mola-di-bari": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "molfetta": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "moncalieri": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "monfalcone": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "monopoli": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "monrupino": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "montebelluna": {
+    "bonus-comunali": {
+      "dal": "2026-11-28",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "monza": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "muggia": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "nardo": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "nichelino": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "novara": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "ostuni": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "paderno-dugnano": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "pantigliate": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "paullo": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "pavia": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "peschiera-borromeo": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "pinerolo": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "pioltello": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "pordenone": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "rho": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "rivoli": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "rovereto": {
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "rovigo": {
+    "bonus-comunali": {
+      "dal": "2026-11-28",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "rozzano": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "san-bonifacio": {
+    "bonus-comunali": {
+      "dal": "2026-11-29",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "san-dona-di-piave": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-29",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "san-donato-milanese": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "san-dorligo-della-valle": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "san-giuliano-milanese": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "san-severo": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "saronno": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "schio": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-28",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "segrate": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "seregno": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "sesto-san-giovanni": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "settimo-torinese": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "sgonico": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "sondrio": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "spinea": {
+    "bonus-comunali": {
+      "dal": "2026-11-28",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "taranto": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "trani": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "trento": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "treviso": {
+    "bonus-comunali": {
+      "dal": "2026-11-06",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    }
+  },
+  "tribiano": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "trieste": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "udine": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "valmadrera": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "varese": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "venaria-reale": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "verbania": {
+    "servizi-sociali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "vercelli": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "vicenza": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "chiesto"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "vigevano": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "vimercate": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  },
+  "vittorio-veneto": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    }
+  },
+  "voghera": {
+    "bonus-comunali": {
+      "dal": "2026-11-24",
+      "chiesto": "Servizi Sociali del Comune",
+      "stato": "da chiedere"
+    },
+    "esenzione-ticket": {
+      "dal": "2026-11-24",
+      "chiesto": "URP dell'azienda sanitaria",
+      "stato": "da chiedere"
+    }
+  }
+}

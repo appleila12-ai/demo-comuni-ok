@@ -67,10 +67,11 @@ export function ShareModal({ visible, onClose, shareUrl, qrUrl }: Props) {
               source={{ uri: qrUrl }}
               style={styles.qrImage}
               resizeMode="contain"
+              accessibilityLabel="Codice QR per condividere il report con un familiare. In alternativa usa i pulsanti per copiare o inviare il link."
               testID="share-qr"
             />
           ) : (
-            <View style={styles.qrPlaceholder}>
+            <View style={styles.qrPlaceholder} accessibilityLabel="Sto preparando il codice QR" accessibilityLiveRegion="polite">
               <ActivityIndicator color={colors.brandPrimary} />
             </View>
           )}
@@ -80,7 +81,7 @@ export function ShareModal({ visible, onClose, shareUrl, qrUrl }: Props) {
             </Text>
           ) : null}
           <View style={styles.shareActions}>
-            <Pressable
+            <Pressable accessibilityRole="button"
               onPress={handleCopyLink}
               style={({ pressed }) => [
                 styles.secondaryBtn,
@@ -95,7 +96,7 @@ export function ShareModal({ visible, onClose, shareUrl, qrUrl }: Props) {
               />
               <Text style={styles.secondaryBtnText}>Copia link</Text>
             </Pressable>
-            <Pressable
+            <Pressable accessibilityRole="button"
               onPress={handleShareLink}
               style={({ pressed }) => [
                 styles.primaryBtn,
@@ -111,7 +112,7 @@ export function ShareModal({ visible, onClose, shareUrl, qrUrl }: Props) {
               <Text style={styles.primaryBtnText}>Condividi</Text>
             </Pressable>
           </View>
-          <Pressable onPress={onClose} style={styles.shareClose} testID="share-close-btn">
+          <Pressable accessibilityRole="button" onPress={onClose} style={styles.shareClose} testID="share-close-btn">
             <Text style={styles.shareCloseText}>Chiudi</Text>
           </Pressable>
         </Pressable>
