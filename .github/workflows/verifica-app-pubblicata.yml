@@ -1,0 +1,62 @@
+# Controllo in sola lettura (issue #462). Nessuna pubblicazione o credenziale Netlify.
+name: Verifica app pubblicata
+
+on:
+  schedule:
+    - cron: "37 5 * * *" # ogni giorno, 05:37 UTC (06:37/07:37 a Roma): PRIMA dello Scadenzario
+  pull_request:
+    paths:
+      - ".github/workflows/verifica-app-pubblicata.yml"
+      - "docs/strumenti/verifica-app-pubblicata/**"
+  workflow_dispatch:
+    inputs:
+      comuni:
+        description: "auto (campione per territorio), oppure slug separati da virgola"
+        default: "auto"
+      giorni:
+        description: "Misure con scadenza entro N giorni"
+        default: "7"
+  # Dopo ogni deploy: Netlify non scrive su GitHub; si lancia a mano con workflow_dispatch
+  # oppure si aggiunge un "deployment_status" solo se l'ok copre anche questo.
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verifica-app-pubblicata
+  cancel-in-progress: false
+
+jobs:
+  verifica:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Installa Playwright (fuori dal repository)
+        run: |
+          npm install --no-save --prefix "$RUNNER_TEMP/pw" playwright@1.56.1
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verifica in browser reale
+        env:
+          COMUNI: ${{ inputs.comuni || 'auto' }}
+          GIORNI: ${{ inputs.giorni || '7' }}
+        run: |
+          NODE_PATH="$RUNNER_TEMP/pw/node_modules" node docs/strumenti/verifica-app-pubblicata/verifica.mjs \
+            --base https://tutelapp.it --comuni "$COMUNI" --giorni "$GIORNI" \
+            --commit "$GITHUB_SHA" --max 8 --pausa 1500 --out verifica-out
+      - name: Riepilogo
+        if: always()
+        run: |
+          if test -f verifica-out/rapporto.md; then cat verifica-out/rapporto.md >> "$GITHUB_STEP_SUMMARY"; else echo "Rapporto non prodotto: verificare i log; nessuna misura verificata." >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapporto-verifica-app
+          path: verifica-out/
+          retention-days: 14 # conservazione limitata; nessun dato personale negli artefatti

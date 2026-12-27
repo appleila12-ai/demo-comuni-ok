@@ -322,6 +322,10 @@ import { seregno } from "./seregno";
 import { sestoFiorentino } from "./sesto-fiorentino";
 import { sestoSanGiovanni } from "./sesto-san-giovanni";
 import { sestriLevante } from "./sestri-levante";
+import { busalla } from "./busalla";
+import { cogoleto } from "./cogoleto";
+import { cairoMontenotte } from "./cairo-montenotte";
+import { finaleLigure } from "./finale-ligure";
 import { settimoTorinese } from "./settimo-torinese";
 import { siena } from "./siena";
 import { siracusa } from "./siracusa";
@@ -753,6 +757,10 @@ export const COMUNI_DEMO: ComuneConfig[] = [
   sestoFiorentino,
   sestoSanGiovanni,
   sestriLevante,
+  busalla,
+  cogoleto,
+  cairoMontenotte,
+  finaleLigure,
   settimoTorinese,
   siena,
   siracusa,
