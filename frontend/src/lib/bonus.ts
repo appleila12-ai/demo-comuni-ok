@@ -1053,6 +1053,49 @@ export const BONUS: Bonus[] = [
   },
 
   {
+    id: "spinea-trasporto-scolastico-disabilita-2026",
+    regione: "Veneto",
+    comuni: [
+      "spinea"
+    ],
+    titolo: "Spinea: contributo per il trasporto scolastico 2026",
+    perChi: "Famiglie di alunni residenti a Spinea, privi di autonomia, con certificazione valida ai sensi dell'art. 3, comma 3, della legge 104/1992. Devono aver frequentato nel 2026 una scuola pubblica o paritaria dell'infanzia, primaria o secondaria di primo grado, anche in un altro Comune, con trasporto organizzato dalla famiglia con mezzi propri.",
+    cosa: "Contributo a rimborso delle spese di trasporto: massimo 4.383,58 euro per alunno, non garantiti. L'importo dipende dalle domande ammesse e dai mesi di frequenza nel 2026; il fondo complessivo è di 56.987,55 euro. Pagamento unico tramite bonifico.",
+    stato: "aperto",
+    scade: "2027-02-16",
+    quando: "Entro il 16 febbraio 2027.",
+    comeSiChiede: "Compila e firma il Modello B (una domanda per ciascun figlio minore): https://www.comune.spinea.ve.it/s3/7038/allegati/modello-b-contributo-disabili-trasporto-comune-di-spinea-anno-solare-2026.pdf. Indica IBAN e mesi di frequenza; allega documento d'identità, certificazione di disabilità e diagnosi funzionale, informativa privacy firmata. Consegna al Protocollo del Municipio (lun-ven 8:30-12:30, mar e gio anche 15:00-17:00) oppure invia documenti PDF, non JPG, a protocollo.comune.spinea.ve@pecveneto.it, anche da email ordinaria.",
+    fonte: {
+      label: "Comune di Spinea · Avviso 21/12/2026",
+      url: "https://www.comune.spinea.ve.it/s3/7038/allegati/avviso-pubblico-contributo-disabili-trasporto-comune-di-spinea-anno-solare-2026.pdf"
+    },
+    verificatoIl: "23/12/2026",
+    nota: "L'importo effettivo è determinato dopo l'istruttoria, entro le risorse disponibili."
+  },
+
+  {
+    id: "conselve-terrassa-padovana-trasporto-scolastico-disabilita-2026",
+    regione: "Veneto",
+    comuni: [
+      "conselve",
+      "terrassa-padovana"
+    ],
+    titolo: "Conselve e Terrassa Padovana: contributo trasporto scolastico 2026/27",
+    perChi: "Famiglie di alunni residenti in uno dei due Comuni, iscritti nell'anno scolastico 2026/27 a scuola dell'infanzia, primaria o secondaria di primo grado, statale o paritaria, anche fuori Comune. Serve una certificazione di disabilità dalla quale risulti la mancanza di autonomia; il modulo richiede dichiarazioni sulla non fruizione e impossibilità di usare il trasporto scolastico esistente. Per richiedenti non UE, soggiorno regolare.",
+    cosa: "Contributo straordinario al trasporto casa-scuola organizzato autonomamente. L'importo individuale dipende dalle domande e dalle risorse disponibili, entro il costo standard previsto. Fondo: 7.728,29 euro per Conselve e 4.383,66 euro per Terrassa Padovana; non sono importi individuali. Pagamento su conto intestato al richiedente.",
+    stato: "aperto",
+    scade: "2027-01-15",
+    quando: "Entro le ore 12:00 del 15 gennaio 2027.",
+    comeSiChiede: "Compila il modulo https://www.comune.conselve.pd.it/s3/2308/allegati/modulo-richiesta-contributo-2026.pdf, indicando IBAN. Allegati richiesti dall'avviso e dal modulo: documenti d'identità validi di richiedente e studente, codice fiscale del dichiarante, certificazione di disabilità, attestazione di iscrizione/frequenza o autocertificazione e, se necessario, titolo di soggiorno valido o ricevuta di rinnovo. Consegna al Protocollo di Conselve o Terrassa Padovana oppure via PEC a segreteria@pec.unioneconselvano.it. Informazioni: Servizi sociali, 049 9596563, servizisociali1@comune.conselve.pd.it.",
+    fonte: {
+      label: "Comune di Conselve · Avviso famiglie, notizia 09/12/2026",
+      url: "https://www.comune.conselve.pd.it/it/news/2095271"
+    },
+    verificatoIl: "23/12/2026",
+    nota: "L'importo effettivo dipende dalle risorse disponibili; verifica le condizioni con l'ufficio prima di presentare domanda."
+  },
+
+  {
     id: "conegliano-erp-2026",
     regione: "Veneto",
     comuni: ["conegliano"],
