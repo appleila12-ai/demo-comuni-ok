@@ -1,10 +1,10 @@
 // Le mie scadenze: la persona inserisce poche date, l'app calcola le scadenze
 // e le mette nel calendario del telefono. Usata in "La mia pratica" e nella pagina /scadenze.
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import Ionicons from "@react-native-vector-icons/ionicons";
-import { useRouter } from "expo-router";
+import { useFocusEffect, useRouter } from "expo-router";
 
 import { colors, radius, spacing, topics } from "@/src/theme";
 import { storage } from "@/src/utils/storage";
@@ -35,7 +35,7 @@ import { passoDaScadenza } from "@/src/lib/diarioCore";
 
 const KEY = SCADENZE_KEY;
 
-export function ScadenzeSezione({ mostraTitolo = true }: { mostraTitolo?: boolean }) {
+export function ScadenzeSezione({ mostraTitolo = true, revisione = 0, onAggiornato }: { mostraTitolo?: boolean; revisione?: number; onAggiornato?: () => void }) {
   const [lista, setLista] = useState<Scadenza[]>([]);
   const [aperto, setAperto] = useState<TipoScadenza | null>(null);
   const [testoData, setTestoData] = useState("");
@@ -50,27 +50,32 @@ export function ScadenzeSezione({ mostraTitolo = true }: { mostraTitolo?: boolea
   // Incontri per cui la persona ha già scritto "Com'è andato?"
   const [raccontati, setRaccontati] = useState<Set<string>>(new Set());
 
-  useEffect(() => {
-    caricaDiario().then((d) => setRaccontati(new Set(d.voci.map((v) => v.appuntamentoId).filter(Boolean) as string[])));
-  }, []);
-
-  useEffect(() => {
+  useFocusEffect(useCallback(() => {
+    let attivo = true;
     (async () => {
-      const raw = await storage.getItem<string>(KEY, "");
-      if (!raw) return;
+      const [raw, d] = await Promise.all([storage.getItem<string>(KEY, ""), caricaDiario()]);
+      if (!attivo) return;
+      setRaccontati(new Set(d.voci.map(v => v.appuntamentoId).filter(Boolean) as string[]));
+      if (!raw) { setLista([]); return; }
       try {
         const v = JSON.parse(raw);
         if (Array.isArray(v)) setLista(v);
+        else setLista([]);
       } catch {
-        /* ignora */
+        setLista([]);
       }
     })();
-  }, []);
+    return () => { attivo = false; };
+  }, [revisione]));
 
-  const salva = (nuova: Scadenza[]) => {
+  const salva = async (nuova: Scadenza[]): Promise<boolean> => {
+    const ok = await storage.setItem(KEY, JSON.stringify(nuova));
+    if (!ok) { setMessaggio("Non sono riuscito a salvare le date sul telefono. Riprova."); return false; }
     setLista(nuova);
     // dopo il salvataggio gli avvisi sul telefono si riallineano alle nuove date
-    storage.setItem(KEY, JSON.stringify(nuova)).then(() => aggiornaPromemoria());
+    // Un problema dei promemoria non annulla il salvataggio locale.
+    try { await aggiornaPromemoria(); } catch { setMessaggio("La data è salvata; non sono riuscito ad aggiornare i promemoria."); }
+    return true;
   };
 
   const eventi = useMemo(() => calcolaEventi(lista), [lista]);
@@ -87,7 +92,7 @@ export function ScadenzeSezione({ mostraTitolo = true }: { mostraTitolo?: boolea
     setInvito(false);
   };
 
-  const aggiungi = () => {
+  const aggiungi = async () => {
     if (!aperto) return;
     const info = tipoInfo(aperto);
     let data = "";
@@ -120,20 +125,22 @@ export function ScadenzeSezione({ mostraTitolo = true }: { mostraTitolo?: boolea
       ora,
       nota: aperto === "altro" && nota.trim() ? nota.trim().slice(0, 200) : undefined,
     };
-    salva([...lista.filter((s) => aperto === "altro" || s.tipo !== aperto), nuova]);
+    if (!await salva([...lista.filter((s) => aperto === "altro" || s.tipo !== aperto), nuova])) {
+      setErrore("Non sono riuscito a salvare la data. Riprova."); return;
+    }
     const nome = aperto === "altro" ? titolo.trim() || "Appuntamento" : info.titolo;
     setConferma(`Aggiunto: «${nome}»${data ? `, ${inItaliano(daIso(data)!)}` : ""}. Lo trovi nell'elenco qui sopra, in ordine di data.`);
     setAperto(null);
     setInvito(true);
   };
 
-  const togli = (idEvento: string) => {
+  const togli = async (idEvento: string) => {
     const idScadenza = lista.find((s) => idEvento.startsWith(s.id))?.id;
     if (idScadenza) {
-      salva(lista.filter((s) => s.id !== idScadenza));
+      if (!await salva(lista.filter((s) => s.id !== idScadenza))) return;
       // se la data nasceva da un passo del diario, il passo resta ma senza data
       const passo = passoDaScadenza(idScadenza);
-      if (passo) togliDataPasso(passo);
+      if (passo) { await togliDataPasso(passo); onAggiornato?.(); }
     }
   };
 

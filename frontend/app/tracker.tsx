@@ -203,6 +203,8 @@ export default function Tracker() {
   const [ready, setReady] = useState(false);
   const [notifOpen, setNotifOpen] = useState(false);
   const [notifsReadSig, setNotifsReadSig] = useState("");
+  const [revisioneDiarioAgenda, setRevisioneDiarioAgenda] = useState(0);
+  const aggiornaDiarioAgenda = () => setRevisioneDiarioAgenda(n => n + 1);
   const [ultimoReport, setUltimoReport] = useState<Report | undefined>(undefined);
 
   useEffect(() => {
@@ -671,8 +673,8 @@ export default function Tracker() {
 
         {/* Le mie scadenze: ricorso, revisione, contrassegno, ISEE */}
         <View style={{ marginTop: spacing.lg }}>
-          <DiarioSezione />
-          <ScadenzeSezione />
+          <DiarioSezione revisione={revisioneDiarioAgenda} onAggiornato={aggiornaDiarioAgenda} />
+          <ScadenzeSezione revisione={revisioneDiarioAgenda} onAggiornato={aggiornaDiarioAgenda} />
         </View>
 
         {/* Raccolta documenti sul dispositivo (ex "cassaforte referti") */}

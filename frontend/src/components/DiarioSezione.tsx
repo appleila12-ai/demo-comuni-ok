@@ -9,7 +9,7 @@ import Ionicons from "@react-native-vector-icons/ionicons";
 import { colors, radius, spacing } from "@/src/theme";
 import { Bottone, paginaStili } from "@/src/components/Pagina";
 import { aTestoItaliano, daIso, inItaliano } from "@/src/lib/scadenze";
-import { caricaDiario, cancellaDiario, salvaDiario } from "@/src/lib/diario";
+import { caricaDiario, salvaDiario } from "@/src/lib/diario";
 import {
   DIARIO_VUOTO,
   conDocumentoPronto,
@@ -24,7 +24,7 @@ const giorno = (iso: string) => {
   return d ? inItaliano(d) : aTestoItaliano(iso);
 };
 
-export function DiarioSezione() {
+export function DiarioSezione({ revisione = 0, onAggiornato }: { revisione?: number; onAggiornato?: () => void } = {}) {
   const router = useRouter();
   const [diario, setDiario] = useState<Diario>({ ...DIARIO_VUOTO, voci: [] });
   const [conferma, setConferma] = useState<string>(""); // id voce, oppure "tutto"
@@ -32,8 +32,10 @@ export function DiarioSezione() {
 
   useFocusEffect(
     useCallback(() => {
-      caricaDiario().then(setDiario);
-    }, []),
+      let attivo = true;
+      caricaDiario().then(d => { if (attivo) setDiario(d); });
+      return () => { attivo = false; };
+    }, [revisione]),
   );
 
   const aggiorna = async (nuovo: Diario) => {
@@ -44,6 +46,9 @@ export function DiarioSezione() {
     if (!ok) {
       setDiario(prima);
       setErrore("Non sono riuscito a salvare sul telefono. Riprova.");
+    } else {
+      // Il salvataggio ha già riallineato l’agenda. Rileggere entrambe le sezioni, senza rimontare la pagina.
+      onAggiornato?.();
     }
   };
 
@@ -183,7 +188,7 @@ export function DiarioSezione() {
             <Text style={paginaStili.testo} accessibilityLiveRegion="polite">
               Cancello tutto il diario e i passi con data? Non si può recuperare.
             </Text>
-            <Bottone label="Sì, cancella tutto" icon="trash-outline" onPress={async () => { setConferma(""); setDiario({ ...DIARIO_VUOTO, voci: [] }); await cancellaDiario(); }} />
+            <Bottone label="Sì, cancella tutto" icon="trash-outline" onPress={() => { setConferma(""); aggiorna({ ...DIARIO_VUOTO, voci: [] }); }} />
             <Bottone label="No, tengo tutto" variante="vuoto" onPress={() => setConferma("")} />
           </View>
         ) : (
