@@ -7,11 +7,9 @@ import Ionicons from "@react-native-vector-icons/ionicons";
 import { useFocusEffect, useRouter } from "expo-router";
 
 import { colors, radius, spacing, topics } from "@/src/theme";
-import { storage } from "@/src/utils/storage";
 import { comune } from "@/src/config/comune";
 import { scaricaFile } from "@/src/lib/documenti";
 import {
-  SCADENZE_KEY,
   TIPI,
   calcolaEventi,
   creaIcs,
@@ -30,10 +28,10 @@ import { ContattiUtili } from "@/src/components/ContattiUtili";
 import { PromemoriaSezione } from "@/src/components/PromemoriaSezione";
 import { InvitoCopia } from "@/src/components/CopiaSicurezza";
 import { aggiornaPromemoria } from "@/src/lib/promemoriaApp";
-import { caricaDiario, togliDataPasso } from "@/src/lib/diario";
+import { togliDataPasso } from "@/src/lib/diario";
+import { caricaAgenda, caricaAgendaConDiario, salvaDateIndipendenti } from "@/src/lib/agenda";
 import { passoDaScadenza } from "@/src/lib/diarioCore";
 
-const KEY = SCADENZE_KEY;
 
 export function ScadenzeSezione({ mostraTitolo = true, revisione = 0, onAggiornato }: { mostraTitolo?: boolean; revisione?: number; onAggiornato?: () => void }) {
   const [lista, setLista] = useState<Scadenza[]>([]);
@@ -53,25 +51,18 @@ export function ScadenzeSezione({ mostraTitolo = true, revisione = 0, onAggiorna
   useFocusEffect(useCallback(() => {
     let attivo = true;
     (async () => {
-      const [raw, d] = await Promise.all([storage.getItem<string>(KEY, ""), caricaDiario()]);
+      const { lista: date, diario: d } = await caricaAgendaConDiario();
       if (!attivo) return;
       setRaccontati(new Set(d.voci.map(v => v.appuntamentoId).filter(Boolean) as string[]));
-      if (!raw) { setLista([]); return; }
-      try {
-        const v = JSON.parse(raw);
-        if (Array.isArray(v)) setLista(v);
-        else setLista([]);
-      } catch {
-        setLista([]);
-      }
+      setLista(date);
     })();
     return () => { attivo = false; };
   }, [revisione]));
 
   const salva = async (nuova: Scadenza[]): Promise<boolean> => {
-    const ok = await storage.setItem(KEY, JSON.stringify(nuova));
+    const ok = await salvaDateIndipendenti(nuova);
     if (!ok) { setMessaggio("Non sono riuscito a salvare le date sul telefono. Riprova."); return false; }
-    setLista(nuova);
+    setLista(await caricaAgenda());
     // dopo il salvataggio gli avvisi sul telefono si riallineano alle nuove date
     // Un problema dei promemoria non annulla il salvataggio locale.
     try { await aggiornaPromemoria(); } catch { setMessaggio("La data è salvata; non sono riuscito ad aggiornare i promemoria."); }
@@ -135,12 +126,21 @@ export function ScadenzeSezione({ mostraTitolo = true, revisione = 0, onAggiorna
   };
 
   const togli = async (idEvento: string) => {
-    const idScadenza = lista.find((s) => idEvento.startsWith(s.id))?.id;
+    const idScadenza = eventi.find((e) => e.id === idEvento)?.scadenzaId
+      ?? lista.filter((s) => idEvento.startsWith(s.id + "-")).sort((a, b) => b.id.length - a.id.length)[0]?.id;
     if (idScadenza) {
-      if (!await salva(lista.filter((s) => s.id !== idScadenza))) return;
-      // se la data nasceva da un passo del diario, il passo resta ma senza data
       const passo = passoDaScadenza(idScadenza);
-      if (passo) { await togliDataPasso(passo); onAggiornato?.(); }
+      if (passo) {
+        // La data appartiene al diario: non scrivere l'agenda del Comune.
+        if (!await togliDataPasso(passo)) {
+          setMessaggio("Non sono riuscito a togliere la data. Riprova.");
+          return;
+        }
+        setLista(await caricaAgenda());
+        onAggiornato?.();
+      } else {
+        await salva(lista.filter((s) => s.id !== idScadenza));
+      }
     }
   };
 

@@ -8,13 +8,12 @@ import { loadVaultFiles, subscribeVault, type VaultFile } from "@/src/lib/vault"
 import {
   calcolaEventi,
   type Evento,
-  type Scadenza,
 } from "@/src/lib/scadenze";
+import { caricaAgenda } from "@/src/lib/agenda";
 
 // ---- Chiavi (le stesse usate dai rispettivi componenti) ----
 
 const TRACKER_KEY = "tutelapp:tracker";
-const SCADENZE_KEY = "tutelapp:scadenze";
 const LETTERE_DATI_KEY = "tutelapp:lettere:dati";
 const SALVATI_KEY = "tutelapp:salvati";
 const VERBALE_KEY = "tutelapp:verbale";
@@ -63,11 +62,11 @@ const STAGES: { id: string; title: string }[] = [
 // ---- Caricamento aggregato ----
 
 export async function caricaCassetto(): Promise<CassettoData> {
-  const [documenti, trackerRaw, scadenzeRaw, lettereRaw, salvatiRaw, verbaleRaw] =
+  const [documenti, trackerRaw, date, lettereRaw, salvatiRaw, verbaleRaw] =
     await Promise.all([
       loadVaultFiles(),
       storage.getItem<string>(TRACKER_KEY, ""),
-      storage.getItem<string>(SCADENZE_KEY, ""),
+      caricaAgenda(),
       storage.getItem<string>(LETTERE_DATI_KEY, ""),
       storage.getItem<string>(SALVATI_KEY, ""),
       storage.getItem<string>(VERBALE_KEY, ""),
@@ -93,10 +92,7 @@ export async function caricaCassetto(): Promise<CassettoData> {
   // Scadenze → eventi calcolati
   let scadenze: Evento[] = [];
   try {
-    if (scadenzeRaw) {
-      const lista = JSON.parse(scadenzeRaw) as Scadenza[];
-      if (Array.isArray(lista)) scadenze = calcolaEventi(lista);
-    }
+    scadenze = calcolaEventi(date);
   } catch {
     /* ignora */
   }

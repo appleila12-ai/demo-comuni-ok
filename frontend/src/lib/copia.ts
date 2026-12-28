@@ -12,10 +12,12 @@ import { comune } from "@/src/config/comune";
 import { scaricaFile } from "@/src/lib/documenti";
 import { getCognome, getNome, impostaNome } from "@/src/lib/nomeUtente";
 import { storage } from "@/src/utils/storage";
+import { SCADENZE_KEY } from "@/src/lib/scadenze";
+import { soleScadenzeManuali } from "@/src/lib/diarioCore";
 
 /** Chiavi incluse nella copia (si leggono e si scrivono sempre per il Comune attivo). */
 export const CHIAVI_COPIA = [
-  "tutelapp:scadenze",
+  SCADENZE_KEY,
   "tutelapp:tracker",
   "tutelapp:lettere:dati",
   "tutelapp:reclamo:dati",
@@ -57,7 +59,19 @@ export async function creaCopia(adesso = new Date()): Promise<{ testo: string; n
   const dati: Record<string, string> = {};
   for (const chiave of CHIAVI_COPIA) {
     const v = await storage.getItem<string>(chiave, "");
-    if (typeof v === "string" && v) dati[chiave] = v;
+    if (typeof v === "string" && v) {
+      if (chiave === SCADENZE_KEY) {
+        try {
+          const lista = JSON.parse(v);
+          if (Array.isArray(lista)) {
+            const manuali = soleScadenzeManuali(lista);
+            if (manuali.length) dati[chiave] = JSON.stringify(manuali);
+            continue;
+          }
+        } catch { /* preserva una copia del dato grezzo illeggibile */ }
+      }
+      dati[chiave] = v;
+    }
   }
   // Nell'elenco documenti si tolgono gli indirizzi dei file: valgono solo su questo dispositivo.
   if (dati[VAULT_KEY]) {
@@ -121,6 +135,15 @@ export async function applicaCopia(c: Copia): Promise<{ scritte: number }> {
   for (const chiave of CHIAVI_COPIA) {
     const v = c.dati[chiave];
     if (typeof v !== "string" || !v) continue;
+    if (chiave === SCADENZE_KEY) {
+      try {
+        const lista = JSON.parse(v);
+        if (Array.isArray(lista)) {
+          if (await storage.setItem(chiave, JSON.stringify(soleScadenzeManuali(lista)))) scritte += 1;
+          continue;
+        }
+      } catch { /* conserva il comportamento per una copia non leggibile */ }
+    }
     if (await storage.setItem(chiave, v)) scritte += 1;
   }
   // Il nome si ripristina solo se qui non c'è già: non si sovrascrive quello scelto adesso

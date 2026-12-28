@@ -15,13 +15,13 @@ import { AREE, calcola, completo, ESITO, type Diritto, type Esito, type Verbale 
 import { Avviso, Bottone, Intro, Pagina, paginaStili, Scelte } from "@/src/components/Pagina";
 import { CampoData } from "@/src/components/CampoData";
 import { calcolaEventi, daTestoItaliano, giorniDaOggi, inItaliano, type Scadenza } from "@/src/lib/scadenze";
+import { caricaDateIndipendenti, salvaDateIndipendenti } from "@/src/lib/agenda";
 import { BottoneSalva } from "@/src/components/BottoneSalva";
 import { AvantiTappa } from "@/src/components/AvantiTappa";
 
 const KEY = "tutelapp:verbale";
 const AREA_BONUS = "Bonus regionali e comunali";
 // Le date si salvano nello stesso posto di "Le mie scadenze", così compaiono anche lì e nel calendario.
-const KEY_SCAD = "tutelapp:scadenze";
 const isoInItaliano = (iso: string) => iso.split("-").reverse().join("/");
 const apri = (url: string) => Linking.openURL(url).catch(() => {});
 
@@ -106,11 +106,9 @@ function DateVerbale({ onScadenze }: { onScadenze: () => void }) {
 
   useEffect(() => {
     let vivo = true;
-    storage.getItem<string>(KEY_SCAD, "").then((raw) => {
-      if (!vivo || !raw) return;
+    caricaDateIndipendenti().then((l) => {
+      if (!vivo) return;
       try {
-        const l = JSON.parse(raw);
-        if (!Array.isArray(l)) return;
         setLista(l);
         const v = l.find((x: Scadenza) => x.tipo === "verbale");
         const r = l.find((x: Scadenza) => x.tipo === "revisione");
@@ -125,7 +123,7 @@ function DateVerbale({ onScadenze }: { onScadenze: () => void }) {
     };
   }, []);
 
-  const salvaDate = () => {
+  const salvaDate = async () => {
     setErrore("");
     setSalvato(false);
     const v = dataVerbale.trim() ? daTestoItaliano(dataVerbale) : "";
@@ -138,12 +136,15 @@ function DateVerbale({ onScadenze }: { onScadenze: () => void }) {
       setErrore("Scrivi almeno una data.");
       return;
     }
-    let nuova = lista;
+    let nuova = await caricaDateIndipendenti();
     const ora = Date.now();
     if (v) nuova = [...nuova.filter((x) => x.tipo !== "verbale"), { id: `verbale-${ora}`, tipo: "verbale", data: v }];
     if (r) nuova = [...nuova.filter((x) => x.tipo !== "revisione"), { id: `revisione-${ora}`, tipo: "revisione", data: r }];
+    if (!await salvaDateIndipendenti(nuova)) {
+      setErrore("Non sono riuscito a salvare le date sul telefono. Riprova.");
+      return;
+    }
     setLista(nuova);
-    storage.setItem(KEY_SCAD, JSON.stringify(nuova));
     setSalvato(true);
   };
 

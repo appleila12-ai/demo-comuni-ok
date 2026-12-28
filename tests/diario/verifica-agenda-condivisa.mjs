@@ -15,5 +15,5 @@ assert.equal((tracker.match(/revisione=\{revisioneDiarioAgenda\}/g)||[]).length,
 assert.equal((tracker.match(/onAggiornato=\{aggiornaDiarioAgenda\}/g)||[]).length,2);
 assert(diario.includes('const ok = await salvaDiario(nuovo);') && diario.includes('onAggiornato?.()') && diario.includes('}, [revisione])'));
 assert(diario.includes('aggiorna({ ...DIARIO_VUOTO, voci: [] })'));
-assert(scadenze.includes('useFocusEffect(useCallback') && scadenze.includes('}, [revisione])') && scadenze.includes('await togliDataPasso(passo); onAggiornato?.()'));
+assert(scadenze.includes('useFocusEffect(useCallback') && scadenze.includes('}, [revisione])') && scadenze.includes('if (!await togliDataPasso(passo))') && scadenze.includes('onAggiornato?.()') && scadenze.includes('caricaAgendaConDiario()'));
 console.log('5 verifiche di logica e 5 controlli statici wiring superati. Non sostituiscono test UI.');

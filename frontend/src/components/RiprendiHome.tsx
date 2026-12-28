@@ -13,8 +13,9 @@ import { useNomeUtente } from "@/src/lib/nomeUtente";
 import { storage } from "@/src/utils/storage";
 import { prossimoPasso, type Suggerimento } from "@/src/lib/prossimoPasso";
 import { PROGETTO_KEY } from "@/src/lib/progetto";
-import { DIARIO_KEY, incontroDaRaccontare, leggiDiario, prossimoPassoAperto } from "@/src/lib/diarioCore";
-import { SCADENZE_KEY, calcolaEventi, daIso, giorniDaOggi, inItaliano, type Scadenza } from "@/src/lib/scadenze";
+import { incontroDaRaccontare, prossimoPassoAperto } from "@/src/lib/diarioCore";
+import { calcolaEventi, daIso, giorniDaOggi, inItaliano } from "@/src/lib/scadenze";
+import { caricaAgendaConDiario } from "@/src/lib/agenda";
 
 type Stato = {
   passo: Suggerimento | null;
@@ -36,12 +37,11 @@ export function RiprendiHome() {
     useCallback(() => {
       let attivo = true;
       (async () => {
-        const [tracker, verbale, progetto, rawScad, rawDiario] = await Promise.all([
+        const [tracker, verbale, progetto, { lista, diario }] = await Promise.all([
           storage.getItem<string>("tutelapp:tracker", ""),
           storage.getItem<string>("tutelapp:verbale", ""),
           storage.getItem<string>(PROGETTO_KEY, ""),
-          storage.getItem<string>(SCADENZE_KEY, ""),
-          storage.getItem<string>(DIARIO_KEY, ""),
+          caricaAgendaConDiario(),
         ]);
         // Solo ciò che la persona ha davvero iniziato (non il suggerimento di base)
         const s = prossimoPasso({ tracker, verbale, progetto });
@@ -49,17 +49,15 @@ export function RiprendiHome() {
 
         let data: string | null = null;
         let racconto: Stato["racconto"] = null;
-        const diario = leggiDiario(rawDiario);
         const aperto = prossimoPassoAperto(diario);
         const daFare = aperto ? aperto.passo.testo : null;
         try {
-          const lista: Scadenza[] = rawScad ? JSON.parse(rawScad) : [];
-          const passato = Array.isArray(lista) ? incontroDaRaccontare(lista, diario, new Date()) : null;
+          const passato = incontroDaRaccontare(lista, diario, new Date());
           if (passato) {
             const d = daIso(passato.data);
             racconto = { id: passato.id, testo: `Com'è andato l'incontro${d ? ` del ${inItaliano(d)}` : ""}?` };
           }
-          const prossima = (Array.isArray(lista) ? calcolaEventi(lista) : []).find((e) => {
+          const prossima = calcolaEventi(lista).find((e) => {
             const g = giorniDaOggi(e.data);
             return g >= 0 && g <= ENTRO_GIORNI;
           });

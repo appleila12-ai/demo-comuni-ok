@@ -9,9 +9,9 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import { colors, radius, spacing } from "@/src/theme";
 import { Avviso, Bottone, Campo, Intro, Pagina, paginaStili } from "@/src/components/Pagina";
 import { CampoData } from "@/src/components/CampoData";
-import { storage } from "@/src/utils/storage";
 import { aggiornaPromemoria } from "@/src/lib/promemoriaApp";
-import { SCADENZE_KEY, daTestoItaliano, daTestoOra, type Scadenza } from "@/src/lib/scadenze";
+import { daTestoItaliano, daTestoOra, type Scadenza } from "@/src/lib/scadenze";
+import { caricaDateIndipendenti, salvaDateIndipendenti } from "@/src/lib/agenda";
 import { caricaDiario } from "@/src/lib/diario";
 import { MAX_DOCUMENTI, MAX_PASSI, MAX_TESTO_BREVE, MAX_TESTO_ELENCO, passiAperti, pulisci } from "@/src/lib/diarioCore";
 
@@ -81,15 +81,8 @@ export default function PreparaIncontro() {
       ...(elChiedere.length ? { chiedere: elChiedere } : {}),
     };
     try {
-      const raw = await storage.getItem<string>(SCADENZE_KEY, "");
-      let lista: Scadenza[] = [];
-      try {
-        const v = raw ? JSON.parse(raw) : [];
-        if (Array.isArray(v)) lista = v;
-      } catch {
-        lista = [];
-      }
-      const ok = await storage.setItem(SCADENZE_KEY, JSON.stringify([...lista, nuova]));
+      const lista = await caricaDateIndipendenti();
+      const ok = await salvaDateIndipendenti([...lista, nuova]);
       if (!ok) throw new Error("salvataggio");
       await aggiornaPromemoria();
       router.replace("/scadenze" as any);

@@ -5,8 +5,8 @@
 // REGOLE
 //  - i dati restano SOLO sul dispositivo e non sono cifrati: l'app lo dice chiaramente
 //  - testi brevi e con limite di lunghezza; l'app invita a non scrivere nomi, codici fiscali o dettagli clinici
-//  - un tipo di dato, un solo archivio: i passi con una data diventano scadenze nell'agenda
-//    (stesso archivio delle altre date), non una seconda agenda
+//  - i passi con una data si vedono nell'agenda, ma la loro unica fonte è il diario.
+//    Non si salvano copie dei passi nelle diverse agende comunali.
 //  - il diario è unico per telefono (non separato per Comune)
 
 /** Dove si salva il diario (solo sul dispositivo, uguale per tutti i Comuni) */
@@ -271,16 +271,35 @@ export function incontroDaRaccontare<S extends ScadenzaIncontro>(
 }
 
 // ---------- Agenda: i passi con una data diventano scadenze ----------
+/** Elimina dalla vista o dal salvataggio soltanto le vecchie copie dei passi del diario. */
+export function soleScadenzeManuali<S extends { id: string }>(lista: S[]): S[] {
+  return lista.filter((s) => s && typeof s.id === "string" && !s.id.startsWith(PREFISSO_PASSO));
+}
+
+/** Legge le date indipendenti; le vecchie copie dei passi non sono più una fonte. */
+export function leggiScadenzeManuali<S extends { id: string }>(raw: string | null | undefined): S[] {
+  if (!raw) return [];
+  try {
+    const lista = JSON.parse(raw);
+    return Array.isArray(lista) ? soleScadenzeManuali<S>(lista) : [];
+  } catch {
+    return [];
+  }
+}
+
 /**
- * Riallinea l'agenda al diario: toglie le scadenze nate dai passi e ricrea quelle dei passi
- * con data non ancora fatti. Non tocca le altre scadenze. Si può ripetere senza effetti.
+ * Compone la vista dell'agenda a partire dalle date indipendenti e dal diario unico.
+ * Ignora le vecchie copie locali: modifiche, completamenti e cancellazioni del diario
+ * si vedono in ogni Comune senza scrivere in un secondo archivio.
  */
 export function sincronizzaScadenze<S extends { id: string; tipo: string; data: string }>(lista: S[], d: Diario): S[] {
-  const altre = lista.filter((s) => !s.id.startsWith(PREFISSO_PASSO));
+  const altre = soleScadenzeManuali(lista);
   const dalDiario: S[] = [];
+  const visti = new Set<string>();
   for (const voce of d.voci) {
     for (const p of voce.passi) {
-      if (p.fatto || !p.data) continue;
+      if (p.fatto || !p.data || visti.has(p.id)) continue;
+      visti.add(p.id);
       dalDiario.push({ id: `${PREFISSO_PASSO}${p.id}`, tipo: "altro", data: p.data, titolo: p.testo } as unknown as S);
     }
   }

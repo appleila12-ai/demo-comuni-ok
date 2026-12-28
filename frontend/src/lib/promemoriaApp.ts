@@ -4,7 +4,8 @@
 
 import { storage } from "@/src/utils/storage";
 import { IMPOSTAZIONI_BASE, pianifica, type Impostazioni, type Sospeso } from "@/src/lib/promemoria";
-import { SCADENZE_KEY, calcolaEventi, type Scadenza } from "@/src/lib/scadenze";
+import { calcolaEventi } from "@/src/lib/scadenze";
+import { caricaAgenda } from "@/src/lib/agenda";
 import { prossimoPasso } from "@/src/lib/prossimoPasso";
 import { PROGETTO_KEY } from "@/src/lib/progetto";
 import { leggiRicerca } from "@/src/lib/riprendi";
@@ -46,17 +47,6 @@ async function leggiAttivita(): Promise<Date | null> {
   return d && !isNaN(d.getTime()) ? d : null;
 }
 
-async function leggiScadenze(): Promise<Scadenza[]> {
-  const raw = await storage.getItem<string>(SCADENZE_KEY, "");
-  if (!raw) return [];
-  try {
-    const v = JSON.parse(raw);
-    return Array.isArray(v) ? v : [];
-  } catch {
-    return [];
-  }
-}
-
 /** Cosa è rimasto a metà, secondo ciò che la persona ha già salvato. */
 async function trovaSospeso(oggi: Date): Promise<Sospeso | null> {
   const [tracker, verbale, progetto] = await Promise.all([
@@ -85,7 +75,7 @@ export async function aggiornaPromemoria(): Promise<number> {
   }
   const oggi = new Date();
   const [scadenze, sospeso, ultimaAttivita] = await Promise.all([
-    leggiScadenze(),
+    caricaAgenda(),
     trovaSospeso(oggi),
     leggiAttivita(),
   ]);
