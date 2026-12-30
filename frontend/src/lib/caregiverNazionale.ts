@@ -23,7 +23,7 @@ export const CAREGIVER_NAZIONALE: CaregiverScheda[] = [
     id: "riconoscimento-caregiver-nazionale",
     title: "Riconoscimento caregiver familiare 2027",
     label: "RICONOSCIMENTO CAREGIVER FAMILIARE",
-    body: "Vuoi essere riconosciuto come caregiver familiare? La nuova legge prevede una qualifica nazionale INPS, distinta dai contributi economici. Il 2 gennaio 2027 è un termine per INPS, non per le famiglie.",
+    body: "Riconoscimento caregiver familiare: il 2 gennaio 2027 è un termine per INPS, non per le famiglie. Qualifica distinta dal contributo; apertura non verificata.",
     rows: [
       { label: "A chi si rivolge", text: "A chi ha almeno 18 anni e assiste un figlio, il coniuge, la persona unita civilmente o convivente di fatto, un parente o affine entro il secondo grado; per i parenti di terzo grado valgono le condizioni previste dalla legge 104. La persona assistita deve avere una delle certificazioni previste dall'art. 2 (ad esempio disabilità grave ai sensi dell’art. 3, comma 3 della legge 104, accompagnamento o non autosufficienza certificata)." },
       { label: "I quattro profili", text: "A: caregiver prevalente convivente di persona non autosufficiente, almeno 91 ore di assistenza a settimana. B: convivente, da 30 a meno di 91 ore. C: non convivente, almeno 30 ore. D: convivente o non convivente, da 10 a meno di 30 ore. Per chi non convive valgono anche le condizioni di residenza dell'art. 4: stesso Comune, Comune limitrofo o entro 40 km dal Comune della persona assistita. Non serve un ISEE per la sola qualifica." },
@@ -39,7 +39,7 @@ export const CAREGIVER_NAZIONALE: CaregiverScheda[] = [
     title: "Contributo caregiver nazionale 2027",
     // Chiave di ricerca: la domanda ricorrente, non un importo promesso.
     label: "BONUS CAREGIVER 400 EURO",
-    body: "Ti spettano 400 euro al mese? Non è un importo fisso né per tutti. La legge prevede dal 2027 un contributo con tetto di 1.200 euro al trimestre, secondo requisiti e risorse disponibili.",
+    body: "400 euro al mese? Non è un importo fisso né per tutti. Dal 2027: massimo 1.200 euro al trimestre, secondo requisiti e risorse. Apertura domande non verificata.",
     rows: [
       { label: "Per chi", text: "Caregiver riconosciuto e registrato nel profilo A: convivente prevalente con persona non autosufficiente certificata, almeno 91 ore di assistenza settimanali. ISEE fino a 25.000 euro; nessuna attività lavorativa oppure reddito da lavoro non superiore a 3.000 euro lordi annui. Non spetta a chi è retribuito per la cura della stessa persona assistita." },
       { label: "Quanto", text: "Il contributo mensile è erogato ogni trimestre dopo la fine del periodo. Il massimo individuale è 1.200 euro al trimestre: l'importo effettivo dipende dalle risorse e dal numero di aventi diritto. Si riduce con ISEE superiore a 15.000 euro. Se entrambi i genitori hanno i requisiti, il contributo è uno solo, diviso in parti uguali." },

@@ -11,6 +11,7 @@ try {
   assert.equal(CAREGIVER_NAZIONALE.length, 2);
   assert.equal(new Set(CAREGIVER_NAZIONALE.map(c => c.id)).size, 2);
   assert.match(CAREGIVER_STATO, /non ancora verificata/);
+  assert.ok(CAREGIVER_NAZIONALE.every(c => c.body.length <= 170), "Il riepilogo di ricerca non deve troncare informazioni decisive");
   assert.ok(CAREGIVER_NAZIONALE.every(c => isCaregiverNazionale(c.id)));
   assert.equal(isCaregiverNazionale("trasporto"), false);
   assert.match(CAREGIVER_NAZIONALE[0].body, /non per le famiglie/);
