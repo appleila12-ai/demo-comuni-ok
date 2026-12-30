@@ -5,6 +5,7 @@ import { ImageSourcePropType } from "react-native";
 
 import { topics } from "@/src/theme";
 import { IMAGES } from "@/src/lib/images";
+import { CAREGIVER_NAZIONALE } from "@/src/lib/caregiverNazionale";
 import { comune } from "@/src/config/comune";
 import {
   esc,
@@ -67,6 +68,15 @@ export interface HelpCard {
 }
 
 export const HELP_CARDS: HelpCard[] = [
+  // Il motore di ricerca indicizza queste schede nazionali per ogni Comune.
+  ...CAREGIVER_NAZIONALE.map(c => ({
+    ...c,
+    icon: "people-outline" as const,
+    color: topics.legge104.main,
+    soft: topics.legge104.soft,
+    dark: topics.legge104.dark,
+    image: IMAGES.domiciliare,
+  })),
   {
     id: "trasporto",
     icon: "car-outline",
