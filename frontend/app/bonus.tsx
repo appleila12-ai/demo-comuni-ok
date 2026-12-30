@@ -11,6 +11,7 @@ import { useSezione } from "@/src/lib/statistiche";
 import { bonusDelComune, dataScadenzaLeggibile, GIORNI_SCADUTO_VISIBILE, STATO_BONUS, type Bonus, type StatoBonus } from "@/src/lib/bonus";
 import { Avviso, Intro, Pagina, paginaStili } from "@/src/components/Pagina";
 import { BottoneSalva } from "@/src/components/BottoneSalva";
+import { CaregiverNazionale } from "@/src/components/CaregiverNazionale";
 import IN_VALIDAZIONE from "@/src/content/in-validazione.json";
 import { DOVE_CERCARE, PAROLE_GENERALI, PORTALE_NAZIONALE } from "@/src/lib/doveCercare";
 
@@ -162,6 +163,8 @@ export default function Bonus() {
         Contributi e bonus per persone con disabilità e famiglie, raccolti da siti ufficiali. Scadenze e
         requisiti possono cambiare: prima di fare domanda conferma sempre con l'ente.
       </Intro>
+
+      <CaregiverNazionale />
 
       {nessuna ? (
         <View style={paginaStili.card} testID="bonus-vuoto">

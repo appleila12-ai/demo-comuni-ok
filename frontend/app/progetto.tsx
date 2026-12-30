@@ -37,6 +37,7 @@ import {
 import { registra, useSezione } from "@/src/lib/statistiche";
 import { HeaderComune } from "@/src/components/HeaderComune";
 import { AvantiTappa } from "@/src/components/AvantiTappa";
+import { CAREGIVER_PROGETTO } from "@/src/lib/caregiverNazionale";
 
 function toast(msg: string) {
   if (Platform.OS === "android") ToastAndroid.show(msg, ToastAndroid.SHORT);
@@ -178,6 +179,24 @@ export default function ProgettoDiVita() {
               calma, per raccontarli all&apos;équipe (UVM) e al Comune. Per esempio:
               «Vorrei continuare a vivere a casa mia e uscire ogni martedì con i miei amici.»
             </Text>
+          </View>
+
+          <View style={[styles.introCard, { marginTop: spacing.md }]} testID="progetto-caregiver">
+            <View style={styles.introIcon}>
+              <Ionicons name="people-outline" size={20} color={colors.brandPrimary} />
+            </View>
+            <View style={{ flex: 1, gap: spacing.sm }}>
+              <Text style={{ fontSize: 17, fontWeight: "700", color: colors.onSurface }} accessibilityRole="header">
+                Anche chi ti aiuta conta
+              </Text>
+              <Text style={[styles.introText, { flex: 0, fontSize: 16, lineHeight: 24 }]}>{CAREGIVER_PROGETTO}</Text>
+              <Pressable onPress={() => router.push("/territorio")} accessibilityRole="button"
+                style={{ minHeight: 44, justifyContent: "center" }}>
+                <Text style={{ fontSize: 16, fontWeight: "600", color: colors.brandPrimaryDark }}>
+                  Riconoscimento e contributo caregiver (legge 239/2026)
+                </Text>
+              </Pressable>
+            </View>
           </View>
 
           {/* Riepilogo conteggio */}

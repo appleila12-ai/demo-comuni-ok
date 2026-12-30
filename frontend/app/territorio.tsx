@@ -37,6 +37,8 @@ import { useSezione } from "@/src/lib/statistiche";
 import { HeaderComune } from "@/src/components/HeaderComune";
 import { AvantiTappa } from "@/src/components/AvantiTappa";
 import { AiutiPerBisogno } from "@/src/components/AiutiPerBisogno";
+import { CaregiverNazionale } from "@/src/components/CaregiverNazionale";
+import { isCaregiverNazionale } from "@/src/lib/caregiverNazionale";
 
 const ALTRI_CONTATTI = [
   { icon: "call-outline", title: "INPS — 803 164", subtitle: "Gratuito da telefono fisso · Lun–Ven 8–20, Sab 8–14", type: "tel", value: "803164" },
@@ -162,6 +164,8 @@ export default function Territorio() {
         </ImageBackground>
 
         {typeof bisogno === "string" && <AiutiPerBisogno key={bisogno} aperto={bisogno} />}
+
+        <CaregiverNazionale />
 
         {/* Contatti comunali per l'orientamento ai servizi sociali */}
         <View
@@ -311,7 +315,7 @@ export default function Territorio() {
         <Text style={styles.sectionTitle}>Cosa puoi chiedere</Text>
 
         {/* Schede grandi con banner visivi */}
-        {cards.map((c) => (
+        {cards.filter(c => !isCaregiverNazionale(c.id)).map((c) => (
           <View
             key={c.id}
             style={[styles.card, { borderLeftColor: c.color }]}
