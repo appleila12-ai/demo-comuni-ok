@@ -37,7 +37,9 @@ import { avellino } from "./avellino";
 import { aversa } from "./aversa";
 import { avezzano } from "./avezzano";
 import { avola } from "./avola";
+import { badalucco } from "./badalucco";
 import { bagheria } from "./bagheria";
+import { bajardo } from "./bajardo";
 import { barcellonaPozzoDiGotto } from "./barcellona-pozzo-di-gotto";
 import { bari } from "./bari";
 import { barletta } from "./barletta";
@@ -84,12 +86,14 @@ import { castelSanGiovanni } from "./castel-san-giovanni";
 import { castelfrancoEmilia } from "./castelfranco-emilia";
 import { castelfrancoVeneto } from "./castelfranco-veneto";
 import { castellammareDiStabia } from "./castellammare-di-stabia";
+import { castellaro } from "./castellaro";
 import { castelnuovoMagra } from "./castelnuovo-magra";
 import { castelvetrano } from "./castelvetrano";
 import { catania } from "./catania";
 import { catanzaro } from "./catanzaro";
 import { cavaDeTirreni } from "./cava-de-tirreni";
 import { cento } from "./cento";
+import { ceriana } from "./ceriana";
 import { cerignola } from "./cerignola";
 import { cernuscoSulNaviglio } from "./cernusco-sul-naviglio";
 import { cerveteri } from "./cerveteri";
@@ -185,6 +189,10 @@ import { livorno } from "./livorno";
 import { lodi } from "./lodi";
 import { lucca } from "./lucca";
 import { arenzano } from "./arenzano";
+import { moliniDiTriora } from "./molini-di-triora";
+import { montaltoCarpasio } from "./montalto-carpasio";
+import { ospedaletti } from "./ospedaletti";
+import { pompeiana } from "./pompeiana";
 import { recco } from "./recco";
 import { camogli } from "./camogli";
 import { parma } from "./parma";
@@ -287,6 +295,7 @@ import { riccione } from "./riccione";
 import { riccoDelGolfo } from "./ricco-del-golfo";
 import { rieti } from "./rieti";
 import { rimini } from "./rimini";
+import { rivaLigure } from "./riva-ligure";
 import { rivoli } from "./rivoli";
 import { roma } from "./roma";
 import { rosignanoMarittimo } from "./rosignano-marittimo";
@@ -307,6 +316,7 @@ import { sanluri } from "./sanluri";
 import { sanremo } from "./sanremo";
 import { santAntimo } from "./sant-antimo";
 import { santaMariaCapuaVetere } from "./santa-maria-capua-vetere";
+import { santoStefanoAlMare } from "./santo-stefano-al-mare";
 import { santoStefanoDiMagra } from "./santo-stefano-di-magra";
 import { saronno } from "./saronno";
 import { sassari } from "./sassari";
@@ -333,6 +343,7 @@ import { sommaVesuviana } from "./somma-vesuviana";
 import { sondrio } from "./sondrio";
 import { spinea } from "./spinea";
 import { spoleto } from "./spoleto";
+import { taggia } from "./taggia";
 import { taranto } from "./taranto";
 import { tarquinia } from "./tarquinia";
 import { tempioPausania } from "./tempio-pausania";
@@ -362,6 +373,7 @@ import { carmagnola } from "./carmagnola";
 import { garbagnateMilanese } from "./garbagnate-milanese";
 import { abbiategrasso } from "./abbiategrasso";
 import { marigliano } from "./marigliano";
+import { triora } from "./triora";
 import { villaricca } from "./villaricca";
 import { tivoli } from "./tivoli";
 import { torino } from "./torino";
@@ -472,7 +484,9 @@ export const COMUNI_DEMO: ComuneConfig[] = [
   aversa,
   avezzano,
   avola,
+  badalucco,
   bagheria,
+  bajardo,
   barcellonaPozzoDiGotto,
   bari,
   barletta,
@@ -519,12 +533,14 @@ export const COMUNI_DEMO: ComuneConfig[] = [
   castelfrancoEmilia,
   castelfrancoVeneto,
   castellammareDiStabia,
+  castellaro,
   castelnuovoMagra,
   castelvetrano,
   catania,
   catanzaro,
   cavaDeTirreni,
   cento,
+  ceriana,
   cerignola,
   cernuscoSulNaviglio,
   cerveteri,
@@ -620,6 +636,10 @@ export const COMUNI_DEMO: ComuneConfig[] = [
   lodi,
   lucca,
   arenzano,
+  moliniDiTriora,
+  montaltoCarpasio,
+  ospedaletti,
+  pompeiana,
   recco,
   camogli,
   parma,
@@ -722,6 +742,7 @@ export const COMUNI_DEMO: ComuneConfig[] = [
   riccoDelGolfo,
   rieti,
   rimini,
+  rivaLigure,
   rivoli,
   roma,
   rosignanoMarittimo,
@@ -742,6 +763,7 @@ export const COMUNI_DEMO: ComuneConfig[] = [
   sanremo,
   santAntimo,
   santaMariaCapuaVetere,
+  santoStefanoAlMare,
   santoStefanoDiMagra,
   saronno,
   sassari,
@@ -768,6 +790,7 @@ export const COMUNI_DEMO: ComuneConfig[] = [
   sondrio,
   spinea,
   spoleto,
+  taggia,
   taranto,
   tarquinia,
   tempioPausania,
@@ -797,6 +820,7 @@ export const COMUNI_DEMO: ComuneConfig[] = [
   garbagnateMilanese,
   abbiategrasso,
   marigliano,
+  triora,
   villaricca,
   tivoli,
   torino,
