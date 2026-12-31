@@ -52,6 +52,14 @@ export const peschieraBorromeo: ComuneConfig = {
         "Servizi sociali gestiti insieme da Mediglia, Pantigliate, Paullo, Peschiera Borromeo (capofila) e Tribiano · Via XXV Aprile 1, Peschiera Borromeo · Tel. 02 51690595 / 02 516902.57 / 02 516902.14 · distrettosociale1@comune.peschieraborromeo.mi.it",
       action: { type: "tel", value: "0251690595" },
     },
+    // Fonte ASST Melegnano e della Martesana, Punti ADI e Comuni afferenti, letta 31/12/2026.
+    // https://www.asst-melegnano-martesana.it/attachments/download/media/e0590a31-f99e-4302-a59c-f1ee3a38c3f3
+    {
+      icon: "medkit-outline",
+      title: "Assistenza domiciliare (ADI) – Peschiera Borromeo",
+      subtitle: "Via Matteotti 25, Peschiera Borromeo · Tel. 02 98118913 · adipeschiera@asst-melegnano-martesana.it. Contatta il punto ADI per informazioni sull’accesso all’assistenza a casa.",
+      action: { type: "tel", value: "0298118913" },
+    },
   ],
 
   trasporto:

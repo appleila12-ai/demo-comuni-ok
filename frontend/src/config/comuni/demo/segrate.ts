@@ -52,6 +52,14 @@ export const segrate: ComuneConfig = {
       subtitle: "Esenzione ticket per patologia e invalidità, prenotazioni e distretti sanitari",
       action: { type: "web", value: "https://www.asst-melegnano-martesana.it/" },
     },
+    // Fonte ASST Melegnano e della Martesana, Punti ADI e Comuni afferenti, letta 31/12/2026.
+    // https://www.asst-melegnano-martesana.it/attachments/download/media/e0590a31-f99e-4302-a59c-f1ee3a38c3f3
+    {
+      icon: "medkit-outline",
+      title: "Assistenza domiciliare (ADI) – Pioltello",
+      subtitle: "Via S. Francesco 16, Pioltello · Tel. 02 98118305 · adipioltello@asst-melegnano-martesana.it. Contatta il punto ADI per informazioni sull’accesso all’assistenza a casa.",
+      action: { type: "tel", value: "0298118305" },
+    },
   ],
 
   trasporto: "Chiedi ai Servizi Sociali di Segrate (02 269021) quali servizi di trasporto sociale sono attivi. Puoi rivolgerti anche alle associazioni di volontariato della zona (Croce Rossa, Pubbliche Assistenze, Misericordie).",
