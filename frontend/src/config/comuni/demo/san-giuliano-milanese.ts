@@ -46,6 +46,14 @@ export const sanGiulianoMilanese: ComuneConfig = {
       subtitle: "Esenzione ticket per patologia e invalidità, scelta del medico e servizi sanitari del territorio",
       action: { type: "web", value: "https://www.asst-melegnano-martesana.it/" },
     },
+    // Fonte ASST Melegnano e della Martesana, Punti ADI e Comuni afferenti, letta 31/12/2026.
+    // https://www.asst-melegnano-martesana.it/attachments/download/media/e0590a31-f99e-4302-a59c-f1ee3a38c3f3
+    {
+      icon: "medkit-outline",
+      title: "Assistenza domiciliare (ADI) – San Donato Milanese",
+      subtitle: "Via Sergnano 2, San Donato Milanese · Tel. 02 98118122 · adisandonato@asst-melegnano-martesana.it. Contatta il punto ADI per informazioni sull’accesso all’assistenza a casa.",
+      action: { type: "tel", value: "0298118122" },
+    },
   ],
 
   trasporto:
