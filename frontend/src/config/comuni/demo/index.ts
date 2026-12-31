@@ -111,6 +111,7 @@ import { colognoMonzese } from "./cologno-monzese";
 import { como } from "./como";
 import { conegliano } from "./conegliano";
 import { corato } from "./corato";
+import { cordignano } from "./cordignano";
 import { coriglianoRossano } from "./corigliano-rossano";
 import { corsico } from "./corsico";
 import { cortemaggiore } from "./cortemaggiore";
@@ -546,6 +547,7 @@ export const COMUNI_DEMO: ComuneConfig[] = [
   como,
   conegliano,
   corato,
+  cordignano,
   coriglianoRossano,
   corsico,
   cortemaggiore,
