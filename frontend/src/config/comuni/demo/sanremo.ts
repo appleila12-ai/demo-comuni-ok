@@ -21,7 +21,7 @@ export const sanremo: ComuneConfig = {
   telefono: "0184 52901",
   email: "sicurezzasociale@comunedisanremo.it",
   pec: "",
-  orari: "Orari di ricevimento Ambito Sociale non verificati: contattare l’ufficio",
+  orari: "Lunedì–venerdì 9:30–12:30; lunedì e mercoledì anche 15:00–16:30 (ATS 2 Sanremese, 31/12/2026; indicativi, possono cambiare: conferma all'ufficio prima di andare)",
   sitoWeb: "https://www.comune.sanremo.im.it/it/unita_organizzative/ambito-sociale",
 
   logo: null,
@@ -80,7 +80,7 @@ export const sanremo: ComuneConfig = {
     {
       icon: "people-outline",
       title: "Ambito Sociale Sanremo · primo accesso",
-      subtitle: "Corso G. Garibaldi 30. Responsabile Simona Donati. Telefoni 0184 52901, 0184 529010 e 0184 529035. Accoglienza, orientamento e presa in carico per minori, adulti, anziani e disabilità. Orari non confermati. Fonte Comune di Sanremo, letta 09/11/2026.",
+      subtitle: "Corso G. Garibaldi 30. Responsabile Simona Donati. Telefoni 0184 52901, 0184 529010 e 0184 529035. Accoglienza, orientamento e presa in carico per minori, adulti, anziani e disabilità. Orari dello sportello: lunedì–venerdì 9:30–12:30; lunedì e mercoledì anche 15:00–16:30 (risposta dell'ATS 2 Sanremese, 31/12/2026). Orari indicativi, possono cambiare: conferma all'ufficio prima di andare. Fonte Comune di Sanremo, letta 09/11/2026.",
       action: { type: "web", value: "https://www.comune.sanremo.im.it/it/unita_organizzative/ambito-sociale" },
     },
     {
@@ -92,8 +92,14 @@ export const sanremo: ComuneConfig = {
     {
       icon: "location-outline",
       title: "PUA Sanremo · verifica orari prima di andare",
-      subtitle: "Palasalute, Via San Francesco 96. La pagina Casa della Comunità indica lun–ven 8–13; la pagina generale PUA indica lun/mer/ven 8:30–13. Fonti ASL1 in conflitto: orario NON VERIFICATO.",
+      subtitle: "Palasalute, Via San Francesco 96. La pagina Casa della Comunità indica lun–ven 8–13; la pagina generale PUA indica lun/mer/ven 8:30–13. Fonti ASL1 in conflitto: orario NON VERIFICATO. L'ATS 2 Sanremese (31/12/2026) indica lunedì–venerdì 8:30–13:00: un terzo orario, ancora da chiarire. Nessun telefono confermato per il PUA di Sanremo.",
       action: { type: "web", value: "https://www.asl1.liguria.it/servizi-dalla-a-alla-z/1498-punto-unico-accesso.html" },
+    },
+    {
+      icon: "people-outline",
+      title: "Assistente sociale al PUA Sanremo · ogni mercoledì",
+      subtitle: "Presente nella sede PUA di Sanremo (Palasalute, Via San Francesco 96) ogni mercoledì, 9:00–12:00 (ATS 2 Sanremese, 31/12/2026). Non è l'orario di apertura generale del PUA. Orari indicativi, possono cambiare: conferma all'ufficio prima di andare.",
+      action: { type: "web", value: "https://www.asl1.liguria.it/territorio/distretti-sanitari/casa-comunita/casa-comunita-sanremo.html" },
     },
     {
       icon: "car-outline",
@@ -122,7 +128,7 @@ export const sanremo: ComuneConfig = {
   ],
 
   trasporto:
-    "Chiedi ai Servizi Sociali del Comune quali servizi di trasporto sociale sono attivi. Puoi rivolgerti anche alle associazioni di volontariato della zona (Croce Rossa, Pubbliche Assistenze, Misericordie) e alle associazioni che trovi nella sezione Associazioni.",
+    "L'ATS 2 Sanremese ha comunicato il 31/12/2026 che il servizio «L'Ambito che si muove» è previsto in avvio a gennaio 2027 per i 14 Comuni dell'Ambito: non è ancora confermato come attivo e non c'è una data certa. Sono previsti l'accompagnamento protetto di anziani, anche con disabilità, in grado di camminare; il trasporto di persone con disabilità, anche minorenni, verso centri della provincia di Imperia; il trasporto degli studenti delle superiori nelle zone poco servite dal trasporto pubblico al rientro da scuola. Si accede con domanda individuale ai servizi sociali del territorio: non prenotare direttamente a chi gestisce il servizio. Costi e condizioni non sono ancora definitivi. Chiedi ai Servizi Sociali del Comune quali servizi di trasporto sociale sono attivi. Puoi rivolgerti anche alle associazioni di volontariato della zona (Croce Rossa, Pubbliche Assistenze, Misericordie) e alle associazioni che trovi nella sezione Associazioni.",
 
   esenzioneTicket: {
     label: "ASL 1 Imperiese · Esenzioni ticket",
