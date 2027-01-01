@@ -15,6 +15,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { createRequire } from "node:module";
+import { verificaRubriche } from "./verifica-rubriche.mjs";
 
 const arg = (n, d) => { const i = process.argv.indexOf("--" + n); return i < 0 ? d : (process.argv[i + 1]?.startsWith("--") || i + 1 >= process.argv.length ? true : process.argv[i + 1]); };
 const BASE = String(arg("base", "https://tutelapp.it")).replace(/\/$/, "");
@@ -206,6 +207,9 @@ for (const { b, c } of coppie) for (const vp of ["desktop", "mobile"]) {
   rapporto.risultati.push(await verificaUna(b, c, vp));
   await new Promise(r => setTimeout(r, PAUSA)); // limite di carico
 }
+// Pilot separato: non cambia copertura, asserzioni o conteggi dei bonus.
+// Solo nelle esecuzioni automatiche (non nei lotti espliciti per Comune o ID).
+if (auto && !IDS) rapporto.rubriche = await verificaRubriche({browser,base:BASE,viewport:VIEWPORT,tz:TZ,pausa:PAUSA});
 await browser.close();
 
 const conta = k => rapporto.risultati.filter(r => r.esito === k).length;
@@ -215,6 +219,7 @@ fs.writeFileSync(path.join(OUT, "rapporto.json"), JSON.stringify(rapporto, null,
 
 const md = [`# Verifica app pubblicata — ${rapporto.oraLocale}`, "", `- Sito: ${BASE} · commit repository: ${COMMIT}`, `- Deploy: ${JSON.stringify(rapporto.deploy)}`, `- Totali: **${rapporto.totali.verificata} verificate** · ${rapporto.totali.difformita} difformità · ${rapporto.totali.misura_assente} assenti · ${rapporto.totali.accesso_fallito} accessi falliti (su ${rapporto.totali.combinazioni})`, `- Coppie misura/Comune non pianificate: ${nonTestate}; nessuna altra coppia può considerarsi verificata.`, `- Salute dei domini: ${JSON.stringify(rapporto.salute)}`, `- Copertura: ${JSON.stringify(copertura)}`, "", "| Misura | Comune | Schermo | Esito | Note |", "|---|---|---|---|---|",
   ...rapporto.risultati.map(r => `| ${r.id} | ${r.comune} | ${r.viewport} | ${r.esito} | ${[...(r.errori || []), ...(r.osservazioni || [])].join("; ") || "—"} |`), "", "## Limiti", ...rapporto.limiti.map(l => "- " + l), ""].join("\n");
-fs.writeFileSync(path.join(OUT, "rapporto.md"), md);
-console.log(md);
-process.exitCode = rapporto.salute.some(x=>x.esito!=="verificata") || rapporto.totali.difformita || rapporto.totali.misura_assente || rapporto.totali.accesso_fallito ? 1 : 0;
+const mdRubriche = rapporto.rubriche ? ["","## Pilot rubriche (separato dai bonus)",`- Totale: ${rapporto.rubriche.totali.verificate}/${rapporto.rubriche.totali.combinazioni} verificate`, "| Tema | Comune | Schermo | Esito | Note |", "|---|---|---|---|---|", ...rapporto.rubriche.risultati.map(r=>`| ${r.id} | ${r.comune} | ${r.viewport} | ${r.esito} | ${r.errori.join("; ") || "—"} |`), rapporto.rubriche.limite, ""].join("\n") : "";
+fs.writeFileSync(path.join(OUT, "rapporto.md"), md + mdRubriche);
+console.log(md + mdRubriche);
+process.exitCode = rapporto.salute.some(x=>x.esito!=="verificata") || rapporto.totali.difformita || rapporto.totali.misura_assente || rapporto.totali.accesso_fallito || rapporto.rubriche?.risultati.some(r=>r.esito!=="verificata") ? 1 : 0;

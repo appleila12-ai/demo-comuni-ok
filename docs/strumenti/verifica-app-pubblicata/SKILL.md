@@ -51,3 +51,8 @@ Non basta HTTP 200, la presenza nel sorgente, la build verde o la foto della hom
 - La fonte istituzionale deve comunque essere riletta separatamente. Una scadenza oraria già passata ma ancora aperta, se rilevabile, è difformità; se l'ora non si può estrarre serve controllo manuale. Un esito tecnico positivo non equivale alla verifica della fonte.
 - Gli artefatti restano 14 giorni, non contengono dati personali. SHA riportato = riferimento del repository, non attestazione del deploy effettivo. 
 - Prima esecuzione reale ancora da verificare; i test locali di sintassi/selezione non sono una verifica dell'app online.
+
+## Pilot proposto 01/01/2027 — Diritti quotidiani
+- Il modulo verifica-rubriche.mjs aggiunge nelle esecuzioni auto (senza --ids) il percorso reale permessi 104 → lettera per il datore di lavoro, in Sarzana e Trani, mobile e desktop. I risultati sono separati dai bonus nel rapporto JSON/Markdown.
+- Nessuna compilazione, invio o PDF scaricato. Il test non rilegge le fonti e non convalida altri temi. Una difformità del pilot rende il job non verde ma non modifica l’esito delle singole verifiche bonus.
+- Prima del merge: prova CI, revisione manuale e autorizzazione. Non modifica il workflow protetto.
