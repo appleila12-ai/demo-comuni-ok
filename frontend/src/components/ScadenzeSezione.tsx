@@ -1,16 +1,15 @@
 // Le mie scadenze: la persona inserisce poche date, l'app calcola le scadenze
 // e le mette nel calendario del telefono. Usata in "La mia pratica" e nella pagina /scadenze.
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import Ionicons from "@react-native-vector-icons/ionicons";
+import { useFocusEffect, useRouter } from "expo-router";
 
 import { colors, radius, spacing, topics } from "@/src/theme";
-import { storage } from "@/src/utils/storage";
 import { comune } from "@/src/config/comune";
 import { scaricaFile } from "@/src/lib/documenti";
 import {
-  SCADENZE_KEY,
   TIPI,
   calcolaEventi,
   creaIcs,
@@ -29,10 +28,12 @@ import { ContattiUtili } from "@/src/components/ContattiUtili";
 import { PromemoriaSezione } from "@/src/components/PromemoriaSezione";
 import { InvitoCopia } from "@/src/components/CopiaSicurezza";
 import { aggiornaPromemoria } from "@/src/lib/promemoriaApp";
+import { togliDataPasso } from "@/src/lib/diario";
+import { caricaAgenda, caricaAgendaConDiario, salvaDateIndipendenti } from "@/src/lib/agenda";
+import { passoDaScadenza } from "@/src/lib/diarioCore";
 
-const KEY = SCADENZE_KEY;
 
-export function ScadenzeSezione({ mostraTitolo = true }: { mostraTitolo?: boolean }) {
+export function ScadenzeSezione({ mostraTitolo = true, revisione = 0, onAggiornato }: { mostraTitolo?: boolean; revisione?: number; onAggiornato?: () => void }) {
   const [lista, setLista] = useState<Scadenza[]>([]);
   const [aperto, setAperto] = useState<TipoScadenza | null>(null);
   const [testoData, setTestoData] = useState("");
@@ -43,24 +44,29 @@ export function ScadenzeSezione({ mostraTitolo = true }: { mostraTitolo?: boolea
   const [messaggio, setMessaggio] = useState("");
   const [conferma, setConferma] = useState("");
   const [invito, setInvito] = useState(false);
+  const router = useRouter();
+  // Incontri per cui la persona ha già scritto "Com'è andato?"
+  const [raccontati, setRaccontati] = useState<Set<string>>(new Set());
 
-  useEffect(() => {
+  useFocusEffect(useCallback(() => {
+    let attivo = true;
     (async () => {
-      const raw = await storage.getItem<string>(KEY, "");
-      if (!raw) return;
-      try {
-        const v = JSON.parse(raw);
-        if (Array.isArray(v)) setLista(v);
-      } catch {
-        /* ignora */
-      }
+      const { lista: date, diario: d } = await caricaAgendaConDiario();
+      if (!attivo) return;
+      setRaccontati(new Set(d.voci.map(v => v.appuntamentoId).filter(Boolean) as string[]));
+      setLista(date);
     })();
-  }, []);
+    return () => { attivo = false; };
+  }, [revisione]));
 
-  const salva = (nuova: Scadenza[]) => {
-    setLista(nuova);
+  const salva = async (nuova: Scadenza[]): Promise<boolean> => {
+    const ok = await salvaDateIndipendenti(nuova);
+    if (!ok) { setMessaggio("Non sono riuscito a salvare le date sul telefono. Riprova."); return false; }
+    setLista(await caricaAgenda());
     // dopo il salvataggio gli avvisi sul telefono si riallineano alle nuove date
-    storage.setItem(KEY, JSON.stringify(nuova)).then(() => aggiornaPromemoria());
+    // Un problema dei promemoria non annulla il salvataggio locale.
+    try { await aggiornaPromemoria(); } catch { setMessaggio("La data è salvata; non sono riuscito ad aggiornare i promemoria."); }
+    return true;
   };
 
   const eventi = useMemo(() => calcolaEventi(lista), [lista]);
@@ -77,7 +83,7 @@ export function ScadenzeSezione({ mostraTitolo = true }: { mostraTitolo?: boolea
     setInvito(false);
   };
 
-  const aggiungi = () => {
+  const aggiungi = async () => {
     if (!aperto) return;
     const info = tipoInfo(aperto);
     let data = "";
@@ -110,16 +116,32 @@ export function ScadenzeSezione({ mostraTitolo = true }: { mostraTitolo?: boolea
       ora,
       nota: aperto === "altro" && nota.trim() ? nota.trim().slice(0, 200) : undefined,
     };
-    salva([...lista.filter((s) => aperto === "altro" || s.tipo !== aperto), nuova]);
+    if (!await salva([...lista.filter((s) => aperto === "altro" || s.tipo !== aperto), nuova])) {
+      setErrore("Non sono riuscito a salvare la data. Riprova."); return;
+    }
     const nome = aperto === "altro" ? titolo.trim() || "Appuntamento" : info.titolo;
     setConferma(`Aggiunto: «${nome}»${data ? `, ${inItaliano(daIso(data)!)}` : ""}. Lo trovi nell'elenco qui sopra, in ordine di data.`);
     setAperto(null);
     setInvito(true);
   };
 
-  const togli = (idEvento: string) => {
-    const idScadenza = lista.find((s) => idEvento.startsWith(s.id))?.id;
-    if (idScadenza) salva(lista.filter((s) => s.id !== idScadenza));
+  const togli = async (idEvento: string) => {
+    const idScadenza = eventi.find((e) => e.id === idEvento)?.scadenzaId
+      ?? lista.filter((s) => idEvento.startsWith(s.id + "-")).sort((a, b) => b.id.length - a.id.length)[0]?.id;
+    if (idScadenza) {
+      const passo = passoDaScadenza(idScadenza);
+      if (passo) {
+        // La data appartiene al diario: non scrivere l'agenda del Comune.
+        if (!await togliDataPasso(passo)) {
+          setMessaggio("Non sono riuscito a togliere la data. Riprova.");
+          return;
+        }
+        setLista(await caricaAgenda());
+        onAggiornato?.();
+      } else {
+        await salva(lista.filter((s) => s.id !== idScadenza));
+      }
+    }
   };
 
   const esporta = async () => {
@@ -174,6 +196,21 @@ export function ScadenzeSezione({ mostraTitolo = true }: { mostraTitolo?: boolea
                   </View>
                 </View>
                 <Text style={paginaStili.piccolo}>{e.spiegazione}</Text>
+                {e.incontro && e.portare?.length ? (
+                  <Text style={paginaStili.piccolo}>Cosa porto: {e.portare.join(", ")}</Text>
+                ) : null}
+                {e.incontro && e.chiedere?.length ? (
+                  <Text style={paginaStili.piccolo}>Cosa chiedo: {e.chiedere.join(" · ")}</Text>
+                ) : null}
+                {e.incontro && passata && e.scadenzaId && !raccontati.has(e.scadenzaId) ? (
+                  <Bottone
+                    label="Com'è andato?"
+                    icon="create-outline"
+                    variante="vuoto"
+                    onPress={() => router.push(`/dopo-incontro?id=${encodeURIComponent(e.scadenzaId!)}` as any)}
+                    testID={`scadenze-come-${e.id}`}
+                  />
+                ) : null}
                 <Pressable accessibilityRole="button" onPress={() => togli(e.id)} hitSlop={8} style={styles.togli}>
                   <Ionicons name="trash-outline" size={14} color={colors.onSurfaceSecondary} />
                   <Text style={styles.togliText}>Togli</Text>
@@ -197,6 +234,13 @@ export function ScadenzeSezione({ mostraTitolo = true }: { mostraTitolo?: boolea
         </Text>
       ) : null}
       {invito ? <InvitoCopia onCalendario={esporta} onChiudi={() => setInvito(false)} /> : null}
+      <Bottone
+        label="Preparo un incontro"
+        icon="clipboard-outline"
+        variante="vuoto"
+        onPress={() => router.push("/prepara-incontro" as any)}
+        testID="scadenze-prepara"
+      />
       <Text style={paginaStili.titoloSezione}>
         {eventi.length > 0 ? "Aggiungi un'altra data" : "Cosa vuoi ricordare?"}
       </Text>

@@ -28,6 +28,7 @@ import { comune } from "@/src/config/comune";
 import { ComuneLogo } from "@/src/components/ComuneLogo";
 import { HeaderComune } from "@/src/components/HeaderComune";
 import { ScadenzeSezione } from "@/src/components/ScadenzeSezione";
+import { DiarioSezione } from "@/src/components/DiarioSezione";
 import { QualePratica } from "@/src/components/QualePratica";
 import { SezioniBar } from "@/src/components/SezioniBar";
 import { VaultSection } from "@/src/components/VaultSection";
@@ -202,6 +203,8 @@ export default function Tracker() {
   const [ready, setReady] = useState(false);
   const [notifOpen, setNotifOpen] = useState(false);
   const [notifsReadSig, setNotifsReadSig] = useState("");
+  const [revisioneDiarioAgenda, setRevisioneDiarioAgenda] = useState(0);
+  const aggiornaDiarioAgenda = () => setRevisioneDiarioAgenda(n => n + 1);
   const [ultimoReport, setUltimoReport] = useState<Report | undefined>(undefined);
 
   useEffect(() => {
@@ -670,7 +673,8 @@ export default function Tracker() {
 
         {/* Le mie scadenze: ricorso, revisione, contrassegno, ISEE */}
         <View style={{ marginTop: spacing.lg }}>
-          <ScadenzeSezione />
+          <DiarioSezione revisione={revisioneDiarioAgenda} onAggiornato={aggiornaDiarioAgenda} />
+          <ScadenzeSezione revisione={revisioneDiarioAgenda} onAggiornato={aggiornaDiarioAgenda} />
         </View>
 
         {/* Raccolta documenti sul dispositivo (ex "cassaforte referti") */}
