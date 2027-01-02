@@ -23,7 +23,6 @@ import { useRouter } from "expo-router";
 import Ionicons from "@react-native-vector-icons/ionicons";
 
 import { Wordmark } from "@/src/components/Brand";
-import COMPLETI from "@/src/content/completezza-comuni.json";
 import {
   COMUNI,
   chiavePerComune,
@@ -86,26 +85,15 @@ function cercaTutti(query: string): { risultati: Risultato[]; altri: number } {
   return { risultati, altri: Math.max(0, totale - voci.length) };
 }
 
-/** Schede complete: servizi sociali, bonus regionali e comunali, esenzione ticket (elenco in src/content/completezza-comuni.json). */
-const SCHEDE_COMPLETE = new Set<string>(COMPLETI);
-
-/**
- * Semaforo della scheda, mostrato come pallino accanto al Comune (una sola lista, senza sezioni):
- *  - verde: scheda completa, con almeno un indirizzo o un'email dei Servizi Sociali;
- *  - giallo: scheda in lavorazione (ci sono dei dati, ma non tutte le sezioni);
- *  - rosso: solo l'ingresso (nome, provincia e Regione), nessun servizio verificato.
- * Il colore non basta da solo: ogni stato ha anche una parola, letta dagli screen reader.
- */
-type StatoScheda = "verde" | "giallo" | "rosso";
+// Un file dedicato non dimostra che tutti i requisiti siano stati verificati.
+// Fino a un audit documentato non mostriamo il verde "Scheda completa".
+type StatoScheda = "giallo" | "rosso";
 const STATI: Record<StatoScheda, { colore: string; etichetta: string }> = {
-  verde: { colore: colors.success, etichetta: "Scheda completa" },
-  giallo: { colore: colors.warning, etichetta: "In lavorazione" },
+  giallo: { colore: colors.warning, etichetta: "Informazioni da verificare" },
   rosso: { colore: colors.error, etichetta: "Pochi dati" },
 };
 function statoScheda(c: ComuneConfig): StatoScheda {
-  if (c.soloElenco) return "rosso";
-  if (SCHEDE_COMPLETE.has(c.slug) && (c.indirizzo || c.email)) return "verde";
-  return "giallo";
+  return c.soloElenco ? "rosso" : "giallo";
 }
 
 export default function ScegliComune() {
@@ -251,7 +239,7 @@ export default function ScegliComune() {
             {query && altri > 0 ? ` · altri ${altri} Comuni: scrivi più lettere del nome` : ""}
           </Text>
           <View style={styles.legenda} testID="comuni-legenda">
-            {(["verde", "giallo", "rosso"] as const).map((k) => (
+            {(["giallo", "rosso"] as const).map((k) => (
               <View key={k} style={styles.legendaVoce}>
                 <View style={[styles.semaforo, { backgroundColor: STATI[k].colore }]} />
                 <Text style={styles.legendaTesto}>{STATI[k].etichetta}</Text>

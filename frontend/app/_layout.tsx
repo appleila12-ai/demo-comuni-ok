@@ -1,7 +1,8 @@
 import { Stack, usePathname, useRouter } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { useEffect, useState } from "react";
-import { LogBox, Platform } from "react-native";
+import { LogBox, Platform, Text, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 
 import { useIconFonts } from "@/src/hooks/use-icon-fonts";
 import { caricaNomeSalvato, useNomeUtente } from "@/src/lib/nomeUtente";
@@ -10,6 +11,7 @@ import { chiediPersistenza } from "@/src/lib/persistenza";
 import { aggiornaPromemoria, segnaAttivita } from "@/src/lib/promemoriaApp";
 import {
   caricaComuneSalvato,
+  comuneScelto,
   getComuneAttivo,
   onComuneChange,
 } from "@/src/config/comune";
@@ -28,6 +30,38 @@ const TITOLI_PAGINE: Record<string, string> = {
   "/domande-104": "Domande sulla Legge 104 | TutelApp",
   "/faq": "Domande frequenti | TutelApp",
 };
+
+// La presenza di una scheda (o l'adesione del Comune) non certifica la
+// completezza delle informazioni locali. L'elenco storico delle schede
+// complete non è un audit dei cinque requisiti della issue #270.
+const PAGINE_INFORMAZIONI_LOCALI = new Set([
+  "/", "/territorio", "/bonus", "/salute", "/associazioni", "/diritti", "/hub",
+]);
+
+function AvvisoInformazioniComune() {
+  const c = getComuneAttivo();
+  const parziale = c.soloElenco || c.daVerificare;
+  return (
+    <SafeAreaView edges={["top"]} style={{ backgroundColor: "#FFF4DB" }}>
+      <View
+        testID="avviso-informazioni-comune"
+        style={{ paddingHorizontal: 16, paddingVertical: 9, borderBottomWidth: 1, borderColor: "#8B651E" }}
+      >
+        <Text accessibilityRole="header" style={{ fontSize: 16, fontWeight: "700", color: "#3D2B0D" }}>
+          {parziale ? "Informazioni in aggiornamento" : "Verifica delle informazioni territoriali"}
+        </Text>
+        <Text style={{ fontSize: 14, lineHeight: 20, color: "#3D2B0D" }}>
+          {c.soloElenco
+            ? "Per questo Comune stiamo ancora raccogliendo i recapiti, i servizi e i contributi locali. "
+            : parziale
+              ? "Stiamo verificando i servizi, i contributi e le agevolazioni disponibili in questo Comune. "
+              : "Le informazioni territoriali possono essere incomplete. "}
+          Se non trovi un aiuto, non significa che non esista o che tu non ne abbia diritto. Contatta i Servizi Sociali per informazioni aggiornate.
+        </Text>
+      </View>
+    </SafeAreaView>
+  );
+}
 
 SplashScreen.preventAutoHideAsync();
 
@@ -106,6 +140,11 @@ export default function RootLayout() {
   return (
     // Nessun account né sincronizzazione: i dati restano sul dispositivo.
     // Cambiando Comune, l'app si ridisegna da capo con i dati del nuovo Comune.
-    <Stack key={comuneSlug} screenOptions={{ headerShown: false }} />
+    <View style={{ flex: 1 }}>
+      {comuneScelto() && PAGINE_INFORMAZIONI_LOCALI.has((pathname || "/").replace(/\/+$/, "") || "/") && (
+        <AvvisoInformazioniComune />
+      )}
+      <Stack key={comuneSlug} screenOptions={{ headerShown: false }} />
+    </View>
   );
 }
