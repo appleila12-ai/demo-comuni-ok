@@ -995,41 +995,6 @@ export const BONUS: Bonus[] = [
   },
 
   // ------------------------------------------------------------------- PUGLIA
-  {
-    id: "puglia-sostegno-familiare-2027-2028",
-    regione: "Puglia",
-    titolo: "Sostegno Familiare 2027-2028",
-    perChi: "Persone con disabilità gravissima e non autosufficienza, con accompagnamento o nelle condizioni alternative dell'Allegato 3 del DPCM 159/2013. Persona assistita e caregiver devono essere residenti in Puglia. Serve la valutazione UVM e un bisogno assistenziale inserito nel PAI. ISEE adulti fino a 60.000 euro (sociosanitario ristretto oppure ordinario se più favorevole); minorenni fino a 80.000 euro (ISEE minorenni).",
-    cosa: "700 euro mensili per 24 mesi, dal 1° gennaio 2027 al 31 dicembre 2028, per sostenere l'assistenza del caregiver familiare.",
-    stato: "aperto",
-    scade: "2026-12-17",
-    quando: "Domande dalle ore 12:00 del 17/11/2026 alle ore 12:00 del 17/12/2026.",
-    comeSiChiede: "Online su https://bandi.pugliasociale.regione.puglia.it. Occorrono la dichiarazione e l'impegno firmato del caregiver, con documento d'identità; seguono verifica dell'Ambito e valutazione UVM. Non si può richiedere anche Patto di Cura 2027-2029; esclusi i beneficiari PRO.V.I. e PRO.V.I. Dopo di Noi.",
-    fonte: {
-      label: "Regione Puglia · Determinazione 1747 del 09/11/2026 e avviso (PDF sul sito del Comune di Trani)",
-      url: "https://www.comune.trani.bt.it/s3/7382/allegati/determina-regionale-avviso.pdf",
-    },
-    verificatoIl: "17/11/2026",
-    nota: "Misura regionale. Fondi limitati: l'ammissione dipende dalla graduatoria e dalle risorse disponibili. Non è un contributo automatico.",
-  },
-  {
-    id: "puglia-patto-di-cura-2027-2029",
-    regione: "Puglia",
-    titolo: "Patto di Cura 2027-2029",
-    perChi: "Residenti in Puglia con disabilità gravissima e non autosufficienza, accompagnamento o condizioni alternative dell'Allegato 3 del DPCM 159/2013. ISEE fino a 60.000 euro per adulti (sociosanitario ristretto oppure ordinario se più favorevole), 80.000 euro per minorenni (ISEE minorenni). Non ammessi i destinatari finanziati PRO.V.I./Dopo di Noi né i richiedenti Sostegno Familiare 2027-2028.",
-    cosa: "Fino a 1.290 euro mensili con assunzione diretta, oppure 1.340 euro tramite agenzia autorizzata; massimo 27 mensilità, dal gennaio 2027 al marzo 2029. La decorrenza dipende anche dall'efficacia del contratto e dall'ammissione.",
-    stato: "aperto",
-    scade: "2026-12-17",
-    quando: "Domande dalle ore 12:00 del 17/11/2026 alle ore 12:00 del 17/12/2026.",
-    comeSiChiede: "Online su https://bandi.pugliasociale.regione.puglia.it con SPID livello 2, CIE o CNS. Serve assistenza domiciliare con contratto di almeno 12 mesi: minimo 104 ore mensili per personale non convivente, 143 per convivente, con inquadramento previsto dall'avviso. L'Ambito istruisce la domanda con il Distretto e l'UVM.",
-    fonte: {
-      label: "Regione Puglia · Determinazione 1749 del 09/11/2026 e avviso (PDF sul sito del Comune di Trani)",
-      url: "https://www.comune.trani.bt.it/s3/7382/allegati/determina-patto-di-cura-2027-2028-2029.pdf",
-    },
-    verificatoIl: "17/11/2026",
-    nota: "Misura regionale, con fondi limitati e selezione delle domande. Vietato finanziare lo stesso contratto con altri contributi pubblici.",
-  },
-
   // ------------------------------------------------------------------ VENETO
   {
     id: "veneto-impegnative-cura-domiciliare",
@@ -1787,6 +1752,26 @@ export const BONUS: Bonus[] = [
     nota: "La Carta dei Servizi non indica scadenze per le domande: conferma tempi e importi con il Settore Contrasto al disagio.",
   },
 
+  {
+    id: "marche-trasporto-agevolato-2024-2027",
+    regione: "Marche",
+    titolo: "Abbonamenti agevolati ad autobus e treni regionali",
+    perChi:
+      "Residenti nelle Marche appartenenti alle categorie della DGR 1303/2024: tra queste, persone con invalidità civile dal 67%, persone con disabilità permanente (legge 104/1992) e invalidità civile dal 67%, minori con disabilità grave, persone sorde, cieche o ipovedenti riconosciute, invalidi del lavoro dal 40% (INAIL) e altre categorie indicate nell'allegato 1. Categoria A1: ISEE inferiore a 6.500 euro; A2: ISEE da 6.500 euro o non presentato. Categoria B: minori con indennità di frequenza. Categoria C: persone dai 65 anni con ISEE inferiore a 6.500 euro.",
+    cosa:
+      "A1: si paga il 5% del prezzo ordinario degli abbonamenti autobus mensili, trimestrali o annuali; A2: il 35%. B: abbonamento mensile autobus gratuito; C: si paga il 25% dell'abbonamento mensile autobus. Per A1, A2, B e C l'abbonamento mensile ferroviario costa il 50% del prezzo ordinario. Per chi ha diritto all'accompagnatore (A1, A2 e B nei casi previsti), è previsto un titolo abbinato per l'accompagnatore sullo stesso percorso.",
+    stato: "attivo",
+    quando: "La misura regionale è confermata dal 1 settembre 2024 al 31 agosto 2027. La data finale riguarda la validità della misura, non una scadenza unica per presentare domanda.",
+    comeSiChiede:
+      "Chiedi il documento di riconoscimento dell'agevolazione al Comune di residenza, se aderente alla misura. Porta la documentazione della categoria; per A1, A2 e B è possibile presentare la Disability Card, e per le categorie legate al reddito occorre anche l'ISEE valido. Diritti di segreteria: 5,16 euro al primo rilascio o rinnovo con modifica. Nei Comuni abilitati puoi presentare domanda online tramite Cohesionwork-PA (modulo SISTAG) con SPID. Con il documento acquista l'abbonamento presso il gestore del trasporto. Informazioni regionali: 071 8063437, 071 8063869.",
+    fonte: {
+      label: "Regione Marche · Trasporto pubblico locale, DGR 1303 del 26/08/2024, aggiornamento 23/09/2026",
+      url: "https://contenuti.regione.marche.it/Regione-Utile/Trasporti/Trasporto-pubblico-locale",
+    },
+    verificatoIl: "31/12/2026",
+    nota: "Il beneficio dipende dall'adesione del Comune e dalle risorse disponibili. Per categorie, tipi di abbonamento e documenti completi consulta l'allegato 1 della delibera collegato nella fonte.",
+  },
+
   // ----------------------------------------------------------------- CALABRIA
 
   // ------------------------------------------------------------ COMUNI (20/10/2026)
@@ -2031,6 +2016,27 @@ export const BONUS: Bonus[] = [
     },
     verificatoIl: "12/11/2026",
     nota: "I fondi sono limitati e potrebbero essere già esauriti alla data di oggi: chiedi conferma all'ufficio prima di preparare la domanda. La pagina regionale non dice se l'avviso del singolo Ambito sia già aperto: chiedilo al tuo ATS.",
+  },
+
+  {
+    id: "molise-rinnovo-tessere-trasporto-2027",
+    regione: "Molise",
+    titolo: "Tessera per il trasporto pubblico agevolato: rinnovo 2027",
+    perChi:
+      "Persone titolari della tessera regionale con verbale di accertamento dell'invalidità civile, cecità o sordità e percentuale dal 74% al 100%, oppure decreto di omologa del Tribunale con invalidità superiore al 73%. Il solo verbale della legge 104/1992 non basta. Occorre l'ISEE 2027.",
+    cosa:
+      "Titolo di viaggio gratuito con ISEE da 0 a 10.140 euro; con ISEE da 10.141 a 15.000 euro si paga il 50% del titolo di viaggio, secondo la legge regionale 7/2026, art. 16, comma c.",
+    stato: "attivo",
+    scade: "2027-03-31",
+    quando: "Rinnovo dal 1 gennaio al 31 marzo 2027. La tessera 2026 resta valida fino al 31 marzo 2027. Le domande di rinnovo oltre il termine non saranno validate.",
+    comeSiChiede:
+      "Rivolgiti agli uffici del tuo Comune o alle associazioni di categoria che inoltrano la domanda al Servizio Mobilità regionale. Porta la tessera da rinnovare, l'ISEE 2027, il verbale di invalidità o il decreto di omologa, l'autorizzazione firmata al trattamento dei dati personali e un documento di riconoscimento valido.",
+    fonte: {
+      label: "Regione Molise · Servizio Mobilità, nota prot. 158355 del 30/11/2026 (pubblicata dal Comune di Montemitro)",
+      url: "https://www.comune.montemitro.cb.it/s3/4386/allegati/copia_docprincipale_comunicazione_per_rinnovo_ann.pdf",
+    },
+    verificatoIl: "31/12/2026",
+    nota: "La scadenza del 31 marzo riguarda il rinnovo. Per una prima richiesta e per gli importi ISEE tra le due fasce indicate nella nota chiedi chiarimenti al Servizio Mobilità tramite il Comune.",
   },
 
   // --- Raccolta 02/11/2026: Sardegna, Abruzzo, Campania, Molise, Basilicata (dossier verificato il 30/10/2026, solo fonti istituzionali) ---
