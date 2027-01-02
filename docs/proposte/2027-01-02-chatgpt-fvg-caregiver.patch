@@ -1,0 +1,34 @@
+diff --git a/frontend/src/lib/bonus.ts b/frontend/src/lib/bonus.ts
+--- a/frontend/src/lib/bonus.ts
++++ b/frontend/src/lib/bonus.ts
+@@ -1614,7 +1614,29 @@
+       url: "https://www.regione.fvg.it/rafvg/cms/RAFVG/salute-sociale/interventi-socio-sanitari/FOGLIA23/",
+     },
+     verificatoIl: "22/11/2026",
+-    nota: "Pagina della Regione aggiornata il 16/11/2026. Non sappiamo se il tuo Ambito ha già pubblicato il bando 2026 e quando scade: chiedilo al Servizio sociale del tuo Comune. I fondi sono limitati e potrebbero essere già esauriti alla data di oggi, chiedi conferma all'ufficio prima di preparare la domanda. Ambito Friuli Centrale (Comune di Udine, ente gestore): nella risposta scritta del 09/12/2026 il Comune scrive che gli uffici stanno definendo gli aspetti organizzativi e che il bando non è ancora pubblicato; tempi di apertura, criteri, modalità, documenti e contatti saranno pubblicati sul sito del Comune di Udine.",
++    nota: "Pagina della Regione aggiornata il 16/11/2026. Per le date e la disponibilità dei fondi, consulta il bando del tuo Ambito o il Servizio sociale del tuo Comune. Per l’Ambito Friuli Centrale (Comune di Udine, ente gestore), il bando è stato pubblicato: domande dall’11 dicembre 2026 all’8 febbraio 2027 inclusi (determina 1891 del 09/12/2026; vedi la scheda locale).",
+   },
++
++  {
++    id: "friuli-centrale-caregiver-2026-2027",
++    regione: "Friuli-Venezia Giulia",
++    comuni: ["campoformido", "martignacco", "pagnacco", "pasian-di-prato", "pavia-di-udine", "pozzuolo-del-friuli", "pradamano", "tavagnacco", "udine"],
++    titolo: "Ambito Friuli Centrale: contributo ai caregiver familiari 2026–2027",
++    perChi:
++      "Caregiver residenti in Friuli-Venezia Giulia che assistono a casa il coniuge, partner di unione civile, convivente di fatto, familiare o affine entro il secondo grado (familiare entro il terzo grado solo nei casi dell’art. 33, comma 3, della legge 104/1992). ISEE del nucleo del caregiver non superiore a 30.000 euro, valido al momento della domanda. La persona assistita deve essere consenziente e residente in uno dei nove Comuni dell’Ambito; deve inoltre avere almeno una di queste condizioni: non autosufficienza (almeno profilo C Val.Graf.FVG o equivalente), riconoscimento di gravità della legge 104, articolo 3, comma 3, oppure indennità di accompagnamento. Un solo caregiver per una sola persona assistita; escluso chi ha già ricevuto il contributo nei bandi precedenti.",
++    cosa:
++      "300 euro al mese, per un massimo di 12 mesi, secondo un progetto personalizzato. Il contributo viene pagato mensilmente dopo il mese di riferimento, non richiede rendicontazione e concorre al calcolo dell’ISEE. La concessione dipende dalla graduatoria e dalle risorse disponibili.",
++    stato: "aperto",
++    scade: "2027-02-08",
++    quando: "Domande dall’11 dicembre 2026 all’8 febbraio 2027 inclusi; le domande prima o dopo questo periodo non saranno considerate.",
++    comeSiChiede:
++      "Online sul sito del Comune di Udine, con SPID, CNS abilitata o CIE; allegare i verbali di accompagnamento e/o legge 104, articolo 3, comma 3, secondo il bando. Se non è possibile compilare online, scaricare il modello e consegnarlo con documento d’identità valido e documentazione prevista al Protocollo del Comune di Udine, via Lionello 1: lun–ven 8:45–12:15, lun e gio anche 15:15–16:45. Per informazioni: assistente sociale di riferimento oppure 0432 1273511 / 0432 1273540, mar e gio 9–12.",
++    fonte: {
++      label: "Comune di Udine · Determina 1891 del 09/12/2026, Allegato A – Bando caregiver familiari 2026–2027",
++      url: "https://www.comune.udine.it/Amministrazione/Documenti-e-dati/Modulistica/Bando-per-la-concessione-di-risorse-destinate-al-ruolo-di-cura-e-assistenza-del-Caregiver-familiare-2026-2027",
++    },
++    verificatoIl: "02/01/2027",
++    nota: "È una misura dell’Ambito, non un nuovo contributo nazionale. La graduatoria considera disabilità gravissima, progetti di rientro a domicilio, carico assistenziale, ISEE e situazione rispetto al FAP. Se il requisito è il profilo di non autosufficienza e non hai i verbali indicati, chiedi all’Ambito quale documento allegare.",
++  },
+   {
+     id: "fvg-barriere-architettoniche",
