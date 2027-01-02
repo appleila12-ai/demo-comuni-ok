@@ -1,0 +1,32 @@
+diff --git a/frontend/src/lib/bonus.ts b/frontend/src/lib/bonus.ts
+--- a/frontend/src/lib/bonus.ts
++++ b/frontend/src/lib/bonus.ts
+@@ -646,6 +646,28 @@
+ 
+   // ------------------------------------------------------------ COMUNE DI MILANO
+ 
++  {
++    id: "milano-barriere-architettoniche-2026-2027",
++    regione: "Lombardia",
++    comuni: ["milano"],
++    titolo: "Milano: contributo per abbattere le barriere architettoniche negli edifici privati",
++    perChi:
++      "Persone con difficoltà motoria permanente, compresa la cecità, che risiedono nell’immobile in cui devono essere realizzati interventi per eliminare ostacoli alla mobilità, con certificazione medica; può presentare domanda anche chi ne esercita la protezione giuridica. Le opere non devono essere già realizzate o in corso.",
++    cosa:
++      "Contributo a fondo perduto ai sensi della legge 13/1989, fino a 7.101,28 euro. L’importo effettivo dipende dalle opere e dalle spese ammesse.",
++    stato: "aperto",
++    scade: "2027-03-01",
++    quando: "Domande online entro il 1° marzo 2027, ore 23:59, per la finestra aperta il 2 marzo 2026.",
++    comeSiChiede:
++      "Domanda online con SPID o CIE sul modulo comunale. Servono marca da bollo elettronica da 16 euro, descrizione dei lavori, preventivo dettagliato intestato al beneficiario, foto con data e ora, certificato medico oppure verbale di invalidità civile per la precedenza prevista dalla legge, dati dei soggetti interessati e informativa privacy firmata. Se richiesto, codice fiscale del condominio, verbale assemblea condominiale o nulla osta dell’amministratore. Per aiuto: Ufficio Contributi Barriere Architettoniche, via Sile 8, ingresso 3, su appuntamento, PSS.UffBarrArch@comune.milano.it oppure 02 88453399 / 02 88466443 (8:30–16:00).",
++    fonte: {
++      label: "Comune di Milano · Modulo online contributo barriere architettoniche negli edifici privati",
++      url: "https://formshd3.comune.milano.it/rwe2/module_preview.jsp?MODULE_TAG=BARRIERE_ARCHI_2026",
++    },
++    verificatoIl: "02/01/2027",
++    nota: "Prima di iniziare i lavori attendi la comunicazione esplicita di autorizzazione dell’ufficio: la validazione della domanda non la sostituisce. La domanda non garantisce il finanziamento.",
++  },
++
+   // -------------------------------------------------------------------- LAZIO
+   {
+     id: "lazio-disabilita-gravissima",
