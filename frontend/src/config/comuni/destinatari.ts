@@ -451,6 +451,12 @@ export const DESTINATARI: Record<string, Destinatario> = {
   "san-severo": { email: "protocollo@pec.comune.san-severo.fg.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
   // Sanremo (IM)
   "sanremo": { email: "comune.sanremo@legalmail.it", tipo: "pec", fonte: "elenco PEC degli enti (protocollo generale)" },
+  // Badalucco, Castellaro, Ceriana, Ospedaletti, Triora (IM)
+  "badalucco": { email: "info@comunedibadalucco.it", tipo: "ordinaria", fonte: "sito del Comune di Badalucco, scheda Ufficio Relazioni con il Pubblico e Protocollo (letta il 02/01/2027)" },
+  "castellaro": { email: "info@comunedicastellaro.it", tipo: "ordinaria", fonte: "sito del Comune di Castellaro, scheda Ufficio Relazioni con il Pubblico (letta il 02/01/2027)" },
+  "ceriana": { email: "info@comune.ceriana.im.it", tipo: "ordinaria", fonte: "sito del Comune di Ceriana, sezione Contatti della pagina iniziale (letta il 02/01/2027)" },
+  "ospedaletti": { email: "comune@pec.comune.ospedaletti.im.it", tipo: "pec", fonte: "sito del Comune di Ospedaletti, sezione Contatti: PEC dell'ente (letta il 02/01/2027)" },
+  "triora": { email: "comunetriora@comune.triora.im.it", tipo: "ordinaria", fonte: "sito del Comune di Triora, scheda Ufficio Relazioni con il Pubblico e Protocollo (letta il 02/01/2027)" },
   // Santo Stefano di Magra (SP)
   "santo-stefano-di-magra": { email: "servizisociali@comune.santostefanodimagra.sp.it", tipo: "ordinaria", fonte: "Ufficio Servizi Sociali del Comune: indirizzo concorde in più letture della pagina ufficiale (21/10/2026)" },
   // Sassari (SS)
